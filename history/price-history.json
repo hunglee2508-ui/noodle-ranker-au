@@ -70,7 +70,8 @@
   "mama-pork-flavour": {
    "Coles": 1.15,
    "Umall": 1.06,
-   "KMall09": 0.84
+   "KMall09": 0.84,
+   "Woolworths": 0.7
   },
   "prima-taste-singapore-laksa-la-mian": {
    "Umall": 4.89
@@ -97,8 +98,17 @@
   "maggi-2-minute-oriental": {
    "Coles": 0.7
   },
+  "fantastic-beef-noodle-cup": {
+   "Woolworths": 1.75
+  },
   "suimin-chicken-noodle-cup": {
    "Coles": 2.4
+  },
+  "trident-thai-chicken-noodle-soup": {
+   "Woolworths": 1.25
+  },
+  "woolworths-chicken-instant-noodles": {
+   "Woolworths": 0.55
   },
   "nongshim-shin-cup": {
    "Umall": 1.59
@@ -108,6 +118,11 @@
   },
   "mamee-monster-noodle-snack-chicken": {
    "Coles": 0.55
+  },
+  "nissin-cup-noodles-seafood": {
+   "KMall09": 2.8,
+   "Umall": 2.99,
+   "Coles": 2.8
   },
   "master-kong-braised-beef": {
    "Umall": 1.14

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "maggi-2-minute-curry",
+    "nutrition_per_pack": {"energy_kj": 1400, "protein_g": 7.9, "fat_g": 12.7, "sat_fat_g": 6.0, "carbs_g": 47.2, "sugars_g": 1.9, "sodium_mg": 1270},
+    "net_weight_g": 79,
+    "nutrition_source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-kari-flavour/",
+    "notes": "Official AU panel, 'per serve as prepared' = 1 noodle pack (380 g prepared). AU curry 5-pack is now sold as 'Kari Hot & Spicy Malaysian Curry' 5x79g; the old 72 g curry pack was not found. Woolworths listing 6026163 shows 1410 kJ, carbs 47.1 g, sugars 3.8 g, sodium 1270 mg.",
+    "confidence": "medium"
+  },
+  {
+    "id": "maggi-fusian-teriyaki-cup",
+    "nutrition_per_pack": {"energy_kj": 1100, "protein_g": 4.6, "fat_g": 9.9, "sat_fat_g": 4.4, "carbs_g": 38.4, "sugars_g": 5.1, "sodium_mg": 1100},
+    "nutrition_source": "https://www.maggi.com.au/product/soupy-noodles-japanese-teriyaki-flavour-cup/",
+    "notes": "Official AU panel, serves 1 (360 g prepared). Sodium 1100 mg per serve (305 mg/100g). IGA/myfoodlink listing shows the same values. Now sold as 'MAGGI Teriyaki Soupy Noodles', same recipe.",
+    "confidence": "high"
+  },
+  {
+    "id": "trident-thai-chicken-noodle-soup",
+    "nutrition_per_pack": {"energy_kj": 828, "protein_g": null, "fat_g": 3.2, "sat_fat_g": 1.4, "carbs_g": 38.2, "sugars_g": 1.4, "sodium_mg": 1310},
+    "nutrition_source": "https://au.openfoodfacts.org/product/9310182300067/chicken-flavour-thai-noodle-soup-trident",
+    "notes": "Open Food Facts AU barcode 9310182300067, per serving 360 g prepared (1 x 50 g pack), packaging data. OFF stores sodium as 1310 'g'; it is clearly 1310 mg. Protein is missing. Other sources do not agree: Woolworths/Grocerize 805 kJ; caloriecounter.com.au 852 kJ, 4 g protein, 1.6 g fat, 42.8 g carbs; CalorieKing 732 kJ, 3.2 g protein, 1.2 g fat, 1280 mg sodium. There may be several recipe versions.",
+    "confidence": "low"
+  },
+  {
+    "id": "coles-chicken-instant-noodles",
+    "nutrition_per_pack": {"energy_kj": 1582, "protein_g": 8.7, "fat_g": 12.9, "sat_fat_g": 6.9, "carbs_g": 55.7, "sugars_g": 2.8, "sodium_mg": 1421},
+    "nutrition_source": "https://au.openfoodfacts.org/product/9310645215402/chicken-flavoured-instant-noodles-coles",
+    "notes": "Open Food Facts, packaging data per serving of 460 g prepared (1 x 85 g pack): 378 kcal. Grocerize (Coles listing 3023476) also shows 378 Cal per serve. An older version on caloriecounter.com.au showed 394 kcal, 16.6 g fat, 1316 mg sodium.",
+    "confidence": "medium"
+  },
+  {
+    "id": "woolworths-chicken-instant-noodles",
+    "nutrition_per_pack": {"energy_kj": null, "protein_g": null, "fat_g": null, "sat_fat_g": null, "carbs_g": null, "sugars_g": null, "sodium_mg": null},
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/37613/woolworths-essentials-soup-chicken-noodle",
+    "notes": "Panel found only per 250 g serving: 168 kJ, protein 1.5 g, fat 0.2 g, sat fat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg (per 100 mL: fat 0.1 g, sat 0.1 g). The page does not show servings per pack, so the per-pack fat could not be worked out. Typical 50 g soup mix makes 1 L (4 serves), which would give fat about 0.8 g and sat fat about 1.0 g, but this is not confirmed.",
+    "confidence": "low"
+  },
+  {
+    "id": "nissin-cup-noodles-seafood",
+    "nutrition_per_pack": {"energy_kj": 1320, "protein_g": 8.0, "fat_g": 12.3, "sat_fat_g": 6.0, "carbs_g": 41.8, "sugars_g": 4.6, "sodium_mg": 1550},
+    "net_weight_g": 72,
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/172248/nissin-instant-noodles-cup-seafood",
+    "notes": "AU/NZ-labelled Nissin Cup Noodles Seafood 72 g (made in China), per serving 332 g prepared (1 cup). HK version is also 72 g (nissinfoods.com.hk): 312 kcal, 8.1 g protein, 13.0 g fat, 6.0 g sat, 40.7 g carbs, 2.6 g sugars, 1269 mg sodium. The 104 g size is the Japanese BIG cup; its panel was not found.",
+    "confidence": "medium"
+  },
+  {
+    "id": "master-kong-pickled-cabbage-beef",
+    "nutrition_per_pack": {"energy_kj": 2092, "protein_g": 10, "fat_g": 22, "sat_fat_g": 10, "carbs_g": 64, "sugars_g": 2, "sodium_mg": 2440},
+    "nutrition_source": "https://www.pricesmartfoods.com/product/master-kong-beef-flv-w-pickled-vegtable-soup-noodle-id-06937962107116",
+    "notes": "Canadian export label for Master Kong Beef Flavour with Pickled Vegetable Soup Noodle (585 g = 5 x 117 g, barcode 06937962107116). Serving = 1/2 pack: 250 kcal, fat 11 g, sat 5 g, carbs 32 g, sugars 1 g, protein 5 g, sodium 1220 mg. These values were doubled for the whole pack. Canadian rounding applies. The Chinese 营养成分表 was not found.",
+    "confidence": "medium"
+  },
+  {
+    "id": "tang-daren-seafood-tonkotsu",
+    "nutrition_per_pack": {"energy_kj": 1886, "protein_g": 9.8, "fat_g": 19.1, "sat_fat_g": null, "carbs_g": 59.6, "sugars_g": 2.0, "sodium_mg": 871},
+    "nutrition_source": "https://tuktukmart.co.uk/products/unif-tangdaren-instant-noodles-seafood-flavour-%E7%B5%B1%E4%B8%80%E6%B9%AF%E9%81%94%E4%BA%BA%E6%B5%B7%E9%AE%AE%E6%8B%89%E9%BA%B5-113g-5pcs-565g",
+    "notes": "UK retailer transcription for Unif Tangdaren Seafood 統一湯達人海鮮拉麵 113 g, per 100g: 1669 kJ, protein 8.7 g, fat 16.9 g, sat 0 g (probably wrong, so left null), carbs 52.7 g, sugars 1.8 g, salt 1.927 g (sodium 771 mg). Values multiplied by 1.13. The source is the seafood ramen; it does not say 'tonkotsu'. Sodium looks low for this kind of product.",
+    "confidence": "low"
+  },
+  {
+    "id": "jinmailang-lanzhou-beef",
+    "nutrition_per_pack": {"energy_kj": null, "protein_g": null, "fat_g": null, "sat_fat_g": null, "carbs_g": null, "sugars_g": null, "sodium_mg": null},
+    "nutrition_source": null,
+    "notes": "Not found. Searched English and Chinese (今麦郎 拉面范 兰州牛肉面 营养成分表) and found only generic Lanzhou ramen data.",
+    "confidence": "low"
+  },
+  {
+    "id": "uni-president-braised-beef",
+    "nutrition_per_pack": {"energy_kj": null, "protein_g": null, "fat_g": null, "sat_fat_g": null, "carbs_g": null, "sugars_g": null, "sodium_mg": null},
+    "nutrition_source": null,
+    "notes": "Not found. The umall listing (5 x 100 g, product of China; image code suggests barcode 6925303710118) has no panel text. The Open Food Facts page for 6925303710118 (统一红烧牛肉面 5x108g) has only an image, no values. The Taiwan 'Unif 100 紅燒牛肉麵 108g' panel is a different product and was not used.",
+    "confidence": "low"
+  },
+  {
+    "id": "doll-fried-noodle-chilli-sauce",
+    "nutrition_per_pack": {"energy_kj": 2033, "protein_g": 10.0, "fat_g": 19.1, "sat_fat_g": 7.7, "carbs_g": 68.5, "sugars_g": 12.2, "sodium_mg": 1705},
+    "net_weight_g": 120,
+    "nutrition_source": "https://www.doll.com.hk/en/products/detail/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle%20Chilli%20Sauce%20Flavour/39/",
+    "notes": "Official Doll HK page, barcode 4892333101464, net weight 120 g, 1 serving per pack: 486 kcal (2033 kJ). The 112 g size given in our list was not found on the brand site. A 4-pack version is 105 g per pack.",
+    "confidence": "medium"
+  },
+  {
+    "id": "haidilao-sesame-paste-noodle-sheets",
+    "nutrition_per_pack": {"energy_kj": null, "protein_g": null, "fat_g": null, "sat_fat_g": null, "carbs_g": null, "sugars_g": null, "sodium_mg": null},
+    "nutrition_source": null,
+    "notes": "Not found. The umall 117 g listing has no panel text, and searches in Chinese (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Search stopped early when the tool usage limit was hit.",
+    "confidence": "low"
+  },
+  {
+    "id": "haohuanluo-luosifen-crayfish",
+    "nutrition_per_pack": {"energy_kj": 3556, "protein_g": 18, "fat_g": 38, "sat_fat_g": 9, "carbs_g": 109, "sugars_g": 4, "sodium_mg": 6300},
+    "nutrition_source": "https://tuktukmart.co.uk/products/haohuanluo-liuzhou-snail-rice-noodles-crayfish-flavour-320g-1",
+    "notes": "UK retailer (crayfish-flavour URL, description says 300g). The table is labelled 'per 100g' but reads like a whole-pack panel: 850 kcal, fat 38, sat 9, carbs 109, sugars 4, protein 18, sodium 6300 mg, and macros add up to 850 kcal. Other retailers do not agree: Joybuy crayfish 300g per 100g is 1084 kJ, fat 19.3, sat 3.0, carbs 30.4, sugars 1.88, protein 5.53, salt 1.06 g. Tokopoint crayfish 320g per 100g is 1400 kJ, protein 6.8, fat 16.9, carbs 39, sugars 0.9.",
+    "confidence": "low"
+  }
+]

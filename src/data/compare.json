@@ -373,5 +373,34 @@
    "in_stock": true,
    "listing": "Monster Noodle Snack Chicken"
   }
+ ],
+ "nissin-cup-noodles-seafood": [
+  {
+   "store": "KMall09",
+   "price_aud": 2.8,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-4897878100057",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Cup Noodles Seafood"
+  },
+  {
+   "store": "Umall",
+   "price_aud": 2.99,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/nissin-cup-noodles-seafood-flavor-72g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Cup Noodles Seafood"
+  },
+  {
+   "store": "Coles",
+   "price_aud": 2.8,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/9316400",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Seafood Noodle Cup"
+  }
  ]
 }

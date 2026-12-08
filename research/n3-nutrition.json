@@ -1,0 +1,7 @@
+[
+ {"id": "uni-president-braised-beef", "net_weight_g": 108,
+  "nutrition_per_pack": {"energy_kj": 2263, "protein_g": 10.8, "fat_g": 25.9, "sat_fat_g": 11.9, "carbs_g": 65.9, "sugars_g": 5.4, "sodium_mg": 994},
+  "nutrition_source": "https://world.openfoodfacts.org/product/6925303710118",
+  "notes": "Read from the EU-export pack panel photo on Open Food Facts: per 100 g 2095 kJ, fat 24.0, sat 11.0, carbs 61.0, sugars 5.0, protein 10.0, salt 2.3 g (sodium = salt/2.5). Pack 108 g (5x108g).",
+  "confidence": "medium"}
+]

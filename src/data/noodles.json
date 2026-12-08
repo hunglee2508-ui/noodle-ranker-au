@@ -1120,6 +1120,14 @@
         "url": "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs",
         "checked": "2026-12-06",
         "on_special": false
+      },
+      {
+        "store": "Woolworths",
+        "price_aud": 3.5,
+        "count": 5,
+        "url": "https://www.grocerize.com.au/product/7757946880083/mama-noodles-pork-5-pack-450g",
+        "checked": "2026-12-09",
+        "on_special": true
       }
     ],
     "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=mama%20noodles&pageSize=8",
@@ -1601,7 +1609,7 @@
     "name": "2 Minute Noodles Curry",
     "origin": "Australia",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 79,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -1611,23 +1619,23 @@
     "store_prices": [],
     "price_source": null,
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1400,
+      "protein_g": 7.9,
+      "fat_g": 12.7,
+      "sat_fat_g": 6,
+      "carbs_g": 47.2,
+      "sugars_g": 1.9,
+      "sodium_mg": 1270
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-kari-flavour/",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2017/03/22/2386-maggi-2-minute-noodles-curry-flavour/",
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Curry & laksa",
-    "notes": "Ramen Rater 4.0/5 is for the Fiji-made 2-Minute Curry (2017), not confirmed to be the AU version. Woolworths search for Maggi 2 Minute curry returned 0 results.",
-    "confidence": "low"
+    "notes": "Ramen Rater 4.0/5 is for the Fiji-made 2-Minute Curry (2017), not confirmed to be the AU version. Woolworths search for Maggi 2 Minute curry returned 0 results. Official AU panel, 'per serve as prepared' = 1 noodle pack (380 g prepared). AU curry 5-pack is now sold as 'Kari Hot & Spicy Malaysian Curry' 5x79g; the old 72 g curry pack was not found. Woolworths listing 6026163 shows 1410 kJ, carbs 47.1 g, sugars 3.8 g, sodium 1270 mg.",
+    "confidence": "medium"
   },
   {
     "id": "maggi-2-minute-oriental",
@@ -1686,17 +1694,17 @@
       "sat_fat_g": 4.4,
       "carbs_g": 38.4,
       "sugars_g": 5.1,
-      "sodium_mg": null
+      "sodium_mg": 1100
     },
-    "nutrition_source": "https://naracoorte.myfoodlink.com/lines/5d49a610f605cc04d409a7dd",
+    "nutrition_source": "https://www.maggi.com.au/product/soupy-noodles-japanese-teriyaki-flavour-cup/",
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Savoury & soy",
-    "notes": "Price is IGA shelf price; Woolworths stocks it (stock 053301) but price not shown. Sodium cut off in snippet. Per serve as prepared (360g).",
-    "confidence": "medium"
+    "notes": "Price is IGA shelf price; Woolworths stocks it (stock 053301) but price not shown. Sodium cut off in snippet. Per serve as prepared (360g). Official AU panel, serves 1 (360 g prepared). Sodium 1100 mg per serve (305 mg/100g). IGA/myfoodlink listing shows the same values. Now sold as 'MAGGI Teriyaki Soupy Noodles', same recipe.",
+    "confidence": "high"
   },
   {
     "id": "fantastic-chicken-noodle-cup",
@@ -1744,7 +1752,16 @@
     "stores": [
       "Woolworths"
     ],
-    "store_prices": [],
+    "store_prices": [
+      {
+        "store": "Woolworths",
+        "price_aud": 1.75,
+        "count": 1,
+        "url": "https://www.woolworths.com.au/shop/productdetails/62747/fantastic-beef-noodle-cup",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
     "price_source": "https://www.grocerize.com.au/product/7471466512467/fantastic-beef-noodle-cup-70g",
     "nutrition_per_pack": {
       "energy_kj": 1470,
@@ -1812,26 +1829,35 @@
     "stores": [
       "Woolworths"
     ],
-    "store_prices": [],
+    "store_prices": [
+      {
+        "store": "Woolworths",
+        "price_aud": 1.25,
+        "count": 1,
+        "url": "https://www.grocerize.com.au/product/7471480406099/trident-thai-chicken-noodle-soup-50g",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
     "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=trident%20noodle%20soup&pageSize=8",
     "nutrition_per_pack": {
-      "energy_kj": 805,
+      "energy_kj": 828,
       "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "fat_g": 3.2,
+      "sat_fat_g": 1.4,
+      "carbs_g": 38.2,
+      "sugars_g": 1.4,
+      "sodium_mg": 1310
     },
-    "nutrition_source": "https://www.grocerize.com.au/product/7471480406099/trident-thai-chicken-noodle-soup-50g",
+    "nutrition_source": "https://au.openfoodfacts.org/product/9310182300067/chicken-flavour-thai-noodle-soup-trident",
     "taste_rating": null,
     "rating_source": null,
     "spice": 1,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Gluten-free Thai soup with noodles; price at both Coles and Woolworths $1.25 (sometimes $1.00 at Coles). Only energy found. Origin not confirmed. Spice level a guess. Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values.",
-    "confidence": "medium"
+    "notes": "Gluten-free Thai soup with noodles; price at both Coles and Woolworths $1.25 (sometimes $1.00 at Coles). Only energy found. Origin not confirmed. Spice level a guess. Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values. Open Food Facts AU barcode 9310182300067, per serving 360 g prepared (1 x 50 g pack), packaging data. OFF stores sodium as 1310 'g'; it is clearly 1310 mg. Protein is missing. Other sources do not agree: Woolworths/Grocerize 805 kJ; caloriecounter.com.au 852 kJ, 4 g protein, 1.6 g fat, 42.8 g carbs; CalorieKing 732 kJ, 3.2 g protein, 1.2 g fat, 1280 mg sodium. There may be several recipe versions.",
+    "confidence": "low"
   },
   {
     "id": "coles-chicken-instant-noodles",
@@ -1851,23 +1877,23 @@
     "store_prices": [],
     "price_source": "https://www.grocerize.com.au/product/8019942768723/chicken-flavoured-instant-noodles-5x85g-425g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1582,
+      "protein_g": 8.7,
+      "fat_g": 12.9,
+      "sat_fat_g": 6.9,
+      "carbs_g": 55.7,
+      "sugars_g": 2.8,
+      "sodium_mg": 1421
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://au.openfoodfacts.org/product/9310645215402/chicken-flavoured-instant-noodles-coles",
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "5x85g for $1.90 divided by 5. Coles also sells a 70g chicken cup at $1.00 (no added MSG). Nutrition not found.",
-    "confidence": "low"
+    "notes": "5x85g for $1.90 divided by 5. Coles also sells a 70g chicken cup at $1.00 (no added MSG). Nutrition not found. Open Food Facts, packaging data per serving of 460 g prepared (1 x 85 g pack): 378 kcal. Grocerize (Coles listing 3023476) also shows 378 Cal per serve. An older version on caloriecounter.com.au showed 394 kcal, 16.6 g fat, 1316 mg sodium.",
+    "confidence": "medium"
   },
   {
     "id": "woolworths-chicken-instant-noodles",
@@ -1881,7 +1907,16 @@
     "stores": [
       "Woolworths"
     ],
-    "store_prices": [],
+    "store_prices": [
+      {
+        "store": "Woolworths",
+        "price_aud": 0.55,
+        "count": 1,
+        "url": "https://www.woolworths.com.au/shop/productdetails/6017833",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
     "price_source": "https://www.woolworths.com.au/shop/productdetails/6017833",
     "nutrition_per_pack": {
       "energy_kj": 620,
@@ -1892,14 +1927,14 @@
       "sugars_g": 10,
       "sodium_mg": 2680
     },
-    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6017833",
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/37613/woolworths-essentials-soup-chicken-noodle",
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found).",
+    "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found). Panel found only per 250 g serving: 168 kJ, protein 1.5 g, fat 0.2 g, sat fat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg (per 100 mL: fat 0.1 g, sat 0.1 g). The page does not show servings per pack, so the per-pack fat could not be worked out. Typical 50 g soup mix makes 1 L (4 serves), which would give fat about 0.8 g and sat fat about 1.0 g, but this is not confirmed.",
     "confidence": "low"
   },
   {
@@ -2018,7 +2053,7 @@
     "name": "Cup Noodles Seafood",
     "origin": "Japan",
     "format": "cup",
-    "net_weight_g": 104,
+    "net_weight_g": 72,
     "price_aud": 7.8,
     "multipack": null,
     "stores": [
@@ -2027,23 +2062,23 @@
     "store_prices": [],
     "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=nissin%20cup%20noodles&pageSize=10",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1320,
+      "protein_g": 8,
+      "fat_g": 12.3,
+      "sat_fat_g": 6,
+      "carbs_g": 41.8,
+      "sugars_g": 4.6,
+      "sodium_mg": 1550
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/172248/nissin-instant-noodles-cup-seafood",
     "taste_rating": 4.5,
     "rating_source": "https://www.theramenrater.com/2024/06/28/4894-nissin-cup-noodles-seafood-flavour-singapore/",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Seafood",
-    "notes": "Woolworths marketplace listing 'Seafood Flavour Big Cup 104g' $7.80 (third-party, likely imported, price unreliable). Rating is the Singapore version (2024). Standard 74g/72g Spicy Seafood cup is $2.99 marketplace. No nutrition found. Seafood ingredient assumed from name.",
-    "confidence": "low"
+    "notes": "Woolworths marketplace listing 'Seafood Flavour Big Cup 104g' $7.80 (third-party, likely imported, price unreliable). Rating is the Singapore version (2024). Standard 74g/72g Spicy Seafood cup is $2.99 marketplace. No nutrition found. Seafood ingredient assumed from name. AU/NZ-labelled Nissin Cup Noodles Seafood 72 g (made in China), per serving 332 g prepared (1 cup). HK version is also 72 g (nissinfoods.com.hk): 312 kcal, 8.1 g protein, 13.0 g fat, 6.0 g sat, 40.7 g carbs, 2.6 g sugars, 1269 mg sodium. The 104 g size is the Japanese BIG cup; its panel was not found.",
+    "confidence": "medium"
   },
   {
     "id": "samyang-buldak-habanero-lime",
@@ -2245,23 +2280,23 @@
     ],
     "price_source": "https://www.umall.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-117g-x-5-packs-x-6-sets-box",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2092,
+      "protein_g": 10,
+      "fat_g": 22,
+      "sat_fat_g": 10,
+      "carbs_g": 64,
+      "sugars_g": 2,
+      "sodium_mg": 2440
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.pricesmartfoods.com/product/master-kong-beef-flv-w-pickled-vegtable-soup-noodle-id-06937962107116",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2025/12/11/5391-kang-shi-fu-artificial-beef-flavor-with-pickled-vegetables-united-states/",
     "spice": 1,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Pickled & sour",
-    "notes": "Umall sells only the 30-pack carton (6 x 5 packs of 117g), about $0.94/pack; no single 5-pack found. Nutrition not found. Rating is the US cup/bowl version (#5391, 4.0) and may differ slightly from the Chinese packet; Ramen Rater also reviewed the sauerkraut bowl (#3412). Spice level is a judgement call (mild chilli).",
-    "confidence": "low"
+    "notes": "Umall sells only the 30-pack carton (6 x 5 packs of 117g), about $0.94/pack; no single 5-pack found. Nutrition not found. Rating is the US cup/bowl version (#5391, 4.0) and may differ slightly from the Chinese packet; Ramen Rater also reviewed the sauerkraut bowl (#3412). Spice level is a judgement call (mild chilli). Canadian export label for Master Kong Beef Flavour with Pickled Vegetable Soup Noodle (585 g = 5 x 117 g, barcode 06937962107116). Serving = 1/2 pack: 250 kcal, fat 11 g, sat 5 g, carbs 32 g, sugars 1 g, protein 5 g, sodium 1220 mg. These values were doubled for the whole pack. Canadian rounding applies. The Chinese 营养成分表 was not found.",
+    "confidence": "medium"
   },
   {
     "id": "tang-daren-seafood-tonkotsu",
@@ -2290,22 +2325,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/tang-daren-seafood-tonkotsu-ramen-113g-x-5-packs",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 1886,
+      "protein_g": 9.8,
+      "fat_g": 19.1,
       "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "carbs_g": 59.6,
+      "sugars_g": 2,
+      "sodium_mg": 871
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://tuktukmart.co.uk/products/unif-tangdaren-instant-noodles-seafood-flavour-%E7%B5%B1%E4%B8%80%E6%B9%AF%E9%81%94%E4%BA%BA%E6%B5%B7%E9%AE%AE%E6%8B%89%E9%BA%B5-113g-5pcs-565g",
     "taste_rating": 4.75,
     "rating_source": "https://www.theramenrater.com/2026/09/10/5658-tang-master-pork-bone-japanese-rich-broth-ramen-noodle-china/",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Seafood",
-    "notes": "Umall shows $8.59 marked down from $9.89; page says out of stock with pre-order. Rating is for the sister variant Tang Master Pork Bone Japanese Rich Broth (#5658, 4.75), NOT the seafood tonkotsu itself - treat as indicative only. Nutrition not published on Umall and no label found. Other Umall Tang Daren items: Borscht bowl 136g $3.89, Volcano Spicy Tonkotsu cup 90g $2.39, Korean Spicy Beef bowl 136g $3.59.",
+    "notes": "Umall shows $8.59 marked down from $9.89; page says out of stock with pre-order. Rating is for the sister variant Tang Master Pork Bone Japanese Rich Broth (#5658, 4.75), NOT the seafood tonkotsu itself - treat as indicative only. Nutrition not published on Umall and no label found. Other Umall Tang Daren items: Borscht bowl 136g $3.89, Volcano Spicy Tonkotsu cup 90g $2.39, Korean Spicy Beef bowl 136g $3.59. UK retailer transcription for Unif Tangdaren Seafood 統一湯達人海鮮拉麵 113 g, per 100g: 1669 kJ, protein 8.7 g, fat 16.9 g, sat 0 g (probably wrong, so left null), carbs 52.7 g, sugars 1.8 g, salt 1.927 g (sodium 771 mg). Values multiplied by 1.13. The source is the seafood ramen; it does not say 'tonkotsu'. Sodium looks low for this kind of product.",
     "confidence": "low"
   },
   {
@@ -2350,7 +2385,7 @@
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59.",
+    "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59. Not found. Searched English and Chinese (今麦郎 拉面范 兰州牛肉面 营养成分表) and found only generic Lanzhou ramen data.",
     "confidence": "low"
   },
   {
@@ -2401,7 +2436,7 @@
     "name": "Uni-President Braised Beef Instant Noodles (统一红烧牛肉面)",
     "origin": "China",
     "format": "packet",
-    "net_weight_g": 100,
+    "net_weight_g": 108,
     "price_aud": null,
     "multipack": {
       "count": 5,
@@ -2422,23 +2457,23 @@
     ],
     "price_source": "https://www.umall.com.au/products/uni-president-braised-beef-instant-noodles-5-x-100g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2263,
+      "protein_g": 10.8,
+      "fat_g": 25.9,
+      "sat_fat_g": 11.9,
+      "carbs_g": 65.9,
+      "sugars_g": 5.4,
+      "sodium_mg": 994
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/6925303710118",
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Umall listing verified. No label for this exact SKU found; nearest data is Unif 100 Roasted Beef 103g (tuktukmart.co.uk: 1938kJ, 22.2g fat, 10.2g sat per 100g) which is a different product so not used. No matching Ramen Rater review. Other Umall Uni-President: Spicy Beef 97g x5 $5.29, Tomato King Beef 126g x5 $8.59.",
-    "confidence": "low"
+    "notes": "Umall listing verified. No label for this exact SKU found; nearest data is Unif 100 Roasted Beef 103g (tuktukmart.co.uk: 1938kJ, 22.2g fat, 10.2g sat per 100g) which is a different product so not used. No matching Ramen Rater review. Other Umall Uni-President: Spicy Beef 97g x5 $5.29, Tomato King Beef 126g x5 $8.59. Not found. The umall listing (5 x 100 g, product of China; image code suggests barcode 6925303710118) has no panel text. The Open Food Facts page for 6925303710118 (统一红烧牛肉面 5x108g) has only an image, no values. The Taiwan 'Unif 100 紅燒牛肉麵 108g' panel is a different product and was not used. Read from the EU-export pack panel photo on Open Food Facts: per 100 g 2095 kJ, fat 24.0, sat 11.0, carbs 61.0, sugars 5.0, protein 10.0, salt 2.3 g (sodium = salt/2.5). Pack 108 g (5x108g).",
+    "confidence": "medium"
   },
   {
     "id": "wei-lih-zha-jiang-mian",
@@ -2491,7 +2526,7 @@
     "name": "Doll Fried Noodle Chilli Sauce Flavour (公仔炒面 辣椒酱味)",
     "origin": "Hong Kong",
     "format": "packet",
-    "net_weight_g": 112,
+    "net_weight_g": 120,
     "price_aud": 2.69,
     "multipack": null,
     "stores": [
@@ -2509,23 +2544,23 @@
     ],
     "price_source": "https://www.umall.com.au/products/doll-fried-noodle-chilli-sauce-flavour-112g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2033,
+      "protein_g": 10,
+      "fat_g": 19.1,
+      "sat_fat_g": 7.7,
+      "carbs_g": 68.5,
+      "sugars_g": 12.2,
+      "sodium_mg": 1705
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.doll.com.hk/en/products/detail/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle%20Chilli%20Sauce%20Flavour/39/",
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/2020/08/26/3593-doll-fried-noodle-chili-sauce-flavour-hong-kong",
     "spice": 2,
     "vegetarian": null,
     "style": "stir-fry",
     "flavour": "Spicy chilli",
-    "notes": "Swap-in: Doll Sesame Oil packet was not found on Umall search (Umall Doll range is stir-fried noodles and mini bowls). Reference for the original Doll Sesame Oil (100g, HK): 471kcal/1971kJ, 9.8P, 22.2F, 14.4 sat, 58C, 2.0 sugars, ~1833mg Na per pack (sayweee.com/en/product/Doll-Instant-Noodle-Sesame-Oil-Flv-5-Packs/2113780), Ramen Rater #3900 = 4.0 - add as a separate record only if AU stock is confirmed. No nutrition found for the chilli sauce fried noodle. Other Umall Doll: Soybean Paste Stir-Fried 104g $2.69, Black Pepper Beef Stir-Fried Noodles King 107g $2.19, Seafood Oyster Sauce 118g $2.19.",
-    "confidence": "low"
+    "notes": "Swap-in: Doll Sesame Oil packet was not found on Umall search (Umall Doll range is stir-fried noodles and mini bowls). Reference for the original Doll Sesame Oil (100g, HK): 471kcal/1971kJ, 9.8P, 22.2F, 14.4 sat, 58C, 2.0 sugars, ~1833mg Na per pack (sayweee.com/en/product/Doll-Instant-Noodle-Sesame-Oil-Flv-5-Packs/2113780), Ramen Rater #3900 = 4.0 - add as a separate record only if AU stock is confirmed. No nutrition found for the chilli sauce fried noodle. Other Umall Doll: Soybean Paste Stir-Fried 104g $2.69, Black Pepper Beef Stir-Fried Noodles King 107g $2.19, Seafood Oyster Sauce 118g $2.19. Official Doll HK page, barcode 4892333101464, net weight 120 g, 1 serving per pack: 486 kcal (2033 kJ). The 112 g size given in our list was not found on the brand site. A 4-pack version is 105 g per pack.",
+    "confidence": "medium"
   },
   {
     "id": "haidilao-sesame-paste-noodle-sheets",
@@ -2569,7 +2604,7 @@
     "vegetarian": null,
     "style": "dry",
     "flavour": "Savoury & soy",
-    "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json).",
+    "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json). Not found. The umall 117 g listing has no panel text, and searches in Chinese (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Search stopped early when the tool usage limit was hit.",
     "confidence": "low"
   },
   {
@@ -2596,22 +2631,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/haohuanluo-liuzhou-river-snail-rice-noodles-crawfish-flavor-320g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 3556,
+      "protein_g": 18,
+      "fat_g": 38,
+      "sat_fat_g": 9,
+      "carbs_g": 109,
+      "sugars_g": 4,
+      "sodium_mg": 6300
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://tuktukmart.co.uk/products/haohuanluo-liuzhou-snail-rice-noodles-crayfish-flavour-320g-1",
     "taste_rating": null,
     "rating_source": null,
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Spicy chilli",
-    "notes": "Umall clearance $4.99 (was $5.29); out of stock / pre-order. Page title says 300g, URL says 320g. Nutrition left null: two sources conflict (joybuy.co.uk 300g crayfish: 1084kJ, 19.3F, 30.4C, 5.5P, salt 1.06g per 100g; tokopoint 320g crayfish: 1400kJ, 16.9F, 39C, 6.8P, salt 4.9g per 100g) and it is unclear whether values are per 100g dry kit or prepared. No Ramen Rater review of Haohuanluo; other luosifen he scored: Liu Quan 3.25, Luosiking 3.75, Happysnail crayfish 0.0 (smell). Contains river snail extract, peanuts, soy, wheat-free rice noodles. Other Umall luosifen: Li Ziqi 335g $5.39, Luo Ba Wang 315g $4.49.",
+    "notes": "Umall clearance $4.99 (was $5.29); out of stock / pre-order. Page title says 300g, URL says 320g. Nutrition left null: two sources conflict (joybuy.co.uk 300g crayfish: 1084kJ, 19.3F, 30.4C, 5.5P, salt 1.06g per 100g; tokopoint 320g crayfish: 1400kJ, 16.9F, 39C, 6.8P, salt 4.9g per 100g) and it is unclear whether values are per 100g dry kit or prepared. No Ramen Rater review of Haohuanluo; other luosifen he scored: Liu Quan 3.25, Luosiking 3.75, Happysnail crayfish 0.0 (smell). Contains river snail extract, peanuts, soy, wheat-free rice noodles. Other Umall luosifen: Li Ziqi 335g $5.39, Luo Ba Wang 315g $4.49. UK retailer (crayfish-flavour URL, description says 300g). The table is labelled 'per 100g' but reads like a whole-pack panel: 850 kcal, fat 38, sat 9, carbs 109, sugars 4, protein 18, sodium 6300 mg, and macros add up to 850 kcal. Other retailers do not agree: Joybuy crayfish 300g per 100g is 1084 kJ, fat 19.3, sat 3.0, carbs 30.4, sugars 1.88, protein 5.53, salt 1.06 g. Tokopoint crayfish 320g per 100g is 1400 kJ, protein 6.8, fat 16.9, carbs 39, sugars 0.9.",
     "confidence": "low"
   }
 ]
