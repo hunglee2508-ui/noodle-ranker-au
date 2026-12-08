@@ -737,3 +737,4 @@ html[data-theme] .deck-caption { color: #1B1A55; }
 .row-mine { font-size: 12px; font-weight: 800; color: var(--ink); }
 .row-mine em { font-style: normal; color: var(--red); margin-left: 2px; }
 .pc-head h4 { text-transform: none; letter-spacing: 0; color: var(--ink); }
+.pc-link { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: #E59A12; }

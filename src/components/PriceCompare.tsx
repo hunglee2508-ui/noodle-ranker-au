@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Noodle } from '../types';
-import { priceBoard, LOG_STORES } from '../prices';
+import { priceBoard, LOG_STORES, storeSearchUrl } from '../prices';
 import { useMe } from '../me';
 import shops from '../data/shops.json';
 
@@ -46,7 +46,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             return (
               <li key={r.store} className={`pc-row ${isLow ? 'low' : ''} ${r.inStock ? '' : 'out'}`}>
                 <div className="pc-store">
-                  <b>{r.store}{mineStore && <span className="pc-mine" title="One of your stores">★</span>}</b>
+                  <b>{r.url ? <a className="pc-link" href={r.url} target="_blank" rel="noreferrer">{r.store}</a> : r.store}{mineStore && <span className="pc-mine" title="One of your stores">★</span>}</b>
                   <small>
                     {r.label}
                     {r.deal && <em className="pc-deal">Deal</em>}
@@ -73,11 +73,16 @@ export default function PriceCompare({ n }: { n: Noodle }) {
 
       {board.instore.length > 0 && (
         <div className="pc-instore">
-          <small>Also stocked at, price in store only:</small>
+          <small>Also sold at. 🛒 opens the store's website, 📍 opens Maps:</small>
           <div className="pc-chips">
-            {board.instore.map((s) => (
-              <a key={s} className="chip sm" href={mapsFor(s)} target="_blank" rel="noreferrer">📍 {s}</a>
-            ))}
+            {board.instore.map((s) => {
+              const web = storeSearchUrl(s, n);
+              return (
+                <a key={s} className="chip sm" href={web ?? mapsFor(s)} target="_blank" rel="noreferrer">
+                  {web ? '🛒' : '📍'} {s}
+                </a>
+              );
+            })}
           </div>
         </div>
       )}

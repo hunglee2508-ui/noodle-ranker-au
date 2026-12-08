@@ -37,6 +37,27 @@ function sourceStore(url: string | null): string | null {
   return null;
 }
 
+const SEARCH: Record<string, (q: string) => string> = {
+  Coles: (q) => `https://www.coles.com.au/search/products?q=${q}`,
+  Woolworths: (q) => `https://www.woolworths.com.au/shop/search/products?searchTerm=${q}`,
+  IGA: (q) => `https://www.igashop.com.au/search?q=${q}`,
+  Aldi: (q) => `https://www.aldi.com.au/results?q=${q}`,
+  Umall: (q) => `https://www.umall.com.au/search?keyword=${q}`,
+  KMall09: (q) => `https://kmall09.com.au/search?q=${q}`,
+  'Asian Pantry': (q) => `https://asianpantry.com.au/search?q=${q}`,
+  'Asian Grocer Online': (q) => `https://www.asiangroceronline.com.au/search?q=${q}`,
+  'Amazon AU': (q) => `https://www.amazon.com.au/s?k=${q}`,
+  Costco: (q) => `https://www.costco.com.au/search?text=${q}`,
+};
+
+/** The store's own website search for this noodle, when the store sells online. */
+export function storeSearchUrl(store: string, n: { brand: string; name: string }): string | null {
+  const f = SEARCH[store];
+  if (!f) return null;
+  const q = `${n.brand.replace(/\s*\(.*\)/, '')} ${n.name.replace(/\s*\(.*\)/, '')}`.trim();
+  return f(encodeURIComponent(q));
+}
+
 const money = (x: number) => `$${x.toFixed(2)}`;
 
 export interface LoggedPrice { key: string; store: string; price: number; count: number; date: string }
@@ -60,6 +81,7 @@ export function priceBoard(n: Noodle, logged: LoggedPrice[] = []): PriceBoard {
   if (src && n.multipack) add(row(src, n.multipack.price_aud, n.multipack.count, n.price_source, false));
   for (const l of logged.filter((l) => l.key === `r-${n.id}`)) add(row(l.store, l.price, l.count, null, false, true, l.date));
 
+  for (const r of best.values()) if (!r.url) r.url = storeSearchUrl(r.store, n);
   const rows = [...best.values()].sort((a, b) => Number(b.inStock) - Number(a.inStock) || a.perPack - b.perPack);
   const priced = new Set(rows.map((r) => r.store));
   const instore: string[] = [];
