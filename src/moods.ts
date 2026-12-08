@@ -23,7 +23,7 @@ export const MOODS: Mood[] = [
     catalog: (p) => CHINESE_BRANDS.includes(p.brand) || ['China', 'Taiwan', 'Hong Kong'].includes(p.origin ?? ''),
   },
   {
-    id: 'korean', label: 'Korean', emoji: '🇰🇷', blurb: 'Shin, Jin Ramen, Chapagetti, Buldak.', tags: ['korean', 'shin', 'jjajang'],
+    id: 'korean', label: 'Korean', emoji: '🍲', blurb: 'Shin, Jin Ramen, Chapagetti, Buldak.', tags: ['korean', 'shin', 'jjajang'],
     ranked: (n) => n.origin === 'South Korea',
     catalog: (p) => KOREAN_BRANDS.includes(p.brand),
   },
