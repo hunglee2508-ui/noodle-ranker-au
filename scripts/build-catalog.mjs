@@ -114,5 +114,33 @@ for (const n of ranked) {
     if (hit) photos[n.id] = hit.image; else console.warn('override miss', n.id);
   }
 }
+// Price comparison: every catalog listing that is the same noodle (brand, format, name, weight).
+const compare = {};
+for (const n of ranked) {
+  const brand = normBrand(n.brand);
+  const want = words(n.name);
+  const rows = [];
+  for (const p of out) {
+    if (p.brand !== brand) continue;
+    if (n.format && p.format && n.format !== p.format) continue;
+    if (n.net_weight_g && p.net_weight_g && Math.abs(n.net_weight_g - p.net_weight_g) / n.net_weight_g > 0.25) continue;
+    const have = words(p.name);
+    const inter = [...want].filter((w) => have.has(w)).length;
+    const score = inter / Math.max(1, want.size) * (want.size >= 5 ? 1.25 : 1);
+    const exact = PHOTO_OVERRIDES[n.id] && p.name === PHOTO_OVERRIDES[n.id][1];
+    if (score < 1 && !exact && p.ranked_id !== n.id) continue;
+    // Words the catalog name has that the ranked name lacks usually mean another flavour.
+    const extra = [...have].filter((w) => !want.has(w) && !/^\d|^x$|^g$|^(bag|bags|packet|packets|soup|korean|value|multipack|family|of|and|with)$/.test(w));
+    if (extra.length > 0 && !exact) continue;
+    // Asian Pantry lists multipacks as one item; skip listings that can't be a single pack.
+    const bad = (o) => o.count === 1 && o.price_aud > 3.5 && p.format === 'packet';
+    for (const o of p.offers.filter((o) => !bad(o))) rows.push({ store: o.store, price_aud: o.price_aud, count: o.count, url: o.url ?? null, on_special: !!o.on_special, in_stock: o.in_stock !== false, listing: p.name });
+  }
+  if (rows.length) compare[n.id] = rows;
+}
+writeFileSync(join(root, 'src/data/compare.json'), JSON.stringify(compare, null, 1) + '\n');
+const multi = Object.values(compare).filter((r) => new Set(r.map((x) => x.store)).size > 1).length;
+console.log(`price compare: ${Object.keys(compare).length} ranked noodles with catalog prices, ${multi} at 2+ stores`);
+
 writeFileSync(join(root, 'src/data/photos.json'), JSON.stringify(photos, null, 1) + '\n');
 console.log(`ranked noodles with a photo: ${Object.keys(photos).length}/${ranked.length}`);

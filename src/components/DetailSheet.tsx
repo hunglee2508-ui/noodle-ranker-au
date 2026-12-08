@@ -3,6 +3,7 @@ import { per100g } from '../scoring';
 import { ActionBar } from './Actions';
 import { pickFromRanked } from '../picks';
 import { Thumb, ScoreBadge } from './ui';
+import PriceCompare from './PriceCompare';
 import photos from '../data/photos.json';
 
 const photoOf = photos as Record<string, string>;
@@ -57,6 +58,8 @@ export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: 
           ))}
         </div>
 
+        <PriceCompare n={n} />
+
         {sodiumPct != null && (
           <div className="sodium">
             <div className="sodium-head">
@@ -82,33 +85,6 @@ export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: 
             ))}
           </tbody>
         </table>
-
-        <h4>Where to buy</h4>
-        <div className="store-chips">
-          {n.stores.map((s) => <span key={s} className="chip">{s}</span>)}
-        </div>
-        {n.store_prices.length > 0 && (
-          <table className="prices">
-            <thead><tr><th style={{ textAlign: 'left' }}>Store</th><th>Listing</th><th>Per pack</th></tr></thead>
-            <tbody>
-              {[...n.store_prices]
-                .sort((a, b) => a.price_aud / a.count - b.price_aud / b.count)
-                .map((sp) => (
-                  <tr key={sp.store + sp.count}>
-                    <td>{sp.url ? <a href={sp.url} target="_blank" rel="noreferrer">{sp.store}</a> : sp.store}
-                      {sp.on_special && ' 🏷'}</td>
-                    <td>{sp.count > 1 ? `${sp.count} for ` : ''}${sp.price_aud.toFixed(2)}</td>
-                    <td>${(sp.price_aud / sp.count).toFixed(2)}</td>
-                  </tr>
-                ))}
-            </tbody>
-          </table>
-        )}
-        {n.multipack && (
-          <p className="small">
-            {`Multipack: ${n.multipack.count} for $${n.multipack.price_aud.toFixed(2)} ($${(n.multipack.price_aud / n.multipack.count).toFixed(2)} each)`}
-          </p>
-        )}
 
         {n.notes && <p className="notes">{n.notes}</p>}
 

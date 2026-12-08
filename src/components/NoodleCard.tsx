@@ -1,5 +1,7 @@
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge } from './ui';
+import { priceBoard } from '../prices';
+import { useMe } from '../me';
 import photos from '../data/photos.json';
 
 const photoOf = photos as Record<string, string>;
@@ -16,6 +18,12 @@ export default function NoodleCard({
     : sort === 'health' ? n.scores.health
     : n.scores.overall;
 
+  const me = useMe();
+  const board = priceBoard(n, me.prices);
+  const low = board.cheapest;
+  const mine = board.rows.filter((r) => me.myStores.includes(r.store) && r.inStock)[0];
+  const storeCount = board.rows.length + board.instore.length;
+
   return (
     <li className="row" onClick={onOpen} tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter') onOpen(); }}>
       <span className={`row-rank ${rank <= 3 ? 'top' : ''}`}>{rank}</span>
@@ -24,12 +32,16 @@ export default function NoodleCard({
         <small className="row-brand">{n.brand.replace(/\s*\(.*\)\s*/, '')}</small>
         <h3 className="row-name">{n.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)\s*/, '')}</h3>
         <div className="row-meta">
-          <b>{money(n.scores.unitPrice)}</b>
-          {n.scores.cheapestAt && <span>{n.scores.cheapestAt}</span>}
+          <b>{money(low?.perPack ?? n.scores.unitPrice)}</b>
+          {low && <span>{low.store}</span>}
+          {storeCount > 1 && <span className="row-stores">{storeCount} stores</span>}
           {n.spice > 0 && <span>{'🌶'.repeat(n.spice)}</span>}
           {special && <span className="row-deal">Deal</span>}
           {n.vegetarian && <span>🌱</span>}
         </div>
+        {mine && mine !== low && (
+          <div className="row-mine">★ {mine.store}: {money(mine.perPack)} <em>+{money(mine.perPack - (low?.perPack ?? 0))}</em></div>
+        )}
         <div className="row-mini" aria-label="Taste, value and health">
           <Mini label="Taste" v={n.scores.taste} /><Mini label="Value" v={n.scores.value} /><Mini label="Health" v={n.scores.health} />
         </div>

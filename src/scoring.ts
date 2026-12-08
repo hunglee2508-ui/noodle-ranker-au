@@ -1,17 +1,12 @@
+import { priceBoard } from './prices';
 import type { Noodle, Scores, ScoredNoodle, Weights } from './types';
 
-/** Cheapest per-pack price across the base price, multipack and every store listing. */
+/** Cheapest in-stock per-pack price across every store we know, else the base price. */
 export function cheapest(n: Noodle): { price: number; store: string | null } | null {
-  const options: { price: number; store: string | null }[] = [];
-  if (n.price_aud != null) options.push({ price: n.price_aud, store: null });
-  if (n.multipack && n.multipack.count > 0) {
-    options.push({ price: n.multipack.price_aud / n.multipack.count, store: null });
-  }
-  for (const sp of n.store_prices ?? []) {
-    if (sp.price_aud > 0 && sp.count > 0) options.push({ price: sp.price_aud / sp.count, store: sp.store });
-  }
-  if (!options.length) return null;
-  return options.reduce((a, b) => (b.price < a.price ? b : a));
+  const c = priceBoard(n).cheapest;
+  const base = n.multipack && n.multipack.count > 0 ? Math.min(n.price_aud ?? Infinity, n.multipack.price_aud / n.multipack.count) : n.price_aud;
+  if (c && (base == null || c.perPack <= base || c.store)) return { price: c.perPack, store: c.store };
+  return base != null && Number.isFinite(base) ? { price: base, store: null } : null;
 }
 
 export function unitPrice(n: Noodle): number | null {

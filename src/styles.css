@@ -692,3 +692,48 @@ html[data-theme] .deck-caption { color: #1B1A55; }
 .search-row { position: sticky; top: 0; z-index: 15; padding: 8px 0; margin: -8px 0; background: var(--bg); }
 .list-meta { margin: 14px 16px 0; font-size: 13px; font-weight: 800; color: var(--on-bg); }
 .list-meta + .list { margin-top: 8px; }
+
+/* ================= Price comparison ================= */
+.pc { margin: 16px 0 6px; background: #fff; border: 2px solid var(--ink); border-radius: 18px; padding: 12px 12px 10px; box-shadow: 3px 3px 0 var(--ink); }
+.pc-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.pc-head h4 { margin: 0; font-size: 17px; }
+.pc-head small { color: var(--muted); font-weight: 700; font-size: 12px; }
+.pc-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 2px; }
+.pc-row { display: grid; grid-template-columns: minmax(0, 1fr) auto 28px; gap: 10px; align-items: center; padding: 8px 6px; border-radius: 12px; }
+.pc-row + .pc-row { border-top: 1px dashed #DDDAEA; border-radius: 0; }
+.pc-row.low { background: #E9F6EE; border-radius: 12px; border-top-color: transparent; }
+.pc-row.low + .pc-row { border-top-color: transparent; }
+.pc-row.out { opacity: .55; }
+.pc-store { display: grid; gap: 2px; min-width: 0; }
+.pc-store b { font-size: 15px; }
+.pc-store small { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pc-store em { font-style: normal; font-weight: 800; font-size: 10.5px; padding: 1px 7px; border-radius: 99px; }
+.pc-deal { background: var(--red); color: #fff; }
+.pc-out { background: #8A89A8; color: #fff; }
+.pc-you { background: #1B1A55; color: #FFD23F; }
+.pc-mine { color: #E59A12; margin-left: 4px; }
+.pc-bar { display: block; height: 5px; border-radius: 5px; background: #F0EEF6; margin-top: 3px; overflow: hidden; }
+.pc-bar i { display: block; height: 100%; border-radius: 5px; background: #E59A12; }
+.pc-row.low .pc-bar i { background: #1E8E4E; }
+.pc-price { display: grid; justify-items: end; gap: 1px; }
+.pc-price b { font-family: 'Dela Gothic One', system-ui, sans-serif; font-weight: 400; font-size: 18px; color: var(--ink); }
+.pc-row.low .pc-price b { color: #1E8E4E; }
+.pc-best { font-size: 11px; font-weight: 800; color: #1E8E4E; }
+.pc-diff { font-size: 11.5px; font-weight: 800; color: var(--red); white-space: nowrap; }
+.pc-go a, .pc-go button { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--ink); background: #fff; color: var(--ink); font-weight: 800; text-decoration: none; cursor: pointer; font-size: 14px; }
+.pc-instore { margin-top: 10px; display: grid; gap: 6px; }
+.pc-instore small { font-size: 12px; font-weight: 700; color: var(--muted); }
+.pc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.pc-chips a { text-decoration: none; color: var(--ink); }
+.pc-log { margin-top: 10px; width: 100%; min-height: 42px; border-radius: 12px; border: 2px dashed var(--ink); background: transparent; color: var(--ink); font: inherit; font-weight: 800; cursor: pointer; }
+.pc-form { margin-top: 10px; display: grid; grid-template-columns: 1.4fr 1fr .7fr; gap: 8px; align-items: end; }
+.pc-form label { display: grid; gap: 4px; font-size: 12px; font-weight: 800; }
+.pc-form select, .pc-form input { min-height: 42px; border-radius: 10px; border: 2px solid var(--ink); padding: 0 8px; font: inherit; font-size: 16px; background: #fff; min-width: 0; }
+.pc-form-actions { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; gap: 8px; }
+.pc-form-actions .fc-btn { margin: 0; }
+.pc-form-actions .fc-btn:disabled { opacity: .5; }
+.pc-form > small { grid-column: 1 / -1; color: var(--muted); font-size: 11.5px; }
+.row-stores { background: #F0EEF6; color: var(--ink); font-weight: 800; font-size: 11px; padding: 1px 7px; border-radius: 99px; }
+.row-mine { font-size: 12px; font-weight: 800; color: var(--ink); }
+.row-mine em { font-style: normal; color: var(--red); margin-left: 2px; }
+.pc-head h4 { text-transform: none; letter-spacing: 0; color: var(--ink); }

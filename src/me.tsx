@@ -2,11 +2,12 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 import type { ScoredNoodle } from './types';
 import { products, pickFromProduct, pickFromRanked, type Pick } from './picks';
 import type { Product } from './components/CatalogView';
+import type { LoggedPrice } from './prices';
 
 /** Everything the person saves lives on their own phone (localStorage). No accounts. */
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[] }
-const EMPTY: MeData = { favs: [], tried: [], list: [] };
+interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[] }
+const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [] };
 const KEY = 'noodle-ranker-me-v1';
 
 function load(): MeData {
@@ -21,6 +22,9 @@ interface MeApi extends MeData {
   clearList: () => void;
   checkin: (c: Checkin) => void;
   removeCheckin: (k: string, date: string) => void;
+  logPrice: (p: LoggedPrice) => void;
+  removePrice: (key: string, store: string) => void;
+  toggleMyStore: (s: string) => void;
 }
 
 const Ctx = createContext<MeApi | null>(null);
@@ -38,6 +42,9 @@ export function MeProvider({ children }: { children: ReactNode }) {
     toggleList: (k) => setData((d) => ({ ...d, list: d.list.includes(k) ? d.list.filter((x) => x !== k) : [...d.list, k] })),
     clearList: () => setData((d) => ({ ...d, list: [] })),
     checkin: (c) => setData((d) => ({ ...d, tried: [c, ...d.tried] })),
+    logPrice: (lp) => setData((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] })),
+    removePrice: (key, store) => setData((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
+    toggleMyStore: (st) => setData((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
     removeCheckin: (k, date) => setData((d) => ({ ...d, tried: d.tried.filter((t) => !(t.key === k && t.date === date)) })),
   }), [data]);
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;

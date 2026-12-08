@@ -16,6 +16,8 @@ function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (
   );
 }
 
+const MY_STORE_OPTIONS = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall', 'Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian Pantry'];
+
 export default function MeView({ scored, specialIds, onOpenRanked }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void }) {
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
@@ -57,6 +59,18 @@ export default function MeView({ scored, specialIds, onOpenRanked }: { scored: S
       {onSpecial.length > 0 && (
         <div className="alert">🔔 {onSpecial.length} of your saved noodles {onSpecial.length === 1 ? 'is' : 'are'} on special: {onSpecial.map((p) => p.name).join(', ')}</div>
       )}
+
+      <section>
+        <h2 className="home-title">Where you shop</h2>
+        <p className="small">Pick your stores. Noodle lists then show your price next to the cheapest.</p>
+        <div className="chip-wrap">
+          {MY_STORE_OPTIONS.map((st) => (
+            <button key={st} className={`chip sm ${me.myStores.includes(st) ? 'on' : ''}`} aria-pressed={me.myStores.includes(st)} onClick={() => me.toggleMyStore(st)}>
+              {me.myStores.includes(st) ? '★ ' : ''}{st}
+            </button>
+          ))}
+        </div>
+      </section>
 
       <section>
         <h2 className="home-title">Saved</h2>
