@@ -1,7 +1,10 @@
 import type { Pick } from '../picks';
+import { ActionBar } from './Actions';
+import { useMe } from '../me';
 
 /** The face of one flash card: photo, name, price, and the easy upgrade recipe. */
 export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) => void }) {
+  const me = useMe();
   return (
     <div className="fc">
       <div className="fc-img">
@@ -11,6 +14,10 @@ export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) =>
         ) : <span>🍜</span>}
         {p.special && <i className="tag">special</i>}
         {p.score != null && <b className="fc-score">{p.score}</b>}
+        <button className={`fc-heart ${me.isFav(p.key) ? 'on' : ''}`} aria-label={me.isFav(p.key) ? 'Remove from saved' : 'Save'}
+          onPointerDown={(e) => e.stopPropagation()} onClick={(e) => { e.stopPropagation(); me.toggleFav(p.key); }}>
+          {me.isFav(p.key) ? '♥' : '♡'}
+        </button>
       </div>
       <div className="fc-body">
         <small className="pbrand">{p.brand}</small>
@@ -42,6 +49,7 @@ export function RecipeSheet({ p, onClose, onOpenRanked }: { p: Pick; onClose: ()
         <span className="brand">{p.brand}</span>
         <h2>{p.name}</h2>
         <p className="meta">{p.price != null ? `$${p.price.toFixed(2)} a pack` : ''}{p.store ? ` at ${p.store}` : ''}</p>
+        <ActionBar p={p} />
         <h4>🍳 {p.recipe.title} · {p.recipe.minutes} min</h4>
         <div className="fc-adds big">{p.recipe.adds.map((a) => <span key={a}>{a}</span>)}</div>
         <ol className="steps">{p.recipe.steps.map((s) => <li key={s}>{s}</li>)}</ol>

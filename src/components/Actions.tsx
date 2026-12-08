@@ -1,0 +1,164 @@
+import { useState } from 'react';
+import type { Pick } from '../picks';
+import { useMe, shrinkPhoto } from '../me';
+
+/* ---------- Share card: a story-sized image of one noodle ---------- */
+
+function loadImg(src: string): Promise<HTMLImageElement | null> {
+  return new Promise((resolve) => {
+    const i = new Image();
+    i.crossOrigin = 'anonymous';
+    i.onload = () => resolve(i);
+    i.onerror = () => resolve(null);
+    i.src = src;
+  });
+}
+
+function wrap(ctx: CanvasRenderingContext2D, text: string, x: number, y: number, maxW: number, lh: number, maxLines: number) {
+  const words = text.split(/\s+/);
+  let line = '';
+  let lines = 0;
+  for (const w of words) {
+    const test = line ? `${line} ${w}` : w;
+    if (ctx.measureText(test).width > maxW && line) {
+      ctx.fillText(line, x, y + lines * lh);
+      line = w;
+      if (++lines >= maxLines - 1) break;
+    } else line = test;
+  }
+  ctx.fillText(line, x, y + lines * lh);
+  return lines + 1;
+}
+
+export async function makeShareCard(p: Pick): Promise<Blob | null> {
+  const W = 1080, H = 1920;
+  const c = document.createElement('canvas');
+  c.width = W; c.height = H;
+  const ctx = c.getContext('2d')!;
+  await document.fonts?.ready;
+  // packet yellow + red top with tear seal
+  ctx.fillStyle = '#FFD23F'; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = '#D7261E'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W, 0); ctx.lineTo(W, 380);
+  for (let x = W; x >= 0; x -= 40) { ctx.lineTo(x, 380); ctx.lineTo(x - 20, 410); }
+  ctx.lineTo(0, 380); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = '#FFD23F'; ctx.font = '120px "Dela Gothic One", sans-serif';
+  ctx.fillText('Noodle', 70, 170); ctx.fillText('Ranker', 70, 300);
+  ctx.fillStyle = '#fff'; ctx.font = '700 40px "M PLUS Rounded 1c", sans-serif';
+  ctx.fillText("Tonight's noodle:", 70, 360);
+  // white sticker card
+  const x0 = 70, y0 = 480, cw = W - 140, ch = 1240;
+  ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.roundRect(x0 + 16, y0 + 16, cw, ch, 48); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(x0, y0, cw, ch, 48); ctx.fill();
+  ctx.strokeStyle = '#1B1A55'; ctx.lineWidth = 8; ctx.stroke();
+  const img = p.image ? await loadImg(p.image) : null;
+  if (img) {
+    const box = 620, s = Math.min(box / img.width, box / img.height);
+    ctx.drawImage(img, x0 + (cw - img.width * s) / 2, y0 + 40, img.width * s, img.height * s);
+  } else {
+    ctx.font = '300px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('🍜', W / 2, y0 + 440); ctx.textAlign = 'left';
+  }
+  let y = y0 + 760;
+  ctx.fillStyle = '#4b4a7a'; ctx.font = '700 40px "M PLUS Rounded 1c", sans-serif'; ctx.fillText(p.brand.toUpperCase(), x0 + 50, y);
+  ctx.fillStyle = '#1B1A55'; ctx.font = '64px "Dela Gothic One", sans-serif';
+  y += wrap(ctx, p.name, x0 + 50, y + 80, cw - 100, 76, 3) * 76 + 50;
+  ctx.fillStyle = '#D7261E'; ctx.font = '800 60px "M PLUS Rounded 1c", sans-serif';
+  if (p.price != null) ctx.fillText(`$${p.price.toFixed(2)} a pack${p.store ? ` at ${p.store}` : ''}`, x0 + 50, y);
+  if (p.score != null) {
+    ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.arc(x0 + cw - 110, y0 + 110, 80, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#FFD23F'; ctx.font = '72px "Dela Gothic One", sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText(String(p.score), x0 + cw - 110, y0 + 135); ctx.textAlign = 'left';
+  }
+  ctx.fillStyle = '#1B1A55'; ctx.font = '700 44px "M PLUS Rounded 1c", sans-serif';
+  wrap(ctx, `🍳 Make it: ${p.recipe.title}`, x0 + 50, y + 90, cw - 100, 56, 2);
+  ctx.font = '700 40px "M PLUS Rounded 1c", sans-serif';
+  ctx.fillText('noodle-ranker-au.netlify.app', 70, H - 90);
+  return new Promise((resolve) => {
+    try { c.toBlob((b) => resolve(b), 'image/png'); } catch { resolve(null); }
+  });
+}
+
+async function shareNoodle(p: Pick) {
+  let blob = await makeShareCard(p);
+  if (!blob) {
+    // The store's photo blocked export: redraw without it.
+    blob = await makeShareCard({ ...p, image: null });
+  }
+  if (!blob) return;
+  const file = new File([blob], `${p.brand}-${p.name}`.replace(/[^\w-]+/g, '-').slice(0, 60) + '.png', { type: 'image/png' });
+  const text = `${p.brand} ${p.name} - found on Noodle Ranker`;
+  if (navigator.canShare?.({ files: [file] })) {
+    try { await navigator.share({ files: [file], text }); return; } catch { /* cancelled */ return; }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(file);
+  a.download = file.name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+
+/* ---------- Check-in sheet ---------- */
+
+export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
+  const me = useMe();
+  const [rating, setRating] = useState(0);
+  const [note, setNote] = useState('');
+  const [photo, setPhoto] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const save = () => {
+    me.checkin({ key: p.key, rating, note: note.trim(), photo, date: new Date().toISOString() });
+    onClose();
+  };
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+        <button className="close" onClick={onClose} aria-label="Close">×</button>
+        <span className="brand">{p.brand}</span>
+        <h2>{p.name}</h2>
+        <h4>How was it?</h4>
+        <div className="stars" role="radiogroup" aria-label="Your rating">
+          {[1, 2, 3, 4, 5].map((n) => (
+            <button key={n} role="radio" aria-checked={rating === n} className={n <= rating ? 'on' : ''} onClick={() => setRating(n)}>★</button>
+          ))}
+        </div>
+        <textarea className="search" rows={3} placeholder="Add egg next time, too salty, perfect with cheese…" value={note} onChange={(e) => setNote(e.target.value)} />
+        <label className="photo-pick">
+          {photo ? <img src={photo} alt="Your photo" /> : <span>📸 Add a photo</span>}
+          <input type="file" accept="image/*" capture="environment" hidden
+            onChange={async (e) => {
+              const f = e.target.files?.[0];
+              if (!f) return;
+              setBusy(true);
+              try { setPhoto(await shrinkPhoto(f)); } finally { setBusy(false); }
+            }} />
+        </label>
+        <button className="fc-btn wide" disabled={!rating || busy} onClick={save}>
+          {rating ? 'Check in' : 'Tap the stars to rate it'}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/* ---------- The row of actions shown on a noodle ---------- */
+
+export function ActionBar({ p }: { p: Pick }) {
+  const me = useMe();
+  const [checking, setChecking] = useState(false);
+  const triedCount = me.tried.filter((t) => t.key === p.key).length;
+  const [sharing, setSharing] = useState(false);
+  return (
+    <div className="actions">
+      <button className={me.isFav(p.key) ? 'on' : ''} onClick={() => me.toggleFav(p.key)} aria-pressed={me.isFav(p.key)}>
+        {me.isFav(p.key) ? '♥ Saved' : '♡ Save'}
+      </button>
+      <button onClick={() => setChecking(true)}>{triedCount ? `✓ Tried ×${triedCount}` : '✓ Tried it'}</button>
+      <button className={me.inList(p.key) ? 'on' : ''} onClick={() => me.toggleList(p.key)} aria-pressed={me.inList(p.key)}>
+        {me.inList(p.key) ? '🛒 On list' : '🛒 Add to list'}
+      </button>
+      <button disabled={sharing} onClick={async () => { setSharing(true); try { await shareNoodle(p); } finally { setSharing(false); } }}>
+        {sharing ? 'Making…' : '↗ Share'}
+      </button>
+      {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
+    </div>
+  );
+}

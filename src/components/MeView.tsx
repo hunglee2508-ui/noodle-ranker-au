@@ -1,0 +1,139 @@
+import { useMemo, useState } from 'react';
+import type { ScoredNoodle } from '../types';
+import { useMe, resolvePick, offersFor, badgesFor } from '../me';
+import type { Pick } from '../picks';
+import { RecipeSheet } from './FlashCard';
+
+const money = (x: number) => `$${x.toFixed(2)}`;
+
+function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (p: Pick) => void }) {
+  return (
+    <li className="me-row" onClick={() => onOpen(p)}>
+      <div className="me-thumb">{p.image ? <img src={p.image} alt="" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display = 'none'; }} /> : '🍜'}</div>
+      <div className="me-name"><small>{p.brand}</small><b>{p.name}</b></div>
+      <div className="me-right">{right}</div>
+    </li>
+  );
+}
+
+export default function MeView({ scored, specialIds, onOpenRanked }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void }) {
+  const me = useMe();
+  const [open, setOpen] = useState<Pick | null>(null);
+
+  const favs = useMemo(() => me.favs.map((k) => resolvePick(k, scored)).filter((p): p is Pick => !!p), [me.favs, scored]);
+  const onSpecial = favs.filter((p) => p.special || (p.rankedId && specialIds.has(p.rankedId)));
+  const badges = useMemo(() => badgesFor(me.tried, scored), [me.tried, scored]);
+  const unique = new Set(me.tried.map((t) => t.key)).size;
+
+  // Shopping list: best single store, and the cheapest way to split the shop.
+  const plan = useMemo(() => {
+    const items = me.list.map((k) => ({ key: k, pick: resolvePick(k, scored), offers: offersFor(k, scored) })).filter((x) => x.pick);
+    const stores = new Map<string, { total: number; have: number }>();
+    for (const it of items) for (const o of it.offers) {
+      const s = stores.get(o.store) ?? { total: 0, have: 0 };
+      s.total += o.perPack; s.have += 1; stores.set(o.store, s);
+    }
+    const ranked = [...stores.entries()].sort((a, b) => b[1].have - a[1].have || a[1].total - b[1].total);
+    const split = new Map<string, { names: string[]; total: number }>();
+    let splitTotal = 0;
+    const noPrice: string[] = [];
+    for (const it of items) {
+      const o = it.offers[0];
+      if (!o) { noPrice.push(it.pick!.name); continue; }
+      const g = split.get(o.store) ?? { names: [], total: 0 };
+      g.names.push(it.pick!.name); g.total += o.perPack; split.set(o.store, g); splitTotal += o.perPack;
+    }
+    return { items, best: ranked[0] ?? null, split: [...split.entries()], splitTotal, noPrice };
+  }, [me.list, scored]);
+
+  return (
+    <div className="me">
+      <section className="me-stats">
+        <div><b>{unique}</b><span>noodles tried</span></div>
+        <div><b>{badges.filter((b) => b.got).length}</b><span>badges</span></div>
+        <div><b>{me.favs.length}</b><span>saved</span></div>
+      </section>
+
+      {onSpecial.length > 0 && (
+        <div className="alert">🔔 {onSpecial.length} of your saved noodles {onSpecial.length === 1 ? 'is' : 'are'} on special: {onSpecial.map((p) => p.name).join(', ')}</div>
+      )}
+
+      <section>
+        <h2 className="home-title">Saved</h2>
+        {favs.length ? (
+          <ul className="me-list">
+            {favs.map((p) => (
+              <Row key={p.key} p={p} onOpen={setOpen}
+                right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">special</i>}</>} />
+            ))}
+          </ul>
+        ) : <p className="small">Tap ♡ on any noodle to save it. You'll see here when it goes on special.</p>}
+      </section>
+
+      <section>
+        <h2 className="home-title">Shopping list</h2>
+        {plan.items.length ? (
+          <>
+            <ul className="me-list">
+              {plan.items.map((it) => (
+                <Row key={it.key} p={it.pick!} onOpen={setOpen}
+                  right={<button className="x" aria-label="Remove" onClick={(e) => { e.stopPropagation(); me.toggleList(it.key); }}>×</button>} />
+              ))}
+            </ul>
+            {plan.best && (
+              <div className="plan">
+                <p><b>One shop:</b> {plan.best[0]} has {plan.best[1].have} of {plan.items.length}, about {money(plan.best[1].total)} for one of each.</p>
+                {plan.split.length > 1 && (
+                  <>
+                    <p><b>Cheapest split ({money(plan.splitTotal)}):</b></p>
+                    <ul>{plan.split.map(([store, g]) => <li key={store}>{store}: {g.names.join(', ')} ({money(g.total)})</li>)}</ul>
+                  </>
+                )}
+                {plan.noPrice.length > 0 && <p className="small">No price yet for {plan.noPrice.join(', ')}.</p>}
+              </div>
+            )}
+            <button className="chip" onClick={me.clearList}>Clear list</button>
+          </>
+        ) : <p className="small">Tap "Add to list" on any noodle. The app works out the cheapest store for the lot.</p>}
+      </section>
+
+      <section>
+        <h2 className="home-title">Badges</h2>
+        <div className="badges">
+          {badges.map((b) => (
+            <div key={b.id} className={`badge ${b.got ? 'got' : ''}`} title={b.how}>
+              <span>{b.emoji}</span><b>{b.name}</b><small>{b.got ? 'Unlocked' : `${b.how} · ${b.progress}`}</small>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="home-title">Noodle diary</h2>
+        {me.tried.length ? (
+          <ul className="diary">
+            {me.tried.map((t) => {
+              const p = resolvePick(t.key, scored);
+              if (!p) return null;
+              return (
+                <li key={t.key + t.date}>
+                  {t.photo && <img src={t.photo} alt="" />}
+                  <div>
+                    <small>{new Date(t.date).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' })}</small>
+                    <b onClick={() => setOpen(p)}>{p.brand} {p.name}</b>
+                    <span className="stars-static" aria-label={`${t.rating} stars`}>{'★'.repeat(t.rating)}{'☆'.repeat(5 - t.rating)}</span>
+                    {t.note && <p>{t.note}</p>}
+                  </div>
+                  <button className="x" aria-label="Delete check-in" onClick={() => me.removeCheckin(t.key, t.date)}>×</button>
+                </li>
+              );
+            })}
+          </ul>
+        ) : <p className="small">Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.</p>}
+      </section>
+
+      <p className="small">Saved on this phone only.</p>
+      {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
+    </div>
+  );
+}

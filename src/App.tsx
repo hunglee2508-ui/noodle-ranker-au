@@ -12,6 +12,10 @@ import HomeView from './components/HomeView';
 import { products } from './picks';
 import { storeName } from './stores';
 import ExploreView from './components/ExploreView';
+import MeView from './components/MeView';
+import ScanSheet from './components/ScanSheet';
+import { RecipeSheet } from './components/FlashCard';
+import type { Pick } from './picks';
 
 const baseNoodles = raw as Noodle[];
 
@@ -43,14 +47,22 @@ export default function App() {
   const [flavour, setFlavour] = useState<string>('All');
   const [maxSpice, setMaxSpice] = useState(3);
   const [vegOnly, setVegOnly] = useState(false);
-  const [view, setView] = useState<'home' | 'explore' | 'list' | 'all' | 'best' | 'chart' | 'shops'>('home');
-  const [mood, setMood] = useState('chinese');
+  const [view, setView] = useState<'home' | 'explore' | 'list' | 'all' | 'best' | 'chart' | 'shops' | 'me'>('home');
+  // One theme for the whole app: set by a mood in Explore or a country in Rankings; "All" clears it.
+  const [theme, setTheme] = useState<string | null>(null);
+  const mood = theme ?? 'chinese';
+  const setMood = (id: string) => setTheme(id);
+  const [scanKey, setScanKey] = useState(0);
+  const [scanning, setScanning] = useState(false);
+  const [scanPick, setScanPick] = useState<Pick | null>(null);
   const rankingControls = view === 'list' || view === 'best' || view === 'chart';
-  // Explore repaints the page in the chosen mood's theme; every other tab is the yellow packet.
+  // Explore, Rankings, All, Best of and Chart wear the chosen theme; Home, Shops and Me stay the yellow packet.
   useEffect(() => {
-    if (view === 'explore') document.documentElement.dataset.theme = mood;
+    const themed = ['explore', 'list', 'all', 'best', 'chart'].includes(view);
+    const t = view === 'explore' ? mood : theme;
+    if (themed && t) document.documentElement.dataset.theme = t;
     else delete document.documentElement.dataset.theme;
-  }, [view, mood]);
+  }, [view, mood, theme]);
   const [selected, setSelected] = useState<ScoredNoodle | null>(null);
 
   const [specials, setSpecials] = useState<Specials | null>(null);
@@ -169,7 +181,7 @@ export default function App() {
         <div className="cats">
           <ChipRow label="Style" value={style} onChange={setStyle}
             options={[['All', 'All'], ['soup', '🍜 Soup'], ['dry', '🥢 Dry'], ['stir-fry', '🔥 Stir-fry'], ['cup', '🥤 Cup'], ['snack', '🍿 Snack']]} />
-          <ChipRow label="Country" value={country} onChange={setCountry}
+          <ChipRow label="Country" value={country} onChange={(c) => { setCountry(c); setTheme(c === 'All' ? null : COUNTRY_THEME[c] ?? null); }}
             options={[['All', 'All'], ...countByCountry.map(([c, k]) => [c, `${FLAGS[c] ?? ''} ${c} ${k}`.trim()] as [string, string])]} />
           <ChipRow label="Flavour" value={flavour} onChange={setFlavour}
             options={[['All', 'All'], ...countByFlavour.map(([f, k]) => [f, `${f} ${k}`] as [string, string])]} />
@@ -217,7 +229,7 @@ export default function App() {
         )}
 
         <div className="tabs">
-          {([['home', 'Home'], ['explore', 'Explore'], ['list', 'Rankings'], ['all', 'All'], ['best', 'Best of'], ['chart', 'Chart'], ['shops', 'Shops']] as const).map(([v, label]) => (
+          {([['home', 'Home'], ['explore', 'Explore'], ['list', 'Rankings'], ['all', 'All'], ['best', 'Best of'], ['chart', 'Chart'], ['shops', 'Shops'], ['me', 'Me']] as const).map(([v, label]) => (
             <button key={v} className={view === v ? 'on' : ''} onClick={() => setView(v)}>{label}</button>
           ))}
         </div>
@@ -226,6 +238,9 @@ export default function App() {
       <main>
         {view === 'home' ? (
           <HomeView scored={scored} specials={specials} onMood={(id) => { setMood(id); setView('explore'); window.scrollTo({ top: 0 }); }}
+            onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
+        ) : view === 'me' ? (
+          <MeView scored={scored} specialIds={specialIds}
             onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
         ) : view === 'explore' ? (
           <ExploreView scored={scored} mood={mood} setMood={setMood}
@@ -253,10 +268,25 @@ export default function App() {
         The Ramen Rater. Tap a noodle for sources.
       </footer>
 
+      <button className="scan-fab" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode">
+        <span>📷</span> Scan
+      </button>
+      {scanning && (
+        <ScanSheet key={scanKey} scored={scored} onClose={() => setScanning(false)}
+          onOpen={(p) => { setScanning(false); setScanPick(p); }} onRescan={() => setScanKey((k) => k + 1)} />
+      )}
+      {scanPick && <RecipeSheet p={scanPick} onClose={() => setScanPick(null)}
+        onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />}
+
       {selected && <DetailSheet n={selected} onClose={() => setSelected(null)} />}
     </div>
   );
 }
+
+const COUNTRY_THEME: Record<string, string> = {
+  China: 'chinese', Taiwan: 'chinese', 'Hong Kong': 'chinese', 'South Korea': 'korean', Japan: 'japanese',
+  Thailand: 'thai', Malaysia: 'thai', Singapore: 'thai', Indonesia: 'indonesian',
+};
 
 const FLAGS: Record<string, string> = {
   'South Korea': '🇰🇷', Indonesia: '🇮🇩', Thailand: '🇹🇭', Malaysia: '🇲🇾', Singapore: '🇸🇬',

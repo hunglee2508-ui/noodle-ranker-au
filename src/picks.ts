@@ -78,3 +78,21 @@ export function recommend(
     .slice(0, max - ranked.length);
   return [...ranked.map((n) => pickFromRanked(n)), ...extra.map(pickFromProduct)];
 }
+
+const STOP = new Set(['noodle', 'noodles', 'instant', 'flavour', 'flavor', 'pack', 'the', 'with', 'and', 'g', 'x', 'soup', 'ramen']);
+const toks = (s: string) => new Set(s.toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter((w) => w.length > 1 && !STOP.has(w)));
+
+/** Best matches for free text (e.g. a product name from a barcode lookup), ranked noodles first on ties. */
+export function searchPicks(text: string, scored: ScoredNoodle[], limit = 5): Pick[] {
+  const want = toks(text);
+  if (!want.size) return [];
+  const score = (s: string) => {
+    const have = toks(s);
+    let hit = 0;
+    for (const w of want) if (have.has(w)) hit++;
+    return hit / want.size;
+  };
+  const ranked = scored.map((n) => ({ s: score(`${n.brand} ${n.name}`) + 0.05, p: () => pickFromRanked(n) }));
+  const cat = products.map((p) => ({ s: score(`${p.brand} ${p.name}`), p: () => pickFromProduct(p) }));
+  return [...ranked, ...cat].filter((x) => x.s >= 0.34).sort((a, b) => b.s - a.s).slice(0, limit).map((x) => x.p());
+}

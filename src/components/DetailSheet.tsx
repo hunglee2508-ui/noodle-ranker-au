@@ -1,5 +1,7 @@
 import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
+import { ActionBar } from './Actions';
+import { pickFromRanked } from '../picks';
 
 const fmt = (x: number | null, d = 1) => (x == null ? '—' : x.toFixed(d));
 
@@ -30,6 +32,8 @@ export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: 
           {n.origin} · {n.style ?? ''} {n.format} · {n.flavour ?? ''} · {n.net_weight_g ?? '?'} g
           {n.spice > 0 && ` · ${'🌶'.repeat(n.spice)}`}
         </p>
+
+        <ActionBar p={pickFromRanked(n)} />
 
         <div className="kpis">
           <div><b>{n.scores.overall ?? '–'}</b><span>Overall</span></div>

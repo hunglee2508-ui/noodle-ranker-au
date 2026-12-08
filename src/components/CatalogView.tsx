@@ -3,6 +3,7 @@ import catalog from '../data/catalog.json';
 import CardDeck from './CardDeck';
 import FlashCard, { RecipeSheet } from './FlashCard';
 import { pickFromProduct, type Pick } from '../picks';
+import { ActionBar } from './Actions';
 
 export interface Offer { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock?: boolean }
 export interface Product {
@@ -170,6 +171,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
             <p className="meta">
               {[picked.flavour, picked.origin, picked.format, picked.net_weight_g ? `${picked.net_weight_g} g` : null].filter(Boolean).join(' · ')}
             </p>
+            <ActionBar p={pickFromProduct(picked)} />
             <h4>Prices</h4>
             <table className="prices">
               <thead><tr><th style={{ textAlign: 'left' }}>Store</th><th>Listing</th><th>Per pack</th></tr></thead>
