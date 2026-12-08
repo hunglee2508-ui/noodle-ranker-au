@@ -274,3 +274,6 @@ td:not(:first-child) { text-align: right; }
 .reel iframe.instagram-media { min-width: 0 !important; }
 @media (prefers-reduced-motion: reduce) { .reel { opacity: 1; transform: none; transition: none; } .deck-card { transition: none; } }
 .notw-img.noimg::after { content: '🍜'; font-size: 48px; }
+/* Instagram's embed sets its own min-width; keep it inside the card. */
+html, body { overflow-x: clip; }
+.reel iframe, .reel .instagram-media { max-width: 100% !important; min-width: 0 !important; width: 100% !important; }
