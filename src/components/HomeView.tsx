@@ -1,3 +1,4 @@
+import { useAutoRoll } from '../motion';
 import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { MOODS } from '../moods';
@@ -13,6 +14,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
   scored: ScoredNoodle[]; specials: Specials | null; onMood: (id: string) => void; onOpenRanked: (id: string) => void;
 }) {
   const [open, setOpen] = useState<Pick | null>(null);
+  const railRef = useAutoRoll<HTMLDivElement>(15, 2800);
   const byId = useMemo(() => new Map(scored.map((n) => [n.id, n])), [scored]);
 
   // Deals: this week's flyer specials first, then store specials from the catalog.
@@ -47,7 +49,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
           <h2 className="home-title">Deals this week</h2>
           <span className="sec-count">{deals.length}</span>
         </div>
-        <div className="rail" role="list">
+        <div className="rail" role="list" ref={railRef}>
           {deals.map((p) => (
             <button key={p.key} role="listitem" className="dcard" onClick={() => setOpen(p)}>
               <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" />

@@ -830,3 +830,17 @@ html[data-dark] .shops-map { border-color: #3A3990; }
 .shops .leaflet-control-zoom a { color: #1B1A55 !important; background: #fff !important; }
 html[data-dark] .shop-main b { color: #F1EFFF; }
 .loading { min-height: 50vh; }
+
+/* ================= Motion =================
+   Cards slide up as they come into view; rows of cards roll on their own;
+   deal tags give a little wobble now and then. Off when the phone asks for reduced motion. */
+.rv { opacity: 0; transform: translateY(16px) scale(.985); }
+.rv.in { opacity: 1; transform: none; transition: opacity .45s ease var(--rv-delay, 0ms), transform .5s cubic-bezier(.2,.8,.2,1) var(--rv-delay, 0ms); }
+.rv.in .sbadge { animation: badge-pop .5s cubic-bezier(.3,1.6,.5,1) calc(var(--rv-delay, 0ms) + 180ms) both; }
+@keyframes badge-pop { from { transform: scale(.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.dcard-tag, .row-deal, .pc-deal { animation: tag-wobble 4.5s ease-in-out infinite; transform-origin: 20% 50%; }
+@keyframes tag-wobble { 0%, 86%, 100% { transform: rotate(0); } 89% { transform: rotate(-7deg); } 92% { transform: rotate(6deg); } 95% { transform: rotate(-3deg); } }
+.dcard, .crave, .row, .alts button, .shop-list a { transition: transform .15s ease, box-shadow .15s ease; }
+.dcard:active, .crave:active, .alts button:active, .shop-list a:active { transform: translate(2px, 2px) scale(.98); }
+.rail { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { .rv { opacity: 1 !important; transform: none !important; } }

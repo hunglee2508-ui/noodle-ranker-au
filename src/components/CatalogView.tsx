@@ -1,3 +1,4 @@
+import { useAutoRoll } from '../motion';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import catalog from '../data/catalog.json';
 import CardDeck from './CardDeck';
@@ -36,44 +37,10 @@ const best = (p: Product) => {
   const pool = p.offers.some(inStock) ? p.offers.filter(inStock) : p.offers;
   return pool.reduce((a, b) => (perPack(b) < perPack(a) ? b : a));
 };
-const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
 /** A brand row that rolls sideways on its own while on screen; any touch pauses it. */
 function Carousel({ items, onPick }: { items: Product[]; onPick: (p: Product) => void }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const paused = useRef(false);
-  const visible = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || reduceMotion || items.length < 3) return;
-    const io = new IntersectionObserver(([e]) => { visible.current = e.isIntersecting; }, { threshold: 0.4 });
-    io.observe(el);
-    const pause = () => {
-      paused.current = true;
-      window.clearTimeout(resume);
-      resume = window.setTimeout(() => { paused.current = false; }, 6000);
-    };
-    let resume = 0;
-    el.addEventListener('pointerdown', pause);
-    el.addEventListener('wheel', pause, { passive: true });
-    el.addEventListener('touchstart', pause, { passive: true });
-    const tick = window.setInterval(() => {
-      if (paused.current || !visible.current || document.hidden) return;
-      const card = el.firstElementChild as HTMLElement | null;
-      const step = card ? card.offsetWidth + 12 : 180;
-      const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
-      el.scrollTo({ left: atEnd ? 0 : el.scrollLeft + step, behavior: 'smooth' });
-    }, 2600);
-    return () => {
-      io.disconnect();
-      window.clearInterval(tick);
-      window.clearTimeout(resume);
-      el.removeEventListener('pointerdown', pause);
-      el.removeEventListener('wheel', pause);
-      el.removeEventListener('touchstart', pause);
-    };
-  }, [items]);
+  const ref = useAutoRoll<HTMLDivElement>(items.length, 2600);
 
   return (
     <div className="roll" ref={ref}>

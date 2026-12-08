@@ -1,0 +1,65 @@
+import { useEffect, useRef } from 'react';
+
+export const reduceMotion = typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+/** Gently rolls a horizontal row of cards one card at a time while it's on screen.
+ *  Stops for 6 s whenever the person touches or scrolls it. */
+export function useAutoRoll<T extends HTMLElement>(count: number, every = 2800) {
+  const ref = useRef<T>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || reduceMotion || count < 3) return;
+    let visible = false, paused = false, resume = 0;
+    const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0.4 });
+    io.observe(el);
+    const pause = () => { paused = true; window.clearTimeout(resume); resume = window.setTimeout(() => { paused = false; }, 6000); };
+    el.addEventListener('pointerdown', pause);
+    el.addEventListener('wheel', pause, { passive: true });
+    el.addEventListener('touchstart', pause, { passive: true });
+    const tick = window.setInterval(() => {
+      if (paused || !visible || document.hidden) return;
+      const card = el.firstElementChild as HTMLElement | null;
+      const gap = parseFloat(getComputedStyle(el).columnGap) || 12;
+      const step = card ? card.offsetWidth + gap : 180;
+      const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
+      el.scrollTo({ left: atEnd ? 0 : el.scrollLeft + step, behavior: 'smooth' });
+    }, every);
+    return () => {
+      io.disconnect(); window.clearInterval(tick); window.clearTimeout(resume);
+      el.removeEventListener('pointerdown', pause); el.removeEventListener('wheel', pause); el.removeEventListener('touchstart', pause);
+    };
+  }, [count, every]);
+  return ref;
+}
+
+const REVEAL = '.row, .best, .shop-list li, .alts li, .me-row, .crave, .home .notw, .pc, .dcard, .pcard, .diary li, .badge, .reel, .breakdown, .kpis > div';
+
+/** Cards slide up and fade in as they scroll into view, a few at a time. */
+export function useReveal(root: React.RefObject<HTMLElement>) {
+  useEffect(() => {
+    const host = root.current;
+    if (!host || reduceMotion || !('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((entries) => {
+      let i = 0;
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        const el = e.target as HTMLElement;
+        el.style.setProperty('--rv-delay', `${Math.min(i++, 6) * 55}ms`);
+        el.classList.add('in');
+        io.unobserve(el);
+      }
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 });
+    const scan = (node: ParentNode) => {
+      node.querySelectorAll<HTMLElement>(REVEAL).forEach((el) => {
+        if (el.dataset.rv) return;
+        el.dataset.rv = '1';
+        el.classList.add('rv');
+        io.observe(el);
+      });
+    };
+    scan(document);
+    const mo = new MutationObserver((muts) => { for (const m of muts) m.addedNodes.forEach((n) => { if (n instanceof HTMLElement) scan(n.parentElement ?? n); }); });
+    mo.observe(document.body, { childList: true, subtree: true });
+    return () => { io.disconnect(); mo.disconnect(); };
+  }, [root]);
+}

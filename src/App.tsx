@@ -1,4 +1,5 @@
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { useReveal } from './motion';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
@@ -51,6 +52,8 @@ export default function App() {
   const [view, setView] = useState<View>('home');
   const [sub, setSub] = useState<Sub>('ranked');
   const [vibe, setVibe] = useState<string | null>(null);
+  const appRef = useRef<HTMLDivElement>(null);
+  useReveal(appRef);
   const [look, setLook] = useState<'auto' | 'light' | 'dark'>(() => {
     try { return (localStorage.getItem('noodle-look') as 'auto' | 'light' | 'dark') || 'auto'; } catch { return 'auto'; }
   });
@@ -186,7 +189,7 @@ export default function App() {
   );
 
   return (
-    <div className="app">
+    <div className="app" ref={appRef}>
       {view === 'home' ? (
         <header className="hero home-hero">
           <div className="hero-inner">
