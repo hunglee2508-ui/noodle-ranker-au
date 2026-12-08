@@ -828,3 +828,5 @@ html[data-dark] .shops-map { border-color: #3A3990; }
 .shops .leaflet-control-attribution { font-size: 10px; background: rgba(255,255,255,.85); padding: 0 4px; border-radius: 6px 0 0 0; }
 .shops .leaflet-control-attribution a { display: inline; background: none; color: #0B6E99; }
 .shops .leaflet-control-attribution svg { display: none !important; }
+.shops .leaflet-control-zoom a { color: #1B1A55 !important; background: #fff !important; }
+html[data-dark] .shop-main b { color: #F1EFFF; }
