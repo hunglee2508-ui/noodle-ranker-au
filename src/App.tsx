@@ -7,6 +7,7 @@ import DetailSheet from './components/DetailSheet';
 import ScatterView from './components/ScatterView';
 import ShopsView from './components/ShopsView';
 import BestOfView from './components/BestOfView';
+import CatalogView from './components/CatalogView';
 
 const baseNoodles = raw as Noodle[];
 
@@ -38,7 +39,8 @@ export default function App() {
   const [flavour, setFlavour] = useState<string>('All');
   const [maxSpice, setMaxSpice] = useState(3);
   const [vegOnly, setVegOnly] = useState(false);
-  const [view, setView] = useState<'list' | 'best' | 'chart' | 'shops'>('list');
+  const [view, setView] = useState<'list' | 'all' | 'best' | 'chart' | 'shops'>('list');
+  const rankingControls = view === 'list' || view === 'best' || view === 'chart';
   const [selected, setSelected] = useState<ScoredNoodle | null>(null);
 
   const [specials, setSpecials] = useState<Specials | null>(null);
@@ -122,6 +124,7 @@ export default function App() {
       </header>
 
       <section className="controls">
+        {rankingControls && <>
         <div className="presets">
           {Object.keys(PRESETS).map((p) => (
             <button
@@ -190,7 +193,9 @@ export default function App() {
           </label>
         </div>
 
-        {specials && specials.items.length > 0 && (
+        </>}
+
+        {specials && specials.items.length > 0 && rankingControls && (
           <button className={`specials-bar ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>
             🏷 {specialIds.size} on special this week · updated {specials.updated}
             <span>{specialsOnly ? 'Show all' : 'Show only these'}</span>
@@ -199,6 +204,7 @@ export default function App() {
 
         <div className="tabs">
           <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>Rankings</button>
+          <button className={view === 'all' ? 'on' : ''} onClick={() => setView('all')}>All</button>
           <button className={view === 'best' ? 'on' : ''} onClick={() => setView('best')}>Best of</button>
           <button className={view === 'chart' ? 'on' : ''} onClick={() => setView('chart')}>Chart</button>
           <button className={view === 'shops' ? 'on' : ''} onClick={() => setView('shops')}>Shops</button>
@@ -213,6 +219,8 @@ export default function App() {
             ))}
             {shown.length === 0 && <p className="empty">No noodles match. Loosen the filters.</p>}
           </ol>
+        ) : view === 'all' ? (
+          <CatalogView onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
         ) : view === 'best' ? (
           <BestOfView data={shown} onPick={setSelected} />
         ) : view === 'chart' ? (

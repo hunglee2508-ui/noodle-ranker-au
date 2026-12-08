@@ -1,0 +1,93 @@
+// Merge research/cat-*.json (store listings) into src/data/catalog.json:
+// one entry per product (brand + name + weight), with every store offer and the best photo.
+// Usage: node scripts/build-catalog.mjs
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dir = join(root, 'research');
+
+// Different spellings of the same brand.
+const BRAND_ALIASES = {
+  'kang shi fu': 'Master Kong', 'kangshifu': 'Master Kong', 'master kong': 'Master Kong', '康师傅': 'Master Kong',
+  'nong shim': 'Nongshim', 'nongshim': 'Nongshim', 'samyang': 'Samyang', 'ottogi': 'Ottogi', 'paldo': 'Paldo',
+  'indomie': 'Indomie', 'mama': 'Mama', 'nissin': 'Nissin', 'maggi': 'Maggi', 'uni-president': 'Uni-President',
+  'uni president': 'Uni-President', 'tong-yi': 'Uni-President', 'tang daren': 'Tang Daren', 'jinmailang': 'Jinmailang',
+  'jml': 'Jinmailang', 'baixiang': 'Baixiang', 'bai xiang': 'Baixiang', 'mykuali': 'MyKuali', 'my kuali': 'MyKuali',
+  'mi sedaap': 'Mi Sedaap', 'sapporo ichiban': 'Sapporo Ichiban', 'wei lih': 'Wei Lih', 'weilih': 'Wei Lih',
+  'wei-lih': 'Wei Lih', 'white elephant': 'Baixiang', 'yumyum': 'Yum Yum', 'yum yum': 'Yum Yum', 'kang shi fu/master kong': 'Master Kong', 'master kong/kang shi fu': 'Master Kong', 'haohuanluo': 'Haohuanluo', 'a-sha': 'A-Sha', 'ksf': 'Master Kong', 'otoki': 'Ottogi', 'indo mie': 'Indomie', 'asha': 'A-Sha', 'prima taste': 'Prima Taste', 'acecook': 'Acecook', 'vifon': 'Vifon',
+};
+// Same brand written with different spacing/case (e.g. "Zha Zha Hui" vs "Zhazhahui") collapses to the first spelling seen.
+const seenBrands = new Map();
+const normBrand = (b) => {
+  const raw = String(b ?? 'Other').trim();
+  const k = raw.toLowerCase();
+  if (BRAND_ALIASES[k]) return BRAND_ALIASES[k];
+  const compact = k.replace(/[\s\-_.]/g, '');
+  if (!seenBrands.has(compact)) {
+    const display = raw === raw.toUpperCase() && raw.length > 3 ? k.replace(/\b\w/g, (c) => c.toUpperCase()) : raw.replace(/\b\w/g, (c) => c.toUpperCase());
+    seenBrands.set(compact, display);
+  }
+  return seenBrands.get(compact);
+};
+const slug = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-');
+const num = (x) => (typeof x === 'number' && Number.isFinite(x) ? x : null);
+const goodImage = (u) => typeof u === 'string' && /^https:\/\//.test(u) && !/placeholder|no[-_]?image/i.test(u);
+
+const ranked = JSON.parse(readFileSync(join(root, 'src/data/noodles.json'), 'utf8'));
+const rankedKey = new Map(ranked.map((n) => [slug(`${normBrand(n.brand)} ${n.name}`), n.id]));
+
+const files = readdirSync(dir).filter((f) => /^cat-.*\.json$/.test(f)).sort();
+const byKey = new Map();
+let listings = 0;
+
+for (const f of files) {
+  let arr;
+  try { arr = JSON.parse(readFileSync(join(dir, f), 'utf8')); } catch (e) { console.warn(`skip ${f}: ${e.message}`); continue; }
+  for (const r of arr) {
+    if (!r?.name || !(num(r.price_aud) > 0)) continue;
+    listings++;
+    const brand = normBrand(r.brand);
+    const name = String(r.name).replace(new RegExp(`^${brand}\\s+`, 'i'), '').trim();
+    const weight = num(r.net_weight_g);
+    const key = slug(`${brand} ${name}`) + (weight ? `-${Math.round(weight)}g` : '');
+    const offer = {
+      store: r.store ?? 'Unknown',
+      price_aud: r.price_aud,
+      count: num(r.pack_count) && r.pack_count > 0 ? r.pack_count : 1,
+      url: r.url ?? null,
+      on_special: !!r.on_special,
+      in_stock: r.in_stock !== false && r.available !== false,
+    };
+    const prev = byKey.get(key);
+    if (prev) {
+      if (!prev.offers.some((o) => o.store === offer.store && o.count === offer.count && o.price_aud === offer.price_aud)) prev.offers.push(offer);
+      if (!prev.image && goodImage(r.image)) prev.image = r.image;
+      prev.flavour ??= r.flavour ?? null;
+      prev.origin ??= r.origin ?? null;
+    } else {
+      byKey.set(key, {
+        id: key,
+        brand,
+        name,
+        flavour: r.flavour ?? null,
+        origin: r.origin ?? null,
+        format: ['packet', 'cup', 'bowl'].includes(r.format) ? r.format : 'packet',
+        net_weight_g: weight,
+        image: goodImage(r.image) ? r.image : null,
+        offers: [offer],
+        ranked_id: rankedKey.get(slug(`${brand} ${name}`)) ?? null,
+      });
+    }
+  }
+}
+
+const out = [...byKey.values()].sort((a, b) => a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name));
+writeFileSync(join(root, 'src/data/catalog.json'), JSON.stringify(out, null, 1) + '\n');
+
+const brands = new Map();
+for (const p of out) brands.set(p.brand, (brands.get(p.brand) ?? 0) + 1);
+console.log(`files: ${files.join(', ')}`);
+console.log(`listings: ${listings} -> products: ${out.length}, with photo: ${out.filter((p) => p.image).length}, linked to rankings: ${out.filter((p) => p.ranked_id).length}`);
+console.log('brands:', [...brands.entries()].sort((a, b) => b[1] - a[1]).map(([b, c]) => `${b} ${c}`).join(', '));

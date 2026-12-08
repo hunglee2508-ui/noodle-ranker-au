@@ -169,3 +169,31 @@ td:not(:first-child) { text-align: right; }
 .best .what { font-size: 12px; color: var(--muted); white-space: nowrap; }
 .medal { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 14px; background: var(--line); }
 .medal.m1 { background: #f2c14e; } .medal.m2 { background: #d6d6d6; } .medal.m3 { background: #e0a46e; }
+
+.catalog { margin: 0 16px; display: grid; gap: 10px; }
+.brandchips { margin-top: 2px; }
+.brandrow h3 { margin: 14px 0 8px; font-size: 18px; display: flex; align-items: baseline; gap: 8px; }
+.brandrow h3 small { font-size: 13px; color: var(--muted); font-weight: 600; }
+.roll { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 10px; scrollbar-width: none; overscroll-behavior-x: contain; }
+.roll::-webkit-scrollbar { display: none; }
+.pcard { flex: 0 0 158px; scroll-snap-align: start; display: grid; gap: 4px; text-align: left; padding: 8px; border-radius: 18px; border: 1.5px solid var(--line); background: var(--card); cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.pcard:hover, .pcard:focus-visible { transform: translateY(-3px) rotate(-1deg); box-shadow: 0 10px 22px rgba(60,30,0,.12); }
+.pcard:active { transform: scale(.97); }
+.pimg { position: relative; aspect-ratio: 1; border-radius: 12px; background: #fff; display: grid; place-items: center; overflow: hidden; }
+.pimg img { width: 100%; height: 100%; object-fit: contain; }
+.pimg span { font-size: 44px; }
+.tag { position: absolute; top: 6px; left: 6px; font-style: normal; font-size: 11px; font-weight: 700; background: var(--red); color: #fff; padding: 2px 7px; border-radius: 99px; }
+.pname { font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.5em; }
+.pmeta { font-size: 11px; color: var(--muted); min-height: 1.2em; }
+.pprice { font-weight: 800; font-size: 15px; color: var(--red); }
+.pprice small { font-weight: 500; font-size: 11px; color: var(--muted); }
+.sheetimg { width: 100%; max-height: 220px; object-fit: contain; background: #fff; border-radius: 16px; margin-bottom: 10px; }
+.tabs button { font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { .pcard { transition: none; } }
+.catalog { grid-template-columns: minmax(0, 1fr); }
+.catalog > * { min-width: 0; }
+.brandrow { min-width: 0; }
+.tag.out { background: var(--muted); left: auto; right: 6px; }
+.soldout { color: var(--muted); }
+.pimg.noimg::after { content: '🍜'; font-size: 44px; }
+.pbrand { font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; }
