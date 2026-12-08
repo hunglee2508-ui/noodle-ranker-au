@@ -10,6 +10,7 @@ import BestOfView from './components/BestOfView';
 import CatalogView from './components/CatalogView';
 import HomeView from './components/HomeView';
 import { products } from './picks';
+import { storeName } from './stores';
 import ExploreView from './components/ExploreView';
 
 const baseNoodles = raw as Noodle[];
@@ -45,6 +46,11 @@ export default function App() {
   const [view, setView] = useState<'home' | 'explore' | 'list' | 'all' | 'best' | 'chart' | 'shops'>('home');
   const [mood, setMood] = useState('chinese');
   const rankingControls = view === 'list' || view === 'best' || view === 'chart';
+  // Explore repaints the page in the chosen mood's theme; every other tab is the yellow packet.
+  useEffect(() => {
+    if (view === 'explore') document.documentElement.dataset.theme = mood;
+    else delete document.documentElement.dataset.theme;
+  }, [view, mood]);
   const [selected, setSelected] = useState<ScoredNoodle | null>(null);
 
   const [specials, setSpecials] = useState<Specials | null>(null);
@@ -62,7 +68,7 @@ export default function App() {
       const mine = specials.items.filter((s) => s.id === n.id && s.price_aud > 0);
       if (!mine.length) return n;
       const extra = mine.map((s) => ({
-        store: s.store, price_aud: s.price_aud, count: s.count > 0 ? s.count : 1,
+        store: storeName(s.store), price_aud: s.price_aud, count: s.count > 0 ? s.count : 1,
         url: s.url ?? null, checked: specials.updated, on_special: true,
       }));
       const stores = [...new Set([...n.stores, ...extra.map((e) => e.store)])];

@@ -3,6 +3,7 @@ import type { ScoredNoodle } from '../types';
 import { MOODS } from '../moods';
 import { products, pickFromProduct, pickFromRanked, type Pick } from '../picks';
 import CardDeck from './CardDeck';
+import { storeName } from '../stores';
 import FlashCard, { RecipeSheet } from './FlashCard';
 
 interface Specials { updated: string; items: { id: string; store: string; price_aud: number; count: number; url?: string; note?: string }[] }
@@ -19,8 +20,8 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
     const flyer: Pick[] = (specials?.items ?? []).flatMap((s) => {
       const n = byId.get(s.id);
       if (!n) return [];
-      const p = pickFromRanked(n, true, `${s.count > 1 ? `${s.count} for ` : ''}$${s.price_aud.toFixed(2)} at ${s.store}${s.note ? ` (${s.note})` : ''}`);
-      return [{ ...p, price: s.price_aud / s.count, store: s.store }];
+      const p = pickFromRanked(n, true, `${s.count > 1 ? `${s.count} for ` : ''}$${s.price_aud.toFixed(2)} at ${storeName(s.store)}${s.note ? ` (${s.note})` : ''}`);
+      return [{ ...p, price: s.price_aud / s.count, store: storeName(s.store) }];
     });
     const shop = products
       .filter((p) => p.image && p.offers.some((o) => o.on_special && o.in_stock !== false))
