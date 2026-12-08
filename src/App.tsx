@@ -9,6 +9,7 @@ import ShopsView from './components/ShopsView';
 import BestOfView from './components/BestOfView';
 import CatalogView from './components/CatalogView';
 import HomeView from './components/HomeView';
+import { products } from './picks';
 import ExploreView from './components/ExploreView';
 
 const baseNoodles = raw as Noodle[];
@@ -120,10 +121,14 @@ export default function App() {
     <div className="app">
       <header className="hero">
         <div className="hero-inner">
-          <p className="eyebrow">🍜 Australia · {baseNoodles.length} noodles ranked</p>
-          <h1>Noodle Ranker</h1>
-          <p className="sub">Taste, price and nutrition for the instant noodles you can actually buy here.</p>
+          <p className="hero-kicker">{baseNoodles.length} ranked, {products.length} on Sydney shelves</p>
+          <h1>Noodle<br />Ranker</h1>
+          <p className="sub">Which instant noodle tonight?</p>
         </div>
+        <svg className="squiggle" viewBox="0 0 220 200" aria-hidden="true">
+          <path d="M20 20 C60 0 70 60 110 40 S150 0 180 30 S150 90 110 80 S50 70 60 120 S140 150 120 180" />
+          <path d="M40 40 C80 20 90 80 130 60 S170 20 200 50 S170 110 130 100 S70 90 80 140 S160 170 140 195" />
+        </svg>
       </header>
 
       <section className="controls">
