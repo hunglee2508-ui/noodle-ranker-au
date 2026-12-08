@@ -244,7 +244,7 @@ export default function App() {
                   ))}
                 </div>
                 <div className="search-row">
-                  <input className="search" type="search" placeholder="Search brand, flavour…" value={query} onChange={(e) => setQuery(e.target.value)} />
+                  <input className="search" type="search" placeholder="Search brand or flavour" value={query} onChange={(e) => setQuery(e.target.value)} />
                   <button className={`filters-btn ${activeFilters ? 'on' : ''}`} onClick={() => setFiltersOpen(true)}>
                     Filters{activeFilters ? ` (${activeFilters})` : ''}
                   </button>

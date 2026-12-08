@@ -49,7 +49,7 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
 
   return (
     <div className="explore">
-      <input className="search" type="search" placeholder="Search: kang shi fu, buldak, cheese…" value={q} onChange={(e) => setQ(e.target.value)} />
+      <input className="search" type="search" placeholder="Search: kang shi fu, buldak, cheese" value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="chipscroll moods" role="radiogroup" aria-label="Craving">
         {MOODS.map((m) => (
           <button key={m.id} role="radio" aria-checked={m.id === mood.id && !q} className={`mood ${m.id === mood.id && !q ? 'on' : ''}`} onClick={() => { setQ(''); setMood(m.id); }}>
