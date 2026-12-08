@@ -1,0 +1,16 @@
+[
+  { "name": "Gong Grocer", "area": "World Square, Sydney CBD", "kind": "Pan-Asian", "note": "Big range, open late. Prices in store only." },
+  { "name": "Thai Kee IGA", "area": "Market City, Haymarket", "kind": "Pan-Asian", "note": "Classic Chinatown grocer. Same group as Gong Grocer." },
+  { "name": "Tong Li Supermarket", "area": "Haymarket", "kind": "Pan-Asian", "note": "Chain with branches across Sydney, incl. Cabramatta." },
+  { "name": "Jarern Chai Grocer", "area": "Haymarket", "kind": "Thai", "note": "Thai noodles you won't find in the big stores." },
+  { "name": "Citisuper", "area": "Town Hall, Sydney CBD", "kind": "Pan-Asian", "note": "Open early till late." },
+  { "name": "Komart", "area": "North Strathfield", "kind": "Korean", "note": "One of the biggest Korean ranges in Sydney. Parking." },
+  { "name": "Hanaro Mart", "area": "Strathfield", "kind": "Korean", "note": "Strathfield Plaza." },
+  { "name": "KMALL09", "area": "Eastwood", "kind": "Korean", "note": "Korean and Japanese. Often cheap." },
+  { "name": "Traders Market", "area": "Eastwood", "kind": "Korean", "note": "Huge Korean grocer." },
+  { "name": "New Yen Yen Supermarket", "area": "Chatswood", "kind": "Chinese", "note": "Next to Chatswood interchange." },
+  { "name": "Yonghui Supermarket", "area": "Chatswood", "kind": "Pan-Asian", "note": "Inside Westfield. Viral snacks and noodles." },
+  { "name": "Eastland Supermarket", "area": "Cabramatta", "kind": "Vietnamese", "note": "Wide instant noodle wall." },
+  { "name": "Chang Market", "area": "Cabramatta", "kind": "Thai", "note": "Thai grocer, also ships online." },
+  { "name": "Umall", "area": "Online, Sydney delivery", "kind": "Online", "note": "Online Asian grocer." }
+]
