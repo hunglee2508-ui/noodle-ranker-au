@@ -805,3 +805,26 @@ input::placeholder { letter-spacing: 0; }
 html[data-dark] .mood { background: #1F1E57; color: var(--ink); border-color: #3A3990; }
 html[data-dark] .mood.on { background: #FFD23F; color: #12113A; border-color: #FFD23F; }
 html[data-dark] .vibe { border-color: #3A3990; }
+
+/* ================= Shops map ================= */
+.shops { margin: 12px 16px 0; display: grid; gap: 10px; }
+.shops-map { height: 300px; border: 2px solid var(--ink); border-radius: 18px; overflow: hidden; box-shadow: 3px 3px 0 var(--ink); z-index: 0; }
+.shops-bar { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: center; }
+.kdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; border: 1.5px solid #1B1A55; flex: 0 0 auto; }
+.shop-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.shop-list a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center; background: #fff; border: 2px solid var(--ink); border-radius: 14px; padding: 10px 12px; color: var(--ink); text-decoration: none; }
+.shop-main { display: grid; gap: 1px; min-width: 0; }
+.shop-main b { font-size: 15px; }
+.shop-main span { font-size: 12.5px; color: var(--muted); }
+.shop-main small { font-size: 12px; color: var(--muted); }
+.shop-list em { font-style: normal; font-weight: 800; font-size: 13px; color: #1E8E4E; }
+html[data-dark] .shop-list a { background: #1F1E57; color: var(--ink); }
+html[data-dark] .shops-map { border-color: #3A3990; }
+.leaflet-popup-content a { color: #0B6E99; font-weight: 700; }
+/* Keep Leaflet's own controls clear of the app's card styles */
+.shops .leaflet-container a, .shops .leaflet-control-zoom a { display: block; border: 0; box-shadow: none; padding: 0; border-radius: 0; background: #fff; color: #1B1A55; min-height: 0; }
+.shops .leaflet-control-zoom a { width: 34px; height: 34px; line-height: 34px; text-align: center; font-size: 20px; font-weight: 800; }
+.shops .leaflet-control-zoom { border: 2px solid #1B1A55 !important; border-radius: 10px; overflow: hidden; }
+.shops .leaflet-control-attribution { font-size: 10px; background: rgba(255,255,255,.85); padding: 0 4px; border-radius: 6px 0 0 0; }
+.shops .leaflet-control-attribution a { display: inline; background: none; color: #0B6E99; }
+.shops .leaflet-control-attribution svg { display: none !important; }

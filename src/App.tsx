@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
 import NoodleCard from './components/NoodleCard';
 import DetailSheet from './components/DetailSheet';
 import ScatterView from './components/ScatterView';
-import ShopsView from './components/ShopsView';
+const ShopsView = lazy(() => import('./components/ShopsView'));
 import BestOfView from './components/BestOfView';
 import CatalogView from './components/CatalogView';
 import HomeView from './components/HomeView';
@@ -267,7 +267,7 @@ export default function App() {
             {sub === 'all' && <CatalogView onOpenRanked={openRanked} />}
             {sub === 'best' && <BestOfView data={shown} onPick={setSelected} />}
             {sub === 'chart' && <ScatterView data={shown} onPick={setSelected} />}
-            {sub === 'shops' && <ShopsView />}
+            {sub === 'shops' && <Suspense fallback={<p className="empty">Loading map…</p>}><ShopsView /></Suspense>}
           </>
         )}
       </main>

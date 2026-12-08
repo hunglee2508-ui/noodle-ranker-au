@@ -1,31 +1,107 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
 import shops from '../data/shops.json';
 import type { Shop } from '../types';
 
 const mapsUrl = (s: Shop) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name} ${s.area}`)}`;
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name === 'KMALL09' ? 'KMall09' : s.name} ${s.area}`)}`;
+const label = (s: Shop) => (s.name === 'KMALL09' ? 'KMall09' : s.name);
 
+function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
+  const R = 6371, r = Math.PI / 180;
+  const x = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+}
+
+const KIND_COLOUR: Record<string, string> = {
+  'Pan-Asian': '#D7261E', Korean: '#0047A0', Japanese: '#7B2CBF', Thai: '#E86A10', Vietnamese: '#1E7F4F', Chinese: '#B5179E', Online: '#8A89A8',
+};
+
+/** Sydney Asian grocers on a map, nearest first once you share your location. */
 export default function ShopsView() {
-  const list = shops as Shop[];
-  const kinds = [...new Set(list.map((s) => s.kind))];
+  const all = shops as Shop[];
+  const kinds = useMemo(() => [...new Set(all.map((s) => s.kind))], [all]);
+  const [kind, setKind] = useState<string>('All');
+  const [spot, setSpot] = useState<{ lat: number; lng: number } | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  const mapEl = useRef<HTMLDivElement>(null);
+  const mapRef = useRef<L.Map | null>(null);
+  const layer = useRef<L.LayerGroup | null>(null);
+
+  const list = useMemo(() => {
+    const l = all.filter((s) => kind === 'All' || s.kind === kind);
+    if (!spot) return l;
+    return l.map((s) => ({ ...s, dist: s.lat != null ? km(spot, { lat: s.lat, lng: s.lng! }) : Infinity })).sort((a, b) => a.dist - b.dist);
+  }, [all, kind, spot]);
+
+  useEffect(() => {
+    if (!mapEl.current || mapRef.current) return;
+    const m = L.map(mapEl.current, { zoomControl: false, attributionControl: true }).setView([-33.87, 151.1], 10);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18, attribution: '© OpenStreetMap contributors',
+    }).addTo(m);
+    L.control.zoom({ position: 'bottomright' }).addTo(m);
+    mapRef.current = m;
+    layer.current = L.layerGroup().addTo(m);
+    return () => { m.remove(); mapRef.current = null; };
+  }, []);
+
+  useEffect(() => {
+    const m = mapRef.current, g = layer.current;
+    if (!m || !g) return;
+    g.clearLayers();
+    const pts: L.LatLngExpression[] = [];
+    for (const s of list) {
+      if (s.lat == null || s.lng == null) continue;
+      const c = KIND_COLOUR[s.kind] ?? '#1B1A55';
+      L.circleMarker([s.lat, s.lng], { radius: 8, color: '#1B1A55', weight: 2, fillColor: c, fillOpacity: 1 })
+        .bindPopup(`<b>${label(s)}</b><br>${s.area}<br><a href="${mapsUrl(s)}" target="_blank" rel="noreferrer">Directions</a>`)
+        .addTo(g);
+      pts.push([s.lat, s.lng]);
+    }
+    if (spot) {
+      L.circleMarker([spot.lat, spot.lng], { radius: 9, color: '#fff', weight: 3, fillColor: '#1E8E4E', fillOpacity: 1 }).bindPopup('You').addTo(g);
+      const near = list.slice(0, 3).filter((s) => s.lat != null).map((s) => [s.lat!, s.lng!] as L.LatLngTuple);
+      m.fitBounds(L.latLngBounds([[spot.lat, spot.lng], ...near]).pad(0.25));
+    } else if (pts.length) m.fitBounds(L.latLngBounds(pts).pad(0.1));
+  }, [list, spot]);
+
+  const locate = () => {
+    if (!navigator.geolocation) { setErr('Location is not available on this device.'); return; }
+    navigator.geolocation.getCurrentPosition(
+      (p) => { setSpot({ lat: p.coords.latitude, lng: p.coords.longitude }); setErr(null); },
+      () => setErr('Location is off. Allow it in your browser to sort by distance.'),
+      { timeout: 10000, maximumAge: 600000 },
+    );
+  };
+
   return (
     <div className="shops">
-      <p className="chart-hint">Sydney Asian grocers worth hitting for noodles. Tap one to open Google Maps.</p>
-      {kinds.map((k) => (
-        <section key={k}>
-          <h4>{k}</h4>
-          <ul>
-            {list.filter((s) => s.kind === k).map((s) => (
-              <li key={s.name}>
-                <a href={mapsUrl(s)} target="_blank" rel="noreferrer">
-                  <b>{s.name}</b>
-                  <span>{s.area}</span>
-                  <small>{s.note}</small>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+      <div className="shops-map" ref={mapEl} aria-label="Map of Sydney Asian grocers" />
+      <div className="shops-bar">
+        <button className={`chip sm ${spot ? 'on' : ''}`} onClick={locate}>📍 {spot ? 'Sorted by distance' : 'Nearest to me'}</button>
+        <div className="chipscroll">
+          {['All', ...kinds].map((k) => (
+            <button key={k} className={`chip sm ${kind === k ? 'on' : ''}`} onClick={() => setKind(k)}>
+              {k !== 'All' && <i className="kdot" style={{ background: KIND_COLOUR[k] ?? '#1B1A55' }} />}{k}
+            </button>
+          ))}
+        </div>
+      </div>
+      {err && <p className="small pc-err">{err}</p>}
+      <p className="chart-hint">{list.length} Sydney grocers for instant noodles. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.</p>
+      <ul className="shop-list">
+        {list.map((s) => (
+          <li key={s.name + s.area}>
+            <a href={mapsUrl(s)} target="_blank" rel="noreferrer">
+              <i className="kdot" style={{ background: KIND_COLOUR[s.kind] ?? '#1B1A55' }} />
+              <span className="shop-main"><b>{label(s)}</b><span>{s.area} · {s.kind}</span>{s.note && <small>{s.note}</small>}</span>
+              {'dist' in s && Number.isFinite((s as { dist: number }).dist) && <em>{(s as { dist: number }).dist < 10 ? (s as { dist: number }).dist.toFixed(1) : Math.round((s as { dist: number }).dist)} km</em>}
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
