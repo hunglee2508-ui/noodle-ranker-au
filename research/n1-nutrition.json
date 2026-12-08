@@ -1,0 +1,89 @@
+[
+  {
+    "id": "nongshim-ansungtangmyun",
+    "nutrition_per_pack": {"energy_kj": 2224, "protein_g": 10.3, "fat_g": 17.5, "sat_fat_g": 8.8, "carbs_g": 82.5, "sugars_g": 3.6, "sodium_mg": 2350},
+    "net_weight_g": 125,
+    "nutrition_source": "https://www.knuspr.de/en-DE/29665-",
+    "notes": "knuspr.de (DE retailer) per 100g x1.25: 1779kJ, prot 8.2, fat 14, sat 7, carb 66, sugar 2.9, salt 4.7g (sodium = salt/2.5). Cross-checks with FairPrice SG per-serve fat 18 / sat 8.8 / carb 82 / sugar 3.6 / prot 10.",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-kimchi-ramyun",
+    "nutrition_per_pack": {"energy_kj": 2100, "protein_g": 9.3, "fat_g": 15.0, "sat_fat_g": 7.6, "carbs_g": 83.0, "sugars_g": 4.7, "sodium_mg": 2270},
+    "net_weight_g": 120,
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/660232",
+    "notes": "Woolworths AU NIP: per-serve values given except energy; energy = 1750 kJ/100g x1.2. Woolworths NZ (5-pack) shows 2180 kJ/serve (1820/100g), so energy could be ~2100-2180.",
+    "confidence": "high"
+  },
+  {
+    "id": "nongshim-soon-veggie-ramyun",
+    "nutrition_per_pack": {"energy_kj": 2027, "protein_g": 10.1, "fat_g": 15.7, "sat_fat_g": 7.6, "carbs_g": 75.0, "sugars_g": 3.4, "sodium_mg": 1837},
+    "net_weight_g": 112,
+    "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=167246",
+    "notes": "Woolworths NZ 5-pack 560g (=5x112g) per 100g x1.12: 1810kJ, prot 9.0, fat 14.0, sat 6.8, carb 67, sugar 3.0, sodium 1640mg. 112g single confirmed by gurkerl.at/knuspr.de/asiamarket.ie.",
+    "confidence": "high"
+  },
+  {
+    "id": "ottogi-yeul-ramen",
+    "nutrition_per_pack": {"energy_kj": 2105, "protein_g": 11.0, "fat_g": 15.0, "sat_fat_g": 8.0, "carbs_g": 81.0, "sugars_g": 5.0, "sodium_mg": 1776},
+    "nutrition_source": "https://groceries.morrisons.com/products/ottogi-yeul-ramen-hot-noodles-634386011",
+    "notes": "Morrisons UK (5x120g) per 100g x1.2: 1754kJ, fat 12.5, sat 6.7, carb 67.5, sugar 4.2, prot 9.2, salt 3.7g (sodium = salt/2.5).",
+    "confidence": "medium"
+  },
+  {
+    "id": "ottogi-cheese-ramen",
+    "nutrition_per_pack": {"energy_kj": 1980, "protein_g": 10.5, "fat_g": 14.7, "sat_fat_g": 8.2, "carbs_g": 73.6, "sugars_g": 5.3, "sodium_mg": 1890},
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/6039142/otoki-instant-noodles-cheese-ramen-mild",
+    "notes": "Woolworths NZ 'Otoki Cheese Ramen Mild 444g' (4x111g) per-serve (111g) values, read from search snippet (page fetch failed). Spicy variant differs.",
+    "confidence": "medium"
+  },
+  {
+    "id": "paldo-jjajangmen",
+    "nutrition_per_pack": {"energy_kj": 2427, "protein_g": 13.0, "fat_g": 19.0, "sat_fat_g": 5.0, "carbs_g": 88.0, "sugars_g": 8.0, "sodium_mg": 1630},
+    "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-jjajangmen-instant-noodle-soup-with-black-bean-sauce-4-ct-28-2-oz-bag/410160",
+    "notes": "US label per serving 7.05oz (200g): 580 kcal (=2427 kJ, matches existing), fat 19, sat 5, sodium 1630, carb 88, sugar 8, protein 13.",
+    "confidence": "medium"
+  },
+  {
+    "id": "indomie-mi-goreng-rendang",
+    "nutrition_per_pack": {"energy_kj": 1757, "protein_g": 9.0, "fat_g": 19.0, "sat_fat_g": 9.0, "carbs_g": 54.0, "sugars_g": 9.0, "sodium_mg": 1180},
+    "nutrition_source": "https://javanesetaste.com/indomie-instant-noodle-mi-goreng-rendang-91-gram-1-pcs",
+    "notes": "Indonesian 91g pack, per package (1 serving): 420 kcal x4.184, fat 19, sat 9, prot 9, carb 54, sugar 9, sodium 1180mg. asianpantry.com.au lists same 91g product but no NIP.",
+    "confidence": "medium"
+  },
+  {
+    "id": "mykuali-penang-white-curry",
+    "nutrition_per_pack": {"energy_kj": 2112, "protein_g": 11.6, "fat_g": 27.0, "sat_fat_g": 18.8, "carbs_g": 57.5, "sugars_g": 11.3, "sodium_mg": 1672},
+    "nutrition_source": "https://tuktukmart.co.uk/products/mykuali-penang-white-curry-noodle-110g-pack-of-4",
+    "notes": "Tuk Tuk Mart UK per 100g x1.1: 1920kJ, fat 24.5, sat 17.1, carb 52.3, sugar 10.3, prot 10.5, salt 3.8g (sodium = salt/2.5).",
+    "confidence": "medium"
+  },
+  {
+    "id": "mykuali-penang-red-tom-yum-goong",
+    "nutrition_per_pack": {"energy_kj": 1524, "protein_g": 8.7, "fat_g": 14.1, "sat_fat_g": null, "carbs_g": 53.8, "sugars_g": null, "sodium_mg": 1937},
+    "nutrition_source": "https://asiamarket.ie/mykuali-penang-red-tom-yum-goong-noodle-105gx4.html",
+    "notes": "asiamarket.ie per 100g x1.05: 347 kcal, fat 13.4, carb 51.2, prot 8.3, 'Salt 1845mg' (unit suggests sodium; treated as sodium mg/100g). No sat fat/sugars. Retailer data looks loose.",
+    "confidence": "low"
+  },
+  {
+    "id": "nissin-ufo-yakisoba",
+    "nutrition_per_pack": {"energy_kj": 2324, "protein_g": 9.3, "fat_g": 20.9, "sat_fat_g": 10.0, "carbs_g": 82.6, "sugars_g": 2.6, "sodium_mg": 2360},
+    "nutrition_source": "https://www.nikankitchen.com/en/products/2292/nissin-yakisoba-ufo-128g",
+    "notes": "NikanKitchen (EU import label) per 100g x1.28: 1816kJ, fat 16.3, sat 7.8, carb 64.5, sugar 2, prot 7.3, salt 4.61g (sodium = salt/2.5). Matches Japanese label 556kcal / fat 20.9 / carb 82.6 / prot 9.4 / sodium 2.3g (e-fujiyakuhin.jp). Newer JP listing (greenbeans.com) shows salt 5.4g (~2160mg sodium).",
+    "confidence": "medium"
+  },
+  {
+    "id": "a-sha-original-dry-noodles",
+    "nutrition_per_pack": {"energy_kj": 1350, "protein_g": 10.7, "fat_g": 2.7, "sat_fat_g": null, "carbs_g": 62.7, "sugars_g": 5.3, "sodium_mg": 1410},
+    "nutrition_source": "https://www.costco.com.au/A-SHA/A-Sha-Tainan-Style-Noodles-Original-12-x-95g/p/112020_BD",
+    "notes": "Costco AU NIP, per-serve (95g) column; row labels missing on page, read in standard AU NIP order (energy, protein, fat, sat, carb, sugar, sodium). Sat-fat row inconsistent (2.7 serve vs 0.5/100g) so left null; US label says sat 0.4g.",
+    "confidence": "medium"
+  },
+  {
+    "id": "maggi-2-minute-beef",
+    "nutrition_per_pack": {"energy_kj": 1365, "protein_g": 7.6, "fat_g": 11.9, "sat_fat_g": 5.6, "carbs_g": 46.0, "sugars_g": 1.0, "sodium_mg": 920},
+    "nutrition_source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-beef/",
+    "notes": "Official MAGGI AU per serve (1 noodle cake, prepared). Sugars shown as '<1g' on maggi.com.au; IGA (igashop.com.au) lists 1g and 1370kJ. Net weight not stated on either page (NZ/older listings say 5x74g), so not filled.",
+    "confidence": "high"
+  }
+]

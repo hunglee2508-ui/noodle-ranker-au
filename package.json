@@ -10,7 +10,9 @@
     "data": "node scripts/merge-research.mjs",
     "typecheck": "tsc -b",
     "catalog": "node scripts/build-catalog.mjs",
-    "feed": "node scripts/build-feed.mjs"
+    "feed": "node scripts/build-feed.mjs",
+    "snapshot": "node scripts/snapshot-prices.mjs",
+    "refresh": "npm run data && npm run catalog && npm run snapshot"
   },
   "dependencies": {
     "@zxing/browser": "^0.1.5",

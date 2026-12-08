@@ -17,7 +17,8 @@
       "Aldi (4pk)",
       "Asian grocers",
       "Umall",
-      "Asian Grocer Online"
+      "Asian Grocer Online",
+      "Aldi"
     ],
     "store_prices": [
       {
@@ -35,6 +36,14 @@
         "url": "https://www.asiangroceronline.com.au/products/nongshim-shin-ramyun-noodles-120g-pack-of-5-bags",
         "checked": "2026-12-06",
         "on_special": true
+      },
+      {
+        "store": "Aldi",
+        "price_aud": 4.99,
+        "count": 4,
+        "url": "https://www.aldi.com.au/product/nong-shim-shin-ramyun-shin-ramyun-noodles-4-pack-480g-000000000000370635",
+        "checked": "2026-12-09",
+        "on_special": false
       }
     ],
     "price_source": "https://www.ozbargain.com.au/product/nongshim-shin-ramyun",
@@ -217,23 +226,23 @@
     ],
     "price_source": null,
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2224,
+      "protein_g": 10.3,
+      "fat_g": 17.5,
+      "sat_fat_g": 8.8,
+      "carbs_g": 82.5,
+      "sugars_g": 3.6,
+      "sodium_mg": 2350
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.knuspr.de/en-DE/29665-",
     "taste_rating": 3.75,
     "rating_source": "https://www.theramenrater.com/2011/12/04/598-nong-shim-ansungtangmyun-hot-spicy-noodle-soup/",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Ramen Rater re-review 3.75/5 (Korean-made, 2011). Not found at Woolworths. No AU price or nutrition found.",
-    "confidence": "low"
+    "notes": "Ramen Rater re-review 3.75/5 (Korean-made, 2011). Not found at Woolworths. No AU price or nutrition found. knuspr.de (DE retailer) per 100g x1.25: 1779kJ, prot 8.2, fat 14, sat 7, carb 66, sugar 2.9, salt 4.7g (sodium = salt/2.5). Cross-checks with FairPrice SG per-serve fat 18 / sat 8.8 / carb 82 / sugar 3.6 / prot 10.",
+    "confidence": "medium"
   },
   {
     "id": "nongshim-kimchi-ramyun",
@@ -255,7 +264,7 @@
     "store_prices": [],
     "price_source": "https://www.ozbargain.com.au/product/nongshim-shin-ramyun",
     "nutrition_per_pack": {
-      "energy_kj": null,
+      "energy_kj": 2100,
       "protein_g": 9.3,
       "fat_g": 15,
       "sat_fat_g": 7.6,
@@ -270,8 +279,8 @@
     "vegetarian": false,
     "style": "soup",
     "flavour": "Kimchi",
-    "notes": "Energy not shown on AU page. Sodium very high (2270mg). 5pk $5 is sale price.",
-    "confidence": "medium"
+    "notes": "Energy not shown on AU page. Sodium very high (2270mg). 5pk $5 is sale price. Woolworths AU NIP: per-serve values given except energy; energy = 1750 kJ/100g x1.2. Woolworths NZ (5-pack) shows 2180 kJ/serve (1820/100g), so energy could be ~2100-2180.",
+    "confidence": "high"
   },
   {
     "id": "nongshim-soon-veggie-ramyun",
@@ -279,7 +288,7 @@
     "name": "Soon Veggie Ramyun",
     "origin": "South Korea",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 112,
     "price_aud": null,
     "multipack": {
       "count": 5,
@@ -303,23 +312,23 @@
     ],
     "price_source": "https://www.ozbargain.com.au/node/924346",
     "nutrition_per_pack": {
-      "energy_kj": 2015,
+      "energy_kj": 2027,
       "protein_g": 10.1,
       "fat_g": 15.7,
       "sat_fat_g": 7.6,
       "carbs_g": 75,
       "sugars_g": 3.4,
-      "sodium_mg": null
+      "sodium_mg": 1837
     },
-    "nutrition_source": "https://www.fitatu.com/catalog/a/nongshim-veggie-ramyun-noodle-soup-gourmet-mild-112g--110497704",
+    "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=167246",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2015/11/03/1824-nongshim-soon-veggie-noodle-soup/",
     "spice": 1,
     "vegetarian": true,
     "style": "soup",
     "flavour": "Vegetable",
-    "notes": "Vegan-registered (UK). AU nutrition page unreliable (listed 502g serve); not used. Ramen Rater 5.0/5 (2015, #1824 Soon Veggie cup; pack #1308 not checked) Non-AU data. Fitatu per-100g (430kcal, 9P, 14F, 6.8sat, 67C, 3sug) x1.12 for 112g; kJ derived from kcal x4.184. Sodium not found. Vegan per Woolworths NZ listing (100% vegan ingredients).",
-    "confidence": "low"
+    "notes": "Vegan-registered (UK). AU nutrition page unreliable (listed 502g serve); not used. Ramen Rater 5.0/5 (2015, #1824 Soon Veggie cup; pack #1308 not checked) Non-AU data. Fitatu per-100g (430kcal, 9P, 14F, 6.8sat, 67C, 3sug) x1.12 for 112g; kJ derived from kcal x4.184. Sodium not found. Vegan per Woolworths NZ listing (100% vegan ingredients). Woolworths NZ 5-pack 560g (=5x112g) per 100g x1.12: 1810kJ, prot 9.0, fat 14.0, sat 6.8, carb 67, sugar 3.0, sodium 1640mg. 112g single confirmed by gurkerl.at/knuspr.de/asiamarket.ie.",
+    "confidence": "high"
   },
   {
     "id": "samyang-buldak-hot-chicken",
@@ -666,23 +675,23 @@
     ],
     "price_source": "https://www.umall.com.au/collections/instant-noodles-ottogi",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2105,
+      "protein_g": 11,
+      "fat_g": 15,
+      "sat_fat_g": 8,
+      "carbs_g": 81,
+      "sugars_g": 5,
+      "sodium_mg": 1776
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://groceries.morrisons.com/products/ottogi-yeul-ramen-hot-noodles-634386011",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2024/08/05/4930-ottogi-yeul-ramen-south-korea/",
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Umall stocks it; price not captured. Weight from memory.",
-    "confidence": "low"
+    "notes": "Umall stocks it; price not captured. Weight from memory. Morrisons UK (5x120g) per 100g x1.2: 1754kJ, fat 12.5, sat 6.7, carb 67.5, sugar 4.2, prot 9.2, salt 3.7g (sodium = salt/2.5).",
+    "confidence": "medium"
   },
   {
     "id": "ottogi-cheese-ramen",
@@ -712,22 +721,22 @@
     ],
     "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=ottogi&pageSize=10",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1980,
+      "protein_g": 10.5,
+      "fat_g": 14.7,
+      "sat_fat_g": 8.2,
+      "carbs_g": 73.6,
+      "sugars_g": 5.3,
+      "sodium_mg": 1890
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/6039142/otoki-instant-noodles-cheese-ramen-mild",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2016/01/07/1892-ottogi-cheese-ramen/",
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Cheese & creamy",
-    "notes": "4x111g $8.59 on Woolworths Everyday Market (third-party seller). Product page had no nutrition table. Ramen Rater 4.0/5 (2016).",
+    "notes": "4x111g $8.59 on Woolworths Everyday Market (third-party seller). Product page had no nutrition table. Ramen Rater 4.0/5 (2016). Woolworths NZ 'Otoki Cheese Ramen Mild 444g' (4x111g) per-serve (111g) values, read from search snippet (page fetch failed). Spicy variant differs.",
     "confidence": "medium"
   },
   {
@@ -792,22 +801,22 @@
     "price_source": "https://en.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs",
     "nutrition_per_pack": {
       "energy_kj": 2427,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "protein_g": 13,
+      "fat_g": 19,
+      "sat_fat_g": 5,
+      "carbs_g": 88,
+      "sugars_g": 8,
+      "sodium_mg": 1630
     },
-    "nutrition_source": "https://android.fatsecret.com/calories-nutrition/paldo/jjajangmen",
+    "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-jjajangmen-instant-noodle-soup-with-black-bean-sauce-4-ct-28-2-oz-bag/410160",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-jjajangmen-chajang-noodle",
     "spice": 0,
     "vegetarian": null,
     "style": "stir-fry",
     "flavour": "Black bean",
-    "notes": "Umall 4x200g $8.29 (was $10.29). No nutrition or rating found. Ramen Rater 4.0/5 (2012 re-review, pack version) Only 580kcal per 200g container found (fatsecret, user-submitted); kJ derived. Woolworths marketplace sells 4x200g at $9.69 (Umall Australia) but page had no nutrition table.",
-    "confidence": "low"
+    "notes": "Umall 4x200g $8.29 (was $10.29). No nutrition or rating found. Ramen Rater 4.0/5 (2012 re-review, pack version) Only 580kcal per 200g container found (fatsecret, user-submitted); kJ derived. Woolworths marketplace sells 4x200g at $9.69 (Umall Australia) but page had no nutrition table. US label per serving 7.05oz (200g): 580 kcal (=2427 kJ, matches existing), fat 19, sat 5, sodium 1630, carb 88, sugar 8, protein 13.",
+    "confidence": "medium"
   },
   {
     "id": "indomie-mi-goreng-original",
@@ -957,23 +966,23 @@
     "store_prices": [],
     "price_source": "https://asianpantry.com.au/products/indomie-rendang-instant-noodle (5pk $5.50)",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1757,
+      "protein_g": 9,
+      "fat_g": 19,
+      "sat_fat_g": 9,
+      "carbs_g": 54,
+      "sugars_g": 9,
+      "sodium_mg": 1180
     },
-    "nutrition_source": "not found",
+    "nutrition_source": "https://javanesetaste.com/indomie-instant-noodle-mi-goreng-rendang-91-gram-1-pcs",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2012/04/22/715-indomie-mi-goreng-rendang-indonesian-import/",
     "spice": 2,
     "vegetarian": false,
     "style": "dry",
     "flavour": "Beef",
-    "notes": "Weight 91g per Asian Pantry listing. Ramen Rater 5.0/5 (2012, #715 Indonesian import)",
-    "confidence": "low"
+    "notes": "Weight 91g per Asian Pantry listing. Ramen Rater 5.0/5 (2012, #715 Indonesian import) Indonesian 91g pack, per package (1 serving): 420 kcal x4.184, fat 19, sat 9, prot 9, carb 54, sugar 9, sodium 1180mg. asianpantry.com.au lists same 91g product but no NIP.",
+    "confidence": "medium"
   },
   {
     "id": "indomie-soto-mie",
@@ -1148,23 +1157,23 @@
     "store_prices": [],
     "price_source": "not found for AU",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2112,
+      "protein_g": 11.6,
+      "fat_g": 27,
+      "sat_fat_g": 18.8,
+      "carbs_g": 57.5,
+      "sugars_g": 11.3,
+      "sodium_mg": 1672
     },
-    "nutrition_source": "not found",
+    "nutrition_source": "https://tuktukmart.co.uk/products/mykuali-penang-white-curry-noodle-110g-pack-of-4",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2016/04/02/1989-mykuali-penang-white-curry-noodle-authentic-taste/ (5.0, 2016; later top ten)",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Curry & laksa",
-    "notes": "Contains milk (non-dairy creamer with caseinate). 4x110g packs.",
-    "confidence": "low"
+    "notes": "Contains milk (non-dairy creamer with caseinate). 4x110g packs. Tuk Tuk Mart UK per 100g x1.1: 1920kJ, fat 24.5, sat 17.1, carb 52.3, sugar 10.3, prot 10.5, salt 3.8g (sodium = salt/2.5).",
+    "confidence": "medium"
   },
   {
     "id": "mykuali-penang-red-tom-yum-goong",
@@ -1181,22 +1190,22 @@
     "store_prices": [],
     "price_source": "not found for AU",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 1524,
+      "protein_g": 8.7,
+      "fat_g": 14.1,
       "sat_fat_g": null,
-      "carbs_g": null,
+      "carbs_g": 53.8,
       "sugars_g": null,
-      "sodium_mg": null
+      "sodium_mg": 1937
     },
-    "nutrition_source": "not found",
+    "nutrition_source": "https://asiamarket.ie/mykuali-penang-red-tom-yum-goong-noodle-105gx4.html",
     "taste_rating": 2.5,
     "rating_source": "https://www.theramenrater.com/2021/06/14/mykuali-tyg-new-formulation/",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Tom yum",
-    "notes": "Ramen Rater 2.5/5 for 2021 new formulation (older formulations rated higher in earlier reviews). Not stocked at Woolworths (search 0 results). No price or nutrition found.",
+    "notes": "Ramen Rater 2.5/5 for 2021 new formulation (older formulations rated higher in earlier reviews). Not stocked at Woolworths (search 0 results). No price or nutrition found. asiamarket.ie per 100g x1.05: 347 kcal, fat 13.4, carb 51.2, prot 8.3, 'Salt 1845mg' (unit suggests sodium; treated as sodium mg/100g). No sat fat/sugars. Retailer data looks loose.",
     "confidence": "low"
   },
   {
@@ -1347,23 +1356,23 @@
     "store_prices": [],
     "price_source": "https://www.umall.com.au/collections/instant-food/yakisoba",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2324,
+      "protein_g": 9.3,
+      "fat_g": 20.9,
+      "sat_fat_g": 10,
+      "carbs_g": 82.6,
+      "sugars_g": 2.6,
+      "sodium_mg": 2360
     },
-    "nutrition_source": "not found",
+    "nutrition_source": "https://www.nikankitchen.com/en/products/2292/nissin-yakisoba-ufo-128g",
     "taste_rating": 3.75,
     "rating_source": "https://theramenrater.com/2012/05/14/738-nissin-u-f-o-unidentified-flying-object-yakisoba",
     "spice": 0,
     "vegetarian": null,
     "style": "stir-fry",
     "flavour": "Savoury & soy",
-    "notes": "Japan import; one listing shows 123g at $9.49. Ramen Rater 3.75/5 (2012, #738 original UFO yakisoba)",
-    "confidence": "low"
+    "notes": "Japan import; one listing shows 123g at $9.49. Ramen Rater 3.75/5 (2012, #738 original UFO yakisoba) NikanKitchen (EU import label) per 100g x1.28: 1816kJ, fat 16.3, sat 7.8, carb 64.5, sugar 2, prot 7.3, salt 4.61g (sodium = salt/2.5). Matches Japanese label 556kcal / fat 20.9 / carb 82.6 / prot 9.4 / sodium 2.3g (e-fujiyakuhin.jp). Newer JP listing (greenbeans.com) shows salt 5.4g (~2160mg sodium).",
+    "confidence": "medium"
   },
   {
     "id": "myojo-ippei-chan-yakisoba",
@@ -1463,23 +1472,23 @@
     "store_prices": [],
     "price_source": "https://asiangroceronline.com.au/products/a-sha-original-dry-noodles-95g-x-5-packs",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 1350,
+      "protein_g": 10.7,
+      "fat_g": 2.7,
       "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "carbs_g": 62.7,
+      "sugars_g": 5.3,
+      "sodium_mg": 1410
     },
-    "nutrition_source": "https://costco.com.au/A-SHA/A-Sha-Tainan-Style-Noodles-Original-12-x-95g/p/112020_BD (table columns unclear, not used)",
+    "nutrition_source": "https://www.costco.com.au/A-SHA/A-Sha-Tainan-Style-Noodles-Original-12-x-95g/p/112020_BD",
     "taste_rating": null,
     "rating_source": "not found",
     "spice": 0,
     "vegetarian": null,
     "style": "dry",
     "flavour": "Savoury & soy",
-    "notes": "Air-dried, sold at Costco AU 12x95g. Woolworths sells A-Sha Hot Ones cup 72g at $3.50.",
-    "confidence": "low"
+    "notes": "Air-dried, sold at Costco AU 12x95g. Woolworths sells A-Sha Hot Ones cup 72g at $3.50. Costco AU NIP, per-serve (95g) column; row labels missing on page, read in standard AU NIP order (energy, protein, fat, sat, carb, sugar, sodium). Sat-fat row inconsistent (2.7 serve vs 0.5/100g) so left null; US label says sat 0.4g.",
+    "confidence": "medium"
   },
   {
     "id": "koka-tom-yum",
@@ -1568,23 +1577,23 @@
     "store_prices": [],
     "price_source": null,
     "nutrition_per_pack": {
-      "energy_kj": 1370,
+      "energy_kj": 1365,
       "protein_g": 7.6,
-      "fat_g": null,
+      "fat_g": 11.9,
       "sat_fat_g": 5.6,
       "carbs_g": 46,
-      "sugars_g": null,
+      "sugars_g": 1,
       "sodium_mg": 920
     },
-    "nutrition_source": "https://www.igashop.com.au/product/maggi-2-minute-instant-beef-noodles-40796",
+    "nutrition_source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-beef/",
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Price and weight not found; IGA label snippet truncated before total fat and sugars. Per serve as prepared.",
-    "confidence": "low"
+    "notes": "Price and weight not found; IGA label snippet truncated before total fat and sugars. Per serve as prepared. Official MAGGI AU per serve (1 noodle cake, prepared). Sugars shown as '<1g' on maggi.com.au; IGA (igashop.com.au) lists 1g and 1370kJ. Net weight not stated on either page (NZ/older listings say 5x74g), so not filled.",
+    "confidence": "high"
   },
   {
     "id": "maggi-2-minute-curry",

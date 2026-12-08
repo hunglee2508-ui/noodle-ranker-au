@@ -3,6 +3,21 @@ import type { Noodle } from '../types';
 import { priceBoard, LOG_STORES, storeSearchUrl } from '../prices';
 import { useMe } from '../me';
 import shops from '../data/shops.json';
+import historyData from '../data/history.json';
+import type { Shop } from '../types';
+
+const history = historyData as unknown as Record<string, Record<string, [string, number][]>>;
+const SHOPS = shops as Shop[];
+const dm = (d: string) => d.slice(5).split('-').reverse().join('/');
+
+/** Straight-line km between two points. */
+function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
+  const R = 6371, r = Math.PI / 180;
+  const x = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+}
+const CHAINS = ['Coles', 'Woolworths', 'Aldi', 'IGA'];
+let lastSpot: { lat: number; lng: number } | null = null;
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 const mapsFor = (store: string) => {
@@ -22,6 +37,40 @@ export default function PriceCompare({ n }: { n: Noodle }) {
   const [store, setStore] = useState(me.myStores[0] ?? 'Thai Kee');
   const [price, setPrice] = useState('');
   const [count, setCount] = useState('1');
+
+  const hist = history[n.id] ?? {};
+  const allPoints = Object.entries(hist).flatMap(([st, pts]) => pts.map(([d, p]) => ({ st, d, p })));
+  const dates = new Set(allPoints.map((x) => x.d));
+  const lowest = allPoints.length ? allPoints.reduce((a, b) => (b.p < a.p ? b : a)) : null;
+  const trend = (store: string, now: number) => {
+    const pts = hist[store];
+    if (!pts || pts.length < 2) return null;
+    const prev = pts[pts.length - 2];
+    const d = now - prev[1];
+    if (Math.abs(d) < 0.01) return null;
+    return { up: d > 0, text: `${d > 0 ? '▲' : '▼'} ${money(Math.abs(d))} since ${dm(prev[0])}` };
+  };
+
+  const [spot, setSpot] = useState(lastSpot);
+  const [locErr, setLocErr] = useState<string | null>(null);
+  const [locating, setLocating] = useState(false);
+  const findNear = () => {
+    if (!navigator.geolocation) { setLocErr('Location is not available on this device.'); return; }
+    setLocating(true); setLocErr(null);
+    navigator.geolocation.getCurrentPosition(
+      (p) => { lastSpot = { lat: p.coords.latitude, lng: p.coords.longitude }; setSpot(lastSpot); setLocating(false); },
+      () => { setLocErr('Location is off. Allow it in your browser to see nearby shops.'); setLocating(false); },
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
+    );
+  };
+  const asianStockist = board.instore.some((x) => ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09'].includes(x))
+    || board.rows.some((r) => ['KMall09', 'Umall', 'Asian Pantry', 'Asian Grocer Online'].includes(r.store));
+  const near = spot
+    ? SHOPS.filter((x) => x.lat != null && (asianStockist || x.kind !== 'Online'))
+        .map((x) => ({ ...x, dist: km(spot, { lat: x.lat!, lng: x.lng! }) }))
+        .sort((a, b) => a.dist - b.dist).slice(0, 3)
+    : [];
+  const chainsHere = CHAINS.filter((c) => board.rows.some((r) => r.store === c) || board.instore.includes(c));
 
   const save = () => {
     const p = Number(price), c = Math.max(1, Number(count) || 1);
@@ -51,6 +100,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
                     {r.label}
                     {r.deal && <em className="pc-deal">Deal</em>}
                     {!r.inStock && <em className="pc-out">Sold out</em>}
+                    {(() => { const t = trend(r.store, r.perPack); return t ? <em className={`pc-trend ${t.up ? 'up' : 'down'}`}>{t.text}</em> : null; })()}
                     {r.mine && <em className="pc-you">You, {r.mine.slice(5).split('-').reverse().join('/')}</em>}
                   </small>
                   <span className="pc-bar"><i style={{ width: `${high ? Math.max(8, (r.perPack / high) * 100) : 0}%` }} /></span>
@@ -70,6 +120,36 @@ export default function PriceCompare({ n }: { n: Noodle }) {
           })}
         </ul>
       ) : <p className="small">No online prices yet. Log one below if you see it in a shop.</p>}
+
+      {lowest && dates.size > 1 && (
+        <p className="pc-low">Lowest we've seen: <b>{money(lowest.p)}</b> at {lowest.st} on {dm(lowest.d)}</p>
+      )}
+
+      <div className="pc-near">
+        {!spot ? (
+          <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? 'Finding you…' : '📍 Shops near me'}</button>
+        ) : (
+          <>
+            <small>Closest {asianStockist ? 'Asian grocers' : 'grocers'} (approx. distance):</small>
+            <ul>
+              {near.map((x) => (
+                <li key={x.name + x.area}>
+                  <a href={mapsFor(x.name === 'KMALL09' ? `KMall09 ${x.area}` : x.name)} target="_blank" rel="noreferrer">{x.name === 'KMALL09' ? 'KMall09' : x.name}</a>
+                  <span>{x.area}</span><b>{x.dist < 10 ? x.dist.toFixed(1) : Math.round(x.dist)} km</b>
+                </li>
+              ))}
+            </ul>
+            {chainsHere.length > 0 && (
+              <div className="pc-chips">
+                {chainsHere.map((c) => (
+                  <a key={c} className="chip sm" href={`https://www.google.com/maps/search/${encodeURIComponent(c + ' supermarket')}/@${spot.lat},${spot.lng},14z`} target="_blank" rel="noreferrer">📍 Nearest {c}</a>
+                ))}
+              </div>
+            )}
+          </>
+        )}
+        {locErr && <small className="pc-err">{locErr}</small>}
+      </div>
 
       {board.instore.length > 0 && (
         <div className="pc-instore">

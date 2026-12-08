@@ -2079,6 +2079,27 @@
   "ranked_id": null
  },
  {
+  "id": "house-of-yum-spicy-chicken-noodles-4-pack-130g",
+  "brand": "House Of Yum",
+  "name": "Spicy Chicken Noodles 4 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 130,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/18302d59-a363-4794-a9c4-6892b25fbdc6/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 3.99,
+    "count": 4,
+    "url": "https://www.aldi.com.au/product/house-of-yum-spicy-chicken-noodles-4-pack-000000000000549879",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
   "id": "hua-qiao-rong-ji-extra-spicy-guilin-rice-noodles-396g",
   "brand": "Hua Qiao Rong Ji",
   "name": "Extra Spicy Guilin Rice Noodles",
@@ -7923,6 +7944,27 @@
   "ranked_id": null
  },
  {
+  "id": "nongshim-shin-ramyun-noodles-4-pack-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Noodles 4 Pack",
+  "flavour": null,
+  "origin": "Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/67dc0461-2f43-489c-b92d-fc30d819be14/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 4.99,
+    "count": 4,
+    "url": "https://www.aldi.com.au/product/nong-shim-shin-ramyun-shin-ramyun-noodles-4-pack-480g-000000000000370635",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
   "id": "nongshim-shin-ramyun-red-5-pack-120g",
   "brand": "Nongshim",
   "name": "Shin Ramyun Red 5 pack",
@@ -11638,6 +11680,174 @@
   "ranked_id": null
  },
  {
+  "id": "simplee-beef-noodles-5-pack-85g",
+  "brand": "Simplee",
+  "name": "Beef Noodles 5 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 85,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/70698186-fbcd-42fb-9af8-920a825dadbb/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.79,
+    "count": 5,
+    "url": "https://www.aldi.com.au/product/simplee-beef-noodles-5-pack-425g-000000000000548917",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-chicken-noodles-5-pack-85g",
+  "brand": "Simplee",
+  "name": "Chicken Noodles 5 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 85,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/ebd5e533-9832-4c7c-8012-fc5dbf1e49d9/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.79,
+    "count": 5,
+    "url": "https://www.aldi.com.au/product/simplee-chicken-noodles-5-pack-425g-000000000000548906",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-gluten-free-beef-cup-noodle-70g",
+  "brand": "Simplee",
+  "name": "Gluten Free Beef Cup Noodle",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/0c481ba3-655d-4842-8cad-13ac913d4684/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.95,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/simplee-gluten-free-beef-cup-noodle-70g-000000000370624001",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-gluten-free-chicken-cup-noodle-70g",
+  "brand": "Simplee",
+  "name": "Gluten Free Chicken Cup Noodle",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/901562bb-aee0-4aae-a73a-c9acd31a455c/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.95,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/simplee-gluten-free-chicken-cup-noodle-70g-000000000370624002",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-instant-cup-beef-noodles-70g",
+  "brand": "Simplee",
+  "name": "Instant Cup Beef Noodles",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/986ab60e-c472-4a67-8b00-65afea37dc2a/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 0.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/simplee-instant-cup-beef-noodles-70g-000000000000370623",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-instant-cup-chicken-noodles-70g",
+  "brand": "Simplee",
+  "name": "Instant Cup Chicken Noodles",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/14ead678-44aa-4f7d-8555-4f8232ee6160/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 0.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/simplee-instant-cup-chicken-noodles-70g-000000000000370622",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-instant-cup-mi-goreng-noodles-75g",
+  "brand": "Simplee",
+  "name": "Instant Cup Mi Goreng Noodles",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 75,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/9279e2a6-7cc3-4d8a-ad6c-c67d749baeb9/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 0.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/simplee-instant-cup-mi-goreng-noodles-75g-000000000000370621",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "simplee-mi-goreng-noodles-5-pack-85g",
+  "brand": "Simplee",
+  "name": "Mi Goreng Noodles 5 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 85,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/b9e363f3-fbe9-4b30-bbfd-d4a803fb8cc0/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 2.39,
+    "count": 5,
+    "url": "https://www.aldi.com.au/product/simplee-mi-goreng-noodles-5-pack-425g-000000000000365320",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
   "id": "soup-master-japanese-style-pork-bone-ramen-125g",
   "brand": "Soup Master",
   "name": "Japanese Style Pork Bone Ramen",
@@ -11758,6 +11968,48 @@
     "count": 1,
     "url": "https://www.umall.com.au/products/soup-master-noodles-tangy-and-spicy-pork-bone-ramen-cup-noodles-90g",
     "on_special": true,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "sprinters-bbq-flavoured-noodle-snacks-12-pack-25g",
+  "brand": "Sprinters",
+  "name": "BBQ flavoured Noodle Snacks 12 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 25,
+  "image": null,
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 3.49,
+    "count": 12,
+    "url": "https://www.aldi.com.au/product/sprinters-bbq-flavoured-noodle-snacks-12-pack-300g-000000000527940001",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "sprinters-chicken-flavoured-noodle-snacks-12-pack-25g",
+  "brand": "Sprinters",
+  "name": "Chicken Flavoured Noodle Snacks 12 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 25,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/c2517f54-ba89-4291-b2d3-74a0fe1a2ef9/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 3.49,
+    "count": 12,
+    "url": "https://www.aldi.com.au/product/sprinters-chicken-flavoured-noodle-snacks-12-pack-300g-000000000527940002",
+    "on_special": false,
     "in_stock": true
    }
   ],
@@ -12555,6 +12807,216 @@
     "price_aud": 3.89,
     "count": 1,
     "url": "https://www.umall.com.au/products/unnamed-chef-sha-county-spicy-mixed-noodles-124g",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-gluten-free-green-curry-cup-noodles-70g",
+  "brand": "Urban Eats",
+  "name": "Gluten Free Green Curry Cup Noodles",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/d23e7de7-7e78-48ab-9bc7-61c2e3042b58/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-gluten-free-green-curry-cup-noodles-70g-000000000602443002",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-gluten-free-tom-yum-cup-noodles-70g",
+  "brand": "Urban Eats",
+  "name": "Gluten Free Tom Yum Cup Noodles",
+  "flavour": null,
+  "origin": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/08f5b508-a8b4-41b7-ab0e-609be87e5541/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-gluten-free-tom-yum-cup-noodles-70g-000000000602443001",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-hot-spicy-carbonara-cheese-noodles-4-pack-130g",
+  "brand": "Urban Eats",
+  "name": "Hot & Spicy Carbonara Cheese Noodles 4 Pack",
+  "flavour": null,
+  "origin": null,
+  "format": "packet",
+  "net_weight_g": 130,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/f30cbbe6-348e-4a8e-8226-d7bf7cc0b831/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 4.99,
+    "count": 4,
+    "url": "https://www.aldi.com.au/product/urban-eats-hot-spicy-carbonara-cheese-noodles-4-pack-520g-000000000000692586",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-peking-duck-noodle-bowl-90g",
+  "brand": "Urban Eats",
+  "name": "Peking Duck Noodle Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 90,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/3f58b180-2285-4528-9a1a-4e585ecefc9e/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-peking-duck-noodle-bowl-90g-000000000370648002",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-red-curry-coconut-noodle-bowl-100g",
+  "brand": "Urban Eats",
+  "name": "Red Curry Coconut Noodle Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 100,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/80949702-f4e2-4d4b-8fac-febbedb64362/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-red-curry-coconut-noodle-bowl-100g-000000000370648001",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-teriyaki-noodle-bowl-95g",
+  "brand": "Urban Eats",
+  "name": "Teriyaki Noodle Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 95,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/87443fb1-558d-4e98-baa8-5e0c607a33f1/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 0.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-teriyaki-noodle-bowl-95g-000000000000561251",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-thai-style-bbq-chicken-noodle-bowl-95g",
+  "brand": "Urban Eats",
+  "name": "Thai Style BBQ Chicken Noodle Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 95,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/bb973544-f095-4350-8525-ff7cb144d495/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-thai-style-bbq-chicken-noodle-bowl-95g-000000000370649002",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-vietnamese-style-chicken-flavoured-pho-bowl-75g",
+  "brand": "Urban Eats",
+  "name": "Vietnamese Style Chicken Flavoured Pho Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 75,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/5c8a1677-f1fb-431b-bc61-c23725d2c2d4/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-vietnamese-style-chicken-flavoured-pho-bowl-75g-000000000369512001",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-vietnamese-style-vegetable-flavoured-pho-bowl-75g",
+  "brand": "Urban Eats",
+  "name": "Vietnamese Style Vegetable Flavoured Pho Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 75,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/b79f8198-2ddd-4fab-addd-f97f91538e47/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-vietnamese-style-vegetable-flavoured-pho-bowl-75g-000000000369512002",
+    "on_special": false,
+    "in_stock": true
+   }
+  ],
+  "ranked_id": null
+ },
+ {
+  "id": "urban-eats-yakisoba-noodle-bowl-100g",
+  "brand": "Urban Eats",
+  "name": "Yakisoba Noodle Bowl",
+  "flavour": null,
+  "origin": null,
+  "format": "bowl",
+  "net_weight_g": 100,
+  "image": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/480/c9d54d94-3acb-4907-b59e-bcc7a56b98aa/p",
+  "offers": [
+   {
+    "store": "Aldi",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://www.aldi.com.au/product/urban-eats-yakisoba-noodle-bowl-100g-000000000370649001",
     "on_special": false,
     "in_stock": true
    }

@@ -18,7 +18,7 @@ function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (
 
 const MY_STORE_OPTIONS = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall', 'Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian Pantry'];
 
-export default function MeView({ scored, specialIds, onOpenRanked }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void }) {
+export default function MeView({ scored, specialIds, onOpenRanked, look, setLook }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; look: 'auto' | 'light' | 'dark'; setLook: (l: 'auto' | 'light' | 'dark') => void }) {
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
 
@@ -59,6 +59,15 @@ export default function MeView({ scored, specialIds, onOpenRanked }: { scored: S
       {onSpecial.length > 0 && (
         <div className="alert">🔔 {onSpecial.length} of your saved noodles {onSpecial.length === 1 ? 'is' : 'are'} on special: {onSpecial.map((p) => p.name).join(', ')}</div>
       )}
+
+      <section>
+        <h2 className="home-title">Look</h2>
+        <div className="chip-wrap" role="radiogroup" aria-label="Light or dark">
+          {([['auto', '📱 Match phone'], ['light', '☀️ Light'], ['dark', '🌙 Dark']] as const).map(([v, t]) => (
+            <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{t}</button>
+          ))}
+        </div>
+      </section>
 
       <section>
         <h2 className="home-title">Where you shop</h2>

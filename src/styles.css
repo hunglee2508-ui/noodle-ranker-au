@@ -738,3 +738,63 @@ html[data-theme] .deck-caption { color: #1B1A55; }
 .row-mine em { font-style: normal; color: var(--red); margin-left: 2px; }
 .pc-head h4 { text-transform: none; letter-spacing: 0; color: var(--ink); }
 .pc-link { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: #E59A12; }
+.pc-trend.down { background: #E9F6EE; color: #1E8E4E; }
+.pc-trend.up { background: #FDECEA; color: var(--red); }
+.pc-low { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+.pc-low b { color: #1E8E4E; }
+.pc-near { margin-top: 10px; display: grid; gap: 6px; }
+.pc-near > .chip { justify-self: start; }
+.pc-near small { font-size: 12px; font-weight: 700; color: var(--muted); }
+.pc-near ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.pc-near li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: baseline; font-size: 13.5px; }
+.pc-near li a { font-weight: 800; color: var(--ink); }
+.pc-near li span { color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pc-err { color: var(--red) !important; }
+.alts { margin: 16px 0 4px; }
+.alts h4 { margin: 0 0 8px; }
+.alts ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.alts button { width: 100%; display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 10px; align-items: center; text-align: left; background: #fff; border: 2px solid var(--ink); border-radius: 14px; padding: 6px 8px; font: inherit; color: var(--ink); cursor: pointer; }
+.alt-thumb { width: 56px; height: 56px; background: #F6F4EC; }
+.alt-body { display: grid; gap: 1px; min-width: 0; }
+.alt-body small { font-size: 11px; font-weight: 800; color: #1E8E4E; }
+.alt-body b { font-size: 14px; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.alt-body em { font-style: normal; font-size: 12px; color: var(--muted); }
+
+/* ================= Dark mode =================
+   Navy packet at night: ink turns light, card faces turn deep navy, photos keep a light tile. */
+html[data-dark] {
+  --bg: #12113A; --ink: #F1EFFF; --muted: #A9A7D6; --card: #1F1E57; --soft: #2A2970; --line: #3A3990;
+  --on-bg: #F1EFFF; --red: #FF5A4F;
+  background: #12113A !important; color-scheme: dark;
+}
+html[data-dark] body { background: #12113A; color: var(--ink); }
+html[data-dark] .row, html[data-dark] .dcard, html[data-dark] .crave, html[data-dark] .home .notw, html[data-dark] .fc,
+html[data-dark] .sheet, html[data-dark] .pc, html[data-dark] .chip, html[data-dark] .vibe, html[data-dark] .subtabs,
+html[data-dark] .search, html[data-dark] .hero-search, html[data-dark] .deck-caption, html[data-dark] .me-stats div,
+html[data-dark] .me-row, html[data-dark] .plan, html[data-dark] .badge.got, html[data-dark] .diary li, html[data-dark] .actions button,
+html[data-dark] .filters-btn, html[data-dark] .alts button, html[data-dark] .pc-go a, html[data-dark] .pc-go button,
+html[data-dark] .pc-form select, html[data-dark] .pc-form input, html[data-dark] .sheet-select, html[data-dark] .reel,
+html[data-dark] .theme-pill, html[data-dark] .fc-heart, html[data-dark] .x, html[data-dark] .sheet-actions, html[data-dark] .best, html[data-dark] .chart-wrap {
+  background: #1F1E57; color: var(--ink);
+}
+html[data-dark] .row, html[data-dark] .dcard, html[data-dark] .crave, html[data-dark] .pc, html[data-dark] .fc { box-shadow: 3px 3px 0 #05041C; border-color: #3A3990; }
+html[data-dark] .chip.on, html[data-dark] .vibe.on, html[data-dark] .subtabs button.on, html[data-dark] .filters-btn.on { background: #FFD23F; color: #12113A; border-color: #FFD23F; }
+html[data-dark] .subtabs button { background: transparent; color: var(--ink); }
+html[data-dark] .chip.deal { background: #FF5A4F; color: #fff; }
+html[data-dark] .fc-recipe, html[data-dark] .pc-row.low { background: #2A2970; }
+html[data-dark] .pc-row.low .pc-price b, html[data-dark] .pc-best, html[data-dark] .alt-body small, html[data-dark] .pc-low b { color: #5BD68F; }
+html[data-dark] .pc-bar, html[data-dark] .mini::before, html[data-dark] .row-stores { background: #2A2970; }
+html[data-dark] .row-thumb, html[data-dark] .dcard-img, html[data-dark] .home .notw-img, html[data-dark] .alt-thumb, html[data-dark] .detail-thumb, html[data-dark] .sheet-thumb { background: #F6F4EC; }
+html[data-dark] .search-row { background: #12113A; }
+html[data-dark] .home-hero .hero-search { color: var(--muted); }
+html[data-dark] .hero-search svg { stroke: var(--ink); }
+html[data-dark] .bottom-nav { background: #0A0928; }
+html[data-dark] a { color: #9FC1FF; }
+html[data-dark] .pc-link, html[data-dark] .pc-near li a, html[data-dark] .pc-chips a { color: var(--ink); }
+html[data-dark] table td, html[data-dark] table th { border-color: #3A3990; }
+html[data-dark] .kpis > div { background: #2A2970; }
+html[data-dark] .fc-btn { color: #fff; }
+html[data-dark] .actions button.on { background: #FFD23F; color: #12113A; }
+html[data-dark] .pc-you { background: #FFD23F; color: #12113A; }
+html[data-dark] { --hero: #B81D16; --hero-ink: #FFD23F; }
+html[data-dark][data-theme] .hero { filter: brightness(.85); }

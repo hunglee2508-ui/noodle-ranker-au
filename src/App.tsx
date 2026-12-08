@@ -51,6 +51,21 @@ export default function App() {
   const [view, setView] = useState<View>('home');
   const [sub, setSub] = useState<Sub>('ranked');
   const [vibe, setVibe] = useState<string | null>(null);
+  const [look, setLook] = useState<'auto' | 'light' | 'dark'>(() => {
+    try { return (localStorage.getItem('noodle-look') as 'auto' | 'light' | 'dark') || 'auto'; } catch { return 'auto'; }
+  });
+  useEffect(() => {
+    try { localStorage.setItem('noodle-look', look); } catch { /* private mode */ }
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      const dark = look === 'dark' || (look === 'auto' && mq.matches);
+      if (dark) document.documentElement.dataset.dark = ''; else delete document.documentElement.dataset.dark;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#12113A' : '#D7261E');
+    };
+    apply();
+    mq.addEventListener('change', apply);
+    return () => mq.removeEventListener('change', apply);
+  }, [look]);
   const weights = VIBES.find((v) => v.id === vibe)?.weights ?? VIBES[0].weights;
   const [custom, setCustom] = useState<Weights | null>(null);
   const activeWeights = custom ?? weights;
@@ -206,7 +221,7 @@ export default function App() {
           </>
         )}
 
-        {view === 'me' && <MeView scored={scored} specialIds={specialIds} onOpenRanked={openRanked} />}
+        {view === 'me' && <MeView scored={scored} specialIds={specialIds} onOpenRanked={openRanked} look={look} setLook={setLook} />}
 
         {view === 'noodles' && (
           <>
@@ -327,7 +342,7 @@ export default function App() {
           onOpen={(p) => { setScanning(false); setScanPick(p); }} onRescan={() => setScanKey((k) => k + 1)} />
       )}
       {scanPick && <RecipeSheet p={scanPick} onClose={() => setScanPick(null)} onOpenRanked={openRanked} />}
-      {selected && <DetailSheet n={selected} onClose={() => setSelected(null)} />}
+      {selected && <DetailSheet key={selected.id} n={selected} all={scored} onOpen={setSelected} onClose={() => setSelected(null)} />}
     </div>
   );
 }

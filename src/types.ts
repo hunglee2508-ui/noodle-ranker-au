@@ -25,6 +25,8 @@ export interface Shop {
   area: string;
   kind: string;
   note: string;
+  lat?: number; // approximate, suburb-level
+  lng?: number;
 }
 
 export interface Noodle {

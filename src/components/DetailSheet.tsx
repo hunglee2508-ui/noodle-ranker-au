@@ -23,7 +23,23 @@ const ROWS: [keyof ScoredNoodle['nutrition_per_pack'], string, string, number][]
 // Australian adult reference: 2000 mg sodium/day is the suggested dietary target (NHMRC).
 const SODIUM_TARGET = 2000;
 
-export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: () => void }) {
+/** Similar noodles that score better, plus the best cheaper one: Yuka-style "try instead". */
+function alternatives(n: ScoredNoodle, all: ScoredNoodle[]) {
+  const me = n.scores.overall ?? 0;
+  const sim = (x: ScoredNoodle) =>
+    (x.flavour && x.flavour === n.flavour ? 2 : 0) + (x.style && x.style === n.style ? 1 : 0) + (x.format === n.format ? 1 : 0) + (x.origin === n.origin ? 1 : 0) + (x.spice === n.spice ? 0.5 : 0);
+  const pool = all.filter((x) => x.id !== n.id && (x.scores.overall ?? 0) >= Math.max(me + 3, 55) && sim(x) >= 1.5);
+  const better = [...pool].sort((a, b) => sim(b) - sim(a) || (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 3);
+  const myPrice = n.scores.unitPrice ?? Infinity;
+  const cheaper = all
+    .filter((x) => x.id !== n.id && !better.includes(x) && (x.scores.unitPrice ?? Infinity) < myPrice - 0.1 && (x.scores.overall ?? 0) >= me && sim(x) >= 1.5)
+    .sort((a, b) => sim(b) - sim(a) || (a.scores.unitPrice ?? 9) - (b.scores.unitPrice ?? 9))[0];
+  return { better, cheaper };
+}
+
+export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: ScoredNoodle; onClose: () => void; all?: ScoredNoodle[]; onOpen?: (n: ScoredNoodle) => void }) {
+  const alt = alternatives(n, all);
+  const altList = [...alt.better.map((x) => ({ x, why: 'Scores higher' })), ...(alt.cheaper ? [{ x: alt.cheaper, why: 'Cheaper, as good' }] : [])];
   const sodium = n.nutrition_per_pack.sodium_mg;
   const sodiumPct = sodium != null ? Math.round((sodium / SODIUM_TARGET) * 100) : null;
 
@@ -59,6 +75,27 @@ export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: 
         </div>
 
         <PriceCompare n={n} />
+
+        {altList.length > 0 && onOpen && (
+          <section className="alts">
+            <h4>{(n.scores.overall ?? 0) < 62 ? 'Try instead' : 'Similar, but better'}</h4>
+            <ul>
+              {altList.map(({ x, why }) => (
+                <li key={x.id}>
+                  <button onClick={() => onOpen(x)}>
+                    <Thumb src={photoOf[x.id]} brand={x.brand} name={x.name} className="alt-thumb" />
+                    <span className="alt-body">
+                      <small>{why}</small>
+                      <b>{x.brand.replace(/\s*\(.*\)/, '')} {x.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '')}</b>
+                      <em>{x.scores.unitPrice != null ? `$${x.scores.unitPrice.toFixed(2)}` : ''}{x.scores.cheapestAt ? ` · ${x.scores.cheapestAt}` : ''}</em>
+                    </span>
+                    <ScoreBadge score={x.scores.overall} size="sm" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {sodiumPct != null && (
           <div className="sodium">
