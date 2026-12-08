@@ -33,7 +33,7 @@ const ago = (d: string | null) => {
 };
 
 /** One post that only loads its embed once it scrolls near the screen, then fades in. */
-function PostCard({ p }: { p: Post }) {
+function PostCard({ p, onBroken }: { p: Post; onBroken: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const [near, setNear] = useState(false);
   useEffect(() => {
@@ -44,7 +44,15 @@ function PostCard({ p }: { p: Post }) {
     return () => io.disconnect();
   }, []);
   useEffect(() => {
-    if (near && p.platform === 'instagram') loadInstagram().then(() => window.instgrm?.Embeds.process());
+    if (!near || p.platform !== 'instagram') return;
+    loadInstagram().then(() => window.instgrm?.Embeds.process());
+    // Deleted or private posts render as a tiny "unavailable" box: drop those.
+    const t = window.setTimeout(() => {
+      const f = ref.current?.querySelector('iframe');
+      if (!f || f.offsetHeight < 260) onBroken();
+    }, 7000);
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [near, p.platform]);
 
   return (
@@ -76,18 +84,24 @@ function PostCard({ p }: { p: Post }) {
 /** Newest posts first for the given tags (any match). With no tags, the newest overall. */
 export default function ReelsFeed({ tags, limit = 6, title = 'Fresh off Instagram' }: { tags: string[]; limit?: number; title?: string }) {
   const list = useMemo(() => {
-    const want = tags.map((t) => t.toLowerCase());
-    const pick = want.length ? posts.filter((p) => p.tags.some((t) => want.includes(t))) : posts;
-    return [...pick].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? '')).slice(0, limit);
+    // Posts matching more of the picked tags (country + preset) come first; newest first within that.
+    const want = [...new Set(tags.map((t) => t.toLowerCase()))];
+    const hits = (p: Post) => p.tags.filter((t) => want.includes(t)).length;
+    const pick = want.length ? posts.filter((p) => hits(p) > 0) : posts;
+    return [...pick]
+      .sort((a, b) => hits(b) - hits(a) || (b.published ?? '').localeCompare(a.published ?? ''))
+      .slice(0, limit + 4); // a few spares in case some posts no longer load
   }, [tags, limit]);
 
-  if (!list.length) return null;
+  const [broken, setBroken] = useState<Set<string>>(new Set());
+  const visible = list.filter((p) => !broken.has(p.url)).slice(0, limit);
+  if (!visible.length) return null;
   return (
     <section className="reels">
       <h3>{title}</h3>
-      <p className="small">Newest first. Posts by other people, shown with Instagram's own embed.</p>
+      <p className="small">Best matches first, then newest. Posts by other people, shown with Instagram's own embed.</p>
       <div className="reel-list">
-        {list.map((p) => <PostCard key={p.url} p={p} />)}
+        {visible.map((p) => <PostCard key={p.url} p={p} onBroken={() => setBroken((b) => new Set(b).add(p.url))} />)}
       </div>
     </section>
   );

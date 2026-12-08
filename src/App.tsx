@@ -9,13 +9,14 @@ import ShopsView from './components/ShopsView';
 import BestOfView from './components/BestOfView';
 import CatalogView from './components/CatalogView';
 import HomeView from './components/HomeView';
-import { products } from './picks';
-import { storeName } from './stores';
 import ExploreView from './components/ExploreView';
 import MeView from './components/MeView';
 import ScanSheet from './components/ScanSheet';
+import ReelsFeed from './components/ReelsFeed';
 import { RecipeSheet } from './components/FlashCard';
-import type { Pick } from './picks';
+import { products, type Pick } from './picks';
+import { storeName } from './stores';
+import { MOODS } from './moods';
 
 const baseNoodles = raw as Noodle[];
 
@@ -27,43 +28,63 @@ interface Specials {
 }
 
 type SortKey = 'overall' | 'taste' | 'value' | 'health' | 'price' | 'sodium';
+type View = 'home' | 'explore' | 'noodles' | 'me';
+type Sub = 'ranked' | 'all' | 'best' | 'chart' | 'shops';
 
-const PRESETS: Record<string, Weights> = {
-  Balanced: { taste: 1, value: 1, health: 1 },
-  'Tastiest': { taste: 1, value: 0, health: 0 },
-  'Cheapest': { taste: 0, value: 1, health: 0 },
-  'Healthiest': { taste: 0, value: 0, health: 1 },
-  'Broke student': { taste: 1, value: 2, health: 0 },
+/** Ranking presets. Each one also has a look ("vibe") that layers over the country theme. */
+export const VIBES: { id: string | null; label: string; emoji: string; weights: Weights; tags: string[] }[] = [
+  { id: null, label: 'Balanced', emoji: '⚖️', weights: { taste: 1, value: 1, health: 1 }, tags: [] },
+  { id: 'tastiest', label: 'Tastiest', emoji: '✨', weights: { taste: 1, value: 0, health: 0 }, tags: ['tastiest', 'review'] },
+  { id: 'cheapest', label: 'Cheapest', emoji: '💰', weights: { taste: 0, value: 1, health: 0 }, tags: ['cheap'] },
+  { id: 'healthiest', label: 'Healthiest', emoji: '🥬', weights: { taste: 0, value: 0, health: 1 }, tags: ['healthy'] },
+  { id: 'broke', label: 'Broke student', emoji: '🎒', weights: { taste: 1, value: 2, health: 0 }, tags: ['broke', 'cheap', 'recipe'] },
+];
+
+const COUNTRY_THEME: Record<string, string> = {
+  China: 'chinese', Taiwan: 'chinese', 'Hong Kong': 'chinese', 'South Korea': 'korean', Japan: 'japanese',
+  Thailand: 'thai', Malaysia: 'thai', Singapore: 'thai', Indonesia: 'indonesian',
 };
 
+const THEME_NAME: Record<string, string> = Object.fromEntries(MOODS.map((m) => [m.id, `${m.emoji} ${m.label}`]));
 
 export default function App() {
-  const [weights, setWeights] = useState<Weights>(PRESETS.Balanced);
-  const [sort, setSort] = useState<SortKey>('overall');
-  const [query, setQuery] = useState('');
-  const [store, setStore] = useState<string>('All');
-  const [style, setStyle] = useState<string>('All');
-  const [country, setCountry] = useState<string>('All');
-  const [flavour, setFlavour] = useState<string>('All');
-  const [maxSpice, setMaxSpice] = useState(3);
-  const [vegOnly, setVegOnly] = useState(false);
-  const [view, setView] = useState<'home' | 'explore' | 'list' | 'all' | 'best' | 'chart' | 'shops' | 'me'>('home');
-  // One theme for the whole app: set by a mood in Explore or a country in Rankings; "All" clears it.
+  const [view, setView] = useState<View>('home');
+  const [sub, setSub] = useState<Sub>('ranked');
+  const [vibe, setVibe] = useState<string | null>(null);
+  const weights = VIBES.find((v) => v.id === vibe)?.weights ?? VIBES[0].weights;
+  const [custom, setCustom] = useState<Weights | null>(null);
+  const activeWeights = custom ?? weights;
+
+  // Country/mood theme: set by a mood in Explore or a country in Noodles; clearing the country clears it.
   const [theme, setTheme] = useState<string | null>(null);
   const mood = theme ?? 'chinese';
-  const setMood = (id: string) => setTheme(id);
+
+  const [sort, setSort] = useState<SortKey>('overall');
+  const [query, setQuery] = useState('');
+  const [store, setStore] = useState('All');
+  const [style, setStyle] = useState('All');
+  const [country, setCountry] = useState('All');
+  const [flavour, setFlavour] = useState('All');
+  const [maxSpice, setMaxSpice] = useState(3);
+  const [vegOnly, setVegOnly] = useState(false);
+  const [specialsOnly, setSpecialsOnly] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+
+  const [selected, setSelected] = useState<ScoredNoodle | null>(null);
   const [scanKey, setScanKey] = useState(0);
   const [scanning, setScanning] = useState(false);
   const [scanPick, setScanPick] = useState<Pick | null>(null);
-  const rankingControls = view === 'list' || view === 'best' || view === 'chart';
-  // Explore, Rankings, All, Best of and Chart wear the chosen theme; Home, Shops and Me stay the yellow packet.
+
+  // Paint the page: country theme + preset vibe on Explore and Noodles; Home and Me stay the yellow packet.
   useEffect(() => {
-    const themed = ['explore', 'list', 'all', 'best', 'chart'].includes(view);
+    const root = document.documentElement;
+    const themed = view === 'explore' || view === 'noodles';
     const t = view === 'explore' ? mood : theme;
-    if (themed && t) document.documentElement.dataset.theme = t;
-    else delete document.documentElement.dataset.theme;
-  }, [view, mood, theme]);
-  const [selected, setSelected] = useState<ScoredNoodle | null>(null);
+    if (themed && t) root.dataset.theme = t; else delete root.dataset.theme;
+    if (themed && vibe) root.dataset.vibe = vibe; else delete root.dataset.vibe;
+  }, [view, mood, theme, vibe]);
+
+  const go = (v: View, s?: Sub) => { setView(v); if (s) setSub(s); window.scrollTo({ top: 0 }); };
 
   const [specials, setSpecials] = useState<Specials | null>(null);
   useEffect(() => {
@@ -88,18 +109,15 @@ export default function App() {
     });
   }, [specials]);
   const specialIds = useMemo(() => new Set(specials?.items.map((s) => s.id) ?? []), [specials]);
-  const [specialsOnly, setSpecialsOnly] = useState(false);
+  const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
+  const openRanked = (id: string) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); };
 
-  const scored = useMemo(() => scoreAll(noodles, weights), [noodles, weights]);
-  // Store filter options: big chains first, then every other store seen in the data.
   const storeOptions = useMemo(() => {
     const chains = ['Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian grocers'];
     const seen = new Set<string>();
     for (const n of noodles) for (const s of n.stores) seen.add(s);
-    const rest = [...seen].filter((s) => !chains.some((c) => s.toLowerCase().includes(c.toLowerCase()))).sort();
-    return [...chains, ...rest];
+    return [...chains, ...[...seen].filter((s) => !chains.some((c) => s.toLowerCase().includes(c.toLowerCase()))).sort()];
   }, [noodles]);
-
   const countByCountry = useMemo(() => countBy(baseNoodles.map((n) => n.origin)), []);
   const countByFlavour = useMemo(() => countBy(baseNoodles.map((n) => n.flavour ?? 'Other')), []);
 
@@ -127,190 +145,200 @@ export default function App() {
         case 'sodium': return n.nutrition_per_pack.sodium_mg == null ? null : -n.nutrition_per_pack.sodium_mg;
       }
     };
-    // Missing values always sink to the bottom.
     return list.sort((a, b) => (key(b) ?? -Infinity) - (key(a) ?? -Infinity));
   }, [scored, query, store, style, country, flavour, maxSpice, vegOnly, specialsOnly, specialIds, sort]);
 
-  const activePreset = Object.entries(PRESETS).find(
-    ([, w]) => w.taste === weights.taste && w.value === weights.value && w.health === weights.health,
-  )?.[0];
+  const activeFilters = [store !== 'All', style !== 'All', flavour !== 'All', maxSpice < 3, vegOnly, sort !== 'overall', !!custom].filter(Boolean).length;
+  const pickCountry = (c: string) => { setCountry(c); setTheme(c === 'All' ? null : COUNTRY_THEME[c] ?? null); };
+  const pickVibe = (id: string | null) => { setVibe(id); setCustom(null); setSort('overall'); };
+
+  // Reels for whatever the person has picked: country theme + preset vibe.
+  const reelTags = useMemo(() => {
+    const t = view === 'explore' ? mood : theme;
+    const themeTags = MOODS.find((m) => m.id === t)?.tags ?? [];
+    const vibeTags = VIBES.find((v) => v.id === vibe)?.tags ?? [];
+    return [...themeTags, ...vibeTags];
+  }, [view, mood, theme, vibe]);
+
+  const vibeBar = (
+    <div className="vibes" role="radiogroup" aria-label="Rank by">
+      {VIBES.map((v) => (
+        <button key={v.label} role="radio" aria-checked={vibe === v.id && !custom} className={`vibe ${vibe === v.id && !custom ? 'on' : ''}`} onClick={() => pickVibe(v.id)}>
+          <span>{v.emoji}</span>{v.label}
+        </button>
+      ))}
+    </div>
+  );
 
   return (
     <div className="app">
-      <header className="hero">
-        <div className="hero-inner">
-          <p className="hero-kicker">{baseNoodles.length} ranked, {products.length} on Sydney shelves</p>
-          <h1>Noodle<br />Ranker</h1>
-          <p className="sub">Which instant noodle tonight?</p>
-        </div>
-        <svg className="squiggle" viewBox="0 0 220 200" aria-hidden="true">
-          <path d="M20 20 C60 0 70 60 110 40 S150 0 180 30 S150 90 110 80 S50 70 60 120 S140 150 120 180" />
-          <path d="M40 40 C80 20 90 80 130 60 S170 20 200 50 S170 110 130 100 S70 90 80 140 S160 170 140 195" />
-        </svg>
-      </header>
-
-      <section className="controls">
-        {rankingControls && <>
-        <div className="presets">
-          {Object.keys(PRESETS).map((p) => (
-            <button
-              key={p}
-              className={`chip ${activePreset === p ? 'on' : ''}`}
-              onClick={() => { setWeights(PRESETS[p]); setSort('overall'); }}
-            >
-              {p}
-            </button>
-          ))}
-        </div>
-
-        <details className="weights">
-          <summary>Tune the ranking</summary>
-          {(['taste', 'value', 'health'] as const).map((k) => (
-            <label key={k} className="slider">
-              <span>{k === 'value' ? 'Value for money' : k[0].toUpperCase() + k.slice(1)}</span>
-              <input
-                type="range" min={0} max={3} step={1}
-                value={weights[k]}
-                onChange={(e) => setWeights({ ...weights, [k]: Number(e.target.value) })}
-              />
-              <b>{weights[k]}×</b>
-            </label>
-          ))}
-        </details>
-
-        <div className="cats">
-          <ChipRow label="Style" value={style} onChange={setStyle}
-            options={[['All', 'All'], ['soup', '🍜 Soup'], ['dry', '🥢 Dry'], ['stir-fry', '🔥 Stir-fry'], ['cup', '🥤 Cup'], ['snack', '🍿 Snack']]} />
-          <ChipRow label="Country" value={country} onChange={(c) => { setCountry(c); setTheme(c === 'All' ? null : COUNTRY_THEME[c] ?? null); }}
-            options={[['All', 'All'], ...countByCountry.map(([c, k]) => [c, `${FLAGS[c] ?? ''} ${c} ${k}`.trim()] as [string, string])]} />
-          <ChipRow label="Flavour" value={flavour} onChange={setFlavour}
-            options={[['All', 'All'], ...countByFlavour.map(([f, k]) => [f, `${f} ${k}`] as [string, string])]} />
-        </div>
-
-        <input
-          className="search"
-          placeholder="Search brand, flavour, country…"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-
-        <div className="filters">
-          <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
-            <option value="overall">Sort: Overall score</option>
-            <option value="taste">Sort: Taste</option>
-            <option value="value">Sort: Value ($/100g)</option>
-            <option value="health">Sort: Health</option>
-            <option value="price">Sort: Cheapest pack</option>
-            <option value="sodium">Sort: Lowest sodium</option>
-          </select>
-          <select value={store} onChange={(e) => setStore(e.target.value)}>
-            <option value="All">Any store</option>
-            {storeOptions.map((s) => <option key={s}>{s}</option>)}
-          </select>
-          <select value={maxSpice} onChange={(e) => setMaxSpice(Number(e.target.value))}>
-            <option value={3}>Any spice 🌶🌶🌶</option>
-            <option value={2}>Up to 🌶🌶</option>
-            <option value={1}>Up to 🌶</option>
-            <option value={0}>No spice</option>
-          </select>
-          <label className="toggle">
-            <input type="checkbox" checked={vegOnly} onChange={(e) => setVegOnly(e.target.checked)} />
-            Vegetarian
-          </label>
-        </div>
-
-        </>}
-
-        {specials && specials.items.length > 0 && rankingControls && (
-          <button className={`specials-bar ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>
-            🏷 {specialIds.size} on special this week · updated {specials.updated}
-            <span>{specialsOnly ? 'Show all' : 'Show only these'}</span>
-          </button>
-        )}
-
-        <div className="tabs">
-          {([['home', 'Home'], ['explore', 'Explore'], ['list', 'Rankings'], ['all', 'All'], ['best', 'Best of'], ['chart', 'Chart'], ['shops', 'Shops'], ['me', 'Me']] as const).map(([v, label]) => (
-            <button key={v} className={view === v ? 'on' : ''} onClick={() => setView(v)}>{label}</button>
-          ))}
-        </div>
-      </section>
+      {view === 'home' ? (
+        <header className="hero">
+          <div className="hero-inner">
+            <p className="hero-kicker">{baseNoodles.length} ranked, {products.length} on Sydney shelves</p>
+            <h1>Noodle<br />Ranker</h1>
+            <p className="sub">Which instant noodle tonight?</p>
+          </div>
+          <svg className="squiggle" viewBox="0 0 220 200" aria-hidden="true">
+            <path d="M20 20 C60 0 70 60 110 40 S150 0 180 30 S150 90 110 80 S50 70 60 120 S140 150 120 180" />
+            <path d="M40 40 C80 20 90 80 130 60 S170 20 200 50 S170 110 130 100 S70 90 80 140 S160 170 140 195" />
+          </svg>
+        </header>
+      ) : (
+        <header className="hero slim">
+          <button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button>
+          {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (
+            <span className="theme-pill">
+              {THEME_NAME[view === 'explore' ? mood : theme!]}
+              {view === 'noodles' && <button aria-label="Clear country theme" onClick={() => pickCountry('All')}>×</button>}
+            </span>
+          )}
+        </header>
+      )}
 
       <main>
-        {view === 'home' ? (
-          <HomeView scored={scored} specials={specials} onMood={(id) => { setMood(id); setView('explore'); window.scrollTo({ top: 0 }); }}
-            onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
-        ) : view === 'me' ? (
-          <MeView scored={scored} specialIds={specialIds}
-            onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
-        ) : view === 'explore' ? (
-          <ExploreView scored={scored} mood={mood} setMood={setMood}
-            onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
-        ) : view === 'list' ? (
-          <ol className="list">
-            {shown.map((n, i) => (
-              <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />
-            ))}
-            {shown.length === 0 && <p className="empty">No noodles match. Loosen the filters.</p>}
-          </ol>
-        ) : view === 'all' ? (
-          <CatalogView onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
-        ) : view === 'best' ? (
-          <BestOfView data={shown} onPick={setSelected} />
-        ) : view === 'chart' ? (
-          <ScatterView data={shown} onPick={setSelected} />
-        ) : (
-          <ShopsView />
+        {view === 'home' && (
+          <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked} />
+        )}
+
+        {view === 'explore' && (
+          <>
+            <div className="pad">{vibeBar}</div>
+            <ExploreView scored={scored} mood={mood} setMood={setTheme} extraTags={VIBES.find((v) => v.id === vibe)?.tags ?? []} onOpenRanked={openRanked} />
+          </>
+        )}
+
+        {view === 'me' && <MeView scored={scored} specialIds={specialIds} onOpenRanked={openRanked} />}
+
+        {view === 'noodles' && (
+          <>
+            <div className="subtabs">
+              {([['ranked', 'Ranked'], ['all', `All ${products.length}`], ['best', 'Best of'], ['chart', 'Chart'], ['shops', 'Shops']] as const).map(([s, label]) => (
+                <button key={s} className={sub === s ? 'on' : ''} onClick={() => setSub(s)}>{label}</button>
+              ))}
+            </div>
+
+            {(sub === 'ranked' || sub === 'best' || sub === 'chart') && (
+              <section className="controls">
+                {vibeBar}
+                <div className="chipscroll countries">
+                  <button className={`chip sm ${country === 'All' ? 'on' : ''}`} onClick={() => pickCountry('All')}>All countries</button>
+                  {countByCountry.map(([c, k]) => (
+                    <button key={c} className={`chip sm ${country === c ? 'on' : ''}`} onClick={() => pickCountry(c)}>{c} {k}</button>
+                  ))}
+                </div>
+                <div className="search-row">
+                  <input className="search" placeholder="Search brand, flavour…" value={query} onChange={(e) => setQuery(e.target.value)} />
+                  <button className={`filters-btn ${activeFilters ? 'on' : ''}`} onClick={() => setFiltersOpen(true)}>
+                    Filters{activeFilters ? ` (${activeFilters})` : ''}
+                  </button>
+                </div>
+                {specials && specials.items.length > 0 && (
+                  <button className={`specials-bar ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>
+                    🏷 {specialIds.size} on special this week
+                    <span>{specialsOnly ? 'Show all' : 'Show only these'}</span>
+                  </button>
+                )}
+              </section>
+            )}
+
+            {sub === 'ranked' && (
+              <>
+                <ol className="list">
+                  {shown.map((n, i) => (
+                    <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />
+                  ))}
+                  {shown.length === 0 && <p className="empty">No noodles match. Clear a filter or pick another country.</p>}
+                </ol>
+                <div className="pad"><ReelsFeed tags={reelTags} title="Related reels & posts" /></div>
+              </>
+            )}
+            {sub === 'all' && <CatalogView onOpenRanked={openRanked} />}
+            {sub === 'best' && <BestOfView data={shown} onPick={setSelected} />}
+            {sub === 'chart' && <ScatterView data={shown} onPick={setSelected} />}
+            {sub === 'shops' && <ShopsView />}
+          </>
         )}
       </main>
 
-      <footer>
-        Prices are typical shelf prices at time of research and change with specials. Taste ratings mostly from
-        The Ramen Rater. Tap a noodle for sources.
-      </footer>
+      <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
 
-      <button className="scan-fab" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode">
-        <span>📷</span> Scan
-      </button>
+      <nav className="bottom-nav" aria-label="Main">
+        <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><span>🏠</span>Home</button>
+        <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><span>🧭</span>Explore</button>
+        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode"><span>📷</span>Scan</button>
+        <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><span>🍜</span>Noodles</button>
+        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><span>🙂</span>Me</button>
+      </nav>
+
+      {filtersOpen && (
+        <div className="sheet-backdrop" onClick={() => setFiltersOpen(false)}>
+          <div className="sheet filters-sheet" onClick={(e) => e.stopPropagation()}>
+            <button className="close" onClick={() => setFiltersOpen(false)} aria-label="Close">×</button>
+            <h2>Filters</h2>
+            <h4>Style</h4>
+            <div className="chip-wrap">
+              {[['All', 'Any'], ['soup', '🍜 Soup'], ['dry', '🥢 Dry'], ['stir-fry', '🔥 Stir-fry'], ['cup', '🥤 Cup'], ['snack', '🍿 Snack']].map(([v, t]) => (
+                <button key={v} className={`chip sm ${style === v ? 'on' : ''}`} onClick={() => setStyle(v)}>{t}</button>
+              ))}
+            </div>
+            <h4>Flavour</h4>
+            <div className="chip-wrap">
+              {[['All', 0] as [string, number], ...countByFlavour].map(([f]) => (
+                <button key={f} className={`chip sm ${flavour === f ? 'on' : ''}`} onClick={() => setFlavour(f)}>{f === 'All' ? 'Any' : f}</button>
+              ))}
+            </div>
+            <h4>Spice</h4>
+            <div className="chip-wrap">
+              {[[3, 'Any'], [2, 'Up to 🌶🌶'], [1, 'Up to 🌶'], [0, 'No spice']].map(([v, t]) => (
+                <button key={v} className={`chip sm ${maxSpice === v ? 'on' : ''}`} onClick={() => setMaxSpice(v as number)}>{t}</button>
+              ))}
+              <button className={`chip sm ${vegOnly ? 'on' : ''}`} onClick={() => setVegOnly(!vegOnly)}>🌱 Vegetarian</button>
+            </div>
+            <h4>Store</h4>
+            <select className="sheet-select" value={store} onChange={(e) => setStore(e.target.value)}>
+              <option value="All">Any store</option>
+              {storeOptions.map((s) => <option key={s}>{s}</option>)}
+            </select>
+            <h4>Sort by</h4>
+            <select className="sheet-select" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+              <option value="overall">Overall score</option>
+              <option value="taste">Taste</option>
+              <option value="value">Value ($/100g)</option>
+              <option value="health">Health</option>
+              <option value="price">Cheapest pack</option>
+              <option value="sodium">Lowest sodium</option>
+            </select>
+            <h4>Your own mix</h4>
+            {(['taste', 'value', 'health'] as const).map((k) => (
+              <label key={k} className="slider">
+                <span>{k === 'value' ? 'Value' : k[0].toUpperCase() + k.slice(1)}</span>
+                <input type="range" min={0} max={3} step={1} value={activeWeights[k]}
+                  onChange={(e) => setCustom({ ...activeWeights, [k]: Number(e.target.value) })} />
+                <b>{activeWeights[k]}×</b>
+              </label>
+            ))}
+            <div className="sheet-actions">
+              <button className="chip" onClick={() => { setStore('All'); setStyle('All'); setFlavour('All'); setMaxSpice(3); setVegOnly(false); setSort('overall'); setCustom(null); }}>Clear filters</button>
+              <button className="fc-btn" onClick={() => setFiltersOpen(false)}>Show {shown.length} noodles</button>
+            </div>
+          </div>
+        </div>
+      )}
+
       {scanning && (
         <ScanSheet key={scanKey} scored={scored} onClose={() => setScanning(false)}
           onOpen={(p) => { setScanning(false); setScanPick(p); }} onRescan={() => setScanKey((k) => k + 1)} />
       )}
-      {scanPick && <RecipeSheet p={scanPick} onClose={() => setScanPick(null)}
-        onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />}
-
+      {scanPick && <RecipeSheet p={scanPick} onClose={() => setScanPick(null)} onOpenRanked={openRanked} />}
       {selected && <DetailSheet n={selected} onClose={() => setSelected(null)} />}
     </div>
   );
 }
-
-const COUNTRY_THEME: Record<string, string> = {
-  China: 'chinese', Taiwan: 'chinese', 'Hong Kong': 'chinese', 'South Korea': 'korean', Japan: 'japanese',
-  Thailand: 'thai', Malaysia: 'thai', Singapore: 'thai', Indonesia: 'indonesian',
-};
-
-const FLAGS: Record<string, string> = {
-  'South Korea': '🇰🇷', Indonesia: '🇮🇩', Thailand: '🇹🇭', Malaysia: '🇲🇾', Singapore: '🇸🇬',
-  'Hong Kong': '🇭🇰', Japan: '🇯🇵', Taiwan: '🇹🇼', China: '🇨🇳', Australia: '🇦🇺', 'Store brand': '🛒',
-};
 
 /** [value, count] pairs, most common first. */
 function countBy(xs: string[]): [string, number][] {
   const m = new Map<string, number>();
   for (const x of xs) m.set(x, (m.get(x) ?? 0) + 1);
   return [...m.entries()].sort((a, b) => b[1] - a[1]);
-}
-
-function ChipRow({ label, value, options, onChange }: {
-  label: string; value: string; options: [string, string][]; onChange: (v: string) => void;
-}) {
-  return (
-    <div className="chiprow">
-      <span className="chiplabel">{label}</span>
-      <div className="chipscroll">
-        {options.map(([v, text]) => (
-          <button key={v} className={`chip sm ${value === v ? 'on' : ''}`} onClick={() => onChange(v)}>{text}</button>
-        ))}
-      </div>
-    </div>
-  );
 }

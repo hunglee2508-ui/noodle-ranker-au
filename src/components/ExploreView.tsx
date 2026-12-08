@@ -21,8 +21,8 @@ const SEARCH_TAGS: [RegExp, string][] = [
   [/korea/i, 'korean'],
 ];
 
-export default function ExploreView({ scored, mood: moodId, setMood, onOpenRanked }: {
-  scored: ScoredNoodle[]; mood: string; setMood: (id: string) => void; onOpenRanked: (id: string) => void;
+export default function ExploreView({ scored, mood: moodId, setMood, extraTags = [], onOpenRanked }: {
+  scored: ScoredNoodle[]; mood: string; setMood: (id: string) => void; extraTags?: string[]; onOpenRanked: (id: string) => void;
 }) {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<Pick | null>(null);
@@ -67,7 +67,7 @@ export default function ExploreView({ scored, mood: moodId, setMood, onOpenRanke
           render={(p) => <FlashCard p={p} onOpen={setOpen} />} />
       ) : <p className="empty">Nothing found. Try another word.</p>}
 
-      <ReelsFeed tags={reelTags} title="Latest reels & posts" />
+      <ReelsFeed tags={[...reelTags, ...extraTags]} title="Latest reels & posts" />
 
       {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
     </div>
