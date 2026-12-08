@@ -4,14 +4,14 @@ import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
 import NoodleCard from './components/NoodleCard';
 import DetailSheet from './components/DetailSheet';
-import ScatterView from './components/ScatterView';
+const ScatterView = lazy(() => import('./components/ScatterView'));
 const ShopsView = lazy(() => import('./components/ShopsView'));
-import BestOfView from './components/BestOfView';
-import CatalogView from './components/CatalogView';
+const BestOfView = lazy(() => import('./components/BestOfView'));
+const CatalogView = lazy(() => import('./components/CatalogView'));
 import HomeView from './components/HomeView';
 import ExploreView from './components/ExploreView';
-import MeView from './components/MeView';
-import ScanSheet from './components/ScanSheet';
+const MeView = lazy(() => import('./components/MeView'));
+const ScanSheet = lazy(() => import('./components/ScanSheet'));
 import ReelsFeed from './components/ReelsFeed';
 import { RecipeSheet } from './components/FlashCard';
 import { products, type Pick } from './picks';
@@ -211,6 +211,7 @@ export default function App() {
       )}
 
       <main>
+        <Suspense fallback={<div className="loading" aria-label="Loading" />}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked} />
         )}
@@ -270,6 +271,7 @@ export default function App() {
             {sub === 'shops' && <Suspense fallback={<p className="empty">Loading map…</p>}><ShopsView /></Suspense>}
           </>
         )}
+              </Suspense>
       </main>
 
       <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
@@ -338,8 +340,8 @@ export default function App() {
       )}
 
       {scanning && (
-        <ScanSheet key={scanKey} scored={scored} onClose={() => setScanning(false)}
-          onOpen={(p) => { setScanning(false); setScanPick(p); }} onRescan={() => setScanKey((k) => k + 1)} />
+        <Suspense fallback={null}><ScanSheet key={scanKey} scored={scored} onClose={() => setScanning(false)}
+          onOpen={(p) => { setScanning(false); setScanPick(p); }} onRescan={() => setScanKey((k) => k + 1)} /></Suspense>
       )}
       {scanPick && <RecipeSheet p={scanPick} onClose={() => setScanPick(null)} onOpenRanked={openRanked} />}
       {selected && <DetailSheet key={selected.id} n={selected} all={scored} onOpen={setSelected} onClose={() => setSelected(null)} />}

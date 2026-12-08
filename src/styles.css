@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
   --bg: #fbf6ee;
@@ -830,3 +829,4 @@ html[data-dark] .shops-map { border-color: #3A3990; }
 .shops .leaflet-control-attribution svg { display: none !important; }
 .shops .leaflet-control-zoom a { color: #1B1A55 !important; background: #fff !important; }
 html[data-dark] .shop-main b { color: #F1EFFF; }
+.loading { min-height: 50vh; }
