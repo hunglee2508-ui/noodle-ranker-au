@@ -3,13 +3,14 @@ import type { ScoredNoodle } from '../types';
 import { useMe, resolvePick, offersFor, badgesFor } from '../me';
 import type { Pick } from '../picks';
 import { RecipeSheet } from './FlashCard';
+import { Thumb } from './ui';
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 
 function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (p: Pick) => void }) {
   return (
     <li className="me-row" onClick={() => onOpen(p)}>
-      <div className="me-thumb">{p.image ? <img src={p.image} alt="" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display = 'none'; }} /> : '🍜'}</div>
+      <Thumb src={p.image} brand={p.brand} name={p.name} className="me-thumb" />
       <div className="me-name"><small>{p.brand}</small><b>{p.name}</b></div>
       <div className="me-right">{right}</div>
     </li>
@@ -79,6 +80,36 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
             </button>
           ))}
         </div>
+      </section>
+
+      {me.ranks.length > 0 && (
+        <section>
+          <h2 className="home-title">Your top noodles</h2>
+          <p className="small">Built from your "which was better?" picks after each check-in.</p>
+          <ol className="me-list my-top">
+            {me.ranks.map((k, i) => {
+              const p = resolvePick(k, scored);
+              if (!p) return null;
+              const n = me.ranks.length;
+              const score = n === 1 ? 10 : 10 - (i / (n - 1)) * 6;
+              return (
+                <Row key={k} p={p} onOpen={setOpen}
+                  right={<span className="my-score"><b>{score.toFixed(1)}</b><small>#{i + 1}</small></span>} />
+              );
+            })}
+          </ol>
+        </section>
+      )}
+
+      <section>
+        <h2 className="home-title">Deal alerts</h2>
+        <p className="small">Get a phone notification when a noodle you saved goes on special. Checked each time you open the app.</p>
+        <button className={`chip sm ${me.alerts ? 'on' : ''}`} onClick={async () => {
+          if (me.alerts) { me.setAlerts(false); return; }
+          if (!('Notification' in window)) { alert('This browser can\'t show notifications. On iPhone, add the app to your Home Screen first.'); return; }
+          const ok = Notification.permission === 'granted' || (await Notification.requestPermission()) === 'granted';
+          me.setAlerts(ok);
+        }}>{me.alerts ? '🔔 Alerts on' : '🔕 Turn on deal alerts'}</button>
       </section>
 
       <section>

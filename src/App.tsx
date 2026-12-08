@@ -1,5 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import { useReveal } from './motion';
+import { useReveal, usePullToRefresh } from './motion';
+import PullIndicator from './components/PullIndicator';
+import { BadgeCelebration, DealAlerts, CompareTray } from './components/Extras';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
@@ -105,12 +107,16 @@ export default function App() {
   const go = (v: View, s?: Sub) => { setView(v); if (s) setSub(s); window.scrollTo({ top: 0 }); };
 
   const [specials, setSpecials] = useState<Specials | null>(null);
-  useEffect(() => {
-    fetch('./specials.json', { cache: 'no-store' })
+  const loadSpecials = () =>
+    fetch(`./specials.json?t=${Date.now()}`, { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
-      .then((j) => j && Array.isArray(j.items) && setSpecials(j))
+      .then((j) => { if (j && Array.isArray(j.items)) setSpecials(j); })
       .catch(() => {});
-  }, []);
+  useEffect(() => { loadSpecials(); }, []);
+  const pull = usePullToRefresh(async () => {
+    // Fresh deals, plus a new copy of the app if one was published.
+    await Promise.all([loadSpecials(), navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {})]);
+  });
 
   // Merge this week's specials into the store prices.
   const noodles = useMemo(() => {
@@ -213,7 +219,8 @@ export default function App() {
         </header>
       )}
 
-      <main>
+      <PullIndicator {...pull} />
+      <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
         <Suspense fallback={<div className="loading" aria-label="Loading" />}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked} />
@@ -278,6 +285,10 @@ export default function App() {
       </main>
 
       <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
+
+      <CompareTray scored={scored} onOpenRanked={openRanked} />
+      <BadgeCelebration scored={scored} />
+      <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
 
       <nav className="bottom-nav" aria-label="Main">
         <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>Home</button>

@@ -6,8 +6,8 @@ import type { LoggedPrice } from './prices';
 
 /** Everything the person saves lives on their own phone (localStorage). No accounts. */
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[] }
-const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [] };
+interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[] }
+const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [] };
 const KEY = 'noodle-ranker-me-v1';
 
 function load(): MeData {
@@ -25,6 +25,12 @@ interface MeApi extends MeData {
   logPrice: (p: LoggedPrice) => void;
   removePrice: (key: string, store: string) => void;
   toggleMyStore: (s: string) => void;
+  placeRank: (key: string, index: number) => void;
+  removeRank: (key: string) => void;
+  toggleCompare: (key: string) => void;
+  clearCompare: () => void;
+  setAlerts: (on: boolean) => void;
+  markAlerted: (ids: string[]) => void;
 }
 
 const Ctx = createContext<MeApi | null>(null);
@@ -45,6 +51,12 @@ export function MeProvider({ children }: { children: ReactNode }) {
     logPrice: (lp) => setData((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] })),
     removePrice: (key, store) => setData((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
     toggleMyStore: (st) => setData((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
+    placeRank: (key, index) => setData((d) => { const r = d.ranks.filter((x) => x !== key); r.splice(Math.max(0, Math.min(index, r.length)), 0, key); return { ...d, ranks: r }; }),
+    removeRank: (key) => setData((d) => ({ ...d, ranks: d.ranks.filter((x) => x !== key) })),
+    toggleCompare: (key) => setData((d) => ({ ...d, compare: d.compare.includes(key) ? d.compare.filter((x) => x !== key) : [...d.compare, key].slice(-2) })),
+    clearCompare: () => setData((d) => ({ ...d, compare: [] })),
+    setAlerts: (on) => setData((d) => ({ ...d, alerts: on })),
+    markAlerted: (ids) => setData((d) => ({ ...d, alerted: [...new Set([...d.alerted, ...ids])].slice(-200) })),
     removeCheckin: (k, date) => setData((d) => ({ ...d, tried: d.tried.filter((t) => !(t.key === k && t.date === date)) })),
   }), [data]);
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
@@ -139,4 +151,13 @@ export function shrinkPhoto(file: File, max = 480): Promise<string> {
     img.onerror = reject;
     img.src = URL.createObjectURL(file);
   });
+}
+
+/* ---------- Names for any saved key, without needing scores ---------- */
+import rawNoodles from './data/noodles.json';
+const rankedById = new Map((rawNoodles as { id: string; brand: string; name: string }[]).map((n) => [n.id, n]));
+export function labelFor(key: string): { brand: string; name: string } {
+  if (key.startsWith('r-')) { const n = rankedById.get(key.slice(2)); if (n) return { brand: n.brand.replace(/\s*\(.*\)/, ''), name: n.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '') }; }
+  const p = productById.get(key.slice(2));
+  return p ? { brand: p.brand, name: p.name } : { brand: '', name: key };
 }

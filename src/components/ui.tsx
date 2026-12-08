@@ -11,10 +11,12 @@ function hueFor(s: string) {
 /** Product photo, or a mini packet with the brand on it when there is no photo. */
 export function Thumb({ src, brand, name, className = '' }: { src: string | null | undefined; brand: string; name?: string; className?: string }) {
   const [broken, setBroken] = useState(false);
+  const [loaded, setLoaded] = useState(false);
   if (src && !broken) {
     return (
-      <div className={`thumb ${className}`}>
-        <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" draggable={false} onError={() => setBroken(true)} />
+      <div className={`thumb ${className} ${loaded ? 'loaded' : 'skeleton'}`}>
+        <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" draggable={false}
+          onLoad={() => setLoaded(true)} onError={() => setBroken(true)} />
       </div>
     );
   }

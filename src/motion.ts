@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export const reduceMotion = typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -62,4 +62,43 @@ export function useReveal(root: React.RefObject<HTMLElement>) {
     mo.observe(document.body, { childList: true, subtree: true });
     return () => { io.disconnect(); mo.disconnect(); };
   }, [root]);
+}
+
+/** Pull down from the top of the page to refresh, like Instagram. */
+export function usePullToRefresh(onRefresh: () => Promise<unknown>) {
+  const [pull, setPull] = useState(0);
+  const [busy, setBusy] = useState(false);
+  const cb = useRef(onRefresh);
+  cb.current = onRefresh;
+  const busyRef = useRef(false);
+  useEffect(() => {
+    let startY: number | null = null, dist = 0;
+    const down = (e: TouchEvent) => {
+      if (window.scrollY > 0 || busyRef.current || document.querySelector('.sheet-backdrop')) { startY = null; return; }
+      startY = e.touches[0].clientY; dist = 0;
+    };
+    const move = (e: TouchEvent) => {
+      if (startY == null) return;
+      dist = Math.max(0, e.touches[0].clientY - startY);
+      if (window.scrollY > 0) { startY = null; setPull(0); return; }
+      setPull(Math.min(110, dist * 0.5));
+    };
+    const up = async () => {
+      if (startY == null) return;
+      startY = null;
+      if (dist * 0.5 >= 70) {
+        busyRef.current = true; setBusy(true); setPull(70);
+        const t0 = Date.now();
+        try { await cb.current(); } finally {
+          await new Promise((r) => setTimeout(r, Math.max(0, 700 - (Date.now() - t0))));
+          busyRef.current = false; setBusy(false); setPull(0);
+        }
+      } else setPull(0);
+    };
+    window.addEventListener('touchstart', down, { passive: true });
+    window.addEventListener('touchmove', move, { passive: true });
+    window.addEventListener('touchend', up);
+    return () => { window.removeEventListener('touchstart', down); window.removeEventListener('touchmove', move); window.removeEventListener('touchend', up); };
+  }, []);
+  return { pull, busy };
 }

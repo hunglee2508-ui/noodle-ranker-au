@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Pick } from '../picks';
-import { useMe, shrinkPhoto } from '../me';
+import { labelFor, useMe, shrinkPhoto } from '../me';
 
 /* ---------- Share card: a story-sized image of one noodle ---------- */
 
@@ -104,10 +104,38 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
   const [note, setNote] = useState('');
   const [photo, setPhoto] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  // Beli-style: after checking in, place it in your own list by asking "which was better?"
+  const others = me.ranks.filter((k) => k !== p.key);
+  const [range, setRange] = useState<[number, number] | null>(null);
   const save = () => {
     me.checkin({ key: p.key, rating, note: note.trim(), photo, date: new Date().toISOString() });
-    onClose();
+    if (others.length) setRange([0, others.length]); else { me.placeRank(p.key, 0); onClose(); }
   };
+  if (range) {
+    const [lo, hi] = range;
+    const mid = Math.floor((lo + hi) / 2);
+    const done = (i: number) => { me.placeRank(p.key, i); onClose(); };
+    const pick = (better: boolean) => {
+      const next: [number, number] = better ? [lo, mid] : [mid + 1, hi];
+      if (next[0] >= next[1]) done(next[0]); else setRange(next);
+    };
+    const vs = labelFor(others[mid]);
+    const asked = Math.ceil(Math.log2(others.length + 1));
+    return (
+      <div className="sheet-backdrop" onClick={() => done(Math.floor((lo + hi) / 2))}>
+        <div className="sheet rank-sheet" onClick={(e) => e.stopPropagation()}>
+          <h2>Which did you like more?</h2>
+          <p className="small">Up to {asked} quick picks puts it in your own top list.</p>
+          <div className="rank-vs">
+            <button onClick={() => pick(true)}><small>{p.brand}</small><b>{p.name}</b><em>just tried</em></button>
+            <span>vs</span>
+            <button onClick={() => pick(false)}><small>{vs.brand}</small><b>{vs.name}</b><em>#{mid + 1} on your list</em></button>
+          </div>
+          <button className="chip" onClick={() => done(mid)}>Too tough, about the same</button>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
@@ -157,6 +185,9 @@ export function ActionBar({ p }: { p: Pick }) {
       </button>
       <button disabled={sharing} onClick={async () => { setSharing(true); try { await shareNoodle(p); } finally { setSharing(false); } }}>
         {sharing ? 'Making…' : '↗ Share'}
+      </button>
+      <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => me.toggleCompare(p.key)} aria-pressed={me.compare.includes(p.key)}>
+        {me.compare.includes(p.key) ? '⚖️ In compare' : me.compare.length === 1 ? '⚖️ Compare with the other one' : '⚖️ Compare'}
       </button>
       {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
     </div>
