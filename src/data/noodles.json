@@ -990,7 +990,7 @@
     "name": "Soto Mie",
     "origin": "Indonesia",
     "format": "packet",
-    "net_weight_g": 78,
+    "net_weight_g": 70,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -999,22 +999,22 @@
     "store_prices": [],
     "price_source": "not found for AU",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 1255,
+      "protein_g": 7,
+      "fat_g": 10,
       "sat_fat_g": null,
-      "carbs_g": null,
+      "carbs_g": 46,
       "sugars_g": null,
       "sodium_mg": null
     },
-    "nutrition_source": "not found",
+    "nutrition_source": "https://mobile.fatsecret.com.au/calories-nutrition/indomie/soto-mie/1-serving",
     "taste_rating": 1.5,
     "rating_source": "https://www.theramenrater.com/2010/08/09/indomie-instant-noodles-soto-mie-flavour/",
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Ramen Rater 1.5/5 (2010 review, formulation may have changed). No AU price or nutrition found; not in Woolworths Indomie search results.",
+    "notes": "Ramen Rater 1.5/5 (2010 review, formulation may have changed). No AU price or nutrition found; not in Woolworths Indomie search results. FatSecret AU entry 'Soto Mie (Indomie)' per 1 serving (70 g): 300 kcal, fat 10 g, carbs 46 g, protein 7 g. kJ converted from kcal (300 x 4.184). No sat fat, sugars or sodium listed. 70 g matches the Indonesian pack. FairPrice SG sells a 78 g Soto pack, so the AU pack may be 75-78 g. These values were not scaled to that weight. Corroborated by id.theasianparent.com, which gives 300 kcal per pack for Indomie Soto Mie. User-entered database values, not a label photo.",
     "confidence": "low"
   },
   {
@@ -1388,7 +1388,7 @@
     "name": "Ippei-chan Yatai Yakisoba",
     "origin": "Japan",
     "format": "packet",
-    "net_weight_g": 127,
+    "net_weight_g": 135,
     "price_aud": 5.39,
     "multipack": null,
     "stores": [
@@ -1397,23 +1397,23 @@
     "store_prices": [],
     "price_source": "https://www.umall.com.au/collections/instant-food/yakisoba (Soy Sauce Butter Mentaiko 127g)",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2510,
+      "protein_g": 11,
+      "fat_g": 27,
+      "sat_fat_g": 12,
+      "carbs_g": 78,
+      "sugars_g": 7,
+      "sodium_mg": 1910
     },
-    "nutrition_source": "not found",
+    "nutrition_source": "https://www.eatthismuch.com/calories/noodles-japanese-style-ippei-chan-yakisoba-2105863",
     "taste_rating": 5,
     "rating_source": "https://theramenrater.com/2019/07/20/3231-myojo-ippeichan-yakisoba",
     "spice": 0,
     "vegetarian": null,
     "style": "stir-fry",
     "flavour": "Savoury & soy",
-    "notes": "Several flavours (130g Salt Sauce also $5.39). Ramen Rater 5.0/5 (2019, #3231)",
-    "confidence": "low"
+    "notes": "Several flavours (130g Salt Sauce also $5.39). Ramen Rater 5.0/5 (2019, #3231) US export label (Myojo Ippei-chan Yakisoba, 4.77 oz / ~135 g, product of Japan), per container: 600 kcal, fat 27 g, sat fat 12 g, sodium 1910 mg, carbs 78 g, sugars 7 g, protein 11 g. The Albertsons/Acme listing (acmemarkets.com/shop/product-details.127050164.html) confirms 600 kcal, fat 27 g, sodium 1910 mg and protein 11 g. kJ = 600 x 4.184. Japanese domestic label (sundrug-online.com/en/products/4902881048651), 135 g: 602 kcal, protein 9.9 g, fat 26.8 g, carbs 80.2 g, salt 4.6 g (= 1840 mg sodium), no sat fat or sugars. No AU retailer page (Umall/AGO/Asian Pantry/KMall09) listed the original Ippei-chan yakisoba or a 127 g pack. Umall/AGO only carry the 166 g Ebi Shio variant. 127 g appears to be the Mentaiko variant (Yami), not the original. Recorded the 135 g pack.",
+    "confidence": "medium"
   },
   {
     "id": "nissin-raoh-tonkotsu",
@@ -1842,22 +1842,22 @@
     "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=trident%20noodle%20soup&pageSize=8",
     "nutrition_per_pack": {
       "energy_kj": 828,
-      "protein_g": null,
+      "protein_g": 3.6,
       "fat_g": 3.2,
       "sat_fat_g": 1.4,
       "carbs_g": 38.2,
       "sugars_g": 1.4,
       "sodium_mg": 1310
     },
-    "nutrition_source": "https://au.openfoodfacts.org/product/9310182300067/chicken-flavour-thai-noodle-soup-trident",
+    "nutrition_source": "https://m.fatsecret.co.nz/calories-nutrition/trident/chicken-flavour-thai-noodle-soup/1-serving",
     "taste_rating": null,
     "rating_source": null,
     "spice": 1,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Gluten-free Thai soup with noodles; price at both Coles and Woolworths $1.25 (sometimes $1.00 at Coles). Only energy found. Origin not confirmed. Spice level a guess. Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values. Open Food Facts AU barcode 9310182300067, per serving 360 g prepared (1 x 50 g pack), packaging data. OFF stores sodium as 1310 'g'; it is clearly 1310 mg. Protein is missing. Other sources do not agree: Woolworths/Grocerize 805 kJ; caloriecounter.com.au 852 kJ, 4 g protein, 1.6 g fat, 42.8 g carbs; CalorieKing 732 kJ, 3.2 g protein, 1.2 g fat, 1280 mg sodium. There may be several recipe versions.",
-    "confidence": "low"
+    "notes": "Gluten-free Thai soup with noodles; price at both Coles and Woolworths $1.25 (sometimes $1.00 at Coles). Only energy found. Origin not confirmed. Spice level a guess. Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values. Open Food Facts AU barcode 9310182300067, per serving 360 g prepared (1 x 50 g pack), packaging data. OFF stores sodium as 1310 'g'; it is clearly 1310 mg. Protein is missing. Other sources do not agree: Woolworths/Grocerize 805 kJ; caloriecounter.com.au 852 kJ, 4 g protein, 1.6 g fat, 42.8 g carbs; CalorieKing 732 kJ, 3.2 g protein, 1.2 g fat, 1280 mg sodium. There may be several recipe versions. FatSecret NZ 'Trident Chicken Flavour Thai Noodle Soup' per serve (360 g prepared, i.e. one 50 g pack): 828 kJ, protein 3.60 g, fat 3.20 g, carbs 38.20 g, sugar 1.40 g, sodium 1310 mg. Matches the caller's known values exactly; protein 3.6 g is the new field. This page has no sat fat row (null here only means 'not on this page'; keep the existing 1.4 g). Other databases show older formulations (CalorieKing AU: protein 3.2 g, 732 kJ; caloriecounter.com.au: protein 4 g, 852 kJ).",
+    "confidence": "medium"
   },
   {
     "id": "coles-chicken-instant-noodles",
@@ -1934,7 +1934,7 @@
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found). Panel found only per 250 g serving: 168 kJ, protein 1.5 g, fat 0.2 g, sat fat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg (per 100 mL: fat 0.1 g, sat 0.1 g). The page does not show servings per pack, so the per-pack fat could not be worked out. Typical 50 g soup mix makes 1 L (4 serves), which would give fat about 0.8 g and sat fat about 1.0 g, but this is not confirmed.",
+    "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found). Panel found only per 250 g serving: 168 kJ, protein 1.5 g, fat 0.2 g, sat fat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg (per 100 mL: fat 0.1 g, sat 0.1 g). The page does not show servings per pack, so the per-pack fat could not be worked out. Typical 50 g soup mix makes 1 L (4 serves), which would give fat about 0.8 g and sat fat about 1.0 g, but this is not confirmed. No Woolworths Essentials chicken noodle CUP label found. The only Essentials match is 'Woolworths Essentials Soup Chicken Noodle 50g' (packet simmer soup, made in Australia), listed on woolworths.co.nz with serving size 250 g prepared. Per serving: energy 168 kJ, protein 1.5 g, fat 0.2 g, sat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg. Per 100 g prepared: 67 kJ, 0.6 g, 0.1 g, 0.1 g, 3.2 g, 0.2 g, 290 mg. Servings per pack were not shown, so per-pack values were not computed. If the pack makes 4 x 250 mL (typical for 1 L soup mixes; not confirmed), per pack = 672 kJ, 6 g protein, 0.8 g fat, 1.0 g sat fat, 32 g carbs, 2 g sugars, 2900 mg sodium. The caller's existing values (620 kJ, protein 10, carbs 28.8, sugars 10, sodium 2680) do not match this panel and could not be verified anywhere. Product identity is uncertain.",
     "confidence": "low"
   },
   {
@@ -2385,7 +2385,7 @@
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59. Not found. Searched English and Chinese (今麦郎 拉面范 兰州牛肉面 营养成分表) and found only generic Lanzhou ramen data.",
+    "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59. Not found. Searched English and Chinese (今麦郎 拉面范 兰州牛肉面 营养成分表) and found only generic Lanzhou ramen data. Not found. Umall and Asian Grocer Online product pages (5 x 125 g) show no nutrition panel or barcode. Weee! lists a Jinmailang Lanzhou Ramen 125 g non-fried pack with no nutrition data. Chinese searches (营养成分表, JD) gave no label for 拉面范 兰州牛肉面. Open Food Facts search is blocked to the fetch tool. Other Jinmailang beef products exist but were not used, because they are different products.",
     "confidence": "low"
   },
   {
@@ -2604,7 +2604,7 @@
     "vegetarian": null,
     "style": "dry",
     "flavour": "Savoury & soy",
-    "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json). Not found. The umall 117 g listing has no panel text, and searches in Chinese (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Search stopped early when the tool usage limit was hit.",
+    "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json). Not found. The umall 117 g listing has no panel text, and searches in Chinese (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Search stopped early when the tool usage limit was hit. Not found. Umall page (Haidilao Chili Oil Noodle Sheets Sesame Paste 117g) confirms the 117 g pack but has no nutrition panel. A 127 g cup version (Umall/AGO/Weee!) also has no panel. Chinese searches (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Similar products (A Kuan, BaiJia sesame broad noodles) were not used.",
     "confidence": "low"
   },
   {
