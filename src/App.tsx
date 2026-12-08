@@ -239,6 +239,7 @@ export default function App() {
 
             {sub === 'ranked' && (
               <>
+                <p className="list-meta">{shown.length} noodles · ranked by {custom ? 'your mix' : (VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase()}{country !== 'All' ? ` · ${country}` : ''}</p>
                 <ol className="list">
                   {shown.map((n, i) => (
                     <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />
