@@ -1,0 +1,75 @@
+import { useMemo, useState } from 'react';
+import type { ScoredNoodle } from '../types';
+import { MOODS, moodById } from '../moods';
+import { recommend, products, pickFromProduct, pickFromRanked, type Pick } from '../picks';
+import CardDeck from './CardDeck';
+import FlashCard, { RecipeSheet } from './FlashCard';
+import ReelsFeed from './ReelsFeed';
+
+// Words in a search that map to a reels tag.
+const SEARCH_TAGS: [RegExp, string][] = [
+  [/kang|master kong|chinese|china|tang daren|luosifen|康师傅/i, 'chinese'],
+  [/shin|nongshim|ramyun/i, 'shin'],
+  [/buldak|samyang|fire/i, 'buldak'],
+  [/indomie|goreng/i, 'indomie'],
+  [/mama|tom ?yum|thai/i, 'mama'],
+  [/nissin|cup noodle|japan/i, 'nissin'],
+  [/cheese|carbonara/i, 'cheesy'],
+  [/chapagetti|jjajang|black bean/i, 'jjajang'],
+  [/spicy|hot/i, 'spicy'],
+  [/recipe|spam|egg|hack/i, 'recipe'],
+  [/korea/i, 'korean'],
+];
+
+export default function ExploreView({ scored, mood: moodId, setMood, onOpenRanked }: {
+  scored: ScoredNoodle[]; mood: string; setMood: (id: string) => void; onOpenRanked: (id: string) => void;
+}) {
+  const [q, setQ] = useState('');
+  const [open, setOpen] = useState<Pick | null>(null);
+  const mood = moodById(moodId);
+
+  const picks = useMemo(() => {
+    const t = q.trim().toLowerCase();
+    if (!t) return recommend(scored, mood.ranked, mood.catalog);
+    const hit = (s: string) => s.toLowerCase().includes(t);
+    const ranked = scored.filter((n) => hit(`${n.brand} ${n.name} ${n.origin} ${n.flavour ?? ''}`))
+      .sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 10).map((n) => pickFromRanked(n));
+    const seen = new Set(ranked.map((p) => p.rankedId));
+    const cat = products.filter((p) => p.image && hit(`${p.brand} ${p.name} ${p.flavour ?? ''}`) && !(p.ranked_id && seen.has(p.ranked_id)))
+      .slice(0, 20 - ranked.length).map(pickFromProduct);
+    return [...ranked, ...cat];
+  }, [q, scored, mood]);
+
+  const reelTags = useMemo(() => {
+    const t = q.trim();
+    if (!t) return mood.tags;
+    const tags = SEARCH_TAGS.filter(([re]) => re.test(t)).map(([, tag]) => tag);
+    return tags.length ? tags : mood.tags;
+  }, [q, mood]);
+
+  return (
+    <div className="explore">
+      <h2 className="sec-title">What are you feeling?</h2>
+      <div className="chipscroll moods">
+        {MOODS.map((m) => (
+          <button key={m.id} className={`mood ${m.id === mood.id && !q ? 'on' : ''}`} onClick={() => { setQ(''); setMood(m.id); }}>
+            <span>{m.emoji}</span>{m.label}
+          </button>
+        ))}
+      </div>
+      <input className="search" placeholder="Or search: kang shi fu, buldak, cheese…" value={q} onChange={(e) => setQ(e.target.value)} />
+
+      <p className="small deck-caption">
+        {q ? `${picks.length} picks for “${q}”` : `${mood.emoji} ${mood.label}: ${mood.blurb}`} Swipe, or let them roll.
+      </p>
+      {picks.length ? (
+        <CardDeck items={picks} keyOf={(p) => p.key} label="Recommendations"
+          render={(p) => <FlashCard p={p} onOpen={setOpen} />} />
+      ) : <p className="empty">Nothing found. Try another word.</p>}
+
+      <ReelsFeed tags={reelTags} title="Latest reels & posts" />
+
+      {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
+    </div>
+  );
+}

@@ -8,6 +8,8 @@ import ScatterView from './components/ScatterView';
 import ShopsView from './components/ShopsView';
 import BestOfView from './components/BestOfView';
 import CatalogView from './components/CatalogView';
+import HomeView from './components/HomeView';
+import ExploreView from './components/ExploreView';
 
 const baseNoodles = raw as Noodle[];
 
@@ -39,7 +41,8 @@ export default function App() {
   const [flavour, setFlavour] = useState<string>('All');
   const [maxSpice, setMaxSpice] = useState(3);
   const [vegOnly, setVegOnly] = useState(false);
-  const [view, setView] = useState<'list' | 'all' | 'best' | 'chart' | 'shops'>('list');
+  const [view, setView] = useState<'home' | 'explore' | 'list' | 'all' | 'best' | 'chart' | 'shops'>('home');
+  const [mood, setMood] = useState('chinese');
   const rankingControls = view === 'list' || view === 'best' || view === 'chart';
   const [selected, setSelected] = useState<ScoredNoodle | null>(null);
 
@@ -203,16 +206,20 @@ export default function App() {
         )}
 
         <div className="tabs">
-          <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>Rankings</button>
-          <button className={view === 'all' ? 'on' : ''} onClick={() => setView('all')}>All</button>
-          <button className={view === 'best' ? 'on' : ''} onClick={() => setView('best')}>Best of</button>
-          <button className={view === 'chart' ? 'on' : ''} onClick={() => setView('chart')}>Chart</button>
-          <button className={view === 'shops' ? 'on' : ''} onClick={() => setView('shops')}>Shops</button>
+          {([['home', 'Home'], ['explore', 'Explore'], ['list', 'Rankings'], ['all', 'All'], ['best', 'Best of'], ['chart', 'Chart'], ['shops', 'Shops']] as const).map(([v, label]) => (
+            <button key={v} className={view === v ? 'on' : ''} onClick={() => setView(v)}>{label}</button>
+          ))}
         </div>
       </section>
 
       <main>
-        {view === 'list' ? (
+        {view === 'home' ? (
+          <HomeView scored={scored} specials={specials} onMood={(id) => { setMood(id); setView('explore'); window.scrollTo({ top: 0 }); }}
+            onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
+        ) : view === 'explore' ? (
+          <ExploreView scored={scored} mood={mood} setMood={setMood}
+            onOpenRanked={(id) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); }} />
+        ) : view === 'list' ? (
           <ol className="list">
             {shown.map((n, i) => (
               <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />

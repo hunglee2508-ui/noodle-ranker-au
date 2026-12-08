@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "data": "node scripts/merge-research.mjs",
     "typecheck": "tsc -b",
-    "catalog": "node scripts/build-catalog.mjs"
+    "catalog": "node scripts/build-catalog.mjs",
+    "feed": "node scripts/build-feed.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

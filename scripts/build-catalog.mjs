@@ -91,3 +91,22 @@ for (const p of out) brands.set(p.brand, (brands.get(p.brand) ?? 0) + 1);
 console.log(`files: ${files.join(', ')}`);
 console.log(`listings: ${listings} -> products: ${out.length}, with photo: ${out.filter((p) => p.image).length}, linked to rankings: ${out.filter((p) => p.ranked_id).length}`);
 console.log('brands:', [...brands.entries()].sort((a, b) => b[1] - a[1]).map(([b, c]) => `${b} ${c}`).join(', '));
+
+// Photo for each ranked noodle: best catalog match by brand + name word overlap.
+const words = (s) => new Set(slug(s).split('-').filter((w) => w.length > 1 && !['noodle', 'noodles', 'instant', 'flavour', 'flavor', 'pack', 'ramen', 'cup', 'the'].includes(w)));
+const photos = {};
+for (const n of ranked) {
+  const brand = normBrand(n.brand);
+  const want = words(n.name);
+  let bestScore = 0, bestImg = null;
+  for (const p of out) {
+    if (!p.image || p.brand !== brand) continue;
+    const have = words(p.name);
+    const inter = [...want].filter((w) => have.has(w)).length;
+    const score = inter / Math.max(1, Math.min(want.size, have.size)) + (n.format === p.format ? 0.1 : 0);
+    if (score > bestScore) { bestScore = score; bestImg = p.image; }
+  }
+  if (bestScore >= 0.6) photos[n.id] = bestImg;
+}
+writeFileSync(join(root, 'src/data/photos.json'), JSON.stringify(photos, null, 1) + '\n');
+console.log(`ranked noodles with a photo: ${Object.keys(photos).length}/${ranked.length}`);

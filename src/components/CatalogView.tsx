@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import catalog from '../data/catalog.json';
+import CardDeck from './CardDeck';
+import FlashCard, { RecipeSheet } from './FlashCard';
+import { pickFromProduct, type Pick } from '../picks';
 
 export interface Offer { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock?: boolean }
 export interface Product {
@@ -99,6 +102,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
   const [q, setQ] = useState('');
   const [brand, setBrand] = useState('All');
   const [picked, setPicked] = useState<Product | null>(null);
+  const [recipe, setRecipe] = useState<Pick | null>(null);
 
   const brands = useMemo(() => {
     const m = new Map<string, number>();
@@ -137,7 +141,15 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
           <button key={b} className={`chip sm ${brand === b ? 'on' : ''}`} onClick={() => setBrand(b)}>{b} {c}</button>
         ))}
       </div>
-      {q && <p className="small">{shownCount} match</p>}
+      {q && <p className="small">{shownCount} match. Swipe through them, or scroll for every brand row.</p>}
+      {q && shownCount > 0 && (
+        <CardDeck
+          items={groups.flatMap(([, ps]) => ps).filter((p) => p.image).slice(0, 30).map(pickFromProduct)}
+          keyOf={(p) => p.key}
+          label="Search results"
+          render={(p) => <FlashCard p={p} onOpen={setRecipe} />}
+        />
+      )}
 
       {groups.map(([b, ps]) => (
         <section key={b} className="brandrow">
@@ -147,6 +159,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
       ))}
       {!groups.length && <p className="empty">Nothing matches. Try another word.</p>}
 
+      {recipe && <RecipeSheet p={recipe} onClose={() => setRecipe(null)} onOpenRanked={onOpenRanked} />}
       {picked && (
         <div className="sheet-backdrop" onClick={() => setPicked(null)}>
           <div className="sheet" onClick={(e) => e.stopPropagation()}>

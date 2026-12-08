@@ -1,0 +1,80 @@
+import catalog from './data/catalog.json';
+import photos from './data/photos.json';
+import type { ScoredNoodle } from './types';
+import type { Product } from './components/CatalogView';
+import { recipeFor, type Recipe } from './recipes';
+
+export const products = catalog as Product[];
+const photoOf = photos as Record<string, string>;
+
+/** One flash card: either a ranked noodle (has scores) or a catalog noodle (photo + price only). */
+export interface Pick {
+  key: string;
+  brand: string;
+  name: string;
+  image: string | null;
+  price: number | null; // per pack
+  store: string | null;
+  score: number | null; // overall 0-100 when ranked
+  taste: number | null; // stars when ranked
+  rankedId: string | null;
+  special: boolean;
+  note: string | null;
+  recipe: Recipe;
+}
+
+const perPack = (p: Product) => {
+  const pool = p.offers.some((o) => o.in_stock !== false) ? p.offers.filter((o) => o.in_stock !== false) : p.offers;
+  return pool.reduce((a, b) => (b.price_aud / b.count < a.price_aud / a.count ? b : a));
+};
+
+export function pickFromRanked(n: ScoredNoodle, special = false, note: string | null = null): Pick {
+  return {
+    key: `r-${n.id}`,
+    brand: n.brand,
+    name: n.name,
+    image: photoOf[n.id] ?? null,
+    price: n.scores.unitPrice,
+    store: n.scores.cheapestAt ?? n.stores[0] ?? null,
+    score: n.scores.overall,
+    taste: n.taste_rating,
+    rankedId: n.id,
+    special,
+    note,
+    recipe: recipeFor(n),
+  };
+}
+
+export function pickFromProduct(p: Product): Pick {
+  const o = perPack(p);
+  return {
+    key: `c-${p.id}`,
+    brand: p.brand,
+    name: p.name,
+    image: p.image,
+    price: o.price_aud / o.count,
+    store: o.store,
+    score: null,
+    taste: null,
+    rankedId: p.ranked_id,
+    special: p.offers.some((x) => x.on_special),
+    note: null,
+    recipe: recipeFor({ brand: p.brand, name: p.name, origin: p.origin, style: null, flavour: p.flavour }),
+  };
+}
+
+/** Ranked matches first (best overall), then extra catalog noodles with photos. */
+export function recommend(
+  scored: ScoredNoodle[],
+  rankedOk: (n: ScoredNoodle) => boolean,
+  catalogOk: (p: Product) => boolean,
+  max = 14,
+): Pick[] {
+  const ranked = scored.filter(rankedOk).sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 8);
+  const taken = new Set(ranked.map((n) => n.id));
+  const extra = products
+    .filter((p) => p.image && catalogOk(p) && !(p.ranked_id && taken.has(p.ranked_id)))
+    .sort((a, b) => Number(b.offers.some((o) => o.on_special)) - Number(a.offers.some((o) => o.on_special)) || b.offers.length - a.offers.length)
+    .slice(0, max - ranked.length);
+  return [...ranked.map((n) => pickFromRanked(n)), ...extra.map(pickFromProduct)];
+}
