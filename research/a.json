@@ -1,0 +1,635 @@
+[
+ {
+  "id": "nongshim-shin-ramyun",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Aldi (4pk)",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/product/nongshim-shin-ramyun",
+  "nutrition_per_pack": {
+   "energy_kj": 2136,
+   "protein_g": 9.8,
+   "fat_g": 15.6,
+   "sat_fat_g": 7.3,
+   "carbs_g": 81.6,
+   "sugars_g": 3.6,
+   "sodium_mg": 1836
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/785977/nongshim-shin-ramyun",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2017/07/21/2504-nongshim-shin-ramyun-south-korean/",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "5pk $5 is a recurring special (Oct 2025), full price higher. Nutrition per pack derived from AU per-100g x120g. Rater scores vary 2-4 across reviews.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-shin-ramyun-black",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Black",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 130,
+  "price_aud": null,
+  "multipack": {
+   "count": 4,
+   "price_aud": 6.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Aldi",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/tag/instant-noodles?page=4",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": 4.75,
+  "rating_source": "https://www.theramenrater.com/2011/11/20/578-nong-shim-shin-ramyun-black-premium-noodle-soup/",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "4pk 520g, $6 is half-price special (was $12). Beef bone broth. Weight from 4x130g.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-shin-toomba",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Toomba (Stir Fry Creamy)",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [],
+  "price_source": "",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 1,
+  "vegetarian": null,
+  "notes": "AU availability unverified; not researched further.",
+  "confidence": "low"
+ },
+ {
+  "id": "nongshim-neoguri",
+  "brand": "Nongshim",
+  "name": "Neoguri Spicy Seafood",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/product/nongshim-shin-ramyun-stir-fry",
+  "nutrition_per_pack": {
+   "energy_kj": 2100,
+   "protein_g": 8.9,
+   "fat_g": 15,
+   "sat_fat_g": 7.1,
+   "carbs_g": 82,
+   "sugars_g": 4.3,
+   "sodium_mg": 1460
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/111827/nong-shim-neoguri-noodles-udon-seafood-mild",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2019/09/07/3276-nongshim-neoguri-ramyun/",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Woolworths page titled Neoguri Mild but nutrition is 120g pack. Rater 4.0 is Oceania/Europe export version. $5 5pk is a sale price.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-chapagetti",
+  "brand": "Nongshim",
+  "name": "Chapagetti (Chajang)",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 114,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/node/924346",
+  "nutrition_per_pack": {
+   "energy_kj": 2166,
+   "protein_g": 8.6,
+   "fat_g": 19.7,
+   "sat_fat_g": 8.8,
+   "carbs_g": 76.4,
+   "sugars_g": 9.1,
+   "sodium_mg": 1106
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/612929",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/26/841-nongshim-chapagetti-chajang-noodle-korean-version/",
+  "spice": 0,
+  "vegetarian": false,
+  "notes": "Bowl 114g nutrition derived from per-100g (page per-serve was wrong). Packet 5pk also sold; rating is for packet version.",
+  "confidence": "low"
+ },
+ {
+  "id": "nongshim-ansungtangmyun",
+  "brand": "Nongshim",
+  "name": "Ansungtangmyun",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 125,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 1,
+  "vegetarian": false,
+  "notes": "Not found in searches; weight from memory so low confidence.",
+  "confidence": "low"
+ },
+ {
+  "id": "nongshim-kimchi-ramyun",
+  "brand": "Nongshim",
+  "name": "Kimchi Ramyun",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/product/nongshim-shin-ramyun",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": 9.3,
+   "fat_g": 15,
+   "sat_fat_g": 7.6,
+   "carbs_g": 83,
+   "sugars_g": 4.7,
+   "sodium_mg": 2270
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/660232",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Energy not shown on AU page. Sodium very high (2270mg). 5pk $5 is sale price.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-soon-veggie-ramyun",
+  "brand": "Nongshim",
+  "name": "Soon Veggie Ramyun",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/node/924346",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/167246/nongshim-veggie-soon",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 1,
+  "vegetarian": true,
+  "notes": "Vegan-registered (UK). AU nutrition page unreliable (listed 502g serve); not used.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-buldak-hot-chicken",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Ramen (Original)",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 140,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 7.5
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/product/samyang-buldak-ramen",
+  "nutrition_per_pack": {
+   "energy_kj": 2340,
+   "protein_g": 13.0,
+   "fat_g": 20.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 81.1,
+   "sugars_g": 7.0,
+   "sodium_mg": 1560
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=805128",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2025/12/31/5592-samyang-buldak-original-spicy-ramen-artificial-spicy-chicken-flavor-united-states/",
+  "spice": 3,
+  "vegetarian": false,
+  "notes": "Coles 5pk $7.50 from older deal. Nutrition from NZ Woolworths label (AU spudshed confirms 2343kJ). Rating is US version.",
+  "confidence": "medium"
+ },
+ {
+  "id": "samyang-buldak-2x-spicy",
+  "brand": "Samyang",
+  "name": "Buldak 2x Spicy Hot Chicken Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 140,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 8.99
+  },
+  "stores": [
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/samyang-buldak-hot-chicken-ramen-noodles/instant-food",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 3,
+  "vegetarian": false,
+  "notes": "Price from Umall (Asian grocer) listing; no AU nutrition found. Woolworths ran $5 5pk special earlier.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-buldak-carbonara",
+  "brand": "Samyang",
+  "name": "Buldak Carbonara Spicy Ramen",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "price_aud": 2.95,
+  "multipack": null,
+  "stores": [
+   "Woolworths",
+   "Asian Pantry",
+   "IGA",
+   "Aldi"
+  ],
+  "price_source": "https://buywisely.com.au/product/samyang-hot-chicken-carbo-ramen-bowl-105g",
+  "nutrition_per_pack": {
+   "energy_kj": 1970,
+   "protein_g": 7.0,
+   "fat_g": 21.0,
+   "sat_fat_g": 11.0,
+   "carbs_g": 63.0,
+   "sugars_g": 7.0,
+   "sodium_mg": 1190
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6058414/samyang-buldak-carbonara-spicy-ramen-big-bowl",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2023/05/07/4464-samyang-buldak-carbonara-artificial-spicy-chicken-flavor-ramen-united-states/",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Bowl 105g, price Jun 2026. Rating is the cup version. Contains milk.",
+  "confidence": "medium"
+ },
+ {
+  "id": "samyang-buldak-cheese",
+  "brand": "Samyang",
+  "name": "Buldak Cheese Hot Chicken Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 140,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 10.49
+  },
+  "stores": [
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/samyang-buldak-hot-chicken-ramen-noodles/instant-food",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Umall price; Woolworths ran $5 5pk special. No AU nutrition or direct rating found.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-ramen-original",
+  "brand": "Samyang",
+  "name": "Samyang Ramen (Spicy)",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 3.95
+  },
+  "stores": [
+   "Coles",
+   "Woolworths"
+  ],
+  "price_source": "https://ozbargain.com.au/node/900423",
+  "nutrition_per_pack": {
+   "energy_kj": 2560,
+   "protein_g": 13.2,
+   "fat_g": 21.6,
+   "sat_fat_g": 9.6,
+   "carbs_g": 91.2,
+   "sugars_g": 8.4,
+   "sodium_mg": 2900
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/167342",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 1,
+  "vegetarian": false,
+  "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution.",
+  "confidence": "low"
+ },
+ {
+  "id": "ottogi-jin-ramen-mild",
+  "brand": "Ottogi (Otoki)",
+  "name": "Jin Ramen Mild",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.79
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://buywisely.com.au/product/ottogi-jin-ramen-mild-5-pack-600-gram",
+  "nutrition_per_pack": {
+   "energy_kj": 2120,
+   "protein_g": 12.2,
+   "fat_g": 15.8,
+   "sat_fat_g": 8.5,
+   "carbs_g": 78.4,
+   "sugars_g": 3.1,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/122977/otoki-jin-ramen-mild-instant-noodles",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2025/12/29/5409-otoki-jin-ramen-mild-united-states/",
+  "spice": 1,
+  "vegetarian": false,
+  "notes": "Price range 4.95-5.79 at grocers; Coles/Woolworths price not confirmed. Rater scores 3.75-5.0 across 2025-26 reviews. Contains beef.",
+  "confidence": "medium"
+ },
+ {
+  "id": "ottogi-jin-ramen-hot",
+  "brand": "Ottogi (Otoki)",
+  "name": "Jin Ramen Spicy (Hot)",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 7.0
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.grocerize.com.au/product/7967210668115/otoki-jin-ramen-spicy-instant-noodles-5x120g-600g",
+  "nutrition_per_pack": {
+   "energy_kj": 2110,
+   "protein_g": 11.6,
+   "fat_g": 15.6,
+   "sat_fat_g": 8.5,
+   "carbs_g": 79.0,
+   "sugars_g": 3.4,
+   "sodium_mg": 1860
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/122658/otoki-jin-ramen-spicy-instant-noodles",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/13/5454-otoki-jin-ramen-spicy-united-states/",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Coles and Woolworths both $7.00 (90-day avg $6.30).",
+  "confidence": "high"
+ },
+ {
+  "id": "ottogi-yeul-ramen",
+  "brand": "Ottogi",
+  "name": "Yeul Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/instant-noodles-ottogi",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2024/08/05/4930-ottogi-yeul-ramen-south-korea/",
+  "spice": 3,
+  "vegetarian": false,
+  "notes": "Umall stocks it; price not captured. Weight from memory.",
+  "confidence": "low"
+ },
+ {
+  "id": "ottogi-cheese-ramen",
+  "brand": "Ottogi",
+  "name": "Cheese Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 1,
+  "vegetarian": null,
+  "notes": "Not found in searches.",
+  "confidence": "low"
+ },
+ {
+  "id": "paldo-bibim-men",
+  "brand": "Paldo",
+  "name": "Bibim Men",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 130,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://www.fairprice.com.sg/product/paldo-bibimmen-noodles-650g-13265819",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": 4.1,
+  "rating_source": "https://www.theramenrater.com/2016/11/09/2234-paldo-bibim-men/",
+  "spice": 2,
+  "vegetarian": null,
+  "notes": "Cold spicy-sweet noodles. 5x130g (SG listing). AU price not found. Rating avg of 4.5 (bowl) and 3.75 (pack re-review).",
+  "confidence": "low"
+ },
+ {
+  "id": "paldo-jjajangmen",
+  "brand": "Paldo",
+  "name": "Jjajangmen (Ilpoom)",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 200,
+  "price_aud": null,
+  "multipack": {
+   "count": 4,
+   "price_aud": 8.29
+  },
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://en.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "",
+  "taste_rating": null,
+  "rating_source": "",
+  "spice": 0,
+  "vegetarian": null,
+  "notes": "Umall 4x200g $8.29 (was $10.29). No nutrition or rating found.",
+  "confidence": "low"
+ }
+]

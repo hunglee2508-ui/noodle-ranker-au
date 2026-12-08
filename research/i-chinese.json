@@ -1,0 +1,535 @@
+[
+ {
+  "id": "master-kong-braised-beef",
+  "brand": "Master Kong (Kang Shi Fu)",
+  "name": "Master Kong Braised Beef Noodle Soup (康师傅红烧牛肉面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 104,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.69
+  },
+  "stores": [
+   "Umall",
+   "Woolworths"
+  ],
+  "price_source": "https://www.umall.com.au/products/master-kang-braised-beef-noodles-106g-5-bags-pack",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 5.69,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/master-kang-braised-beef-noodles-106g-5-bags-pack",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": 2100,
+   "protein_g": 10.1,
+   "fat_g": 23.6,
+   "sat_fat_g": 11.6,
+   "carbs_g": 60.4,
+   "sugars_g": 2.3,
+   "sodium_mg": 2120
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6040631",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2014/10/19/1504-master-kong",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Beef",
+  "notes": "Nutrition is the Woolworths AU label for the 106g KSF Braised Beef 5-pack (same product; Umall lists 104g/106g). Woolworths shelf price not shown on page. A second Umall listing (master-kong-braised-beef-noodles-104g-x-5-packs) was previously seen at $4.39 (asiangroceronline mirror showed $4.19 sale/$5.49 regular, out of stock) - not re-verified, so only the verified $5.69 listing is in store_prices. Rating is Ramen Rater #1504 (EAN 6900873058624); #629 also 4.25. Single bowl 110g is $1.69 at Umall (different format).",
+  "confidence": "medium"
+ },
+ {
+  "id": "master-kong-spicy-beef",
+  "brand": "Master Kong (Kang Shi Fu)",
+  "name": "Master Kong Hot & Spicy Beef Noodle Soup (康师傅香辣牛肉面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 104,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.39
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/kang-shi-fu-hot-spicy-beef-flavour-instant-noodles-104g-x-5-packs",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 5.39,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/kang-shi-fu-hot-spicy-beef-flavour-instant-noodles-104g-x-5-packs",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": 2077,
+   "protein_g": 8.8,
+   "fat_g": 24.8,
+   "sat_fat_g": null,
+   "carbs_g": 60.2,
+   "sugars_g": null,
+   "sodium_mg": 2080
+  },
+  "nutrition_source": "https://www.asiamarket.ie/ksf-spicy-beef-flavoured-noodle-99g.html",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2016/11/16/2244-kang-shi-fu-artificial-spicy-beef-flavour",
+  "spice": 2,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Spicy chilli",
+  "notes": "Non-AU retailer data (asiamarket.ie, per 100g: 1997kJ, 8.5P, 23.8F, 57.9C, salt 5g) multiplied by 1.04 for 104g pack; sodium derived from salt x400. Sat fat and sugars not published. A single 127g Master Kong Spicy Beef pack is also $2.79 at Umall (master-kang-spicy-beef-instant-noodles-127g).",
+  "confidence": "low"
+ },
+ {
+  "id": "master-kong-seafood",
+  "brand": "Master Kong (Kang Shi Fu)",
+  "name": "Kang Shi Fu Seafood Noodle Soup (康师傅海鲜面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 98,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 4.39
+  },
+  "stores": [
+   "Umall",
+   "Woolworths"
+  ],
+  "price_source": "https://www.umall.com.au/products/kang-shi-fu-seafood-flavor-instant-noodles-98g-x-5-packs",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 4.39,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/kang-shi-fu-seafood-flavor-instant-noodles-98g-x-5-packs",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": 1860,
+   "protein_g": 9.3,
+   "fat_g": 18.4,
+   "sat_fat_g": 8.8,
+   "carbs_g": 58.6,
+   "sugars_g": 1.9,
+   "sodium_mg": 1830
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=6040603",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2015/01/27/1572-master-kong-seafood/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Seafood",
+  "notes": "Nutrition per 98g serve from Woolworths NZ label for the same stockcode (6040603) that Woolworths AU lists as KSF Seafood 5-pack (AU page nutrition not fetched). Umall price verified via search/suggest.json. Ramen Rater #1572 = 3.75; #1649 (Master Kong Seafood Flavour cooking noodles) = 4.25.",
+  "confidence": "medium"
+ },
+ {
+  "id": "master-kong-pickled-cabbage-beef",
+  "brand": "Master Kong (Kang Shi Fu)",
+  "name": "Kang Shi Fu Pickled Vegetable Beef Noodle Soup (康师傅老坛酸菜牛肉面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 117,
+  "price_aud": null,
+  "multipack": {
+   "count": 30,
+   "price_aud": 28.29
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-117g-x-5-packs-x-6-sets-box",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 28.29,
+    "count": 30,
+    "url": "https://www.umall.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-117g-x-5-packs-x-6-sets-box",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4,
+  "rating_source": "https://www.theramenrater.com/2025/12/11/5391-kang-shi-fu-artificial-beef-flavor-with-pickled-vegetables-united-states/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Pickled & sour",
+  "notes": "Umall sells only the 30-pack carton (6 x 5 packs of 117g), about $0.94/pack; no single 5-pack found. Nutrition not found. Rating is the US cup/bowl version (#5391, 4.0) and may differ slightly from the Chinese packet; Ramen Rater also reviewed the sauerkraut bowl (#3412). Spice level is a judgement call (mild chilli).",
+  "confidence": "low"
+ },
+ {
+  "id": "tang-daren-seafood-tonkotsu",
+  "brand": "Tang Daren (Uni-President Soup Daren)",
+  "name": "Tang Daren Seafood Tonkotsu Ramen (汤达人海鲜豚骨拉面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 113,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 8.59
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/tang-daren-seafood-tonkotsu-ramen-113g-x-5-packs",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 8.59,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/tang-daren-seafood-tonkotsu-ramen-113g-x-5-packs",
+    "checked": "2026-12-07",
+    "on_special": true
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.75,
+  "rating_source": "https://www.theramenrater.com/2026/09/10/5658-tang-master-pork-bone-japanese-rich-broth-ramen-noodle-china/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Seafood",
+  "notes": "Umall shows $8.59 marked down from $9.89; page says out of stock with pre-order. Rating is for the sister variant Tang Master Pork Bone Japanese Rich Broth (#5658, 4.75), NOT the seafood tonkotsu itself - treat as indicative only. Nutrition not published on Umall and no label found. Other Umall Tang Daren items: Borscht bowl 136g $3.89, Volcano Spicy Tonkotsu cup 90g $2.39, Korean Spicy Beef bowl 136g $3.59.",
+  "confidence": "low"
+ },
+ {
+  "id": "jinmailang-lanzhou-beef",
+  "brand": "Jinmailang (今麦郎)",
+  "name": "Jinmailang Ramen Fan Lanzhou Beef Noodle Soup (今麦郎拉面范兰州牛肉面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 125,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 6.19
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/jinmailang-ramen-fan-lanzhou-beef-noodle-soup-5-125g-pack-hand-pulled-style-instant-noodles",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 6.19,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/jinmailang-ramen-fan-lanzhou-beef-noodle-soup-5-125g-pack-hand-pulled-style-instant-noodles",
+    "checked": "2026-12-07",
+    "on_special": true
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Beef",
+  "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59.",
+  "confidence": "low"
+ },
+ {
+  "id": "baixiang-pork-bone-soup",
+  "brand": "Baixiang (白象)",
+  "name": "Baixiang Signature Pork Bone Soup Instant Noodles (白象招牌猪骨汤面)",
+  "origin": "China",
+  "format": "bowl",
+  "net_weight_g": 108,
+  "price_aud": 2.09,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/white-elephant-signature-pork-bone-soup-flavour-instant-noodles-108g",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 2.09,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/white-elephant-signature-pork-bone-soup-flavour-instant-noodles-108g",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": 2065,
+   "protein_g": 10.7,
+   "fat_g": 21.4,
+   "sat_fat_g": 10.7,
+   "carbs_g": 64.3,
+   "sugars_g": 3,
+   "sodium_mg": 2290
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/products/bai-xiang-artificial-pork-bone-soup-noodle-bowl-108g",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Pork",
+  "notes": "UK retailer per-100g (1911.7kJ, 9.9P, 19.8F, 9.9 sat, 59.5C, 2.8 sugars, salt 5.3g) x1.08; sodium = salt x400 x1.08. A second UK source (tradewindsorientalshop) gives similar values (1879kJ, 19.5F). Umall handle is white-elephant-...; page name Baixiang Signature Pork Bone Soup. Other Umall Baixiang: Old Hen Soup 116g $2.89, Lamb Soup 103g x5 $5.49, Braised Beef 107g x5 $5.69, Spicy Beef cup 102g $2.39. No Ramen Rater review found.",
+  "confidence": "low"
+ },
+ {
+  "id": "uni-president-braised-beef",
+  "brand": "Uni-President (统一)",
+  "name": "Uni-President Braised Beef Instant Noodles (统一红烧牛肉面)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 100,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.49
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/uni-president-braised-beef-instant-noodles-5-x-100g",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 5.49,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/uni-president-braised-beef-instant-noodles-5-x-100g",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Beef",
+  "notes": "Umall listing verified. No label for this exact SKU found; nearest data is Unif 100 Roasted Beef 103g (tuktukmart.co.uk: 1938kJ, 22.2g fat, 10.2g sat per 100g) which is a different product so not used. No matching Ramen Rater review. Other Umall Uni-President: Spicy Beef 97g x5 $5.29, Tomato King Beef 126g x5 $8.59.",
+  "confidence": "low"
+ },
+ {
+  "id": "wei-lih-zha-jiang-mian",
+  "brand": "Wei Lih (维力)",
+  "name": "Wei Lih Jah Jan Mien Instant Noodles with Soybean Paste (维力炸酱面)",
+  "origin": "Taiwan",
+  "format": "packet",
+  "net_weight_g": 90,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 6.09
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/wei-lih-jah-jan-mien-instant-noodles-5-packs",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 6.09,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/wei-lih-jah-jan-mien-instant-noodles-5-packs",
+    "checked": "2026-12-07",
+    "on_special": true
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": 1872,
+   "protein_g": 8.4,
+   "fat_g": 25.2,
+   "sat_fat_g": 11.7,
+   "carbs_g": 45,
+   "sugars_g": 1.1,
+   "sodium_mg": 1440
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/products/wei-lih-jah-jan-mien-slightly-spicy-and-salty-flavour-instant-noodles-450g-5x90g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2011/02/01/re-review-wei-lihjah-jan-mien-instant-noodles-with-fried-soybeans-paste",
+  "spice": 1,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "Black bean",
+  "notes": "Umall clearance $6.09 for 5 packs, out of stock / pre-order. Nutrition from UK retailer per-100g (2080kJ, 9.3P, 28F, 13 sat, 50C, 1.2 sugars, salt 4g) x0.9 for 90g noodle block; sodium = salt x400 x0.9. Rating is the 2011 pack re-review (3.75); Ramen Rater gave the Wei Lih Jah Jan Men bowl (#1727) 5.0 and later called the pack an honorary mention in his Top Ten Taiwan 2025. Eaten as noodles with paste sachet plus a small soup. Vegetarian status unverified (UK listing unsure).",
+  "confidence": "medium"
+ },
+ {
+  "id": "doll-fried-noodle-chilli-sauce",
+  "brand": "Doll (公仔面)",
+  "name": "Doll Fried Noodle Chilli Sauce Flavour (公仔炒面 辣椒酱味)",
+  "origin": "Hong Kong",
+  "format": "packet",
+  "net_weight_g": 112,
+  "price_aud": 2.69,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/doll-fried-noodle-chilli-sauce-flavour-112g",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 2.69,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/doll-fried-noodle-chilli-sauce-flavour-112g",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2020/08/26/3593-doll-fried-noodle-chili-sauce-flavour-hong-kong",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "stir-fry",
+  "flavour": "Spicy chilli",
+  "notes": "Swap-in: Doll Sesame Oil packet was not found on Umall search (Umall Doll range is stir-fried noodles and mini bowls). Reference for the original Doll Sesame Oil (100g, HK): 471kcal/1971kJ, 9.8P, 22.2F, 14.4 sat, 58C, 2.0 sugars, ~1833mg Na per pack (sayweee.com/en/product/Doll-Instant-Noodle-Sesame-Oil-Flv-5-Packs/2113780), Ramen Rater #3900 = 4.0 - add as a separate record only if AU stock is confirmed. No nutrition found for the chilli sauce fried noodle. Other Umall Doll: Soybean Paste Stir-Fried 104g $2.69, Black Pepper Beef Stir-Fried Noodles King 107g $2.19, Seafood Oyster Sauce 118g $2.19.",
+  "confidence": "low"
+ },
+ {
+  "id": "haidilao-sesame-paste-noodle-sheets",
+  "brand": "Haidilao (海底捞)",
+  "name": "Haidilao Red Chilli Oil Noodle Sheets - Sesame Paste Flavour (海底捞麻酱红油面皮)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 117,
+  "price_aud": null,
+  "multipack": {
+   "count": 4,
+   "price_aud": 9.19
+  },
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/collections/noodles-vermicelli/new30",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 9.19,
+    "count": 4,
+    "url": "https://www.umall.com.au/collections/noodles-vermicelli/new30",
+    "checked": "2026-12-07",
+    "on_special": false
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 1,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "Savoury & soy",
+  "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json).",
+  "confidence": "low"
+ },
+ {
+  "id": "haohuanluo-luosifen-crayfish",
+  "brand": "Haohuanluo (好欢螺)",
+  "name": "Haohuanluo Liuzhou River Snail Rice Noodles - Spicy Crayfish (好欢螺柳州螺蛳粉 小龙虾味)",
+  "origin": "China",
+  "format": "packet",
+  "net_weight_g": 300,
+  "price_aud": 4.99,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "price_source": "https://www.umall.com.au/products/haohuanluo-liuzhou-river-snail-rice-noodles-crawfish-flavor-320g",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 4.99,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/haohuanluo-liuzhou-river-snail-rice-noodles-crawfish-flavor-320g",
+    "checked": "2026-12-07",
+    "on_special": true
+   }
+  ],
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 2,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Spicy chilli",
+  "notes": "Umall clearance $4.99 (was $5.29); out of stock / pre-order. Page title says 300g, URL says 320g. Nutrition left null: two sources conflict (joybuy.co.uk 300g crayfish: 1084kJ, 19.3F, 30.4C, 5.5P, salt 1.06g per 100g; tokopoint 320g crayfish: 1400kJ, 16.9F, 39C, 6.8P, salt 4.9g per 100g) and it is unclear whether values are per 100g dry kit or prepared. No Ramen Rater review of Haohuanluo; other luosifen he scored: Liu Quan 3.25, Luosiking 3.75, Happysnail crayfish 0.0 (smell). Contains river snail extract, peanuts, soy, wheat-free rice noodles. Other Umall luosifen: Li Ziqi 335g $5.39, Luo Ba Wang 315g $4.49.",
+  "confidence": "low"
+ }
+]

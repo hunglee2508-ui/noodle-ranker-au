@@ -1,0 +1,484 @@
+[
+  {
+    "id": "nongshim-shin-ramyun-black",
+    "price_aud": 3.65,
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/868308",
+    "nutrition_per_pack": {
+      "energy_kj": 2275,
+      "protein_g": 11.6,
+      "fat_g": 15.6,
+      "sat_fat_g": 7.7,
+      "carbs_g": 88.4,
+      "sugars_g": 5.3,
+      "sodium_mg": 1950
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/868308",
+    "notes": "Woolworths AU per-100g (1750kJ, 8.9P, 12.0F, 5.9sat, 68C, 4.1sug, 1500mg Na) x1.3 for 130g pack. Page's own serving size field looked wrong (503g) so per-100g used. Price from Woolworths search API.",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-soon-veggie-ramyun",
+    "vegetarian": true,
+    "nutrition_per_pack": {
+      "energy_kj": 2015,
+      "protein_g": 10.1,
+      "fat_g": 15.7,
+      "sat_fat_g": 7.6,
+      "carbs_g": 75,
+      "sugars_g": 3.4,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://www.fitatu.com/catalog/a/nongshim-veggie-ramyun-noodle-soup-gourmet-mild-112g--110497704",
+    "notes": "Non-AU data. Fitatu per-100g (430kcal, 9P, 14F, 6.8sat, 67C, 3sug) x1.12 for 112g; kJ derived from kcal x4.184. Sodium not found. Vegan per Woolworths NZ listing (100% vegan ingredients).",
+    "confidence": "low"
+  },
+  {
+    "id": "samyang-buldak-2x-spicy",
+    "nutrition_per_pack": {
+      "energy_kj": 2218,
+      "protein_g": 13,
+      "fat_g": 17,
+      "sat_fat_g": 7,
+      "carbs_g": 82,
+      "sugars_g": 7,
+      "sodium_mg": 1520
+    },
+    "nutrition_source": "https://baldivis.spudshed.com.au/lines/samyang-ramen-extra-hot-chicken-5x140g",
+    "notes": "AU retailer label, per 140g serve (1 pack). Spudshed listed $9.49 for 5x140g but not verified as a major-supermarket price, so omitted.",
+    "confidence": "high"
+  },
+  {
+    "id": "samyang-buldak-cheese",
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 12.5
+    },
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/66969",
+    "nutrition_per_pack": {
+      "energy_kj": 2230,
+      "protein_g": 12.6,
+      "fat_g": 18.2,
+      "sat_fat_g": 7.4,
+      "carbs_g": 77,
+      "sugars_g": 7.8,
+      "sodium_mg": 1470
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/66969",
+    "notes": "Woolworths AU label per 140g serve (1 pack). 5-pack $12.50 via Woolworths search API.",
+    "confidence": "high"
+  },
+  {
+    "id": "paldo-bibim-men",
+    "nutrition_per_pack": {
+      "energy_kj": 2217,
+      "protein_g": 9,
+      "fat_g": 19,
+      "sat_fat_g": 9,
+      "carbs_g": 80,
+      "sugars_g": 12,
+      "sodium_mg": 1230
+    },
+    "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-vegan-bibimmen-noodles-5-ct-22-95-oz-bag/409748",
+    "notes": "US label per 130g pack (530kcal). kJ derived from kcal x4.184. UK label differs slightly (2405kJ, 23.7g fat per 130g). Not AU label.",
+    "confidence": "low"
+  },
+  {
+    "id": "paldo-jjajangmen",
+    "nutrition_per_pack": {
+      "energy_kj": 2427,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://android.fatsecret.com/calories-nutrition/paldo/jjajangmen",
+    "notes": "Only 580kcal per 200g container found (fatsecret, user-submitted); kJ derived. Woolworths marketplace sells 4x200g at $9.69 (Umall Australia) but page had no nutrition table.",
+    "confidence": "low"
+  },
+  {
+    "id": "indomie-mi-goreng-hot-spicy",
+    "multipack": {
+      "count": 5,
+      "price_aud": 4.2
+    },
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/742102",
+    "nutrition_per_pack": {
+      "energy_kj": 1630,
+      "protein_g": 8.4,
+      "fat_g": 16.8,
+      "sat_fat_g": null,
+      "carbs_g": 51.5,
+      "sugars_g": 7.8,
+      "sodium_mg": 906
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/742102",
+    "notes": "Woolworths AU table per serve (1 pack, ~170g prepared; 5x80g pack). Page's saturated fat value is inconsistent (higher than total fat) so sat fat left null; total fat 16.8g looks consistent with energy. Single-pack price is $1.00-ish at some stores but not verified.",
+    "confidence": "medium"
+  },
+  {
+    "id": "mama-pork-flavour",
+    "net_weight_g": 90,
+    "multipack": {
+      "count": 5,
+      "price_aud": 5.75
+    },
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=mama%20noodles&pageSize=8",
+    "nutrition_per_pack": {
+      "energy_kj": 1679,
+      "protein_g": 7.4,
+      "fat_g": 17.2,
+      "sat_fat_g": 8.3,
+      "carbs_g": 53.9,
+      "sugars_g": 3.4,
+      "sodium_mg": 1764
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/482811/mama-instant-noodles-jumbo-pack-pork-flavour",
+    "notes": "Data is for the Woolworths 90g Jumbo pork pack (per serve = whole pack as prepared). 5x90g pack was on special $3.50 (was $5.75). If the app's pack is the smaller 55-60g size, scale down (US label 60g: 280kcal, 1330-1380mg Na).",
+    "confidence": "medium"
+  },
+  {
+    "id": "prima-taste-singapore-laksa-la-mian",
+    "net_weight_g": 185,
+    "nutrition_per_pack": {
+      "energy_kj": 2915,
+      "protein_g": 17.8,
+      "fat_g": 32.6,
+      "sat_fat_g": 24.6,
+      "carbs_g": 82.3,
+      "sugars_g": 5.6,
+      "sodium_mg": 2178
+    },
+    "nutrition_source": "https://omni.fairprice.com.sg/product/prima-taste-la-mian-laksa-4s-x-185g-13014957",
+    "notes": "Singapore FairPrice label per 185g pack (694kcal). US label lists 2 servings x 350kcal, consistent. Not AU label.",
+    "confidence": "medium"
+  },
+  {
+    "id": "trident-thai-chicken-noodle-soup",
+    "price_aud": 1.25,
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=trident%20noodle%20soup&pageSize=8",
+    "notes": "Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values.",
+    "confidence": "medium"
+  },
+  {
+    "id": "indomie-mi-goreng-cup",
+    "price_aud": 1.9,
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/358075",
+    "nutrition_per_pack": {
+      "energy_kj": 1424,
+      "protein_g": 5.2,
+      "fat_g": 15.5,
+      "sat_fat_g": 6.9,
+      "carbs_g": 45,
+      "sugars_g": 8.6,
+      "sodium_mg": 672
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/358075",
+    "notes": "Woolworths AU, 75g cup, serve ~160g prepared = 1 cup. Page showed sodium 70mg per serve (typo) vs 420mg/100g; 672mg derived from 420mg x1.6.",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-ansungtangmyun",
+    "brand": "Nongshim",
+    "name": "Ansungtangmyun",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/2011/12/04/598-nong-shim-ansungtangmyun-hot-spicy-noodle-soup/",
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Ramen Rater re-review 3.75/5 (Korean-made, 2011). Not found at Woolworths. No AU price or nutrition found.",
+    "confidence": "low"
+  },
+  {
+    "id": "ottogi-cheese-ramen",
+    "brand": "Ottogi",
+    "name": "Cheese Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 111,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 8.59
+    },
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=ottogi&pageSize=10",
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/2016/01/07/1892-ottogi-cheese-ramen/",
+    "spice": null,
+    "vegetarian": null,
+    "notes": "4x111g $8.59 on Woolworths Everyday Market (third-party seller). Product page had no nutrition table. Ramen Rater 4.0/5 (2016).",
+    "confidence": "medium"
+  },
+  {
+    "id": "indomie-soto-mie",
+    "brand": "Indomie",
+    "name": "Soto Mie",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": 1.5,
+    "rating_source": "https://www.theramenrater.com/2010/08/09/indomie-instant-noodles-soto-mie-flavour/",
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Ramen Rater 1.5/5 (2010 review, formulation may have changed). No AU price or nutrition found; not in Woolworths Indomie search results.",
+    "confidence": "low"
+  },
+  {
+    "id": "mi-sedaap-mi-goreng",
+    "brand": "Mi Sedaap",
+    "name": "Mi Goreng",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 3
+    },
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=mi%20sedaap&pageSize=10",
+    "nutrition_per_pack": {
+      "energy_kj": 1800,
+      "protein_g": 9,
+      "fat_g": 18,
+      "sat_fat_g": 7.2,
+      "carbs_g": 57.6,
+      "sugars_g": 5.4,
+      "sodium_mg": 1170
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/486800",
+    "taste_rating": 4.75,
+    "rating_source": "https://www.theramenrater.com/2011/10/29/556-wings-food-mie-sedaap-mi-goreng-perisa-asli/",
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Woolworths 5-pack $3.00. Nutrition per serve (180g prepared, 5 servings per 5-pack = 1 pack). Pack net weight not shown on page. Rating is for 2011 Indonesian 'Perisa Asli' review, extracted by summariser, verify.",
+    "confidence": "medium"
+  },
+  {
+    "id": "mykuali-penang-red-tom-yum-goong",
+    "brand": "MyKuali",
+    "name": "Penang Red Tom Yum Goong",
+    "origin": "Malaysia",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [
+      "Asian grocers"
+    ],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": 2.5,
+    "rating_source": "https://www.theramenrater.com/2021/06/14/mykuali-tyg-new-formulation/",
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Ramen Rater 2.5/5 for 2021 new formulation (older formulations rated higher in earlier reviews). Not stocked at Woolworths (search 0 results). No price or nutrition found.",
+    "confidence": "low"
+  },
+  {
+    "id": "maggi-2-minute-curry",
+    "brand": "Maggi",
+    "name": "2 Minute Noodles Curry",
+    "origin": "Australia",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/2017/03/22/2386-maggi-2-minute-noodles-curry-flavour/",
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Ramen Rater 4.0/5 is for the Fiji-made 2-Minute Curry (2017), not confirmed to be the AU version. Woolworths search for Maggi 2 Minute curry returned 0 results.",
+    "confidence": "low"
+  },
+  {
+    "id": "woolworths-chicken-instant-noodles",
+    "brand": "Woolworths Essentials",
+    "name": "Chicken Flavoured Noodle Soup",
+    "origin": null,
+    "format": "packet",
+    "net_weight_g": 50,
+    "price_aud": 0.55,
+    "multipack": null,
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/6017833",
+    "nutrition_per_pack": {
+      "energy_kj": 620,
+      "protein_g": 10,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": 28.8,
+      "sugars_g": 10,
+      "sodium_mg": 2680
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6017833",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found).",
+    "confidence": "low"
+  },
+  {
+    "id": "aldi-instant-noodles-chicken",
+    "brand": "Aldi",
+    "name": "Instant Noodles Chicken",
+    "origin": null,
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [
+      "Aldi"
+    ],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Nothing found (Aldi site not searchable in budget).",
+    "confidence": "low"
+  },
+  {
+    "id": "nissin-cup-noodles-seafood",
+    "brand": "Nissin",
+    "name": "Cup Noodles Seafood",
+    "origin": null,
+    "format": "cup",
+    "net_weight_g": 104,
+    "price_aud": 7.8,
+    "multipack": null,
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=nissin%20cup%20noodles&pageSize=10",
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": 4.5,
+    "rating_source": "https://www.theramenrater.com/2024/06/28/4894-nissin-cup-noodles-seafood-flavour-singapore/",
+    "spice": null,
+    "vegetarian": false,
+    "notes": "Woolworths marketplace listing 'Seafood Flavour Big Cup 104g' $7.80 (third-party, likely imported, price unreliable). Rating is the Singapore version (2024). Standard 74g/72g Spicy Seafood cup is $2.99 marketplace. No nutrition found. Seafood ingredient assumed from name.",
+    "confidence": "low"
+  },
+  {
+    "id": "indomie-mi-goreng-satay",
+    "brand": "Indomie",
+    "name": "Mi Goreng Satay",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": null,
+    "vegetarian": null,
+    "notes": "Rating 5.0 extracted from the 2011 re-review by a summariser, verify before use. Not in Woolworths Indomie search results; no AU price or nutrition found. (Rating removed: unverified)",
+    "confidence": "low"
+  },
+  {
+    "id": "samyang-buldak-habanero-lime",
+    "brand": "Samyang",
+    "name": "Buldak Habanero Lime",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 135,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 12.5
+    },
+    "stores": [
+      "Woolworths"
+    ],
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/6057431",
+    "nutrition_per_pack": {
+      "energy_kj": 2130,
+      "protein_g": 14,
+      "fat_g": 14,
+      "sat_fat_g": 5.9,
+      "carbs_g": 83,
+      "sugars_g": 8,
+      "sodium_mg": 1580
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6057431",
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/2023/03/04/4404-samyang-foods-habanero-lime-buldak-artificial-spicy-chicken-flavor-ramen-united-states/",
+    "spice": null,
+    "vegetarian": false,
+    "notes": "Woolworths 5x135g $12.50, AU label per 135g serve (protein equals fat on page, minor doubt). Ramen Rater 3.75/5 (US version, 2023).",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-champong",
+    "brand": "Nongshim",
+    "name": "Champong",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [],
+    "price_source": null,
+    "nutrition_per_pack": null,
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": null,
+    "vegetarian": false,
+    "notes": "Rating 5.0 extracted from 2016 review (#2094) by a summariser, verify. Not seen in first 9 Woolworths Nongshim results (list was truncated). No AU price or nutrition found. Seafood flavour so non-vegetarian assumed. (Rating removed: unverified)",
+    "confidence": "low"
+  }
+]

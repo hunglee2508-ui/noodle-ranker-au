@@ -1,0 +1,267 @@
+[
+ {
+  "id": "nongshim-shin-ramyun",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "nongshim-shin-ramyun-black",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "nongshim-neoguri",
+  "style": "soup",
+  "flavour": "Seafood"
+ },
+ {
+  "id": "nongshim-chapagetti",
+  "style": "stir-fry",
+  "flavour": "Black bean"
+ },
+ {
+  "id": "nongshim-ansungtangmyun",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "nongshim-kimchi-ramyun",
+  "style": "soup",
+  "flavour": "Kimchi"
+ },
+ {
+  "id": "nongshim-soon-veggie-ramyun",
+  "style": "soup",
+  "flavour": "Vegetable"
+ },
+ {
+  "id": "samyang-buldak-hot-chicken",
+  "style": "stir-fry",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "samyang-buldak-2x-spicy",
+  "style": "stir-fry",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "samyang-buldak-carbonara",
+  "style": "stir-fry",
+  "flavour": "Cheese & creamy"
+ },
+ {
+  "id": "samyang-buldak-cheese",
+  "style": "stir-fry",
+  "flavour": "Cheese & creamy"
+ },
+ {
+  "id": "samyang-ramen-original",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "ottogi-jin-ramen-mild",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "ottogi-jin-ramen-hot",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "ottogi-yeul-ramen",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "ottogi-cheese-ramen",
+  "style": "soup",
+  "flavour": "Cheese & creamy"
+ },
+ {
+  "id": "paldo-bibim-men",
+  "style": "dry",
+  "flavour": "Sweet & sour chilli"
+ },
+ {
+  "id": "paldo-jjajangmen",
+  "style": "stir-fry",
+  "flavour": "Black bean"
+ },
+ {
+  "id": "indomie-mi-goreng-original",
+  "style": "dry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "indomie-mi-goreng-hot-spicy",
+  "style": "dry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "indomie-mi-goreng-bbq-chicken",
+  "style": "dry",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "indomie-mi-goreng-rendang",
+  "style": "dry",
+  "flavour": "Beef"
+ },
+ {
+  "id": "indomie-soto-mie",
+  "style": "soup",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "mi-sedaap-mi-goreng",
+  "style": "dry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "mama-tom-yum-shrimp-creamy",
+  "style": "soup",
+  "flavour": "Tom yum"
+ },
+ {
+  "id": "mama-pork-flavour",
+  "style": "soup",
+  "flavour": "Pork"
+ },
+ {
+  "id": "mykuali-penang-white-curry",
+  "style": "soup",
+  "flavour": "Curry & laksa"
+ },
+ {
+  "id": "mykuali-penang-red-tom-yum-goong",
+  "style": "soup",
+  "flavour": "Tom yum"
+ },
+ {
+  "id": "prima-taste-singapore-laksa-la-mian",
+  "style": "soup",
+  "flavour": "Curry & laksa"
+ },
+ {
+  "id": "nissin-demae-ramen-sesame-oil",
+  "style": "soup",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "nissin-cup-noodles-chicken",
+  "style": "soup",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "nissin-ufo-yakisoba",
+  "style": "stir-fry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "myojo-ippei-chan-yakisoba",
+  "style": "stir-fry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "nissin-raoh-tonkotsu",
+  "style": "soup",
+  "flavour": "Pork"
+ },
+ {
+  "id": "a-sha-original-dry-noodles",
+  "style": "dry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "koka-tom-yum",
+  "style": "soup",
+  "flavour": "Tom yum"
+ },
+ {
+  "id": "maggi-2-minute-chicken",
+  "style": "soup",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "maggi-2-minute-beef",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "maggi-2-minute-curry",
+  "style": "soup",
+  "flavour": "Curry & laksa"
+ },
+ {
+  "id": "maggi-2-minute-oriental",
+  "style": "soup",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "maggi-fusian-teriyaki-cup",
+  "style": "soup",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "fantastic-chicken-noodle-cup",
+  "style": "soup",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "fantastic-beef-noodle-cup",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "suimin-chicken-noodle-cup",
+  "style": "soup",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "trident-thai-chicken-noodle-soup",
+  "style": "soup",
+  "flavour": "Chicken",
+  "origin": "Australia"
+ },
+ {
+  "id": "coles-chicken-instant-noodles",
+  "style": "soup",
+  "flavour": "Chicken",
+  "origin": "Store brand"
+ },
+ {
+  "id": "woolworths-chicken-instant-noodles",
+  "style": "soup",
+  "flavour": "Chicken",
+  "origin": "Store brand"
+ },
+ {
+  "id": "nongshim-shin-cup",
+  "style": "soup",
+  "flavour": "Beef"
+ },
+ {
+  "id": "indomie-mi-goreng-cup",
+  "style": "dry",
+  "flavour": "Savoury & soy"
+ },
+ {
+  "id": "mamee-monster-noodle-snack-chicken",
+  "style": "snack",
+  "flavour": "Chicken"
+ },
+ {
+  "id": "nissin-cup-noodles-seafood",
+  "style": "soup",
+  "flavour": "Seafood",
+  "origin": "Japan"
+ },
+ {
+  "id": "samyang-buldak-habanero-lime",
+  "style": "stir-fry",
+  "flavour": "Chicken",
+  "spice": 2
+ }
+]

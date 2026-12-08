@@ -1,0 +1,630 @@
+[
+ {
+  "id": "indomie-mi-goreng-original",
+  "brand": "Indomie",
+  "name": "Mi Goreng Original",
+  "origin": "Indonesia",
+  "format": "packet",
+  "net_weight_g": 85,
+  "price_aud": 0.65,
+  "multipack": {
+   "count": 5,
+   "price_aud": 3.95
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "IGA",
+   "Asian grocers",
+   "Amazon AU"
+  ],
+  "price_source": "https://buywisely.com.au/product/indomie-mi-goreng-instant-noodles-85g- (lowest single $0.65 Chang Market); 5pk $3.95 https://www.arcasiangrocer.com.au/products/indomie-mi-goreng-noodles-5p",
+  "nutrition_per_pack": {
+   "energy_kj": 1661,
+   "protein_g": 7.8,
+   "fat_g": 17.2,
+   "sat_fat_g": 8.3,
+   "carbs_g": 52.4,
+   "sugars_g": 6.0,
+   "sodium_mg": 777
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5006409_ea_000 (NZ label, per 85g pack)",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/definitive-guide-to-indomie-mi-goreng/ (Ramen Rater 5.0 for Mi Goreng)",
+  "spice": 1,
+  "vegetarian": false,
+  "notes": "Supermarket 5pk often 2 for $7 at Coles; Asian grocer 40-box cheapest. Nutrition from NZ label, AU label may differ slightly.",
+  "confidence": "medium"
+ },
+ {
+  "id": "indomie-mi-goreng-hot-spicy",
+  "brand": "Indomie",
+  "name": "Mi Goreng Hot & Spicy",
+  "origin": "Indonesia",
+  "format": "packet",
+  "net_weight_g": 80,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Woolworths",
+   "Coles",
+   "Asian grocers",
+   "Amazon AU"
+  ],
+  "price_source": "not found for single pack; Amazon AU 40x80g listed on https://www.ozbargain.com.au/product/indomie-mi-goreng",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": 4.0,
+  "rating_source": "https://theramenrater.com/tag/indonesia-2/page/8 (#49 Hot Fried Noodles, 4 stars, old review)",
+  "spice": 3,
+  "vegetarian": false,
+  "notes": "Weight 80g per FairPrice listing.",
+  "confidence": "low"
+ },
+ {
+  "id": "indomie-mi-goreng-bbq-chicken",
+  "brand": "Indomie",
+  "name": "Mi Goreng BBQ Chicken",
+  "origin": "Indonesia",
+  "format": "packet",
+  "net_weight_g": 85,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Amazon AU",
+   "Asian grocers"
+  ],
+  "price_source": "not found; Amazon AU 5x80g $3.20 deal (expired) https://www.ozbargain.com.au/product/indomie-mi-goreng",
+  "nutrition_per_pack": {
+   "energy_kj": 1620,
+   "protein_g": 7.4,
+   "fat_g": 17.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 50.8,
+   "sugars_g": 6.1,
+   "sodium_mg": 869
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5318299_ea_000pns (NZ label, per 85g pack)",
+  "taste_rating": 4.0,
+  "rating_source": "https://theramenrater.com/tag/indonesia-2/page/8 (4 stars, BBQ chicken entry, old review)",
+  "spice": 1,
+  "vegetarian": false,
+  "notes": "Rating attribution from snippet; verify.",
+  "confidence": "low"
+ },
+ {
+  "id": "indomie-mi-goreng-rendang",
+  "brand": "Indomie",
+  "name": "Mi Goreng Rendang",
+  "origin": "Indonesia",
+  "format": "packet",
+  "net_weight_g": 91,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.5
+  },
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://asianpantry.com.au/products/indomie-rendang-instant-noodle (5pk $5.50)",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "Ramen Rater reviewed (#75, #715, #4719) but star value not retrieved: https://www.theramenrater.com/tag/mi-instan",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Weight 91g per Asian Pantry listing.",
+  "confidence": "low"
+ },
+ {
+  "id": "indomie-soto-mie",
+  "brand": "Indomie",
+  "name": "Soto Mie (soup)",
+  "origin": "Indonesia",
+  "format": "packet",
+  "net_weight_g": 78,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "not found for AU",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 1,
+  "vegetarian": null,
+  "notes": "78g per FairPrice SG listing; not confirmed sold at AU supermarkets.",
+  "confidence": "low"
+ },
+ {
+  "id": "mi-sedaap-mi-goreng",
+  "brand": "Mi Sedaap",
+  "name": "Mi Goreng Original",
+  "origin": "Indonesia",
+  "format": "packet",
+  "net_weight_g": 91,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "not found for AU",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found (only cup version: https://www.woolworths.co.nz/shop/productdetails?stockcode=944183)",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 1,
+  "vegetarian": null,
+  "notes": "Pack weight 90-91g (PAK'nSAVE NZ lists 5x90g). Ramen Rater reviewed Mi Sedaap mi goreng as Indomie rival; rating not retrieved.",
+  "confidence": "low"
+ },
+ {
+  "id": "mama-tom-yum-shrimp-creamy",
+  "brand": "Mama",
+  "name": "Shrimp Creamy Tom Yum",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 90,
+  "price_aud": 1.39,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/global-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": 1680,
+   "protein_g": 7.4,
+   "fat_g": 17.2,
+   "sat_fat_g": 8.8,
+   "carbs_g": 53.9,
+   "sugars_g": 3.4,
+   "sodium_mg": 1568
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/482810 (regular Shrimp Tom Yum jumbo 90g used as proxy; energy from https://www.grocerize.com.au/product/7757946847315)",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Nutrition is for regular (clear) Tom Yum, not Creamy. Coles/Woolworths sell regular Tom Yum 5pk 450g at $5.75.",
+  "confidence": "low"
+ },
+ {
+  "id": "mama-pork-flavour",
+  "brand": "Mama",
+  "name": "Pork Flavour",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 90,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 5.75
+  },
+  "stores": [
+   "Coles",
+   "Woolworths",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.grocerize.com.au/product/7757946880083/mama-noodles-pork-5-pack-450g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": false,
+  "notes": "Contains pork flavour.",
+  "confidence": "low"
+ },
+ {
+  "id": "mama-pad-kee-mao",
+  "brand": "Mama",
+  "name": "Pad Kee Mao (Drunken Noodles)",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [],
+  "price_source": "not found at AU retailers",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 2,
+  "vegetarian": null,
+  "notes": "Not found in AU search; may not be sold locally.",
+  "confidence": "low"
+ },
+ {
+  "id": "mykuali-penang-white-curry",
+  "brand": "MyKuali",
+  "name": "Penang White Curry",
+  "origin": "Malaysia",
+  "format": "packet",
+  "net_weight_g": 110,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "not found for AU",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2016/04/02/1989-mykuali-penang-white-curry-noodle-authentic-taste/ (5.0, 2016; later top ten)",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Contains milk (non-dairy creamer with caseinate). 4x110g packs.",
+  "confidence": "low"
+ },
+ {
+  "id": "mykuali-penang-red-tom-yum-goong",
+  "brand": "MyKuali",
+  "name": "Penang Red Tom Yum Goong",
+  "origin": "Malaysia",
+  "format": "packet",
+  "net_weight_g": 105,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "not found for AU",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 3,
+  "vegetarian": false,
+  "notes": "4x105g packs per retailers elsewhere.",
+  "confidence": "low"
+ },
+ {
+  "id": "prima-taste-singapore-laksa-la-mian",
+  "brand": "Prima Taste",
+  "name": "Singapore Laksa La Mian",
+  "origin": "Singapore",
+  "format": "packet",
+  "net_weight_g": 185,
+  "price_aud": 4.5,
+  "multipack": null,
+  "stores": [
+   "Woolworths",
+   "Coles",
+   "Amazon AU",
+   "Asian grocers"
+  ],
+  "price_source": "https://www.ozbargain.com.au/brand/prima-taste (Woolworths regular $4.50, specials $3.60-3.70)",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found (AU label)",
+  "taste_rating": null,
+  "rating_source": "not found; brand widely praised by Ramen Rater but star value not retrieved",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Weight 185g (178g for Curry). Contains prawn and milk.",
+  "confidence": "low"
+ },
+ {
+  "id": "mamee-chef-curry-laksa",
+  "brand": "Mamee",
+  "name": "Chef Curry Laksa Cup",
+  "origin": "Malaysia",
+  "format": "cup",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Woolworths"
+  ],
+  "price_source": "https://www.woolworths.com.au/shop/productdetails/841673/mamee-chef-curry-laksa-cup (price not shown)",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/841673",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Per 100g prepared: 4.2g fat, 1.5g protein (caloriecounter.com.au). Pack weight not found.",
+  "confidence": "low"
+ },
+ {
+  "id": "nissin-demae-ramen-sesame-oil",
+  "brand": "Nissin",
+  "name": "Demae Ramen Sesame Oil",
+  "origin": "Hong Kong",
+  "format": "packet",
+  "net_weight_g": 100,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Woolworths"
+  ],
+  "price_source": "https://www.woolworths.com.au/shop/productdetails/21997/nissin-noodle-soup-sesame-oil (price not shown on fetch)",
+  "nutrition_per_pack": {
+   "energy_kj": 1990,
+   "protein_g": 11.0,
+   "fat_g": 22.8,
+   "sat_fat_g": 14.8,
+   "carbs_g": 55.1,
+   "sugars_g": 2.0,
+   "sodium_mg": 1990
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/21997/nissin-noodle-soup-sesame-oil",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": false,
+  "notes": "AU Woolworths label. Contains sesame oil; vegetarian status unverified.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-cup-noodles-chicken",
+  "brand": "Nissin",
+  "name": "Cup Noodles Chicken",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 73,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Woolworths",
+   "Coles"
+  ],
+  "price_source": "not found; Coles Seafood cup 72g $2.80 for reference https://www.grocerize.com.au/product/7641948061779",
+  "nutrition_per_pack": {
+   "energy_kj": 1330,
+   "protein_g": 8.0,
+   "fat_g": 12.0,
+   "sat_fat_g": 5.3,
+   "carbs_g": 43.0,
+   "sugars_g": 3.7,
+   "sodium_mg": 1310
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=250290 (NZ label, per serve)",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": false,
+  "notes": "Nutrition NZ, AU label may differ; figures may be for prepared weight.",
+  "confidence": "low"
+ },
+ {
+  "id": "nissin-ufo-yakisoba",
+  "brand": "Nissin",
+  "name": "U.F.O. Yakisoba",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 128,
+  "price_aud": 5.39,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/instant-food/yakisoba",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": null,
+  "notes": "Japan import; one listing shows 123g at $9.49.",
+  "confidence": "low"
+ },
+ {
+  "id": "myojo-ippei-chan-yakisoba",
+  "brand": "Myojo",
+  "name": "Ippei-chan Yatai Yakisoba",
+  "origin": "Japan",
+  "format": "packet",
+  "net_weight_g": 127,
+  "price_aud": 5.39,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/instant-food/yakisoba (Soy Sauce Butter Mentaiko 127g)",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "not found",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": null,
+  "notes": "Several flavours (130g Salt Sauce also $5.39).",
+  "confidence": "low"
+ },
+ {
+  "id": "nissin-raoh-tonkotsu",
+  "brand": "Nissin",
+  "name": "Raoh Tonkotsu",
+  "origin": "Hong Kong",
+  "format": "packet",
+  "net_weight_g": 89,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 8.49
+  },
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "https://www.umall.com.au/collections/global-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": 1389,
+   "protein_g": 9.7,
+   "fat_g": 8.1,
+   "sat_fat_g": 3.8,
+   "carbs_g": 55.0,
+   "sugars_g": 2.2,
+   "sodium_mg": 2036
+  },
+  "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/nissin-raoh/Nissin Raoh Pack Tonkotsu Flavour Instant Noodle (Non Fried) (HK label, 332 kcal converted to kJ)",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": false,
+  "notes": "Non-fried noodle. Woolworths sells Nissin Tonkotsu Ramen 5pk (different product, 1840kJ/100g).",
+  "confidence": "medium"
+ },
+ {
+  "id": "a-sha-original-dry-noodles",
+  "brand": "A-Sha",
+  "name": "Tainan Original Dry Noodles",
+  "origin": "Taiwan",
+  "format": "packet",
+  "net_weight_g": 95,
+  "price_aud": null,
+  "multipack": {
+   "count": 5,
+   "price_aud": 9.89
+  },
+  "stores": [
+   "Costco",
+   "Asian grocers"
+  ],
+  "price_source": "https://asiangroceronline.com.au/products/a-sha-original-dry-noodles-95g-x-5-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://costco.com.au/A-SHA/A-Sha-Tainan-Style-Noodles-Original-12-x-95g/p/112020_BD (table columns unclear, not used)",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 0,
+  "vegetarian": null,
+  "notes": "Air-dried, sold at Costco AU 12x95g. Woolworths sells A-Sha Hot Ones cup 72g at $3.50.",
+  "confidence": "low"
+ },
+ {
+  "id": "koka-tom-yum",
+  "brand": "Koka",
+  "name": "Tom Yum",
+  "origin": "Singapore",
+  "format": "packet",
+  "net_weight_g": 85,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian grocers"
+  ],
+  "price_source": "not found for AU",
+  "nutrition_per_pack": {
+   "energy_kj": 1629,
+   "protein_g": 8.6,
+   "fat_g": 16.1,
+   "sat_fat_g": 7.4,
+   "carbs_g": 51.1,
+   "sugars_g": 4.8,
+   "sodium_mg": 1400
+  },
+  "nutrition_source": "https://www.tesco.com/groceries/en-GB/products/261626494 (UK label per 85g pack; sodium derived from 3.5g salt)",
+  "taste_rating": null,
+  "rating_source": "not found",
+  "spice": 2,
+  "vegetarian": false,
+  "notes": "Contains shrimp powder. AU availability unconfirmed.",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,231 @@
+[
+ {
+  "id": "nongshim-shin-ramyun",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 4.99,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/nongshim-shin-ramyun-noodles-120g-pack-of-5-bags",
+    "checked": "2026-12-06",
+    "on_special": true
+   },
+   {
+    "store": "Asian Grocer Online",
+    "price_aud": 4.99,
+    "count": 5,
+    "url": "https://www.asiangroceronline.com.au/products/nongshim-shin-ramyun-noodles-120g-pack-of-5-bags",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "nongshim-shin-ramyun-black",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 10.59,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/nongshim-shin-black-spicy-ramen-4-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "nongshim-chapagetti",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 9.59,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/nongshim-chapagetti-chajang-noodles-140g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": false
+   }
+  ]
+ },
+ {
+  "id": "nongshim-ansungtangmyun",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 7.49,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/nongshim-ansung-tangmyun-noodle-soup-125g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": false
+   }
+  ]
+ },
+ {
+  "id": "nongshim-shin-cup",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 1.59,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/nongshim-shin-cup-noodle-soup-68g",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "samyang-buldak-2x-spicy",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 9.99,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/samyang-2x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "samyang-buldak-cheese",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 9.99,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/samyang-cheese-spicy-chicken-ramen-140g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "ottogi-jin-ramen-mild",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 6.49,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/ottogi-korean-jin-ramen-mild-flavor-120g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": false
+   }
+  ]
+ },
+ {
+  "id": "ottogi-jin-ramen-hot",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 6.49,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/ottogi-korean-jin-ramen-spicy-120g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": false
+   }
+  ]
+ },
+ {
+  "id": "ottogi-cheese-ramen",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 6.19,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/ottogi-cheese-ramen-111g-x-4-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "paldo-jjajangmen",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 8.59,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "indomie-mi-goreng-original",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 3.39,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/indomie-mi-goreng-classic-fried-noodles-85g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "indomie-mi-goreng-hot-spicy",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 3.19,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/indomie-mi-goreng-hot-spicy-instant-noodles-80g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "mama-pork-flavour",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 5.79,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "mama-tom-yum-shrimp-creamy",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 1.49,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/mama-shrimp-creamy-tom-yum-flavour-instant-noodles-90g",
+    "checked": "2026-12-06",
+    "on_special": false
+   }
+  ]
+ },
+ {
+  "id": "nissin-cup-noodles-chicken",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 2.99,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/nissin-cup-noodles-artificial-chicken-flavor-73g",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ },
+ {
+  "id": "nissin-demae-ramen-sesame-oil",
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 7.49,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/nissin-demae-itcho-chu-qian-yi-ding-sesame-oil-flavour-instant-noodles-100g-pack-of-5-bags",
+    "checked": "2026-12-06",
+    "on_special": true
+   }
+  ]
+ }
+]
