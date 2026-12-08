@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PHOTO_OVERRIDES } from './photo-overrides.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(root, 'research');
@@ -107,6 +108,11 @@ for (const n of ranked) {
     if (score > bestScore) { bestScore = score; bestImg = p.image; }
   }
   if (bestScore >= 0.6) photos[n.id] = bestImg;
+  const o = PHOTO_OVERRIDES[n.id];
+  if (o) {
+    const hit = out.find((p) => p.image && p.brand.toLowerCase().includes(o[0].toLowerCase()) && p.name === o[1]);
+    if (hit) photos[n.id] = hit.image; else console.warn('override miss', n.id);
+  }
 }
 writeFileSync(join(root, 'src/data/photos.json'), JSON.stringify(photos, null, 1) + '\n');
 console.log(`ranked noodles with a photo: ${Object.keys(photos).length}/${ranked.length}`);

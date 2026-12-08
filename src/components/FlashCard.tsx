@@ -1,6 +1,7 @@
 import type { Pick } from '../picks';
 import { ActionBar } from './Actions';
 import { useMe } from '../me';
+import { Thumb, ScoreBadge } from './ui';
 
 /** The face of one flash card: photo, name, price, and the easy upgrade recipe. */
 export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) => void }) {
@@ -8,12 +9,9 @@ export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) =>
   return (
     <div className="fc">
       <div className="fc-img">
-        {p.image ? (
-          <img src={p.image} alt="" referrerPolicy="no-referrer" draggable={false}
-            onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.parentElement?.classList.add('noimg'); }} />
-        ) : <span>🍜</span>}
+        <Thumb src={p.image} brand={p.brand} name={p.name} className="fc-thumb" />
         {p.special && <i className="tag">special</i>}
-        {p.score != null && <b className="fc-score">{p.score}</b>}
+        {p.score != null && <span className="fc-score-wrap"><ScoreBadge score={p.score} size="sm" /></span>}
         <button className={`fc-heart ${me.isFav(p.key) ? 'on' : ''}`} aria-label={me.isFav(p.key) ? 'Remove from saved' : 'Save'}
           onPointerDown={(e) => e.stopPropagation()} onClick={(e) => { e.stopPropagation(); me.toggleFav(p.key); }}>
           {me.isFav(p.key) ? '♥' : '♡'}
@@ -29,10 +27,10 @@ export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) =>
         {p.note && <div className="fc-note">{p.note}</div>}
         <div className="fc-recipe">
           <span className="fc-rt">🍳 {p.recipe.title} · {p.recipe.minutes} min</span>
-          <div className="fc-adds">{p.recipe.adds.slice(0, 4).map((a) => <span key={a}>{a}</span>)}</div>
+          <div className="fc-adds">{p.recipe.adds.slice(0, 3).map((a) => <span key={a}>{a}</span>)}</div>
         </div>
         <button className="fc-btn" onClick={(e) => { e.stopPropagation(); onOpen(p); }} onPointerDown={(e) => e.stopPropagation()}>
-          How to make it →
+          Recipe & details
         </button>
       </div>
     </div>
@@ -45,7 +43,7 @@ export function RecipeSheet({ p, onClose, onOpenRanked }: { p: Pick; onClose: ()
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
         <button className="close" onClick={onClose} aria-label="Close">×</button>
-        {p.image && <img className="sheetimg" src={p.image} alt="" referrerPolicy="no-referrer" />}
+        <Thumb src={p.image} brand={p.brand} name={p.name} className="sheet-thumb" />
         <span className="brand">{p.brand}</span>
         <h2>{p.name}</h2>
         <p className="meta">{p.price != null ? `$${p.price.toFixed(2)} a pack` : ''}{p.store ? ` at ${p.store}` : ''}</p>

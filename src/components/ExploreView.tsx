@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import type { ScoredNoodle } from '../types';
 import { MOODS, moodById } from '../moods';
 import { recommend, products, pickFromProduct, pickFromRanked, type Pick } from '../picks';
@@ -21,8 +21,8 @@ const SEARCH_TAGS: [RegExp, string][] = [
   [/korea/i, 'korean'],
 ];
 
-export default function ExploreView({ scored, mood: moodId, setMood, extraTags = [], onOpenRanked }: {
-  scored: ScoredNoodle[]; mood: string; setMood: (id: string) => void; extraTags?: string[]; onOpenRanked: (id: string) => void;
+export default function ExploreView({ scored, mood: moodId, setMood, extraTags = [], onOpenRanked, controls }: {
+  scored: ScoredNoodle[]; mood: string; setMood: (id: string) => void; extraTags?: string[]; onOpenRanked: (id: string) => void; controls?: ReactNode;
 }) {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<Pick | null>(null);
@@ -49,19 +49,19 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
 
   return (
     <div className="explore">
-      <h2 className="sec-title">What are you feeling?</h2>
-      <div className="chipscroll moods">
+      <input className="search" type="search" placeholder="Search: kang shi fu, buldak, cheese…" value={q} onChange={(e) => setQ(e.target.value)} />
+      <div className="chipscroll moods" role="radiogroup" aria-label="Craving">
         {MOODS.map((m) => (
-          <button key={m.id} className={`mood ${m.id === mood.id && !q ? 'on' : ''}`} onClick={() => { setQ(''); setMood(m.id); }}>
+          <button key={m.id} role="radio" aria-checked={m.id === mood.id && !q} className={`mood ${m.id === mood.id && !q ? 'on' : ''}`} onClick={() => { setQ(''); setMood(m.id); }}>
             <span>{m.emoji}</span>{m.label}
           </button>
         ))}
       </div>
-      <input className="search" placeholder="Or search: kang shi fu, buldak, cheese…" value={q} onChange={(e) => setQ(e.target.value)} />
-
-      <p className="small deck-caption">
-        {q ? `${picks.length} picks for “${q}”` : `${mood.emoji} ${mood.label}: ${mood.blurb}`} Swipe, or let them roll.
-      </p>
+      {controls}
+      <div className="deck-caption">
+        <b>{q ? `${picks.length} picks for “${q}”` : `${mood.label} picks`}</b>
+        <span>{q ? 'Swipe for more' : mood.blurb}</span>
+      </div>
       {picks.length ? (
         <CardDeck items={picks} keyOf={(p) => p.key} label="Recommendations"
           render={(p) => <FlashCard p={p} onOpen={setOpen} />} />

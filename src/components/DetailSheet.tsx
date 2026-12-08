@@ -2,6 +2,10 @@ import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
 import { ActionBar } from './Actions';
 import { pickFromRanked } from '../picks';
+import { Thumb, ScoreBadge } from './ui';
+import photos from '../data/photos.json';
+
+const photoOf = photos as Record<string, string>;
 
 const fmt = (x: number | null, d = 1) => (x == null ? '—' : x.toFixed(d));
 
@@ -26,8 +30,13 @@ export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: 
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
         <button className="close" onClick={onClose} aria-label="Close">×</button>
-        <span className="brand">{n.brand}</span>
-        <h2>{n.name}</h2>
+        <div className="detail-top">
+          <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="detail-thumb" />
+          <div>
+            <span className="brand">{n.brand}</span>
+            <h2>{n.name}</h2>
+          </div>
+        </div>
         <p className="meta">
           {n.origin} · {n.style ?? ''} {n.format} · {n.flavour ?? ''} · {n.net_weight_g ?? '?'} g
           {n.spice > 0 && ` · ${'🌶'.repeat(n.spice)}`}
@@ -36,10 +45,16 @@ export default function DetailSheet({ n, onClose }: { n: ScoredNoodle; onClose: 
         <ActionBar p={pickFromRanked(n)} />
 
         <div className="kpis">
-          <div><b>{n.scores.overall ?? '–'}</b><span>Overall</span></div>
+          <div><ScoreBadge score={n.scores.overall} size="lg" /><span>Overall</span></div>
           <div><b>{n.taste_rating != null ? `${n.taste_rating}/5` : '–'}</b><span>Taste</span></div>
           <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>Per pack</span></div>
           <div><b>{n.scores.health ?? '–'}</b><span>Health</span></div>
+        </div>
+
+        <div className="breakdown">
+          {([['Taste', n.scores.taste], ['Value', n.scores.value], ['Health', n.scores.health]] as const).map(([l, v]) => (
+            <div key={l} className="bk"><span>{l}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ width: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
+          ))}
         </div>
 
         {sodiumPct != null && (

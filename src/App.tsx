@@ -173,16 +173,15 @@ export default function App() {
   return (
     <div className="app">
       {view === 'home' ? (
-        <header className="hero">
+        <header className="hero home-hero">
           <div className="hero-inner">
-            <p className="hero-kicker">{baseNoodles.length} ranked, {products.length} on Sydney shelves</p>
-            <h1>Noodle<br />Ranker</h1>
-            <p className="sub">Which instant noodle tonight?</p>
+            <h1>Noodle Ranker</h1>
+            <p className="sub">{baseNoodles.length} ranked · {products.length} on Sydney shelves</p>
           </div>
-          <svg className="squiggle" viewBox="0 0 220 200" aria-hidden="true">
-            <path d="M20 20 C60 0 70 60 110 40 S150 0 180 30 S150 90 110 80 S50 70 60 120 S140 150 120 180" />
-            <path d="M40 40 C80 20 90 80 130 60 S170 20 200 50 S170 110 130 100 S70 90 80 140 S160 170 140 195" />
-          </svg>
+          <button className="hero-search" onClick={() => go('explore')}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            Find a noodle, brand or flavour
+          </button>
         </header>
       ) : (
         <header className="hero slim">
@@ -203,8 +202,7 @@ export default function App() {
 
         {view === 'explore' && (
           <>
-            <div className="pad">{vibeBar}</div>
-            <ExploreView scored={scored} mood={mood} setMood={setTheme} extraTags={VIBES.find((v) => v.id === vibe)?.tags ?? []} onOpenRanked={openRanked} />
+            <ExploreView scored={scored} mood={mood} setMood={setTheme} extraTags={VIBES.find((v) => v.id === vibe)?.tags ?? []} onOpenRanked={openRanked} controls={vibeBar} />
           </>
         )}
 
@@ -222,23 +220,20 @@ export default function App() {
               <section className="controls">
                 {vibeBar}
                 <div className="chipscroll countries">
+                  {specialIds.size > 0 && (
+                    <button className={`chip sm deal ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>🏷 Deals {specialIds.size}</button>
+                  )}
                   <button className={`chip sm ${country === 'All' ? 'on' : ''}`} onClick={() => pickCountry('All')}>All countries</button>
                   {countByCountry.map(([c, k]) => (
                     <button key={c} className={`chip sm ${country === c ? 'on' : ''}`} onClick={() => pickCountry(c)}>{c} {k}</button>
                   ))}
                 </div>
                 <div className="search-row">
-                  <input className="search" placeholder="Search brand, flavour…" value={query} onChange={(e) => setQuery(e.target.value)} />
+                  <input className="search" type="search" placeholder="Search brand, flavour…" value={query} onChange={(e) => setQuery(e.target.value)} />
                   <button className={`filters-btn ${activeFilters ? 'on' : ''}`} onClick={() => setFiltersOpen(true)}>
                     Filters{activeFilters ? ` (${activeFilters})` : ''}
                   </button>
                 </div>
-                {specials && specials.items.length > 0 && (
-                  <button className={`specials-bar ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>
-                    🏷 {specialIds.size} on special this week
-                    <span>{specialsOnly ? 'Show all' : 'Show only these'}</span>
-                  </button>
-                )}
               </section>
             )}
 
@@ -264,11 +259,11 @@ export default function App() {
       <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
 
       <nav className="bottom-nav" aria-label="Main">
-        <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><span>🏠</span>Home</button>
-        <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><span>🧭</span>Explore</button>
-        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode"><span>📷</span>Scan</button>
-        <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><span>🍜</span>Noodles</button>
-        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><span>🙂</span>Me</button>
+        <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>Home</button>
+        <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>Explore</button>
+        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>Scan</button>
+        <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>Noodles</button>
+        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>Me</button>
       </nav>
 
       {filtersOpen && (

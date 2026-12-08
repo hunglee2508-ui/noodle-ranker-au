@@ -524,3 +524,141 @@ main { position: relative; }
 .controls { padding-top: 12px; }
 .list { margin-top: 4px; }
 footer { margin-top: 28px; }
+
+/* ================= v4 polish: lessons from Yuka, Vivino, Uber Eats =================
+   Photo-first rows, a score that says what it means, rails instead of one giant card,
+   a docked tab bar that never covers content. */
+
+/* Product image or a mini packet placeholder */
+.thumb { position: relative; display: grid; place-items: center; overflow: hidden; background: #fff; border-radius: 12px; }
+.thumb img { width: 100%; height: 100%; object-fit: contain; padding: 6%; }
+.thumb.packet { background: var(--pk); color: #fff; text-align: center; padding: 8px; align-content: center; gap: 2px;
+  background-image: linear-gradient(160deg, rgba(255,255,255,.18) 0 38%, transparent 38%), radial-gradient(rgba(255,255,255,.16) 1.2px, transparent 1.3px);
+  background-size: auto, 9px 9px; }
+.thumb.packet b { font-family: 'Dela Gothic One', system-ui, sans-serif; font-weight: 400; font-size: clamp(11px, 2.6vw, 18px); line-height: 1.05; word-break: break-word; }
+.thumb.packet small { font-size: 10px; font-weight: 700; opacity: .85; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Score badge: number + word, coloured by grade */
+.sbadge { display: inline-grid; justify-items: center; align-content: center; min-width: 50px; padding: 6px 6px 5px; border-radius: 14px; color: #fff; line-height: 1; flex: 0 0 auto; }
+.sbadge b { font-family: 'Dela Gothic One', system-ui, sans-serif; font-weight: 400; font-size: 20px; }
+.sbadge small { font-size: 10.5px; font-weight: 800; margin-top: 3px; letter-spacing: .01em; }
+.sbadge.sm { min-width: 42px; padding: 5px 5px 4px; border-radius: 11px; }
+.sbadge.sm b { font-size: 16px; }
+.sbadge.lg { min-width: 64px; padding: 8px; }
+.sbadge.lg b { font-size: 26px; }
+.sbadge.great { background: #1E8E4E; }
+.sbadge.good { background: #6FA82B; }
+.sbadge.ok { background: #E59A12; }
+.sbadge.meh { background: #D7261E; }
+.sbadge.none { background: #8A89A8; }
+
+/* Ranked list: one compact row per noodle */
+.list { display: grid; gap: 10px; padding: 0 16px; margin: 12px 0 0; }
+.row { display: grid; grid-template-columns: 22px 76px minmax(0, 1fr) auto; align-items: center; gap: 10px; background: #fff; border: 2px solid var(--ink); border-radius: 18px; padding: 10px 12px 10px 8px; box-shadow: 3px 3px 0 var(--ink); cursor: pointer; transition: transform .12s; }
+.row:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.row-rank { font-family: 'Dela Gothic One', system-ui, sans-serif; font-size: 15px; text-align: center; color: var(--muted); }
+.row-rank.top { color: var(--red); }
+.row-thumb { width: 76px; height: 76px; border-radius: 12px; background: #F6F4EC; }
+.row-body { display: grid; gap: 2px; min-width: 0; }
+.row-brand { font-size: 11.5px; font-weight: 800; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row-name { margin: 0; font-size: 15.5px; line-height: 1.2; font-weight: 800; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.row-meta { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.row-meta b { color: var(--red); font-size: 15px; }
+.row-deal { background: var(--red); color: #fff; font-weight: 800; font-size: 11px; padding: 1px 7px; border-radius: 99px; }
+.row-mini { display: flex; gap: 8px; margin-top: 5px; }
+.mini { position: relative; flex: 1; font-size: 10px; font-weight: 800; color: var(--muted); padding-top: 6px; }
+.mini::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; border-radius: 4px; background: #ECEAF4; }
+.mini i { position: absolute; top: 0; left: 0; height: 4px; border-radius: 4px; }
+.mini.taste i { background: var(--red); } .mini.value i { background: #E59A12; } .mini.health i { background: #1E8E4E; }
+
+/* Home: compact header with a search entry, like Uber Eats */
+.hero.home-hero { padding: 22px 18px 44px; display: grid; gap: 14px; }
+.home-hero h1 { font-size: clamp(34px, 10vw, 46px); line-height: 1; margin: 0; }
+.home-hero .sub { margin: 6px 0 0; font-size: 14px; font-weight: 700; opacity: .92; }
+.hero-search { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: #fff; color: var(--muted); border: 2px solid var(--ink); border-radius: 14px; padding: 12px 14px; font: inherit; font-weight: 700; font-size: 15px; box-shadow: 3px 3px 0 var(--ink); cursor: pointer; }
+.hero-search svg { width: 20px; height: 20px; fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; }
+.home { display: grid; gap: 26px; margin: 4px 0 0; }
+.home section { min-width: 0; }
+.home .home-title { margin: 0 16px 10px; font-size: 21px; }
+.sec-head { display: flex; align-items: baseline; gap: 8px; }
+.sec-head .home-title { margin-right: 0; }
+.sec-count { font-weight: 800; font-size: 13px; color: var(--muted); }
+
+/* Deals rail: many small cards you can flick through */
+.rail { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 16px 10px; scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+.dcard { position: relative; flex: 0 0 148px; scroll-snap-align: start; display: grid; gap: 3px; align-content: start; text-align: left; background: #fff; border: 2px solid var(--ink); border-radius: 18px; padding: 8px 8px 10px; box-shadow: 3px 3px 0 var(--ink); font: inherit; color: var(--ink); cursor: pointer; }
+.dcard-img { width: 100%; aspect-ratio: 1; border-radius: 12px; background: #F6F4EC; margin-bottom: 4px; }
+.dcard-tag { position: absolute; top: 14px; left: 14px; background: var(--red); color: #fff; font-style: normal; font-weight: 800; font-size: 11px; padding: 2px 8px; border-radius: 99px; }
+.dcard small { font-size: 11px; font-weight: 800; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dcard-name { font-size: 13.5px; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.4em; }
+.dcard-price { font-family: 'Dela Gothic One', system-ui, sans-serif; color: var(--red); font-size: 17px; display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.dcard-price em { font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-style: normal; font-size: 11px; font-weight: 700; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Craving tiles: a tidy grid, no half-cut circles */
+.cravings { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; margin: 0 16px; }
+.crave { display: grid; justify-items: center; gap: 4px; padding: 12px 6px 10px; background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 16px; box-shadow: 3px 3px 0 var(--ink); font: inherit; font-weight: 800; font-size: 13.5px; cursor: pointer; }
+.crave span { font-size: 28px; line-height: 1; }
+.crave:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
+/* Noodle of the week */
+.home .notw { margin: 0 16px; width: calc(100% - 32px); display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 12px; align-items: center; text-align: left; background: #fff; border: 2px solid var(--ink); border-radius: 20px; padding: 10px; box-shadow: 4px 4px 0 var(--red); font: inherit; color: var(--ink); cursor: pointer; }
+.home .notw-img { width: 96px; height: 96px; aspect-ratio: auto; border: 0; background: #F6F4EC; }
+.home .notw-body small { font-size: 11.5px; font-weight: 800; color: var(--muted); }
+.home .notw h3 { margin: 2px 0 4px; font-size: 16px; line-height: 1.2; }
+.home .notw p { margin: 0; font-size: 13px; }
+
+/* Explore: caption as a solid strip, smaller deck card */
+.explore { display: grid; gap: 12px; }
+.explore .vibes { margin: 0; }
+.deck-caption { display: grid; gap: 1px; background: rgba(255,255,255,.94); color: var(--ink); border: 2px solid var(--ink); border-radius: 14px; padding: 8px 12px; margin: 0; font-size: 13px; }
+.deck-caption b { font-size: 15px; }
+.deck-caption span { color: var(--muted); }
+.fc-img { height: 190px; padding: 0; }
+.fc-thumb { width: 100%; height: 100%; border-radius: 0; background: transparent; }
+.fc-score-wrap { position: absolute; top: 10px; right: 10px; z-index: 2; }
+.fc-img .fc-heart { z-index: 2; }
+.fc-img .tag { z-index: 2; }
+.sheet-thumb { width: 100%; height: 200px; border-radius: 16px; margin-bottom: 10px; background: #F6F4EC; }
+
+/* Detail sheet: photo next to the title, score breakdown up top */
+.detail-top { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; align-items: center; margin-right: 40px; }
+.detail-thumb { width: 96px; height: 96px; background: #F6F4EC; }
+.detail-top h2 { margin: 2px 0 0; font-size: 20px; line-height: 1.2; }
+.kpis > div { align-content: center; justify-items: center; }
+.breakdown { display: grid; gap: 8px; margin: 14px 0 6px; }
+.bk { display: grid; grid-template-columns: 56px minmax(0, 1fr) 30px; gap: 10px; align-items: center; font-size: 13px; font-weight: 800; }
+.bk b { text-align: right; }
+
+/* Controls: lighter, smaller rows */
+.subtabs { gap: 4px; padding: 4px; background: rgba(255,255,255,.92); border: 2px solid var(--ink); border-radius: 99px; width: max-content; max-width: calc(100% - 32px); }
+.subtabs button { min-height: 34px; padding: 6px 13px; border: 0; font-size: 14px; }
+.vibe { min-height: 38px; padding: 6px 12px; font-size: 14px; border-radius: 99px; box-shadow: none; }
+.chip.sm { min-height: 34px; font-size: 13.5px; }
+.chip.deal { background: var(--red); color: #fff; border-color: var(--ink); }
+.chip.deal.on { background: var(--ink); color: #FFD23F; }
+.controls { display: grid; gap: 10px; margin: 0 16px; }
+.controls .vibes, .controls .chipscroll { margin: 0; }
+.search { min-height: 46px; font-size: 15px; }
+.filters-btn { min-height: 46px; box-shadow: none; }
+
+/* Docked tab bar with line icons; content gets room so nothing hides behind it */
+.app { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+.bottom-nav { left: 0; right: 0; bottom: 0; transform: none; width: 100%; max-width: none; border-radius: 22px 22px 0 0; padding: 6px max(8px, calc((100% - 560px) / 2)) calc(6px + env(safe-area-inset-bottom)); align-items: center; }
+.bottom-nav button { min-height: 52px; gap: 3px; border-radius: 14px; font-size: 11px; }
+.bottom-nav button svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bottom-nav button.on { background: transparent; color: #FFD23F; }
+.bottom-nav button.on svg { stroke-width: 2.5; }
+.bottom-nav button.scan { width: 60px; height: 60px; margin-top: -22px; border-radius: 20px; gap: 0; }
+.bottom-nav button.scan svg { width: 26px; height: 26px; }
+footer { padding: 0 20px; font-size: 12px; }
+.controls { padding: 12px 0 0; }
+.sheet-backdrop { z-index: 40; }
+.kpis .sbadge b { color: #fff; font-size: 22px; }
+.kpis .sbadge { min-width: 0; width: 100%; }
+.thumb.packet { background-color: var(--pk) !important; }
+.thumb.packet > small, .thumb.packet > b { color: #fff !important; }
+.deck { height: 445px; }
+.fc-body { display: flex; flex-direction: column; }
+.fc-body .fc-btn { margin-top: auto; }
+.kpis .sbadge small { color: #fff; font-size: 11px; }

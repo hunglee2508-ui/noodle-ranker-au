@@ -2,9 +2,9 @@ import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { MOODS } from '../moods';
 import { products, pickFromProduct, pickFromRanked, type Pick } from '../picks';
-import CardDeck from './CardDeck';
 import { storeName } from '../stores';
-import FlashCard, { RecipeSheet } from './FlashCard';
+import { RecipeSheet } from './FlashCard';
+import { Thumb, ScoreBadge } from './ui';
 
 interface Specials { updated: string; items: { id: string; store: string; price_aud: number; count: number; url?: string; note?: string }[] }
 
@@ -43,16 +43,28 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
   return (
     <div className="home">
       <section>
-        <h2 className="home-title">Tonight's picks</h2>
-        <p className="home-sub">Deals at Sydney grocers this week. Swipe, or let them roll.</p>
-        <CardDeck items={deals} keyOf={(p) => p.key} label="Deals" render={(p) => <FlashCard p={p} onOpen={setOpen} />} />
+        <div className="sec-head">
+          <h2 className="home-title">Deals this week</h2>
+          <span className="sec-count">{deals.length}</span>
+        </div>
+        <div className="rail" role="list">
+          {deals.map((p) => (
+            <button key={p.key} role="listitem" className="dcard" onClick={() => setOpen(p)}>
+              <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" />
+              {p.special && <i className="dcard-tag">Deal</i>}
+              <small>{p.brand.replace(/\s*\(.*\)\s*/, '')}</small>
+              <b className="dcard-name">{p.name}</b>
+              <span className="dcard-price">{p.price != null ? `$${p.price.toFixed(2)}` : '–'}<em>{p.store ?? ''}</em></span>
+            </button>
+          ))}
+        </div>
       </section>
 
       <section>
         <h2 className="home-title">What are you craving?</h2>
-        <div className="sachets">
+        <div className="cravings">
           {MOODS.map((m) => (
-            <button key={m.id} className="sachet" onClick={() => onMood(m.id)}>
+            <button key={m.id} className={`crave t-${m.id}`} onClick={() => onMood(m.id)}>
               <span>{m.emoji}</span>{m.label}
             </button>
           ))}
@@ -60,14 +72,18 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
       </section>
 
       {notw && (
-        <section className="notw" onClick={() => setOpen(notw)}>
-          <div className="notw-img">{notw.image ? <img src={notw.image} alt="" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.parentElement?.classList.add('noimg'); }} /> : <span>🍜</span>}</div>
-          <div className="notw-body">
-            <span className="eyebrow-dark">Noodle of the week</span>
-            <h3>{notw.brand} {notw.name}</h3>
-            <p>{notw.price != null ? `$${notw.price.toFixed(2)} a pack` : ''}{notw.store ? ` at ${notw.store}` : ''}</p>
-            <p className="notw-recipe">Make it: <b>{notw.recipe.title}</b></p>
-          </div>
+        <section>
+          <h2 className="home-title">Noodle of the week</h2>
+          <button className="notw" onClick={() => setOpen(notw)}>
+            <Thumb src={notw.image} brand={notw.brand} name={notw.name} className="notw-img" />
+            <div className="notw-body">
+              <small>{notw.brand}</small>
+              <h3>{notw.name}</h3>
+              <p>{notw.price != null ? `$${notw.price.toFixed(2)} a pack` : ''}{notw.store ? ` at ${notw.store}` : ''}</p>
+              <p className="notw-recipe">Make it: <b>{notw.recipe.title}</b></p>
+            </div>
+            {notw.score != null && <ScoreBadge score={notw.score} />}
+          </button>
         </section>
       )}
 
