@@ -6,7 +6,6 @@ export interface Env {
   GOOGLE_CLIENT_ID?: string;
   VAPID_PUBLIC?: string; // base64url uncompressed P-256 public key
   VAPID_PRIVATE?: string; // base64url private scalar (d)
-  PUSH_SECRET?: string; // shared with the GitHub Action that triggers deal pushes
 }
 
 export const json = (data: unknown, status = 200, headers: Record<string, string> = {}) =>
@@ -48,8 +47,10 @@ export async function newSession(env: Env, userId: string) {
 
 export interface User { id: string; email: string; name: string; admin?: boolean }
 
+// The app owner. More admins can be added with the ADMIN_EMAILS setting (comma-separated).
+const OWNERS = ['noodleranker2026@gmail.com'];
 export const isAdmin = (env: Env, email: string) =>
-  (env.ADMIN_EMAILS ?? '').toLowerCase().split(',').map((x) => x.trim()).filter(Boolean).includes(email.toLowerCase());
+  [...OWNERS, ...(env.ADMIN_EMAILS ?? '').split(',')].map((x) => x.trim().toLowerCase()).filter(Boolean).includes(email.toLowerCase());
 
 /** The signed-in user, or null. */
 export async function currentUser(request: Request, env: Env): Promise<User | null> {

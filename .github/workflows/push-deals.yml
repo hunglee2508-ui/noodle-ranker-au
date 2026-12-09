@@ -9,5 +9,4 @@ jobs:
     steps:
       - name: Wake phones whose saved noodles are on special
         run: |
-          curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/run \
-            -H "x-push-secret: ${{ secrets.PUSH_SECRET }}"
+          curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/run

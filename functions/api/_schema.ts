@@ -22,6 +22,7 @@ const TABLES = [
   `CREATE TABLE IF NOT EXISTS follows (follower TEXT NOT NULL, followee TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (follower, followee))`,
   `CREATE INDEX IF NOT EXISTS follows_followee ON follows(followee)`,
   `CREATE TABLE IF NOT EXISTS push_subs (endpoint TEXT PRIMARY KEY, user_id TEXT, p256dh TEXT, auth TEXT, watch TEXT NOT NULL DEFAULT '[]', msg TEXT, sent TEXT NOT NULL DEFAULT '[]', created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS settings (k TEXT PRIMARY KEY, v TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS errors (id INTEGER PRIMARY KEY AUTOINCREMENT, message TEXT, where_ TEXT, agent TEXT, created INTEGER NOT NULL)`,
 ];
 const COLUMNS = [
