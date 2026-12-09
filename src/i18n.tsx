@@ -11,6 +11,16 @@ export const LANGS: { id: Lang; label: string }[] = [
 type Dict = Record<string, string>;
 // Keys are the English text. Missing keys fall back to English. {n} and {x} are filled in.
 const zh: Dict = {
+  "Every noodle gets a score": "每款泡面都有评分",
+  "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green is great, red is meh.": "口味来自上千条评测，性价比来自悉尼真实价格，健康分来自营养成分表。绿色很棒，红色一般。",
+  "Scan any packet": "扫描任意包装",
+  "Point at the barcode in the shop to see its score and where it is cheaper. Not in the app yet? Add it in a few taps.": "在店里对准条码，就能看到评分和哪里更便宜。还没收录？点几下就能添加。",
+  "Never miss a deal": "不错过任何特价",
+  "Specials from Coles, Aldi, KMall09 and Asian grocers every week. Save a noodle and get told when it is on special.": "每周汇总 Coles、Aldi、KMall09 和亚洲超市的特价。收藏泡面，特价时提醒你。",
+  "Skip": "跳过",
+  "Next": "下一步",
+  "Let's eat": "开吃",
+  "Welcome": "欢迎",
   "Your account": "我的账户",
   "Create account": "注册",
   "Sign in": "登录",
@@ -71,6 +81,16 @@ const zh: Dict = {
   Chinese: '中式', Korean: '韩式', Spicy: '辣', Cheesy: '芝士', Japanese: '日式', 'Thai & tom yum': '泰式冬阴功', 'Mi goreng': '印尼炒面', Soupy: '汤面', 'Under $1': '$1 以下',
 };
 const vi: Dict = {
+  "Every noodle gets a score": "Mỗi gói mì đều có điểm",
+  "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green is great, red is meh.": "Vị từ hàng nghìn đánh giá, giá trị từ giá thật ở Sydney, sức khỏe từ bảng dinh dưỡng. Xanh là tuyệt, đỏ là dở.",
+  "Scan any packet": "Quét bất kỳ gói nào",
+  "Point at the barcode in the shop to see its score and where it is cheaper. Not in the app yet? Add it in a few taps.": "Hướng vào mã vạch trong cửa hàng để xem điểm và nơi rẻ hơn. Chưa có trong app? Thêm chỉ vài chạm.",
+  "Never miss a deal": "Không bỏ lỡ khuyến mãi",
+  "Specials from Coles, Aldi, KMall09 and Asian grocers every week. Save a noodle and get told when it is on special.": "Khuyến mãi từ Coles, Aldi, KMall09 và tiệm châu Á mỗi tuần. Lưu mì để được báo khi giảm giá.",
+  "Skip": "Bỏ qua",
+  "Next": "Tiếp",
+  "Let's eat": "Ăn thôi",
+  "Welcome": "Chào mừng",
   "Your account": "Tài khoản",
   "Create account": "Tạo tài khoản",
   "Sign in": "Đăng nhập",
@@ -131,6 +151,16 @@ const vi: Dict = {
   Chinese: 'Trung Quốc', Korean: 'Hàn Quốc', Spicy: 'Cay', Cheesy: 'Phô mai', Japanese: 'Nhật Bản', 'Thai & tom yum': 'Thái & tom yum', 'Mi goreng': 'Mì xào', Soupy: 'Có nước', 'Under $1': 'Dưới $1',
 };
 const ko: Dict = {
+  "Every noodle gets a score": "모든 라면에 점수가 있어요",
+  "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green is great, red is meh.": "맛은 수천 개의 리뷰, 가성비는 시드니 실제 가격, 건강은 영양성분표 기준. 초록은 최고, 빨강은 별로.",
+  "Scan any packet": "아무 봉지나 스캔",
+  "Point at the barcode in the shop to see its score and where it is cheaper. Not in the app yet? Add it in a few taps.": "매장에서 바코드를 비추면 점수와 더 싼 곳이 나와요. 아직 없나요? 몇 번 탭으로 추가하세요.",
+  "Never miss a deal": "할인 놓치지 마세요",
+  "Specials from Coles, Aldi, KMall09 and Asian grocers every week. Save a noodle and get told when it is on special.": "매주 Coles, Aldi, KMall09, 아시아 마트 할인 정리. 라면을 저장하면 할인 때 알려드려요.",
+  "Skip": "건너뛰기",
+  "Next": "다음",
+  "Let's eat": "먹으러 가요",
+  "Welcome": "환영해요",
   "Your account": "내 계정",
   "Create account": "가입하기",
   "Sign in": "로그인",

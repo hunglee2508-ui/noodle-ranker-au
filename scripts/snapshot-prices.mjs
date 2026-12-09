@@ -26,6 +26,17 @@ for (const n of ranked) {
   for (const sp of n.store_prices ?? []) add(sp.store, sp.price_aud, sp.count);
   if (Object.keys(best).length) snap[n.id] = best;
 }
+// This week's flyer specials (refreshed by the Saturday task) count too.
+try {
+  const sp = JSON.parse(readFileSync(join(root, 'public/specials.json'), 'utf8'));
+  for (const it of sp.items ?? []) {
+    if (!it.id || !(it.price_aud > 0)) continue;
+    const per = Math.round((it.price_aud / (it.count || 1)) * 100) / 100;
+    const s = chain(it.store ?? 'Special');
+    snap[it.id] ??= {};
+    if (snap[it.id][s] == null || per < snap[it.id][s]) snap[it.id][s] = per;
+  }
+} catch { /* no specials file */ }
 history[today] = snap;
 writeFileSync(histPath, JSON.stringify(history, null, 1) + '\n');
 

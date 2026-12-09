@@ -982,3 +982,17 @@ html[data-dark] .acct-form, html[data-dark] .acct-row, html[data-dark] .acct-for
 .shared-list li { padding: 8px 12px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; font-weight: 700; }
 .shared-list small { color: var(--muted); font-weight: 800; margin-right: 4px; }
 html[data-dark] .sub-card, html[data-dark] .add-noodle, html[data-dark] .shared-list li { background: #1F1E57; }
+
+/* Welcome */
+.welcome { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 20px; background: rgba(27,26,85,.55); animation: fade-in .25s ease; }
+.wel-card { width: min(380px, 100%); display: grid; justify-items: center; gap: 10px; text-align: center; background: #FFD23F; color: #1B1A55; border: 3px solid #1B1A55; border-radius: 28px; padding: 26px 22px 18px; box-shadow: 6px 6px 0 #D7261E; animation: pop-in .4s cubic-bezier(.3,1.5,.5,1); }
+.wel-card h2 { margin: 6px 0 0; font-family: 'Dela Gothic One', system-ui, sans-serif; font-weight: 400; font-size: 24px; line-height: 1.15; }
+.wel-card p { margin: 0; font-size: 15px; line-height: 1.45; }
+.wel-art { min-height: 76px; display: grid; place-items: center; }
+.wel-emoji { font-size: 64px; }
+.wel-badges { display: flex; gap: 8px; }
+.wel-dots { display: flex; gap: 6px; margin-top: 4px; }
+.wel-dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(27,26,85,.25); }
+.wel-dots i.on { background: #1B1A55; width: 22px; border-radius: 8px; }
+.wel-actions { display: grid; grid-template-columns: auto 1fr; gap: 10px; width: 100%; margin-top: 6px; }
+.wel-actions .fc-btn { margin: 0; }

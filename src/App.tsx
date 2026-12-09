@@ -6,6 +6,7 @@ import UpdateBanner from './components/UpdateBanner';
 import { fuzzyMatch, haystack, suggest } from './search';
 import { BadgeCelebration, DealAlerts, CompareTray } from './components/Extras';
 import { SharedListSheet } from './components/Community';
+import Welcome from './components/Welcome';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
@@ -306,6 +307,7 @@ export default function App() {
       <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
 
       {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); history.replaceState(null, '', location.pathname); }} />}
+      <Welcome />
       <CompareTray scored={scored} onOpenRanked={openRanked} />
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />

@@ -1,0 +1,25 @@
+# Every Sunday morning (Sydney): save this week's prices to the history, so the
+# app's price-history line fills in. Runs after the Saturday specials task.
+name: Weekly price snapshot
+on:
+  schedule:
+    - cron: '17 21 * * 6'   # 08:17 Sunday AEDT
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run refresh
+      - name: Commit if prices changed
+        run: |
+          git config user.name "noodle-bot"
+          git config user.email "noodle-bot@users.noreply.github.com"
+          git add history src/data
+          git diff --cached --quiet || git commit -m "data: weekly price snapshot"
+          git push
