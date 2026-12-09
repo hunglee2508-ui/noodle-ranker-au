@@ -1,3 +1,4 @@
+import { CommunityRating } from './Community';
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
@@ -74,6 +75,8 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
             <div key={l} className="bk"><span>{l}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ width: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
           ))}
         </div>
+
+        <CommunityRating k={`r-${n.id}`} />
 
         <PriceCompare n={n} />
 

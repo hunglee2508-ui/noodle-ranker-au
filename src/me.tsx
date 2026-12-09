@@ -1,10 +1,10 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { ScoredNoodle } from './types';
 import { products, pickFromProduct, pickFromRanked, type Pick } from './picks';
 import type { Product } from './components/CatalogView';
 import type { LoggedPrice } from './prices';
 
-/** Everything the person saves lives on their own phone (localStorage). No accounts. */
+/** Everything the person saves lives on their phone (localStorage). Signing in also syncs it to their account. */
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
 interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[] }
 const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [] };
@@ -31,23 +31,103 @@ interface MeApi extends MeData {
   clearCompare: () => void;
   setAlerts: (on: boolean) => void;
   markAlerted: (ids: string[]) => void;
+  user: Account | null;
+  syncing: boolean;
+  signUp: (email: string, password: string, name: string) => Promise<string | null>;
+  signIn: (email: string, password: string) => Promise<string | null>;
+  signOut: () => Promise<void>;
+  deleteAccount: () => Promise<void>;
+}
+
+export interface Account { id: string; email: string; name: string }
+
+/** Merge two copies of saved data: union of lists, keep the newer check-ins and prices. */
+function merge(a: MeData, b: MeData): MeData {
+  const u = <T,>(x: T[], y: T[], key: (v: T) => string) => { const m = new Map<string, T>(); for (const v of [...x, ...y]) if (!m.has(key(v))) m.set(key(v), v); return [...m.values()]; };
+  return {
+    ...a, ...b,
+    favs: u(a.favs, b.favs, (x) => x),
+    list: u(a.list, b.list, (x) => x),
+    tried: u(a.tried, b.tried, (c) => `${c.key}@${c.date}`).sort((x, y) => y.date.localeCompare(x.date)),
+    prices: u(a.prices, b.prices, (p) => `${p.key}@${p.store}`),
+    myStores: u(a.myStores, b.myStores, (x) => x),
+    ranks: u(b.ranks, a.ranks, (x) => x),
+    alerted: u(a.alerted, b.alerted, (x) => x).slice(-200),
+    compare: a.compare,
+  };
+}
+
+async function api<T>(path: string, init?: RequestInit): Promise<{ ok: boolean; data: T & { error?: string } }> {
+  try {
+    const r = await fetch(path, { credentials: 'same-origin', headers: { 'content-type': 'application/json' }, ...init });
+    const data = await r.json().catch(() => ({}));
+    return { ok: r.ok, data };
+  } catch { return { ok: false, data: { error: 'No connection. Try again.' } as T & { error?: string } }; }
 }
 
 const Ctx = createContext<MeApi | null>(null);
 
 export function MeProvider({ children }: { children: ReactNode }) {
   const [data, setData] = useState<MeData>(load);
+  const [user, setUser] = useState<Account | null>(null);
+  const [syncing, setSyncing] = useState(false);
+  const ready = useRef(false);
   useEffect(() => {
     try { localStorage.setItem(KEY, JSON.stringify(data)); } catch { /* storage full or blocked: keep in memory */ }
   }, [data]);
-  const api = useMemo<MeApi>(() => ({
+
+  // Pull the account's copy, merge it with this phone's, and push the result back.
+  const pullMerge = async () => {
+    setSyncing(true);
+    const r = await api<{ data: MeData | null }>('/api/data');
+    if (r.ok) {
+      let merged: MeData | null = null;
+      setData((local) => { merged = r.data.data ? merge(local, { ...EMPTY, ...r.data.data }) : local; return merged; });
+      await new Promise((res) => setTimeout(res, 0));
+      if (merged) await api('/api/data', { method: 'PUT', body: JSON.stringify(merged) });
+    }
+    ready.current = true;
+    setSyncing(false);
+  };
+
+  useEffect(() => {
+    api<{ user: Account | null }>('/api/me').then((r) => { if (r.ok && r.data.user) { setUser(r.data.user); pullMerge(); } });
+  }, []);
+
+  // After any change, save to the account a moment later.
+  useEffect(() => {
+    if (!user || !ready.current) return;
+    const t = window.setTimeout(() => { api('/api/data', { method: 'PUT', body: JSON.stringify(data) }); }, 1500);
+    return () => window.clearTimeout(t);
+  }, [data, user]);
+
+  const account = {
+    user, syncing,
+    signUp: async (email: string, password: string, name: string) => {
+      const r = await api<{ user: Account }>('/api/signup', { method: 'POST', body: JSON.stringify({ email, password, name }) });
+      if (!r.ok) return r.data.error ?? 'Could not create the account.';
+      setUser(r.data.user); await pullMerge(); return null;
+    },
+    signIn: async (email: string, password: string) => {
+      const r = await api<{ user: Account }>('/api/login', { method: 'POST', body: JSON.stringify({ email, password }) });
+      if (!r.ok) return r.data.error ?? 'Could not sign in.';
+      setUser(r.data.user); await pullMerge(); return null;
+    },
+    signOut: async () => { await api('/api/logout', { method: 'POST' }); setUser(null); ready.current = false; },
+    deleteAccount: async () => { await api('/api/me', { method: 'DELETE' }); setUser(null); ready.current = false; },
+  };
+  const meApi = useMemo<MeApi>(() => ({
     ...data,
+    ...account,
     isFav: (k) => data.favs.includes(k),
     toggleFav: (k) => setData((d) => ({ ...d, favs: d.favs.includes(k) ? d.favs.filter((x) => x !== k) : [k, ...d.favs] })),
     inList: (k) => data.list.includes(k),
     toggleList: (k) => setData((d) => ({ ...d, list: d.list.includes(k) ? d.list.filter((x) => x !== k) : [...d.list, k] })),
     clearList: () => setData((d) => ({ ...d, list: [] })),
-    checkin: (c) => setData((d) => ({ ...d, tried: [c, ...d.tried] })),
+    checkin: (c) => {
+      setData((d) => ({ ...d, tried: [c, ...d.tried] }));
+      if (user) api('/api/ratings', { method: 'POST', body: JSON.stringify({ key: c.key, rating: c.rating }) });
+    },
     logPrice: (lp) => setData((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] })),
     removePrice: (key, store) => setData((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
     toggleMyStore: (st) => setData((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
@@ -58,8 +138,8 @@ export function MeProvider({ children }: { children: ReactNode }) {
     setAlerts: (on) => setData((d) => ({ ...d, alerts: on })),
     markAlerted: (ids) => setData((d) => ({ ...d, alerted: [...new Set([...d.alerted, ...ids])].slice(-200) })),
     removeCheckin: (k, date) => setData((d) => ({ ...d, tried: d.tried.filter((t) => !(t.key === k && t.date === date)) })),
-  }), [data]);
-  return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
+  }), [data, user, syncing]);
+  return <Ctx.Provider value={meApi}>{children}</Ctx.Provider>;
 }
 
 export const useMe = () => {

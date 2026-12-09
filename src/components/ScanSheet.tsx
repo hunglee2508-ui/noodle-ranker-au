@@ -1,3 +1,5 @@
+import { AddNoodle, SubmissionCard, useSubmissions } from './Community';
+import { t } from '../i18n';
 import { useEffect, useRef, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { searchPicks, type Pick } from '../picks';
@@ -14,6 +16,8 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
   const [found, setFound] = useState<string | null>(null);
   const [results, setResults] = useState<Pick[] | null>(null);
   const [q, setQ] = useState('');
+  const [adding, setAdding] = useState(false);
+  const community = useSubmissions(code ?? null);
 
   useEffect(() => {
     let stream: MediaStream | null = null;
@@ -52,11 +56,13 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
     const v = video.current;
     (v?.srcObject as MediaStream | null)?.getTracks().forEach((t) => t.stop());
     setStatus(`Barcode ${code}. Looking it up…`);
-    fetch(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json?fields=product_name,brands`)
-      .then((r) => r.json())
+    // Our own community list first, then Open Food Facts.
+    fetch(`/api/submissions?barcode=${encodeURIComponent(code)}`).then((r) => (r.ok ? r.json() : [])).catch(() => [])
+      .then((subs: { brand: string; name: string }[]) => subs.length ? { product: { brands: subs[0].brand, product_name: subs[0].name } }
+        : fetch(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json?fields=product_name,brands`).then((r) => r.json()))
       .then((j) => {
         const name = `${j?.product?.brands ?? ''} ${j?.product?.product_name ?? ''}`.trim();
-        if (!name) { setStatus(`Barcode ${code} isn't in the food database yet. Type the name instead.`); setResults([]); return; }
+        if (!name) { setStatus(`Barcode ${code} isn't in any noodle list yet. Add it below, or type the name.`); setResults([]); return; }
         setFound(name);
         const r = searchPicks(name, scored);
         setResults(r);
@@ -81,6 +87,11 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
           <div className="scan-results">
             {list.map((p) => <div key={p.key} className="scan-card"><FlashCard p={p} onOpen={onOpen} /></div>)}
           </div>
+        )}
+        {community && community.length > 0 && community.map((s) => <SubmissionCard key={s.id} s={s} />)}
+        {code && results && !(community && community.length) && (
+          adding ? <AddNoodle barcode={code} guess={found ?? undefined} onDone={() => {}} />
+            : <button className="fc-btn wide" onClick={() => setAdding(true)}>➕ {t('Not right? Add this noodle')}</button>
         )}
         {code && <button className="chip" onClick={onRescan}>Scan another</button>}
       </div>

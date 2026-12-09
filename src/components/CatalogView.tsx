@@ -1,3 +1,5 @@
+import { SubmissionCard, useSubmissions } from './Community';
+import { t } from '../i18n';
 import { fuzzyMatch, haystack } from '../search';
 import { useAutoRoll } from '../motion';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -71,6 +73,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
   const [q, setQ] = useState('');
   const [brand, setBrand] = useState('All');
   const [picked, setPicked] = useState<Product | null>(null);
+  const community = useSubmissions();
   const [recipe, setRecipe] = useState<Pick | null>(null);
 
   const brands = useMemo(() => {
@@ -118,6 +121,13 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
           label="Search results"
           render={(p) => <FlashCard p={p} onOpen={setRecipe} />}
         />
+      )}
+
+      {!q && community && community.length > 0 && (
+        <section className="brandrow">
+          <h3>{t('Added by the community')} <small>{community.length}</small></h3>
+          <div className="roll">{community.map((c) => <SubmissionCard key={c.id} s={c} />)}</div>
+        </section>
       )}
 
       {groups.map(([b, ps]) => (

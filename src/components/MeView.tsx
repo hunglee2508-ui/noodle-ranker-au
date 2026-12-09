@@ -1,3 +1,5 @@
+import { AccountCard } from './Account';
+import { shareList } from './Community';
 import { t, LANGS, useLang } from '../i18n';
 import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
@@ -62,6 +64,8 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       {onSpecial.length > 0 && (
         <div className="alert">🔔 {onSpecial.length} of your saved noodles {onSpecial.length === 1 ? 'is' : 'are'} on special: {onSpecial.map((p) => p.name).join(', ')}</div>
       )}
+
+      <AccountCard />
 
       <section>
         <h2 className="home-title">{t('Language')}</h2>
@@ -157,7 +161,10 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
                 {plan.noPrice.length > 0 && <p className="small">No price yet for {plan.noPrice.join(', ')}.</p>}
               </div>
             )}
-            <button className="chip" onClick={me.clearList}>Clear list</button>
+            <div className="chip-wrap">
+              <button className="chip" onClick={async () => { try { await shareList(me.list, me.user?.name); } catch (e) { alert((e as Error).message); } }}>↗ {t('Share list')}</button>
+              <button className="chip" onClick={me.clearList}>{t('Clear list')}</button>
+            </div>
           </>
         ) : <p className="small">Tap "Add to list" on any noodle. The app works out the cheapest store for the lot.</p>}
       </section>

@@ -5,6 +5,7 @@ import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
 import { fuzzyMatch, haystack, suggest } from './search';
 import { BadgeCelebration, DealAlerts, CompareTray } from './components/Extras';
+import { SharedListSheet } from './components/Community';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
@@ -58,6 +59,7 @@ export default function App() {
   const [sub, setSub] = useState<Sub>('ranked');
   const [vibe, setVibe] = useState<string | null>(null);
   const appRef = useRef<HTMLDivElement>(null);
+  const [sharedList, setSharedList] = useState<string | null>(() => new URLSearchParams(location.search).get('list'));
   useReveal(appRef);
   const [look, setLook] = useState<'auto' | 'light' | 'dark'>(() => {
     try { return (localStorage.getItem('noodle-look') as 'auto' | 'light' | 'dark') || 'auto'; } catch { return 'auto'; }
@@ -303,6 +305,7 @@ export default function App() {
 
       <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
 
+      {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); history.replaceState(null, '', location.pathname); }} />}
       <CompareTray scored={scored} onOpenRanked={openRanked} />
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
