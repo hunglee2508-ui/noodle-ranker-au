@@ -44,6 +44,10 @@ export interface Noodle {
   nutrition_per_pack: Nutrition;
   nutrition_source: string | null;
   taste_rating: number | null;
+  brand_en?: string; // English names; brand/name hold the picked language
+  name_en?: string;
+  brand_i18n?: Partial<Record<'zh' | 'vi' | 'ko', string>>;
+  name_i18n?: Partial<Record<'zh' | 'vi' | 'ko', string>>;
   rating_source: string | null;
   spice: number;
   style: Style | null;

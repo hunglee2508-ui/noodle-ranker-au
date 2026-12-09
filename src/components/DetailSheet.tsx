@@ -56,6 +56,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           <div>
             <span className="brand">{n.brand}</span>
             <h2>{n.name}</h2>
+            {n.name_en && n.name_en !== n.name && <small className="name-en">{n.brand_en} {n.name_en}</small>}
           </div>
         </div>
         <p className="meta">

@@ -1,6 +1,8 @@
 import { RECIPE_TR } from './recipes-i18n';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 
+import { localizeNoodles } from './localize';
+
 export type Lang = 'en' | 'zh' | 'vi' | 'ko';
 export const LANGS: { id: Lang; label: string }[] = [
   { id: 'en', label: 'English' },
@@ -1001,6 +1003,7 @@ const Ctx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({ lang: cu
 export function LangProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>(current);
   current = lang;
+  localizeNoodles(lang);
   useEffect(() => {
     document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
     try { localStorage.setItem('noodle-lang', lang); } catch { /* ignore */ }

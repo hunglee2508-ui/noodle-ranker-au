@@ -179,7 +179,7 @@ export default function App() {
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = scored.filter((n) => {
-      if (q && !fuzzyMatch(haystack(n.brand, n.name, `${n.origin} ${n.flavour ?? ''} ${n.style ?? ''}`), q)) return false;
+      if (q && !fuzzyMatch(haystack(n.brand, n.name, `${n.brand_en ?? ''} ${n.name_en ?? ''} ${n.origin} ${n.flavour ?? ''} ${n.style ?? ''}`), q)) return false;
       if (store !== 'All' && !n.stores.some((s) => s.toLowerCase().includes(store.toLowerCase()))) return false;
       if (style === 'cup' && n.format !== 'cup') return false;
       if (style !== 'All' && style !== 'cup' && n.style !== style) return false;
