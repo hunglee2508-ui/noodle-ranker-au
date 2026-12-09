@@ -3342,6 +3342,3576 @@
     }
   },
   {
+    "id": "nongshim-neoguri-mild",
+    "brand": "Nongshim",
+    "name": "Neoguri Mild Seafood Udon",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 120,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.15
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 7.15,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/nongsim-sunhanneoguri-meoltipaek-120g-5",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/nongsim-sunhanneoguri-meoltipaek-120g-5",
+    "nutrition_per_pack": {
+      "energy_kj": 2100,
+      "protein_g": 8.9,
+      "fat_g": 14.4,
+      "sat_fat_g": 7.1,
+      "carbs_g": 81.6,
+      "sugars_g": 4.3,
+      "sodium_mg": 1728
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/111827/nong-shim-neoguri-noodles-udon-seafood-mild",
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #809)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Milder version of Neoguri with thick udon-style noodles and a kelp piece. Nutrition: energy/protein from Woolworths AU; fat, sat fat, carbs, sugars from EU label (dotasia.eu, 120g); sodium derived from 3.6g salt/100g (asiamarket.ie) x120g. Ramen Rater #809 = 4 (older #501 = 3.25).",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "浣熊乌冬 海鲜温和味",
+      "vi": "Neoguri vị hải sản cay nhẹ",
+      "ko": "너구리 순한맛"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base, flakes and kelp, cook 4-5 minutes stirring now and then.",
+      "source": "https://www.albertsons.com/shop/product-details.960242219.177.html"
+    }
+  },
+  {
+    "id": "nongshim-potato-noodle",
+    "brand": "Nongshim",
+    "name": "Potato Noodle Soup (Gamjamyeon)",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 100,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 5.65
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 5.65,
+        "count": 4,
+        "url": "https://kmall09.com.au/products/nongsim-gamjamyeon-100g-4gaeip-meoltipaek",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/nongsim-gamjamyeon-100g-4gaeip-meoltipaek",
+    "nutrition_per_pack": {
+      "energy_kj": 1925,
+      "protein_g": 9,
+      "fat_g": 16,
+      "sat_fat_g": 8,
+      "carbs_g": 68,
+      "sugars_g": null,
+      "sodium_mg": 1790
+    },
+    "nutrition_source": "https://www.eatthismuch.com/calories/potato-noodle-soup-1915361",
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #479)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Noodles made with potato starch in a mild garlic and cabbage broth. Nutrition from US label (460 kcal per 100g bag), sugars unknown. Ramen Rater #479 = 3.75.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "土豆面",
+      "vi": "Mì khoai tây",
+      "ko": "감자면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base and flakes, cook about 4.5 minutes, stir and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "nongshim-tempura-udon-cup",
+    "brand": "Nongshim",
+    "name": "Tempura Udon Cup (small)",
+    "origin": "South Korea",
+    "format": "cup",
+    "net_weight_g": 62,
+    "price_aud": 1.99,
+    "multipack": null,
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 1.99,
+        "count": 1,
+        "url": "https://kmall09.com.au/products/kmall-0031146017096",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-0031146017096",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #918)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Small 62g cup of udon-style noodles in a light seafood broth with tempura bits. Ramen Rater #918 (Tempura Udon Flavor Cup Ramyun) = 4.5. No reliable label nutrition found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "天妇罗乌冬杯面",
+      "vi": "Mì udon tempura ly nhỏ",
+      "ko": "튀김우동 소컵"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 300,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open lid halfway, add soup base and flakes, fill with boiling water to the line, close and wait 3 minutes.",
+      "source": null
+    }
+  },
+  {
+    "id": "nongshim-sari-gomtang",
+    "brand": "Nongshim",
+    "name": "Sari Gomtang Beef Bone Soup Ramyun",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 110,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 8.45
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 8.45,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EA%B3%B0%ED%83%95-nongsim-sarigomtang-110g-5p",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EA%B3%B0%ED%83%95-nongsim-sarigomtang-110g-5p",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5709)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Milky beef-bone (gomtang) broth, not spicy. Ramen Rater #5709 = 5 (US-market pack). Label nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "牛骨汤面",
+      "vi": "Mì súp xương bò Sari Gomtang",
+      "ko": "사리곰탕면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 500ml water, add noodles and soup powder, cook about 4.5 minutes, then stir and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "nongshim-yukgaejang-bowl",
+    "brand": "Nongshim",
+    "name": "Yukgaejang Bowl Noodle Soup",
+    "origin": "South Korea",
+    "format": "bowl",
+    "net_weight_g": 86,
+    "price_aud": 1.95,
+    "multipack": null,
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 1.95,
+        "count": 1,
+        "url": "https://kmall09.com.au/products/kmall-8801043030076",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-8801043030076",
+    "nutrition_per_pack": {
+      "energy_kj": 1548,
+      "protein_g": 7.4,
+      "fat_g": 12.8,
+      "sat_fat_g": 6.2,
+      "carbs_g": 56,
+      "sugars_g": 2.2,
+      "sodium_mg": 1510
+    },
+    "nutrition_source": "https://world.openfoodfacts.org/product/8801043030076",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Classic Korean spicy beef-soup (yukgaejang) sabalmyun bowl. Energy from 370 kcal per prepared serving (Open Food Facts). Ramen Rater only reviewed the different US Premium Yukgaejang, so no rating.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辣牛肉汤碗面",
+      "vi": "Mì tô súp bò cay Yukgaejang",
+      "ko": "육개장 사발면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Add soup base and flakes, pour boiling water to the inside line, close lid and wait 4 minutes.",
+      "source": null
+    }
+  },
+  {
+    "id": "ottogi-snack-ramen-cup",
+    "brand": "Ottogi",
+    "name": "Snack Ramen Cup",
+    "origin": "South Korea",
+    "format": "cup",
+    "net_weight_g": 62,
+    "price_aud": null,
+    "multipack": {
+      "count": 6,
+      "price_aud": 11.7
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 11.7,
+        "count": 6,
+        "url": "https://kmall09.com.au/products/%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%8A%A4%EB%82%B5%EB%A9%B4-snack-ramen-62g-6",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%8A%A4%EB%82%B5%EB%A9%B4-snack-ramen-62g-6",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #3995)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Thin, quick-cooking noodles in a light spicy-savoury broth. Sold as a 6-cup pack at KMall. Ramen Rater #3995 (Snack Ramen cup) = 3.25. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "零食拉面杯面",
+      "vi": "Mì ly Snack Ramen",
+      "ko": "스낵면 컵"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Add soup base, pour boiling water to the line, close lid for about 3 minutes, stir and eat.",
+      "source": null
+    }
+  },
+  {
+    "id": "ottogi-odongtong-myeon",
+    "brand": "Ottogi",
+    "name": "Odongtong Myeon Spicy Seafood Udon",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": null,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 7.1
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 7.1,
+        "count": 4,
+        "url": "https://kmall09.com.au/products/kmall-8801045921990",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-8801045921990",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #4998)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Thick udon-style noodles in a spicy seafood broth. Ramen Rater #4998 = 3.75. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "胖乌冬 辣海鲜",
+      "vi": "Mì udon hải sản cay Odongtong",
+      "ko": "오동통면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 5,
+      "method": "boil",
+      "steps": "Boil about 550ml water with noodles, soup base and flakes for 5 minutes, then serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "ottogi-jin-bibim-myeon",
+    "brand": "Ottogi",
+    "name": "Jin Bibim Myeon (cold spicy noodles)",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 156,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 7.4
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 7.4,
+        "count": 4,
+        "url": "https://kmall09.com.au/products/jin-bibimmen-4ea",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/jin-bibimmen-4ea",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": null,
+    "style": "dry",
+    "flavour": "Sweet & sour chilli",
+    "notes": "Cold sweet-sour-spicy bibim noodles: cook, rinse in cold water, toss with the sauce. 156g pack. No Ramen Rater review of this exact product.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "真拌面",
+      "vi": "Mì trộn cay Jin Bibim",
+      "ko": "진비빔면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3.5,
+      "method": "boil_drain",
+      "steps": "Boil noodles about 3.5 minutes, rinse well in cold water, drain, then toss with the bibim sauce.",
+      "source": null
+    }
+  },
+  {
+    "id": "paldo-namja-ramyun",
+    "brand": "Paldo",
+    "name": "Namja Ramyun (Men's Ramen)",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 115,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.25
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 7.25,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/kmall-0648436100736",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-0648436100736",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #3967)",
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Spicy chilli",
+    "notes": "Spicy beef-and-vegetable ramyun with chunky dried toppings. Ramen Rater #3967 = 4. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "男子拉面",
+      "vi": "Mì Namja",
+      "ko": "남자라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base and flakes, cook 4-5 minutes and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "samyang-buldak-jjajang",
+    "brand": "Samyang",
+    "name": "Buldak Jjajang Hot Chicken Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 140,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 12.49
+    },
+    "stores": [
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Pantry",
+        "price_aud": 12.49,
+        "count": 5,
+        "url": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2784)",
+    "spice": 3,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Black bean",
+    "notes": "Black-bean (jjajang) sauce mixed with Buldak hot chicken sauce. Ramen Rater #2784 (Jajang Buldak Bokkeummyun) = 4. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "炸酱火鸡面",
+      "vi": "Mì gà cay tương đen Buldak",
+      "ko": "짜장불닭볶음면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles 5 minutes, drain leaving about 8 spoons of water, stir in sauce and topping.",
+      "source": null
+    }
+  },
+  {
+    "id": "samyang-buldak-stew",
+    "brand": "Samyang",
+    "name": "Buldak Stew Type Hot Chicken Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 145,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 9.45
+    },
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 9.45,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EB%A9%B4-smayang-habanero-lime-buldak-ramyeon-5ea-copy",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EB%A9%B4-smayang-habanero-lime-buldak-ramyeon-5ea-copy",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5699)",
+    "spice": 4,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Spicy chilli",
+    "notes": "Soup version of Buldak (Bokkeumtangmyun), very spicy broth. Ramen Rater #5699 = 4.5 (older #2365 = 5). Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "汤火鸡面",
+      "vi": "Mì gà cay nước Buldak",
+      "ko": "불닭볶음탕면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil",
+      "steps": "Boil noodles and flakes in about 600ml water for 5 minutes, stir in the liquid sauce and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "samyang-buldak-taco",
+    "brand": "Samyang",
+    "name": "Buldak Taco Spicy Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 135,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 12.5
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 12.5,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/1840619",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/1840619",
+    "nutrition_per_pack": {
+      "energy_kj": 2176,
+      "protein_g": null,
+      "fat_g": 14,
+      "sat_fat_g": 6,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": 1650
+    },
+    "nutrition_source": "https://www.heb.com/product-detail/samyang-taco-buldak-spicy-chicken-ramen-instant-soup-packs/15683520",
+    "taste_rating": 4.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5527)",
+    "spice": 3,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Spicy chilli",
+    "notes": "Buldak with cumin and chilli taco-style seasoning, milder than the original. Coles 5-pack. Nutrition from US label (520 kcal per 135g bag); protein, carbs, sugars not captured. Ramen Rater #5527 = 4.5 (#5463 = 5).",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "塔可火鸡面",
+      "vi": "Mì gà cay vị taco Buldak",
+      "ko": "타코 불닭볶음면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles 5 minutes, drain leaving a few spoons of water, add sauce and taco seasoning, stir-fry briefly.",
+      "source": null
+    }
+  },
+  {
+    "id": "samyang-potato-ramen",
+    "brand": "Samyang",
+    "name": "Potato Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 120,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 8.8
+    },
+    "stores": [
+      "KMall09",
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 8.8,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/samyang-gamjaramyeon-120g-5gaeip-meoltipaek",
+        "checked": "2026-12-08",
+        "on_special": false
+      },
+      {
+        "store": "Asian Pantry",
+        "price_aud": 12.49,
+        "count": 5,
+        "url": "https://asianpantry.com.au/products/samyang-potato-ramen-5-pack-600g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/samyang-gamjaramyeon-120g-5gaeip-meoltipaek",
+    "nutrition_per_pack": {
+      "energy_kj": 2180,
+      "protein_g": null,
+      "fat_g": 18,
+      "sat_fat_g": 8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://world.openfoodfacts.org/product/4580352290121/potato-ramen-samyang",
+    "taste_rating": 4.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2840)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Noodles made largely from potato starch, chewy texture, mildly spicy broth. Energy from Open Food Facts (120g serve); fat and sat fat from US label. Ramen Rater #2840 = 4.5.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "土豆拉面",
+      "vi": "Mì khoai tây",
+      "ko": "감자라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base and flakes, cook about 4 minutes and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "master-kong-mushroom-chicken",
+    "brand": "Master Kong (Kang Shi Fu)",
+    "name": "Kang Shi Fu Mushroom Stewed Chicken Noodle Soup",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 100,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 4.59
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 4.59,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-100g-x-5-bags-per-pack",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-100g-x-5-bags-per-pack",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2157)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Chicken",
+    "notes": "Classic 香菇炖鸡 flavour, mild chicken and shiitake broth. Ramen Rater #2157 (Artificial Mushroom Chicken Flavor) = 3.75. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "香菇炖鸡面",
+      "vi": "Mì gà hầm nấm hương",
+      "ko": "표고버섯 닭고기면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 500ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "master-kong-scallion-pork-rib",
+    "brand": "Master Kong (Kang Shi Fu)",
+    "name": "Kang Shi Fu Scallion Braised Pork Rib Noodle Soup",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 107,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 4.39
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 4.39,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/kang-shi-fu-scallion-braised-rib-noodles-107g-x-5-packs",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/kang-shi-fu-scallion-braised-rib-noodles-107g-x-5-packs",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Braised pork-rib broth with scallion oil. Ramen Rater reviewed a Master Kong pork ribs flavour (#2051) but not clearly this scallion version, so no rating.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "葱香排骨面",
+      "vi": "Mì sườn heo hành",
+      "ko": "파향 돼지갈비면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 500ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "baixiang-spicy-beef-soup",
+    "brand": "Baixiang (白象)",
+    "name": "Baixiang Spicy Beef Soup Noodles",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 111,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 5.89
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 5.89,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/white-elephant-spicy-beef-soup-flavoured-noodles-111g-pack-of-5-bags",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/white-elephant-spicy-beef-soup-flavoured-noodles-111g-pack-of-5-bags",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5459)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Spicy beef bone-soup noodles. Ramen Rater #5459 (Artificial Spicy Beef Soup Flavor) = 3.5. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "白象",
+      "vi": "Bạch Tượng",
+      "ko": "바이샹"
+    },
+    "name_i18n": {
+      "zh": "香辣牛肉汤面",
+      "vi": "Mì súp bò cay",
+      "ko": "매운 소고기탕면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 500ml boiling water, cover 3-4 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "baixiang-old-hen-soup",
+    "brand": "Baixiang (白象)",
+    "name": "Baixiang Old Hen Soup Noodles",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 111,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 5.89
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 5.89,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/white-elephant-brand-old-hen-soup-flavoured-noodles-111g-pack-of-5-bags",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/white-elephant-brand-old-hen-soup-flavoured-noodles-111g-pack-of-5-bags",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Chicken",
+    "notes": "Rich hen-broth flavour noodle soup. No Ramen Rater review of this product.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "白象",
+      "vi": "Bạch Tượng",
+      "ko": "바이샹"
+    },
+    "name_i18n": {
+      "zh": "老母鸡汤面",
+      "vi": "Mì súp gà mái già",
+      "ko": "노계탕면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 500ml boiling water, cover 3-4 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "uni-president-tomato-king-beef",
+    "brand": "Uni-President (统一)",
+    "name": "Uni-President King of Tomato Beef Noodles",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 126,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 8.59
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 8.59,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/unified-brand-tomato-king-beef-noodles-5-pack-630g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/unified-brand-tomato-king-beef-noodles-5-pack-630g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Tomato-heavy beef broth (茄皇). Catalog lists Taiwan, but 茄皇 is Uni-President China's line. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "统一",
+      "vi": "Uni-President",
+      "ko": "통일"
+    },
+    "name_i18n": {
+      "zh": "茄皇番茄牛肉面",
+      "vi": "Mì bò cà chua Vua Cà Chua",
+      "ko": "토마토 소고기면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil noodles about 3-4 minutes in 500ml water, add tomato sauce and seasoning, stir and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "uni-president-lao-gan-ma-mixed",
+    "brand": "Uni-President (统一)",
+    "name": "Uni-President Lao Gan Ma Black Bean Chilli Mixed Noodles",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 111,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.99
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 7.99,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/uni-president-lao-gan-ma-black-bean-chilli-sauce-mixed-noodles-111g-x-5",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/uni-president-lao-gan-ma-black-bean-chilli-sauce-mixed-noodles-111g-x-5",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": false,
+    "style": "dry",
+    "flavour": "Spicy chilli",
+    "notes": "Dry mixed noodles tossed with Lao Gan Ma black bean chilli sauce. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "统一",
+      "vi": "Uni-President",
+      "ko": "통일"
+    },
+    "name_i18n": {
+      "zh": "老干妈香辣拌面",
+      "vi": "Mì trộn tương ớt đậu đen Lão Can Ma",
+      "ko": "라오간마 비빔면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "boil_drain",
+      "steps": "Boil noodles about 4 minutes, drain, then mix with the Lao Gan Ma sauce and seasoning.",
+      "source": null
+    }
+  },
+  {
+    "id": "jinmailang-chongqing-xiao-mian",
+    "brand": "Jinmailang (今麦郎)",
+    "name": "Jinmailang Ramen Fan Chongqing Xiao Mian (Pea & Minced Pork)",
+    "origin": "China",
+    "format": "packet",
+    "net_weight_g": 118,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.39
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 6.39,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/jinmailang-ramen-fan-chongqing-xiao-mian-instant-noodles-pea-minced-pork-flavor-118g-x-5-packs-authentic-chongqing-spicy-street-noodles",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/jinmailang-ramen-fan-chongqing-xiao-mian-instant-noodles-pea-minced-pork-flavor-118g-x-5-packs-authentic-chongqing-spicy-street-noodles",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": false,
+    "style": "dry",
+    "flavour": "Spicy chilli",
+    "notes": "Chongqing street-style numbing-spicy noodles with pea and minced pork topping. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "今麦郎",
+      "vi": "Jinmailang",
+      "ko": "진마이랑"
+    },
+    "name_i18n": {
+      "zh": "拉面范 重庆豌杂小面",
+      "vi": "Mì nhỏ Trùng Khánh đậu Hà Lan thịt băm",
+      "ko": "충칭 완두콩 고기 소면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "boil_drain",
+      "steps": "Boil noodles about 4 minutes, drain most water, mix with chilli oil, sauce and pea-pork topping.",
+      "source": null
+    }
+  },
+  {
+    "id": "wei-lih-onion",
+    "brand": "Wei Lih (维力)",
+    "name": "Wei Lih Onion Flavour Instant Noodles",
+    "origin": "Taiwan",
+    "format": "packet",
+    "net_weight_g": 85,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.39
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 6.39,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/wei-lih-instant-noodles-with-onion-flavour-85g-x-5-packs",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/wei-lih-instant-noodles-with-onion-flavour-85g-x-5-packs",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #1648)",
+    "spice": 0,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Vegetable",
+    "notes": "Light scallion-onion broth. Ramen Rater #1648 = 4.25. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "维力",
+      "vi": "Wei Lih",
+      "ko": "웨이리"
+    },
+    "name_i18n": {
+      "zh": "洋葱风味汤面",
+      "vi": "Mì vị hành tây",
+      "ko": "양파맛 라면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and seasoning in a bowl, add about 400ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "wei-lih-spicy-beef",
+    "brand": "Wei Lih (维力)",
+    "name": "Wei Lih Spicy Beef Instant Noodles",
+    "origin": "Taiwan",
+    "format": "packet",
+    "net_weight_g": 85,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.19
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 6.19,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/weilih-spicy-beef-flavour-instant-noodles-85g-x-5-packs",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/weilih-spicy-beef-flavour-instant-noodles-85g-x-5-packs",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Spicy beef soup noodles. No matching Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "维力",
+      "vi": "Wei Lih",
+      "ko": "웨이리"
+    },
+    "name_i18n": {
+      "zh": "香辣牛肉面",
+      "vi": "Mì bò cay",
+      "ko": "매운 소고기면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and seasoning in a bowl, add about 400ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "ve-wong-mushroom-pork",
+    "brand": "Ve Wong (味王)",
+    "name": "Ve Wong Mushroom & Pork Instant Noodles",
+    "origin": "Taiwan",
+    "format": "packet",
+    "net_weight_g": 87,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 8.49
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 8.49,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/ve-wong-mushroom-pork-flavour-instant-noodles-87g-x-5-packs",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/ve-wong-mushroom-pork-flavour-instant-noodles-87g-x-5-packs",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Mushroom and pork broth. Ramen Rater only reviewed a Vietnam-made version (#7), so no rating used.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "味王",
+      "vi": "Ve Wong",
+      "ko": "웨이왕"
+    },
+    "name_i18n": {
+      "zh": "香菇肉羹面",
+      "vi": "Mì nấm hương thịt heo",
+      "ko": "버섯 돼지고기면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 450ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-cup-noodle-curry-big",
+    "brand": "Nissin",
+    "name": "Cup Noodle Curry (Big)",
+    "origin": "Japan",
+    "format": "cup",
+    "net_weight_g": 120,
+    "price_aud": 5.2,
+    "multipack": null,
+    "stores": [
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 5.2,
+        "count": 1,
+        "url": "https://kmall09.com.au/products/kmall-4902105003381",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-4902105003381",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Japanese curry Cup Noodle, large 120g size. Ramen Rater reviewed the regular size (Gundam edition #1263 = 4.25), not this size, so no rating set.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 咖喱杯面 大杯",
+      "vi": "Cup Noodle cà ri ly lớn",
+      "ko": "컵누들 카레 빅"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 5,
+      "method": "pour",
+      "steps": "Peel lid halfway, fill with boiling water to the inner line, wait 5 minutes, stir well.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-cup-noodle-chili-tomato",
+    "brand": "Nissin",
+    "name": "Cup Noodle Chili Tomato (Big)",
+    "origin": "Japan",
+    "format": "cup",
+    "net_weight_g": 107,
+    "price_aud": 5.39,
+    "multipack": null,
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 5.39,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/nissin-cup-noodles-chili-tomato-flavor-107g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/nissin-cup-noodles-chili-tomato-flavor-107g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Sweet & sour chilli",
+    "notes": "Tangy tomato broth with a little chilli. 107g big size; Ramen Rater reviewed the regular cup (#4734 = 3.75), so no rating set.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 辣番茄杯面 大杯",
+      "vi": "Cup Noodle cà chua cay ly lớn",
+      "ko": "컵누들 칠리토마토 빅"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel lid halfway, fill with boiling water to the inner line, wait 3 minutes, stir well.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-cup-noodles-black-pepper-crab",
+    "brand": "Nissin",
+    "name": "Cup Noodles Black Pepper Crab",
+    "origin": "Hong Kong",
+    "format": "cup",
+    "net_weight_g": 74,
+    "price_aud": 2.99,
+    "multipack": null,
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 2.99,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/nissin-cup-noodles-black-pepper-crab-flavor-74g",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/nissin-cup-noodles-black-pepper-crab-flavor-74g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2243)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Peppery crab broth, Hong Kong Cup Noodles range. Ramen Rater #2243 (Hong Kong) = 4. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 黑胡椒蟹杯面",
+      "vi": "Cup Noodles cua tiêu đen",
+      "ko": "컵누들 블랙페퍼 크랩"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel lid halfway, fill with boiling water to the line, wait 3 minutes, stir well.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-ramen-hokkaido-miso",
+    "brand": "Nissin",
+    "name": "Japanese Ramen Hokkaido Miso",
+    "origin": "Singapore",
+    "format": "packet",
+    "net_weight_g": 106,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.8
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 6.8,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/3293062",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/3293062",
+    "nutrition_per_pack": {
+      "energy_kj": 1940,
+      "protein_g": 11,
+      "fat_g": 16.3,
+      "sat_fat_g": 8.2,
+      "carbs_g": 67.4,
+      "sugars_g": 5,
+      "sodium_mg": 1930
+    },
+    "nutrition_source": "https://sg.nissin.com/en_sg/brands/items/6513/",
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2677)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Nissin Singapore ramen line sold at Coles. Miso broth with sesame oil. Ramen Rater #2677 = 4. Halal per FairPrice listing.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "北海道味噌拉面",
+      "vi": "Ramen miso Hokkaido",
+      "ko": "홋카이도 미소 라멘"
+    },
+    "vegan": false,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil 500ml water, cook noodles 3 minutes, turn off heat and stir in seasoning and oil.",
+      "source": "https://fairprice.com.sg/product/nissin-japan-ramen-hokkaido-miso-5s-116g-13059719"
+    }
+  },
+  {
+    "id": "nissin-ramen-tokyo-shoyu",
+    "brand": "Nissin",
+    "name": "Japanese Ramen Tokyo Shoyu",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": 106,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.8
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 6.8,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/3273564",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/3273564",
+    "nutrition_per_pack": {
+      "energy_kj": 2000,
+      "protein_g": 10.7,
+      "fat_g": 19.6,
+      "sat_fat_g": 9.8,
+      "carbs_g": 64,
+      "sugars_g": 5.3,
+      "sodium_mg": 2070
+    },
+    "nutrition_source": "https://sg.nissin.com/en_sg/brands/items/6512/",
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #1450)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Soy-sauce and bonito broth with fishcake. Nissin Singapore range, made in Indonesia (Woolworths NZ). Ramen Rater #1450 = 5.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "东京酱油拉面",
+      "vi": "Ramen nước tương Tokyo",
+      "ko": "도쿄 쇼유 라멘"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil 500ml water, cook noodles 3 minutes, turn off heat and stir in seasoning, oil and toppings.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-ramen-kyushu-black",
+    "brand": "Nissin",
+    "name": "Japanese Ramen Kyushu Black",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": 106,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.8
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 6.8,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/3308750",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/3308750",
+    "nutrition_per_pack": {
+      "energy_kj": 1980,
+      "protein_g": 10.6,
+      "fat_g": 17.5,
+      "sat_fat_g": 8.9,
+      "carbs_g": 68.1,
+      "sugars_g": 4.5,
+      "sodium_mg": 2070
+    },
+    "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/67190/nissin-ramen-noodles-kyushu-black-multi-pack",
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #1453)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Creamy tonkotsu-style broth with roasted black garlic oil. Made in Indonesia. Ramen Rater #1453 = 5.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "九州黑蒜油拉面",
+      "vi": "Ramen tỏi đen Kyushu",
+      "ko": "규슈 블랙 라멘"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil 500ml water, cook noodles 3 minutes, turn off heat and stir in seasoning and black garlic oil.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-donbei-kitsune-udon",
+    "brand": "Nissin",
+    "name": "Donbei Kitsune Udon",
+    "origin": "Japan",
+    "format": "bowl",
+    "net_weight_g": 82,
+    "price_aud": 3.69,
+    "multipack": null,
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 3.69,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/nissin-donbei-kitsune-udon-cup-82g-japanese-instant-udon-noodles-with-fried-tofu",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/nissin-donbei-kitsune-udon-cup-82g-japanese-instant-udon-noodles-with-fried-tofu",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Udon in dashi broth with a big sweet fried tofu sheet. Ramen Rater scores vary by edition (West #2415 = 5, Kimetsu edition #4553 = 2), so no single rating set.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "咚兵卫 油豆腐乌冬",
+      "vi": "Udon đậu phụ chiên Donbei",
+      "ko": "돈베에 키츠네 우동"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 410,
+      "minutes": 5,
+      "method": "pour",
+      "steps": "Add soup powder, pour boiling water to the line, cover 5 minutes, stir and eat with the tofu.",
+      "source": null
+    }
+  },
+  {
+    "id": "sapporo-ichiban-spicy-miso",
+    "brand": "Sapporo Ichiban",
+    "name": "Spicy Miso Ramen",
+    "origin": "Japan",
+    "format": "packet",
+    "net_weight_g": 102,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 13.69
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 13.69,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5066)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Japanese-market Sapporo Ichiban miso ramen with chilli. Ramen Rater #5066 (Spicy Miso Ramen pack) = 4.5. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "札幌一番",
+      "vi": "Sapporo Ichiban",
+      "ko": "삿포로이치방"
+    },
+    "name_i18n": {
+      "zh": "辣味噌拉面",
+      "vi": "Ramen miso cay",
+      "ko": "매운 미소 라멘"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil 500ml water, cook noodles 3 minutes, turn off heat and stir in the soup base.",
+      "source": null
+    }
+  },
+  {
+    "id": "marutai-kumamoto-black-garlic-tonkotsu",
+    "brand": "Marutai",
+    "name": "Kumamoto Black Garlic Oil Tonkotsu Stick Ramen (2 servings)",
+    "origin": "Japan",
+    "format": "packet",
+    "net_weight_g": 186,
+    "price_aud": 5.69,
+    "multipack": null,
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 5.69,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/marutai-hakata-kumamoto-black-sesame-oil-tonkotsu-ramen-2-servings-186g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/marutai-hakata-kumamoto-black-sesame-oil-tonkotsu-ramen-2-servings-186g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2230)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Straight stick noodles, 2 servings per 186g pack, tonkotsu with black mayu oil (sold as black sesame oil). Ramen Rater #2230 (Kuroma-yu Tonkotsu Kumamoto) = 4. Price is per 2-serve pack.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "丸太",
+      "vi": "Marutai",
+      "ko": "마루타이"
+    },
+    "name_i18n": {
+      "zh": "熊本黑蒜油豚骨棒拉面",
+      "vi": "Ramen que xương heo dầu tỏi đen Kumamoto",
+      "ko": "구마모토 흑마늘 돈코츠 봉라멘"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Per serve: boil one noodle bundle in 500ml water 3 minutes, turn off heat and add soup and oil.",
+      "source": null
+    }
+  },
+  {
+    "id": "nissin-cup-noodles-laksa",
+    "brand": "Nissin",
+    "name": "Cup Noodles Laksa",
+    "origin": "Singapore",
+    "format": "cup",
+    "net_weight_g": 75,
+    "price_aud": 2.8,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.8,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/9315747",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/9315747",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Coconut-curry laksa Cup Noodles sold at Coles. No Ramen Rater review of this exact cup.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 叻沙杯面",
+      "vi": "Cup Noodles vị laksa",
+      "ko": "컵누들 락사"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel lid halfway, fill with boiling water to the line, wait 3 minutes, stir well.",
+      "source": null
+    }
+  },
+  {
+    "id": "indomie-chicken-curry",
+    "brand": "Indomie",
+    "name": "Chicken Curry Flavour Instant Noodles",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": 80,
+    "price_aud": 1,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 1,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/5252758",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/5252758",
+    "nutrition_per_pack": {
+      "energy_kj": 1590,
+      "protein_g": 8,
+      "fat_g": 17,
+      "sat_fat_g": 8,
+      "carbs_g": 50,
+      "sugars_g": null,
+      "sodium_mg": 1280
+    },
+    "nutrition_source": "https://voila.ca/products/indomie-instant-noodle-chicken-curry-5-pack-400-g/439877EA",
+    "taste_rating": 4,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #52)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Soup noodles with curry seasoning and chilli powder. Nutrition from North American label (380 kcal per 80g pack), sugars unknown. Ramen Rater #52 = 4 (old review).",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "咖喱鸡味汤面",
+      "vi": "Mì cà ri gà",
+      "ko": "치킨 카레맛 라면"
+    },
+    "vegan": false,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil noodles in 400ml water for 3 minutes, mix sachets in a bowl, add noodles and soup, stir.",
+      "source": "https://voila.ca/products/indomie-instant-noodle-chicken-curry-5-pack-400-g/439877EA"
+    }
+  },
+  {
+    "id": "indomie-special-chicken",
+    "brand": "Indomie",
+    "name": "Special Chicken Flavour Instant Noodles",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": 75,
+    "price_aud": 1,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 1,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/5252791",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/5252791",
+    "nutrition_per_pack": {
+      "energy_kj": 1470,
+      "protein_g": 8,
+      "fat_g": 13.5,
+      "sat_fat_g": 6,
+      "carbs_g": 48.1,
+      "sugars_g": 2.1,
+      "sodium_mg": 1360
+    },
+    "nutrition_source": "https://www.sainsburys.co.uk/gol-ui/product/indo-mie-instant-noodles-special-chicken-flavour-75g",
+    "taste_rating": 4.75,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5531)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Chicken",
+    "notes": "Indomie Ayam Spesial chicken soup noodles. UK label; sodium derived from 3.4g salt. Ramen Rater #5531 = 4.75.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "特制鸡汤面",
+      "vi": "Mì gà đặc biệt",
+      "ko": "스페셜 치킨 라면"
+    },
+    "vegan": false,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Simmer noodles in 400ml boiling water 3 minutes, mix seasonings in a bowl, add noodles and stir.",
+      "source": "https://www.sainsburys.co.uk/gol-ui/product/indo-mie-instant-noodles-special-chicken-flavour-75g"
+    }
+  },
+  {
+    "id": "mama-chicken",
+    "brand": "Mama",
+    "name": "Chicken Flavour Instant Noodles (90g)",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 90,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 5.75
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 5.75,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/6475587",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/6475587",
+    "nutrition_per_pack": {
+      "energy_kj": 1676,
+      "protein_g": 7.1,
+      "fat_g": 17.1,
+      "sat_fat_g": 8.9,
+      "carbs_g": 54.3,
+      "sugars_g": 3.5,
+      "sodium_mg": 1888
+    },
+    "nutrition_source": "https://www.tesco.com/shop/en-GB/products/301340920",
+    "taste_rating": 2.5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #94)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Chicken",
+    "notes": "Big 90g Mama chicken soup pack. Nutrition derived from Tesco per-100g prepared values x 590g (90g + 500ml water). Ramen Rater #94 (Artificial Chicken) = 2.5, an old review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味方便面",
+      "vi": "Mì gà",
+      "ko": "치킨맛 라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and seasoning in a bowl, add 500ml boiling water, cover 3 minutes, stir.",
+      "source": "https://www.tesco.com/groceries/en-GB/products/301340920"
+    }
+  },
+  {
+    "id": "mama-vegetable",
+    "brand": "Mama",
+    "name": "Vegetable Flavour Instant Noodles",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 60,
+    "price_aud": 1.1,
+    "multipack": null,
+    "stores": [
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Pantry",
+        "price_aud": 1.1,
+        "count": 1,
+        "url": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #464)",
+    "spice": 0,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Vegetable",
+    "notes": "Light vegetable broth. Ramen Rater #464 = 3.25. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "蔬菜味方便面",
+      "vi": "Mì rau củ",
+      "ko": "야채맛 라면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 350,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and seasoning in a bowl, add about 350ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "mama-salted-egg-stir-fry",
+    "brand": "Mama",
+    "name": "Oriental Kitchen Stir-Fried Salted Egg Yolk",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 85,
+    "price_aud": 1.99,
+    "multipack": null,
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 1.99,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/mama-oriental-kitchen-stir-fried-salted-egg-yolk-instant-noodles-85g",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/mama-oriental-kitchen-stir-fried-salted-egg-yolk-instant-noodles-85g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #3144)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Cheese & creamy",
+    "notes": "Rich salted egg yolk sauce on stir-fried noodles. Ramen Rater #3144 = 5. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "咸蛋黄炒面",
+      "vi": "Mì xào trứng muối",
+      "ko": "솔티드 에그 볶음면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Cook noodles in boiling water about 3 minutes, drain, then mix with salted egg sauce and seasoning.",
+      "source": null
+    }
+  },
+  {
+    "id": "acecook-hao-hao-sour-hot-shrimp",
+    "brand": "Acecook",
+    "name": "Hao Hao Sour Hot Shrimp (Tom Chua Cay)",
+    "origin": "Vietnam",
+    "format": "packet",
+    "net_weight_g": 77,
+    "price_aud": 1.3,
+    "multipack": null,
+    "stores": [
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Pantry",
+        "price_aud": 1.3,
+        "count": 1,
+        "url": "https://asianpantry.com.au/products/acecook-hao-hao-noodle-sour-hot-shrimp-flavour-77g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://asianpantry.com.au/products/acecook-hao-hao-noodle-sour-hot-shrimp-flavour-77g",
+    "nutrition_per_pack": {
+      "energy_kj": 1464,
+      "protein_g": 7,
+      "fat_g": 13,
+      "sat_fat_g": 7,
+      "carbs_g": 51,
+      "sugars_g": 5,
+      "sodium_mg": 1880
+    },
+    "nutrition_source": "https://carbmanager.com/food-detail/nb:58957be3d9a4f21d1851c419/hao-hao-instant-noodles-sour-hot-shrimp",
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #264)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Tom yum",
+    "notes": "Vietnam's best-selling noodle, sour-hot shrimp broth. Nutrition from US label (350 kcal per 77g). Ramen Rater #264 = 3.75.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "艾斯克",
+      "vi": "Acecook",
+      "ko": "에이스쿡"
+    },
+    "name_i18n": {
+      "zh": "好好 酸辣虾面",
+      "vi": "Hảo Hảo Tôm Chua Cay",
+      "ko": "하오하오 새콤매운 새우라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 400ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "omachi-beef",
+    "brand": "Omachi",
+    "name": "Potato Noodles Beef Flavour",
+    "origin": "Vietnam",
+    "format": "packet",
+    "net_weight_g": 79,
+    "price_aud": 1.49,
+    "multipack": null,
+    "stores": [
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Pantry",
+        "price_aud": 1.49,
+        "count": 1,
+        "url": "https://asianpantry.com.au/products/chin-su-omachi-noodles-beef-flavour-80g",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://asianpantry.com.au/products/chin-su-omachi-noodles-beef-flavour-80g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #4963)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Masan Omachi noodles with potato in the dough. Ramen Rater #4963 = 3.25. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Omachi",
+      "vi": "Omachi",
+      "ko": "오마치"
+    },
+    "name_i18n": {
+      "zh": "土豆面 牛肉味",
+      "vi": "Mì khoai tây Omachi vị bò",
+      "ko": "오마치 감자면 소고기맛"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and sachets in a bowl, add about 400ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "ibumie-penang-har-mee",
+    "brand": "Ibumie",
+    "name": "Penang Har Mee Prawn Noodles",
+    "origin": "Malaysia",
+    "format": "packet",
+    "net_weight_g": 85,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 4.39
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 4.39,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/ibumie-penang-har-mee-prawn-flavour-instant-noodles-85g-x-5-malaysian-penang-prawn-mee-soup",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/ibumie-penang-har-mee-prawn-flavour-instant-noodles-85g-x-5-malaysian-penang-prawn-mee-soup",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": 3.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #405)",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Penang prawn mee soup, sweet-spicy prawn broth. Ramen Rater #405 (Harmee Prawn) = 3.25. Nutrition not found.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Ibumie",
+      "vi": "Ibumie",
+      "ko": "이부미"
+    },
+    "name_i18n": {
+      "zh": "槟城虾面",
+      "vi": "Mì tôm Penang",
+      "ko": "페낭 새우면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil noodles in about 450ml water for 3 minutes, add the seasoning and paste, stir and serve.",
+      "source": null
+    }
+  },
+  {
+    "id": "maggi-2-minute-honey-soy-chicken",
+    "brand": "Maggi",
+    "name": "2 Minute Noodles Honey Soy Chicken",
+    "origin": "Malaysia",
+    "format": "packet",
+    "net_weight_g": 70,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 3.5
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 3.5,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/1034154",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/1034154",
+    "nutrition_per_pack": {
+      "energy_kj": 1300,
+      "protein_g": 6,
+      "fat_g": 10.5,
+      "sat_fat_g": 4.9,
+      "carbs_g": 46.8,
+      "sugars_g": 5,
+      "sodium_mg": 890
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6025799",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Savoury & soy",
+    "notes": "Sweet-savoury honey soy flavour; Maggi suggests draining most of the water. Made in Malaysia for the AU market. No Ramen Rater review.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 蜂蜜酱油鸡",
+      "vi": "Mì 2 phút gà mật ong xì dầu",
+      "ko": "2분 라면 허니소이 치킨"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 2,
+      "method": "boil_drain",
+      "steps": "Cook noodles 2 minutes, drain most water leaving about 2 tablespoons, stir in flavour sachets.",
+      "source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-honey-soy-chicken-5-pack/"
+    }
+  },
+  {
+    "id": "maggi-mi-goreng-hot-spicy",
+    "brand": "Maggi",
+    "name": "Mi Goreng Hot & Spicy",
+    "origin": "Malaysia",
+    "format": "packet",
+    "net_weight_g": 73,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 3.5
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 3.5,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/8097811",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/8097811",
+    "nutrition_per_pack": {
+      "energy_kj": 1500,
+      "protein_g": 6.1,
+      "fat_g": 17,
+      "sat_fat_g": 7.9,
+      "carbs_g": 44.6,
+      "sugars_g": 5.2,
+      "sodium_mg": 830
+    },
+    "nutrition_source": "https://www.maggi.com.au/product/migoreng-noodles-mi-goreng-hot-spicy-flavour/",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Spicy chilli",
+    "notes": "Formerly Maggi Fusian Mi Goreng Hot & Spicy. Sweet soy, seasoning oil, spice mix and chilli flakes. Contains flavour enhancer 621. No Ramen Rater review of this exact pack.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "印尼炒面 香辣味",
+      "vi": "Mì xào Mi Goreng cay",
+      "ko": "미고렝 핫앤스파이시"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Break noodles, cover with boiling water and cook 3 minutes, drain all water, mix in sachets.",
+      "source": "https://www.maggi.com.au/product/migoreng-noodles-mi-goreng-hot-spicy-flavour/"
+    }
+  },
+  {
+    "id": "maggi-mi-goreng-sweet-soy",
+    "brand": "Maggi",
+    "name": "Mi Goreng Sweet Soy",
+    "origin": "Malaysia",
+    "format": "packet",
+    "net_weight_g": 72,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 3.5
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 3.5,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/8097800",
+        "checked": "2026-12-08",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/8097800",
+    "nutrition_per_pack": {
+      "energy_kj": 1470,
+      "protein_g": 6.1,
+      "fat_g": 17,
+      "sat_fat_g": 7.9,
+      "carbs_g": 43.8,
+      "sugars_g": 4.2,
+      "sodium_mg": 865
+    },
+    "nutrition_source": "https://www.maggi.com.au/product/mi-goreng-sweet-soy-flavour/",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Savoury & soy",
+    "notes": "Formerly Maggi Fusian Mi Goreng Soy & Mild Spice. Contains 621. No Ramen Rater review.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "印尼炒面 甜酱油味",
+      "vi": "Mì xào Mi Goreng xì dầu ngọt",
+      "ko": "미고렝 스위트 소이"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Break noodles, cover with boiling water and cook 3 minutes, drain all water, mix in sachets.",
+      "source": "https://www.maggi.com.au/product/mi-goreng-sweet-soy-flavour/"
+    }
+  },
+  {
+    "id": "maggi-cup-chicken",
+    "brand": "Maggi",
+    "name": "Chicken Flavour Noodle Cup",
+    "origin": "Malaysia",
+    "format": "cup",
+    "net_weight_g": 60,
+    "price_aud": 2.5,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.5,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/8109284",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/8109284",
+    "nutrition_per_pack": {
+      "energy_kj": 1290,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://hastings.myfoodlink.com/lines/56d6deb2e1272f5eea059817",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Chicken",
+    "notes": "Classic Maggi chicken cup, 3 minutes with boiling water. Only energy (1290 kJ per prepared serve) found. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味杯面",
+      "vi": "Mì ly vị gà",
+      "ko": "치킨맛 컵라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel lid back, add flavours and boiling water to the line, close lid and wait 3 minutes.",
+      "source": "https://igathirroul.myfoodlink.com/lines/591145f3e1272f2874054794"
+    }
+  },
+  {
+    "id": "fantastic-crispy-bacon-cup",
+    "brand": "Fantastic",
+    "name": "Fantastic Noodles Crispy Bacon Cup",
+    "origin": "Thailand",
+    "format": "cup",
+    "net_weight_g": 70,
+    "price_aud": 2.5,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.5,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/6046740",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/6046740",
+    "nutrition_per_pack": {
+      "energy_kj": 1470,
+      "protein_g": 7.2,
+      "fat_g": 14.1,
+      "sat_fat_g": 6.5,
+      "carbs_g": 47.9,
+      "sugars_g": 2.7,
+      "sodium_mg": 1660
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/37493/fantastic-crispy-bacon-noodle-cup",
+    "taste_rating": 1,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2219)",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Bacon-flavoured soup cup (flavour only, no meat listed). Contains 621. Ramen Rater #2219 = 1.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "Fantastic",
+      "vi": "Fantastic",
+      "ko": "판타스틱"
+    },
+    "name_i18n": {
+      "zh": "脆培根味杯面",
+      "vi": "Mì ly vị thịt xông khói giòn",
+      "ko": "크리스피 베이컨 컵라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel lid to the line, add sachets, cover noodles with boiling water, close 2-3 minutes, stir.",
+      "source": "https://koroitiga.myfoodlink.com/lines/5a179fc2e1272f18c501c407"
+    }
+  },
+  {
+    "id": "fantastic-oriental-cup",
+    "brand": "Fantastic",
+    "name": "Fantastic Noodles Oriental Cup",
+    "origin": "Thailand",
+    "format": "cup",
+    "net_weight_g": 70,
+    "price_aud": 2.5,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.5,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/6046730",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/6046730",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": 48.3,
+      "sugars_g": 2.7,
+      "sodium_mg": 1370
+    },
+    "nutrition_source": "https://ryansigamtclear.myfoodlink.com/lines/5e82c6a2f605cc6ae304edd3",
+    "taste_rating": 3.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2034)",
+    "spice": 0,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Soy-onion \"oriental\" broth. Only carbs, sugars and sodium captured. Contains 621. Ramen Rater #2034 = 3.25.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Fantastic",
+      "vi": "Fantastic",
+      "ko": "판타스틱"
+    },
+    "name_i18n": {
+      "zh": "东方风味杯面",
+      "vi": "Mì ly vị phương Đông",
+      "ko": "오리엔탈 컵라면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel lid to the line, add sachets, cover noodles with boiling water, close 2-3 minutes, stir.",
+      "source": "https://ryansigamtclear.myfoodlink.com/lines/5e82c6a2f605cc6ae304edd3"
+    }
+  },
+  {
+    "id": "suimin-mi-goreng-cup",
+    "brand": "Suimin",
+    "name": "Mi Goreng Noodle Cup",
+    "origin": "Thailand",
+    "format": "cup",
+    "net_weight_g": 70,
+    "price_aud": 2.4,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.4,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/7588319",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/7588319",
+    "nutrition_per_pack": {
+      "energy_kj": 1490,
+      "protein_g": 4.5,
+      "fat_g": 20.1,
+      "sat_fat_g": 9.2,
+      "carbs_g": 38.7,
+      "sugars_g": 5.3,
+      "sodium_mg": 1070
+    },
+    "nutrition_source": "https://terang.myfoodlink.com/lines/56df6d75e1272f57c5084488",
+    "taste_rating": 4.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2042)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "stir-fry",
+    "flavour": "Savoury & soy",
+    "notes": "Cup mi goreng with stir-through paste. Contains 621 and lactose. Ramen Rater #2042 = 4.25.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "Suimin",
+      "vi": "Suimin",
+      "ko": "수이민"
+    },
+    "name_i18n": {
+      "zh": "印尼炒面杯面",
+      "vi": "Mì ly Mi Goreng",
+      "ko": "미고렝 컵라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fold lid back, add flavour sachet and enough boiling water to cover, close 3 minutes, stir in paste.",
+      "source": "https://kelmscott.spudshed.com.au/lines/suimin-noodles-mi-goreng-70g"
+    }
+  },
+  {
+    "id": "suimin-curried-prawn-cup",
+    "brand": "Suimin",
+    "name": "Curried Prawn Noodle Cup",
+    "origin": "Thailand",
+    "format": "cup",
+    "net_weight_g": 70,
+    "price_aud": 2.4,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.4,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/202435",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/202435",
+    "nutrition_per_pack": {
+      "energy_kj": 1470,
+      "protein_g": 8.2,
+      "fat_g": 18.7,
+      "sat_fat_g": 8,
+      "carbs_g": 35,
+      "sugars_g": 2.2,
+      "sodium_mg": 1170
+    },
+    "nutrition_source": "https://loveyscentralkempsey.myfoodlink.com/lines/5eab9ae4f605cc41b7032f6e",
+    "taste_rating": 3.25,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2054)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Curry prawn soup cup with dried shrimp. Contains 621. Ramen Rater #2054 = 3.25.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "Suimin",
+      "vi": "Suimin",
+      "ko": "수이민"
+    },
+    "name_i18n": {
+      "zh": "咖喱虾味杯面",
+      "vi": "Mì ly tôm cà ri",
+      "ko": "카레 새우 컵라면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fold lid back, add sachets and boiling water to cover the noodles, close 3 minutes, stir.",
+      "source": "https://loveyscentralkempsey.myfoodlink.com/lines/5eab9ae4f605cc41b7032f6e"
+    }
+  },
+  {
+    "id": "suimin-hot-spicy-cup",
+    "brand": "Suimin",
+    "name": "Hot & Spicy Noodle Cup",
+    "origin": "Thailand",
+    "format": "cup",
+    "net_weight_g": 70,
+    "price_aud": 2.4,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.4,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/5566097",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/5566097",
+    "nutrition_per_pack": {
+      "energy_kj": 1470,
+      "protein_g": 7.2,
+      "fat_g": 18.6,
+      "sat_fat_g": 8,
+      "carbs_g": 36.1,
+      "sugars_g": 2.7,
+      "sodium_mg": 768
+    },
+    "nutrition_source": "https://www.igashop.com.au/product/suimin-hot-spicy-noodle-cup-485268",
+    "taste_rating": 3,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2165)",
+    "spice": 2,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Spicy chilli",
+    "notes": "Spicy soup cup. Ramen Rater #2165 = 3.",
+    "confidence": "high",
+    "brand_i18n": {
+      "zh": "Suimin",
+      "vi": "Suimin",
+      "ko": "수이민"
+    },
+    "name_i18n": {
+      "zh": "香辣杯面",
+      "vi": "Mì ly cay",
+      "ko": "핫앤스파이시 컵라면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fold lid back, add sachets and boiling water to cover the noodles, close 3 minutes, stir.",
+      "source": "https://ryansigabeaufort.myfoodlink.com/lines/5e82cbc0f605cc6afb042aae"
+    }
+  },
+  {
+    "id": "suimin-origins-beef-massaman",
+    "brand": "Suimin",
+    "name": "Origins Beef Massaman Noodle Bowl",
+    "origin": "Thailand",
+    "format": "bowl",
+    "net_weight_g": 137,
+    "price_aud": 4,
+    "multipack": null,
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 4,
+        "count": 1,
+        "url": "https://www.coles.com.au/product/3302389",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/3302389",
+    "nutrition_per_pack": {
+      "energy_kj": 2720,
+      "protein_g": 10.7,
+      "fat_g": 32.8,
+      "sat_fat_g": null,
+      "carbs_g": 78.4,
+      "sugars_g": null,
+      "sodium_mg": 2810
+    },
+    "nutrition_source": "https://www.calorieking.com/au/en/foods/f/calories-in-packaged-origins-beef-massaman-premium-noodle-bowl-prepared-as-directed/S1xXSz7xTsuXiYWkR4mNig",
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #3137)",
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Premium bowl with massaman paste, coconut powder, peanuts, potato and shallots. Energy/protein from a Ryans IGA (myfoodlink) label listing; fat and carbs from CalorieKing; sodium 2810mg from Carb Manager and caloriecounter.com.au; sat fat and sugars unknown. Contains peanuts. Ramen Rater #3137 = 5.",
+    "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Suimin",
+      "vi": "Suimin",
+      "ko": "수이민"
+    },
+    "name_i18n": {
+      "zh": "马沙文咖喱牛肉碗面",
+      "vi": "Mì tô bò cà ri Massaman",
+      "ko": "마사만 커리 소고기 볼면"
+    },
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Add paste and sachets to the bowl, pour in about 400ml boiling water, cover 3 minutes, stir.",
+      "source": null
+    }
+  },
+  {
+    "id": "coles-simply-mi-goreng",
+    "brand": "Coles",
+    "name": "Simply Mi Goreng Instant Noodles",
+    "origin": "Store brand",
+    "format": "packet",
+    "net_weight_g": 85,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 2.7
+    },
+    "stores": [
+      "Coles"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 2.7,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/3023647",
+        "checked": "2026-12-08",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/3023647",
+    "nutrition_per_pack": {
+      "energy_kj": 1372,
+      "protein_g": 7.4,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": 50.8,
+      "sugars_g": 7.7,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://www.caloriecounter.com.au/?p=756969",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Savoury & soy",
+    "notes": "Coles home-brand mi goreng, 5 x 85g. Partial nutrition from caloriecounter.com.au (328 kcal per serve). No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "Coles",
+      "vi": "Coles",
+      "ko": "콜스"
+    },
+    "name_i18n": {
+      "zh": "印尼炒面",
+      "vi": "Mì xào Mi Goreng",
+      "ko": "미고렝 라면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 2,
+      "method": "boil_drain",
+      "steps": "Cook noodles in boiling water 2 minutes, drain, then mix with the seasoning and oil sachets.",
+      "source": "https://www.grocerize.com.au/product/15408041033811/mi-goreng-instant-noodles-5x85g-425g"
+    }
+  },
+  {
+    "id": "simplee-mi-goreng",
+    "brand": "Simplee",
+    "name": "Mi Goreng Noodles",
+    "origin": "Store brand",
+    "format": "packet",
+    "net_weight_g": 85,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 2.39
+    },
+    "stores": [
+      "Aldi"
+    ],
+    "store_prices": [
+      {
+        "store": "Aldi",
+        "price_aud": 2.39,
+        "count": 5,
+        "url": "https://www.aldi.com.au/product/simplee-mi-goreng-noodles-5-pack-425g-000000000000365320",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.aldi.com.au/product/simplee-mi-goreng-noodles-5-pack-425g-000000000000365320",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Savoury & soy",
+    "notes": "Aldi budget mi goreng, 5 x 85g for $2.39. Nutrition not published on Aldi page. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "Simplee",
+      "vi": "Simplee",
+      "ko": "심플리"
+    },
+    "name_i18n": {
+      "zh": "印尼炒面",
+      "vi": "Mì xào Mi Goreng",
+      "ko": "미고렝 라면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Cook noodles in boiling water about 3 minutes, drain, then mix with the seasoning sachets.",
+      "source": null
+    }
+  },
+  {
+    "id": "urban-eats-teriyaki-bowl",
+    "brand": "Urban Eats",
+    "name": "Teriyaki Noodle Bowl",
+    "origin": "Store brand",
+    "format": "bowl",
+    "net_weight_g": 95,
+    "price_aud": 0.99,
+    "multipack": null,
+    "stores": [
+      "Aldi"
+    ],
+    "store_prices": [
+      {
+        "store": "Aldi",
+        "price_aud": 0.99,
+        "count": 1,
+        "url": "https://www.aldi.com.au/product/urban-eats-teriyaki-noodle-bowl-95g-000000000000561251",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.aldi.com.au/product/urban-eats-teriyaki-noodle-bowl-95g-000000000000561251",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Savoury & soy",
+    "notes": "Aldi noodle bowl, sweet teriyaki sauce; Aldi says made with Australian-grown wheat. Nutrition not on Aldi page. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "Urban Eats",
+      "vi": "Urban Eats",
+      "ko": "어번 이츠"
+    },
+    "name_i18n": {
+      "zh": "照烧碗面",
+      "vi": "Mì tô sốt teriyaki",
+      "ko": "데리야끼 볼면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Add boiling water to the fill line, stand covered 3 minutes, drain if directed, stir in teriyaki sauce.",
+      "source": null
+    }
+  },
+  {
+    "id": "urban-eats-red-curry-coconut-bowl",
+    "brand": "Urban Eats",
+    "name": "Red Curry Coconut Noodle Bowl",
+    "origin": "Store brand",
+    "format": "bowl",
+    "net_weight_g": 100,
+    "price_aud": 1.99,
+    "multipack": null,
+    "stores": [
+      "Aldi"
+    ],
+    "store_prices": [
+      {
+        "store": "Aldi",
+        "price_aud": 1.99,
+        "count": 1,
+        "url": "https://www.aldi.com.au/product/urban-eats-red-curry-coconut-noodle-bowl-100g-000000000370648001",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.aldi.com.au/product/urban-eats-red-curry-coconut-noodle-bowl-100g-000000000370648001",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Aldi Thai red curry and coconut noodle bowl. Nutrition not on Aldi page. No Ramen Rater review.",
+    "confidence": "low",
+    "brand_i18n": {
+      "zh": "Urban Eats",
+      "vi": "Urban Eats",
+      "ko": "어번 이츠"
+    },
+    "name_i18n": {
+      "zh": "红咖喱椰奶碗面",
+      "vi": "Mì tô cà ri đỏ nước cốt dừa",
+      "ko": "레드커리 코코넛 볼면"
+    },
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Add sachets and boiling water to the fill line, cover 3 minutes, stir well.",
+      "source": null
+    }
+  },
+  {
     "id": "yumyum-chicken",
     "brand": "YumYum",
     "name": "Chicken Flavour Instant Noodles",

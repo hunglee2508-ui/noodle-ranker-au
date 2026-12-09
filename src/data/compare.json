@@ -443,6 +443,356 @@
    "checked": "2026-12-08"
   }
  ],
+ "nongshim-tempura-udon-cup": [
+  {
+   "store": "KMall09",
+   "price_aud": 1.99,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-0031146017096",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Tempura Udon Cup Small",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nongshim-yukgaejang-bowl": [
+  {
+   "store": "KMall09",
+   "price_aud": 1.95,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-8801043030076",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Yukgaejang Bowl Noodle Soup",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "KMall09",
+   "price_aud": 10.8,
+   "count": 6,
+   "url": "https://kmall09.com.au/products/nongshim-bowl-noodle-soup-86g-6ea-hot-spicy",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Yukgaejang Bowl Noodle Soup 6 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "samyang-buldak-jjajang": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 12.49,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Jjajang Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "samyang-buldak-stew": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 12.49,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-hot-chicken-ramen-stew-type-5-pack-725g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Hot Chicken Stew Ramen 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "samyang-buldak-taco": [
+  {
+   "store": "Coles",
+   "price_aud": 12.5,
+   "count": 5,
+   "url": "https://www.coles.com.au/product/1840619",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Spicy Ramen Taco",
+   "checked": "2026-12-08"
+  }
+ ],
+ "samyang-potato-ramen": [
+  {
+   "store": "KMall09",
+   "price_aud": 8.8,
+   "count": 5,
+   "url": "https://kmall09.com.au/products/samyang-gamjaramyeon-120g-5gaeip-meoltipaek",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Potato Ramen 5 pack",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 12.49,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-potato-ramen-5-pack-600g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Potato Ramen 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-cup-noodle-curry-big": [
+  {
+   "store": "KMall09",
+   "price_aud": 5.2,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-4902105003381",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Cup Noodle Curry Big",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-cup-noodles-black-pepper-crab": [
+  {
+   "store": "Umall",
+   "price_aud": 2.99,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/nissin-cup-noodles-black-pepper-crab-flavor-74g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Cup Noodles Black Pepper Crab",
+   "checked": "2026-12-08"
+  }
+ ],
+ "sapporo-ichiban-spicy-miso": [
+  {
+   "store": "Umall",
+   "price_aud": 13.69,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Spicy Miso Ramen 5-Pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-cup-noodles-laksa": [
+  {
+   "store": "KMall09",
+   "price_aud": 2.8,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-8888279102081",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Cup Noodles Laksa",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Coles",
+   "price_aud": 2.8,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/9315747",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Laksa Flavour Instant Cup Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "indomie-chicken-curry": [
+  {
+   "store": "Coles",
+   "price_aud": 1,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/5252758",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Chicken Curry Flavour Instant Noodles",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 1.5,
+   "count": 1,
+   "url": "https://asianpantry.com.au/products/indomie-instant-noodles-chicken-curry-flavour-soup-export-product-75g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Chicken Curry Soup Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "indomie-special-chicken": [
+  {
+   "store": "Coles",
+   "price_aud": 1,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/5252791",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Special Chicken Flavour Instant Noodles",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 1.29,
+   "count": 1,
+   "url": "https://asianpantry.com.au/products/indomie-instant-noodles-special-chicken-flavour-soup-export-product-75g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Special Chicken Soup Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "mama-vegetable": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 1.1,
+   "count": 1,
+   "url": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Vegetable Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "mama-salted-egg-stir-fry": [
+  {
+   "store": "Umall",
+   "price_aud": 1.99,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/mama-oriental-kitchen-stir-fried-salted-egg-yolk-instant-noodles-85g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Oriental Kitchen Stir-Fried Salted Egg Yolk",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ibumie-penang-har-mee": [
+  {
+   "store": "Umall",
+   "price_aud": 4.39,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/ibumie-penang-har-mee-prawn-flavour-instant-noodles-85g-x-5-malaysian-penang-prawn-mee-soup",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Penang Har Mee Prawn Instant Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "maggi-2-minute-honey-soy-chicken": [
+  {
+   "store": "Coles",
+   "price_aud": 3.5,
+   "count": 5,
+   "url": "https://www.coles.com.au/product/1034154",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "2 Minute Instant Noodles Honey Soy Chicken",
+   "checked": "2026-12-08"
+  }
+ ],
+ "maggi-mi-goreng-hot-spicy": [
+  {
+   "store": "Coles",
+   "price_aud": 3.5,
+   "count": 5,
+   "url": "https://www.coles.com.au/product/8097811",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Mi Goreng Hot & Spicy Instant Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "maggi-mi-goreng-sweet-soy": [
+  {
+   "store": "Coles",
+   "price_aud": 3.5,
+   "count": 5,
+   "url": "https://www.coles.com.au/product/8097800",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Mi Goreng Sweet Soy Instant Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "maggi-cup-chicken": [
+  {
+   "store": "Coles",
+   "price_aud": 2.5,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/8109284",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Instant Noodles Cup Chicken Flavour",
+   "checked": "2026-12-08"
+  }
+ ],
+ "suimin-mi-goreng-cup": [
+  {
+   "store": "Coles",
+   "price_aud": 2.4,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/7588319",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Noodle Cup Mi Goreng",
+   "checked": "2026-12-08"
+  }
+ ],
+ "suimin-hot-spicy-cup": [
+  {
+   "store": "Coles",
+   "price_aud": 2.4,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/5566097",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Hot & Spicy Noodle Cup",
+   "checked": "2026-12-08"
+  }
+ ],
+ "suimin-origins-beef-massaman": [
+  {
+   "store": "Coles",
+   "price_aud": 4,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/3302389",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Origins Beef Massaman Noodle Bowl",
+   "checked": "2026-12-08"
+  }
+ ],
+ "simplee-mi-goreng": [
+  {
+   "store": "Aldi",
+   "price_aud": 2.39,
+   "count": 5,
+   "url": "https://www.aldi.com.au/product/simplee-mi-goreng-noodles-5-pack-425g-000000000000365320",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Mi Goreng Noodles 5 Pack",
+   "checked": "2026-12-09"
+  }
+ ],
+ "urban-eats-teriyaki-bowl": [
+  {
+   "store": "Aldi",
+   "price_aud": 0.99,
+   "count": 1,
+   "url": "https://www.aldi.com.au/product/urban-eats-teriyaki-noodle-bowl-95g-000000000000561251",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Teriyaki Noodle Bowl",
+   "checked": "2026-12-09"
+  }
+ ],
+ "urban-eats-red-curry-coconut-bowl": [
+  {
+   "store": "Aldi",
+   "price_aud": 1.99,
+   "count": 1,
+   "url": "https://www.aldi.com.au/product/urban-eats-red-curry-coconut-noodle-bowl-100g-000000000370648001",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Red Curry Coconut Noodle Bowl",
+   "checked": "2026-12-09"
+  }
+ ],
  "nongshim-shin-toomba-stir-fry": [
   {
    "store": "KMall09",
