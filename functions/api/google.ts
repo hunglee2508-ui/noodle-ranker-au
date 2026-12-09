@@ -1,3 +1,4 @@
+import { GOOGLE_CLIENT_ID } from './config';
 import { type Env, json, bad, body, randomId, newSession, sessionCookie, limited, ip, sameOrigin, isAdmin } from './_lib';
 
 interface GoogleClaims { iss: string; aud: string; sub: string; email?: string; email_verified?: boolean; name?: string; exp: number }
@@ -32,10 +33,11 @@ async function verify(token: string, clientId: string): Promise<GoogleClaims | n
 /** Sign in (or sign up) with a Google ID token from the "Continue with Google" button. */
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!sameOrigin(request)) return bad('Bad origin', 403);
-  if (!env.GOOGLE_CLIENT_ID) return bad('Google sign-in is not set up yet.', 503);
+  const clientId = env.GOOGLE_CLIENT_ID || GOOGLE_CLIENT_ID;
+  if (!clientId) return bad('Google sign-in is not set up yet.', 503);
   if (await limited(env, `google:${ip(request)}`, 30, 3600)) return bad('Too many tries. Wait a bit.', 429);
   const b = await body<{ credential?: string }>(request);
-  const c = b?.credential ? await verify(b.credential, env.GOOGLE_CLIENT_ID).catch(() => null) : null;
+  const c = b?.credential ? await verify(b.credential, clientId).catch(() => null) : null;
   if (!c) return bad('Google sign-in failed. Try again.', 401);
   const email = (c.email ?? '').toLowerCase();
 
