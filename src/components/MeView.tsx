@@ -210,6 +210,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
       <p className="small">Saved on this phone only.</p>
       {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
+      <p className="small legal"><a href="/privacy.html">{t('Privacy')}</a> · <a href="/terms.html">{t('Terms')}</a></p>
     </div>
   );
 }
