@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "yumyum-chicken",
+    "brand": "YumYum",
+    "name": "Chicken Flavour Instant Noodles",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 60,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [
+      "Asian grocers"
+    ],
+    "store_prices": [],
+    "price_source": null,
+    "nutrition_per_pack": {
+      "energy_kj": 1262,
+      "protein_g": 4.9,
+      "fat_g": 12.5,
+      "sat_fat_g": 6.1,
+      "carbs_g": 38,
+      "sugars_g": 1.5,
+      "sodium_mg": 1216
+    },
+    "nutrition_source": "https://world.openfoodfacts.org/product/8852018101024",
+    "taste_rating": 3.5,
+    "rating_source": "https://theramenrater.com/2011/10/18/541-yum-yum-oriental-style-instant-noodles-chicken-flavour",
+    "spice": 1,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Chicken",
+    "notes": "Regular 60g YumYum chicken soup packet (Wan Thai Foods). Sold at Thai grocers such as Thai Kee; no Australian online listing with a price found. Nutrition = Open Food Facts prepared per-100g values x 380g serving (EU label). Comes with seasoning, chilli powder and garlic oil sachets. Ramen Rater 3.5 (#541, 2011).",
+    "confidence": "medium"
+  },
+  {
+    "id": "ottogi-sesame-ramen",
+    "brand": "Ottogi",
+    "name": "Sesame Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 115,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 10.79
+    },
+    "stores": [
+      "Asian Grocer Online"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Grocer Online",
+        "price_aud": 10.79,
+        "count": 5,
+        "url": "https://asiangroceronline.com.au/products/ottogi-jin-ramen-sesame-flavour-korean-instant-noodles-115g-x-5-packs",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://asiangroceronline.com.au/products/ottogi-jin-ramen-sesame-flavour-korean-instant-noodles-115g-x-5-packs",
+    "nutrition_per_pack": {
+      "energy_kj": 2050,
+      "protein_g": 11,
+      "fat_g": 17,
+      "sat_fat_g": 8,
+      "carbs_g": 73,
+      "sugars_g": 3,
+      "sodium_mg": 1790
+    },
+    "nutrition_source": "https://world.openfoodfacts.org/product/0645175525196/sesame-ramen-ottogi",
+    "taste_rating": 4.25,
+    "rating_source": "https://theramenrater.com/2015/04/24/1650-ottogi-sesame-ramen",
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Nutty sesame broth with egg block and sesame chilli oil. Contains egg and beef. 5-pack $10.79 on special (was $15.19), sold out at check. Energy converted from 490 kcal (US label).",
+    "confidence": "high"
+  },
+  {
+    "id": "nongshim-shin-red-super-spicy",
+    "brand": "Nongshim",
+    "name": "Shin Red Super Spicy",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 120,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.2
+    },
+    "stores": [
+      "KMall09",
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 6.2,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/kmall-8801043053181",
+        "checked": "2026-12-09",
+        "on_special": false
+      },
+      {
+        "store": "Umall",
+        "price_aud": 7.49,
+        "count": 5,
+        "url": "https://www.umall.com.au/collections/instant-noodles-5-pack/asian-instant-noodles",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-8801043053181",
+    "nutrition_per_pack": {
+      "energy_kj": 2130,
+      "protein_g": 9.7,
+      "fat_g": 16.3,
+      "sat_fat_g": 8.1,
+      "carbs_g": 81,
+      "sugars_g": 4.5,
+      "sodium_mg": 1550
+    },
+    "nutrition_source": "https://www.paknsave.co.nz/shop/product/5279657_ea_000",
+    "taste_rating": 4,
+    "rating_source": "https://theramenrater.com/2020/12/10/3678-nongshim-shin-red-super-spicy-south-korea",
+    "spice": 4,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Spicy chilli",
+    "notes": "About twice as hot as regular Shin. Nutrition from NZ PAKnSAVE label. Umall lists it as \"Shin Ramyun Super Spicy\" 5-pack.",
+    "confidence": "high"
+  },
+  {
+    "id": "nongshim-shin-toomba-stir-fry",
+    "brand": "Nongshim",
+    "name": "Shin Ramyun Toomba Stir Fry",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 137,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 8
+    },
+    "stores": [
+      "Coles",
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 8,
+        "count": 4,
+        "url": "https://www.coles.com.au/product/9955137",
+        "checked": "2026-12-09",
+        "on_special": false
+      },
+      {
+        "store": "KMall09",
+        "price_aud": 7.1,
+        "count": 4,
+        "url": "https://kmall09.com.au/products/nongshim-shin-ramyun-stir-fry-toomba-flavour-137gx4pack",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/9955137",
+    "nutrition_per_pack": {
+      "energy_kj": 2367,
+      "protein_g": 17.8,
+      "fat_g": 17.8,
+      "sat_fat_g": 9.2,
+      "carbs_g": 80.8,
+      "sugars_g": 7.1,
+      "sodium_mg": 1370
+    },
+    "nutrition_source": "https://mao-mao.de/en/collections/bestseller/products/nong-shim-probier-set-10er",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Cheese & creamy",
+    "notes": "Creamy spicy \"Toowoomba\" pasta-style stir fry. Contains almond. Nutrition = EU per-100g x 137g. Ramen Rater only reviewed the US microwave tray (2.0 when made correctly), so no packet rating.",
+    "confidence": "medium"
+  },
+  {
+    "id": "samyang-buldak-3x-spicy",
+    "brand": "Samyang",
+    "name": "Buldak 3x Spicy Hot Chicken Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 140,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 9.59
+    },
+    "stores": [
+      "Umall",
+      "Asian Grocer Online"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 9.59,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/samyang-buldak-3x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
+        "checked": "2026-12-09",
+        "on_special": true
+      },
+      {
+        "store": "Asian Grocer Online",
+        "price_aud": 9.59,
+        "count": 5,
+        "url": "https://asiangroceronline.com.au/products/samyang-buldak-3x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://asiangroceronline.com.au/products/samyang-buldak-3x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
+    "nutrition_per_pack": {
+      "energy_kj": 2343,
+      "protein_g": 14,
+      "fat_g": 18.1,
+      "sat_fat_g": 8,
+      "carbs_g": 85,
+      "sugars_g": 11,
+      "sodium_mg": 1526
+    },
+    "nutrition_source": "https://world.openfoodfacts.org/product/8801073114548",
+    "taste_rating": 4,
+    "rating_source": "https://theramenrater.com/2020/10/21/3637-samyang-foods-buldak-3x-spicy-hot-chicken-flavor-ramen-south-korea",
+    "spice": 5,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Chicken",
+    "notes": "About 13,200 SHU per Ramen Rater. $9.59 on special (was $11.29), sold out at check. Energy from 560 kcal.",
+    "confidence": "high"
+  },
+  {
+    "id": "samyang-buldak-cream-carbonara",
+    "brand": "Samyang",
+    "name": "Buldak Cream Carbonara Hot Chicken Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 140,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 9.45
+    },
+    "stores": [
+      "KMall09",
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 9.45,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/samyangsikpum-keurimkkareubo-buldakbokeummyeon-140g-5gaeip",
+        "checked": "2026-12-09",
+        "on_special": false
+      },
+      {
+        "store": "Umall",
+        "price_aud": 10.79,
+        "count": 5,
+        "url": "https://www.umall.com.au/collections/instant-food-south-korea/spicy-ramen",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/samyangsikpum-keurimkkareubo-buldakbokeummyeon-140g-5gaeip",
+    "nutrition_per_pack": {
+      "energy_kj": 2301,
+      "protein_g": 11,
+      "fat_g": 17,
+      "sat_fat_g": 9,
+      "carbs_g": 88,
+      "sugars_g": 9,
+      "sodium_mg": 1550
+    },
+    "nutrition_source": "https://poppin-candy.com/products/samyang-buldak-cream-carbonara-flavour-ramen-big-bowl-3-7oz-105g",
+    "taste_rating": 5,
+    "rating_source": "https://theramenrater.com/2023/05/11/4467-samyang-buldak-cream-carbonara-artificial-hot-chicken-flavor-ramen-south-korea",
+    "spice": 2,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Cheese & creamy",
+    "notes": "Creamier, milder version of Carbo Buldak. Umall sells a 135g x5 variant ($10.79 special). Nutrition per 140g packet from UK retailer table (sodium shown as 1550mg).",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-zha-wang",
+    "brand": "Nongshim",
+    "name": "Zha Wang Jjajangmyeon",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 134,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 10.79
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 10.79,
+        "count": 4,
+        "url": "https://www.umall.com.au/products/nongshim-zha-wang-jjajangmyeon-134g-x-4-packs",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/nongshim-zha-wang-jjajangmyeon-134g-x-4-packs",
+    "nutrition_per_pack": {
+      "energy_kj": 2552,
+      "protein_g": null,
+      "fat_g": 23,
+      "sat_fat_g": 10,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": 1240
+    },
+    "nutrition_source": "https://myfooddiary.com/foods/7299657/nongshim-zha-wang-noodles-roasted-chajang-sauce",
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/2015/11/07/1827-nongshim-zha-wang-jjawang/",
+    "spice": 0,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Black bean",
+    "notes": "Premium thick-noodle jjajang (black bean) with oyster-flavoured sauce. Partial US-label nutrition (610 kcal). Ramen Rater called it the best jjajang he had tried.",
+    "confidence": "medium"
+  },
+  {
+    "id": "paldo-lobster-ramen",
+    "brand": "Paldo",
+    "name": "Lobster Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 120,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 6.95
+    },
+    "stores": [
+      "Umall",
+      "KMall09"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 7.99,
+        "count": 4,
+        "url": "https://www.umall.com.au/products/paldo-lobster-ramen-original-120g-x-4-packs-korean-instant-noodle-soup",
+        "checked": "2026-12-09",
+        "on_special": true
+      },
+      {
+        "store": "KMall09",
+        "price_aud": 6.95,
+        "count": 4,
+        "url": "https://kmall09.com.au/products/kmall-0648436310081",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-0648436310081",
+    "nutrition_per_pack": {
+      "energy_kj": 2134,
+      "protein_g": 11,
+      "fat_g": 17,
+      "sat_fat_g": 8,
+      "carbs_g": 78,
+      "sugars_g": null,
+      "sodium_mg": 1820
+    },
+    "nutrition_source": "https://android.fatsecret.com/calories-nutrition/paldo/lobster-ramen",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 2,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Spicy seafood broth with lobster/shrimp extract. US-label nutrition (510 kcal); sugars not listed. Ramen Rater has only reviewed the King Cup bowl versions.",
+    "confidence": "medium"
+  },
+  {
+    "id": "paldo-teumsae-ramen",
+    "brand": "Paldo",
+    "name": "Teumsae Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 120,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.6
+    },
+    "stores": [
+      "KMall09",
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 7.6,
+        "count": 5,
+        "url": "https://kmall09.com.au/products/kmall-0648436104239",
+        "checked": "2026-12-09",
+        "on_special": false
+      },
+      {
+        "store": "Umall",
+        "price_aud": 9.19,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/paldo-teumsae-spicy-ramen-5-x-120g",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-0648436104239",
+    "nutrition_per_pack": {
+      "energy_kj": 2050,
+      "protein_g": 11,
+      "fat_g": 15,
+      "sat_fat_g": 8,
+      "carbs_g": 78,
+      "sugars_g": null,
+      "sodium_mg": 1780
+    },
+    "nutrition_source": "https://www.eatthismuch.com/calories/ramen-2270486",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 4,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Spicy chilli",
+    "notes": "Very spicy (about 9,400 SHU per Ramen Rater) red ramyun based on Teumsae restaurant. US-label nutrition (490 kcal).",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-champong",
+    "brand": "Nongshim",
+    "name": "Champong Spicy Seafood Noodle Soup",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 130,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 9.19
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 9.19,
+        "count": 4,
+        "url": "https://www.umall.com.au/collections/top-picks-pantry-more/instant-food?page=1",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/collections/top-picks-pantry-more/instant-food?page=1",
+    "nutrition_per_pack": {
+      "energy_kj": 2385,
+      "protein_g": 9,
+      "fat_g": 20,
+      "sat_fat_g": 9,
+      "carbs_g": 89,
+      "sugars_g": 5,
+      "sodium_mg": 1780
+    },
+    "nutrition_source": "https://www.eatthismuch.com/calories/champong-noodle-soup-spicy-seafood-1610251",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Smoky spicy seafood (jjamppong) soup with cuttlefish flakes. US-label nutrition (570 kcal).",
+    "confidence": "medium"
+  },
+  {
+    "id": "paldo-gomtang",
+    "brand": "Paldo",
+    "name": "Gomtang Beef Bone Noodles",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 102,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 6.69
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 6.69,
+        "count": 5,
+        "url": "https://www.umall.com.au/collections/south-korean-instant-noodles",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/collections/south-korean-instant-noodles",
+    "nutrition_per_pack": {
+      "energy_kj": 1799,
+      "protein_g": 9,
+      "fat_g": 14,
+      "sat_fat_g": 7,
+      "carbs_g": 67,
+      "sugars_g": null,
+      "sodium_mg": 2300
+    },
+    "nutrition_source": "https://mobile.fatsecret.com/calories-nutrition/paldo/gomtang",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Mild milky beef-bone broth, not spicy - kid friendly. US-label nutrition (430 kcal); Canadian label lists 1700mg sodium.",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-shin-tom-yum",
+    "brand": "Nongshim",
+    "name": "Shin Ramyun Tom Yum",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 123,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 6.2
+    },
+    "stores": [
+      "KMall09",
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "KMall09",
+        "price_aud": 6.2,
+        "count": 4,
+        "url": "https://kmall09.com.au/products/kmall-8801043014090",
+        "checked": "2026-12-09",
+        "on_special": false
+      },
+      {
+        "store": "Umall",
+        "price_aud": 7.49,
+        "count": 4,
+        "url": "https://www.umall.com.au/collections/south-korean-instant-noodles",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://kmall09.com.au/products/kmall-8801043014090",
+    "nutrition_per_pack": {
+      "energy_kj": 2102,
+      "protein_g": null,
+      "fat_g": 16,
+      "sat_fat_g": 7.6,
+      "carbs_g": 72.6,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://www.knuspr.de/en-DE/223729-",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Tom yum",
+    "notes": "Shin soup with tom yum paste (lemongrass, lime, chilli; contains fish). Partial nutrition = EU per-100g x 123g.",
+    "confidence": "medium"
+  },
+  {
+    "id": "nongshim-shin-light",
+    "brand": "Nongshim",
+    "name": "Shin Light (Air-Dried)",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 97,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 7.19
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 7.19,
+        "count": 4,
+        "url": "https://www.umall.com.au/collections/south-korean-instant-noodles/lny2026",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/collections/south-korean-instant-noodles/lny2026",
+    "nutrition_per_pack": {
+      "energy_kj": 1520,
+      "protein_g": 9.7,
+      "fat_g": 3.4,
+      "sat_fat_g": 1,
+      "carbs_g": 72,
+      "sugars_g": 4,
+      "sodium_mg": 1880
+    },
+    "nutrition_source": "https://fatsecret.com.au/calories-nutrition/nong-shim/shin-light-non-fried-noodle-soup/1-serving?frc=True",
+    "taste_rating": 5,
+    "rating_source": "https://theramenrater.com/2020/03/17/3451-shin-light",
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Non-fried noodles, about 75% less fat than regular Shin. Contains anchovy. Ramen Rater 5.0.",
+    "confidence": "high"
+  },
+  {
+    "id": "ottogi-kimchi-ramen",
+    "brand": "Ottogi",
+    "name": "Kimchi Ramen",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 120,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 5.99
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 5.99,
+        "count": 5,
+        "url": "https://www.umall.com.au/collections/instant-noodles-ottogi",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/collections/instant-noodles-ottogi",
+    "nutrition_per_pack": {
+      "energy_kj": 2120,
+      "protein_g": 10,
+      "fat_g": 15,
+      "sat_fat_g": 8,
+      "carbs_g": 82,
+      "sugars_g": 5,
+      "sodium_mg": 1790
+    },
+    "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=123302",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Kimchi",
+    "notes": "Spicy-sour kimchi broth. Cheapest Korean 5-pack on Umall at check. Nutrition from Woolworths NZ label.",
+    "confidence": "medium"
+  },
+  {
+    "id": "ottogi-jin-jjambbong",
+    "brand": "Ottogi",
+    "name": "Jin Jjambbong Spicy Seafood",
+    "origin": "South Korea",
+    "format": "packet",
+    "net_weight_g": 130,
+    "price_aud": null,
+    "multipack": {
+      "count": 4,
+      "price_aud": 8.59
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 8.59,
+        "count": 4,
+        "url": "https://www.umall.com.au/collections/instant-noodles-ottogi",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/collections/instant-noodles-ottogi",
+    "nutrition_per_pack": {
+      "energy_kj": 2118,
+      "protein_g": null,
+      "fat_g": 15,
+      "sat_fat_g": 7,
+      "carbs_g": 78,
+      "sugars_g": 8.1,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://tuktukmart.co.uk/products/copy-of-ottogi-yeul-ramen-120g-1",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Thick wide noodles in smoky spicy seafood broth with liquid base. Partial nutrition = UK per-100g x 130g. Umall lists it as \"Jin Ramen Spicy Seafood\".",
+    "confidence": "medium"
+  },
+  {
+    "id": "mama-shrimp-tom-yum",
+    "brand": "Mama",
+    "name": "Shrimp Tom Yum",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 90,
+    "price_aud": 1.49,
+    "multipack": {
+      "count": 5,
+      "price_aud": 5.75
+    },
+    "stores": [
+      "Coles",
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 5.75,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/6475598",
+        "checked": "2026-12-09",
+        "on_special": false
+      },
+      {
+        "store": "Umall",
+        "price_aud": 5.39,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g-x-5-packs-thai-spicy-shrimp-tom-yum-instant-ramen",
+        "checked": "2026-12-09",
+        "on_special": true
+      },
+      {
+        "store": "Umall",
+        "price_aud": 1.49,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/6475598",
+    "nutrition_per_pack": {
+      "energy_kj": 1676,
+      "protein_g": 7.4,
+      "fat_g": 17.2,
+      "sat_fat_g": 8.8,
+      "carbs_g": 53.9,
+      "sugars_g": 3.4,
+      "sodium_mg": 1568
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/482810/mama-jumbo-noodles-tom-yum",
+    "taste_rating": 3.75,
+    "rating_source": "https://www.theramenrater.com/2012/11/30/re-review-mama-shrimp-flavour-tom-yum-oriental-style-instant-noodles",
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Tom yum",
+    "notes": "Classic clear (non-creamy) Mama tom yum, 90g jumbo pack. Woolworths lists per-100g energy for the prepared bowl; pack energy scaled from that (about 490g prepared). Ramen Rater 3.75 (60g pack).",
+    "confidence": "high"
+  },
+  {
+    "id": "mama-minced-pork",
+    "brand": "Mama",
+    "name": "Minced Pork Flavour",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 60,
+    "price_aud": 0.99,
+    "multipack": null,
+    "stores": [
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Pantry",
+        "price_aud": 0.99,
+        "count": 1,
+        "url": "https://asianpantry.com.au/products/mama-minced-pork-noodles-90g",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://asianpantry.com.au/products/mama-minced-pork-noodles-90g",
+    "nutrition_per_pack": {
+      "energy_kj": 1172,
+      "protein_g": 6,
+      "fat_g": 11,
+      "sat_fat_g": 5,
+      "carbs_g": 38,
+      "sugars_g": 3,
+      "sodium_mg": 1170
+    },
+    "nutrition_source": "https://th.openfoodfacts.org/product/8850987150470",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Thai \"moo sub\" minced pork packet, a Thai-household staple. Asian Pantry URL says 90g but listing is 60g. Nutrition from Thai label (280 kcal).",
+    "confidence": "medium"
+  },
+  {
+    "id": "wai-wai-tom-yum-shrimp",
+    "brand": "Wai Wai",
+    "name": "Tom Yum Shrimp",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 60,
+    "price_aud": 0.79,
+    "multipack": null,
+    "stores": [
+      "Umall",
+      "Woolworths"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 0.79,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/wai-wai-tom-yum-shrimp-flavour-instant-noodles-60g",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/wai-wai-tom-yum-shrimp-flavour-instant-noodles-60g",
+    "nutrition_per_pack": {
+      "energy_kj": 1134,
+      "protein_g": 5.2,
+      "fat_g": 12.2,
+      "sat_fat_g": 5.1,
+      "carbs_g": 34,
+      "sugars_g": 4.1,
+      "sodium_mg": 1850
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/295163/wai-wai-noodles-instant-tom-yum-shrimp",
+    "taste_rating": 3.25,
+    "rating_source": "https://theramenrater.com/2024/08/13/4938-wai-wai-tom-yum-shrimp-flavor-thailand",
+    "spice": 3,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Tom yum",
+    "notes": "Thai Wai Wai (Thai President Foods) sour-spicy tom yum. Woolworths stocks it (no price shown). Energy = 1890 kJ/100g x 60g.",
+    "confidence": "high"
+  },
+  {
+    "id": "wai-wai-oriental",
+    "brand": "Wai Wai",
+    "name": "Oriental Style Instant Noodles",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 60,
+    "price_aud": null,
+    "multipack": null,
+    "stores": [
+      "Woolworths"
+    ],
+    "store_prices": [],
+    "price_source": "https://www.woolworths.com.au/shop/productdetails/45955/wai-wai-oriental-instant-noodles",
+    "nutrition_per_pack": {
+      "energy_kj": 1182,
+      "protein_g": 6.4,
+      "fat_g": 12.2,
+      "sat_fat_g": 5.2,
+      "carbs_g": 35.5,
+      "sugars_g": 2.5,
+      "sodium_mg": 770
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/45955/wai-wai-oriental-instant-noodles",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Plain pre-seasoned Thai Wai Wai block - can be eaten as soup or dry. Woolworths range item; price not shown at check. Energy = 1970 kJ/100g x 60g.",
+    "confidence": "medium"
+  },
+  {
+    "id": "indomie-mi-goreng-satay",
+    "brand": "Indomie",
+    "name": "Mi Goreng Satay",
+    "origin": "Indonesia",
+    "format": "packet",
+    "net_weight_g": 80,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 4.2
+    },
+    "stores": [
+      "Coles",
+      "Asian Pantry"
+    ],
+    "store_prices": [
+      {
+        "store": "Coles",
+        "price_aud": 4.2,
+        "count": 5,
+        "url": "https://www.coles.com.au/product/4605080",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.coles.com.au/product/4605080",
+    "nutrition_per_pack": {
+      "energy_kj": 1549,
+      "protein_g": 8.3,
+      "fat_g": 15.5,
+      "sat_fat_g": 6.5,
+      "carbs_g": 49.1,
+      "sugars_g": 7.8,
+      "sodium_mg": 765
+    },
+    "nutrition_source": "https://world.openfoodfacts.org/product/0089686140743/mi-goreng-satay-indomie",
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/category/indonesia/page/8",
+    "spice": 1,
+    "vegetarian": null,
+    "style": "dry",
+    "flavour": "Savoury & soy",
+    "notes": "Mi goreng with satay (peanut) sauce sachet. Nutrition = OFF prepared per-100g x 170g serving (one 80g pack). Ramen Rater 5.0 (satay re-review).",
+    "confidence": "medium"
+  },
+  {
+    "id": "nissin-demae-kyushu-tonkotsu",
+    "brand": "Nissin",
+    "name": "Demae Ramen Kyushu Tonkotsu",
+    "origin": "Hong Kong",
+    "format": "packet",
+    "net_weight_g": 98,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.49
+    },
+    "stores": [
+      "Umall",
+      "Woolworths"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 7.49,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/nissin-demae-itcho-chu-qian-yi-ding-kyushu-pork-bone-thick-soup-flavour-instant-noodles-100g-5-bags-per-pack",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/nissin-demae-itcho-chu-qian-yi-ding-kyushu-pork-bone-thick-soup-flavour-instant-noodles-100g-5-bags-per-pack",
+    "nutrition_per_pack": {
+      "energy_kj": 1820,
+      "protein_g": 8,
+      "fat_g": 18.2,
+      "sat_fat_g": 11.8,
+      "carbs_g": 59.8,
+      "sugars_g": 2.9,
+      "sodium_mg": 1539
+    },
+    "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/pack-kyushu-tonkotsu-flavour-450ml",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Creamy pork-bone broth. Umall lists 100g; Nissin HK lists 98g per pack. Woolworths also sells a Nissin Tonkotsu Ramen 5-pack (Hong Kong).",
+    "confidence": "high"
+  },
+  {
+    "id": "nissin-demae-black-garlic-tonkotsu",
+    "brand": "Nissin",
+    "name": "Demae Ramen Black Garlic Oil Tonkotsu",
+    "origin": "Hong Kong",
+    "format": "packet",
+    "net_weight_g": 100,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.49
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 7.49,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/nissin-demae-ramen-black-garlic-oil-tonkotsu-flavour-instant-noodles-100g-pack-of-5",
+        "checked": "2026-12-09",
+        "on_special": true
+      },
+      {
+        "store": "Umall",
+        "price_aud": 3.49,
+        "count": 1,
+        "url": "https://www.umall.com.au/products/nissin-demae-ramen-black-garlic-oil-tonkotsu-pork-flavour-72g",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/nissin-demae-ramen-black-garlic-oil-tonkotsu-flavour-instant-noodles-100g-pack-of-5",
+    "nutrition_per_pack": {
+      "energy_kj": 1845,
+      "protein_g": 9.9,
+      "fat_g": 17.3,
+      "sat_fat_g": 11.2,
+      "carbs_g": 61.5,
+      "sugars_g": 3.7,
+      "sodium_mg": 1801
+    },
+    "nutrition_source": "https://nissinfoods.com.hk/eng/products/demae-iccho/pack-black-garlic-oil-tonkotsu-flavour",
+    "taste_rating": 5,
+    "rating_source": "https://www.theramenrater.com/2021/08/01/3899-nissin-demae-ramen-black-garlic-oil-tonkotsu-flavor-hong-kong",
+    "spice": 0,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Pork",
+    "notes": "Tonkotsu with roasted black garlic oil - Ramen Rater top-ten regular, 5.0 (#3899). Umall single listing is a 72g variant.",
+    "confidence": "high"
+  },
+  {
+    "id": "nissin-demae-five-spice-beef",
+    "brand": "Nissin",
+    "name": "Demae Ramen Five Spice Beef",
+    "origin": "Hong Kong",
+    "format": "packet",
+    "net_weight_g": 90,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 7.19
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 7.19,
+        "count": 5,
+        "url": "https://www.umall.com.au/collections/instant-noodles/choice",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/collections/instant-noodles/choice",
+    "nutrition_per_pack": {
+      "energy_kj": 1753,
+      "protein_g": 9.3,
+      "fat_g": 19.1,
+      "sat_fat_g": 12.4,
+      "carbs_g": 52.7,
+      "sugars_g": 2.1,
+      "sodium_mg": 1251
+    },
+    "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/5pack-five-spice-beef-flavour",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Beef",
+    "notes": "Classic HK Demae with star anise/five-spice beef broth. Umall lists 100g x5 ($7.19, was $9.19); Nissin HK lists 90g x5.",
+    "confidence": "high"
+  },
+  {
+    "id": "sapporo-ichiban-shio",
+    "brand": "Sapporo Ichiban",
+    "name": "Shio Ramen",
+    "origin": "Japan",
+    "format": "packet",
+    "net_weight_g": 100,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 11.79
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 11.79,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/sapporo-ichiban-shio-ramen-instant-noodles-5-pack-500g",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/sapporo-ichiban-shio-ramen-instant-noodles-5-pack-500g",
+    "nutrition_per_pack": {
+      "energy_kj": 1925,
+      "protein_g": 9,
+      "fat_g": 18,
+      "sat_fat_g": 8,
+      "carbs_g": 64,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": "https://android.fatsecret.com/calories-nutrition/sapporo-ichiban/shio-ramen",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Savoury & soy",
+    "notes": "Light salt-based broth with sesame sachet. Nutrition is from the US-made Shio Ramen label (460 kcal); sodium not captured. Umall pack may be the Japanese version.",
+    "confidence": "low"
+  },
+  {
+    "id": "maggi-kari-hot-spicy",
+    "brand": "Maggi",
+    "name": "Kari Hot & Spicy Malaysian Curry",
+    "origin": "Malaysia",
+    "format": "packet",
+    "net_weight_g": 79,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 4.99
+    },
+    "stores": [
+      "Asian Pantry",
+      "Woolworths"
+    ],
+    "store_prices": [
+      {
+        "store": "Asian Pantry",
+        "price_aud": 4.99,
+        "count": 5,
+        "url": "https://asianpantry.com.au/products/maggi-kari-noodles-5-pack-395g",
+        "checked": "2026-12-09",
+        "on_special": false
+      }
+    ],
+    "price_source": "https://asianpantry.com.au/products/maggi-kari-noodles-5-pack-395g",
+    "nutrition_per_pack": {
+      "energy_kj": 1410,
+      "protein_g": 8,
+      "fat_g": 12.5,
+      "sat_fat_g": 6.1,
+      "carbs_g": 47.1,
+      "sugars_g": 3.8,
+      "sodium_mg": 1270
+    },
+    "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6026163",
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": null,
+    "style": "soup",
+    "flavour": "Curry & laksa",
+    "notes": "Malaysian-recipe Maggi Kari (10-spice curry broth), separate from the Aussie Maggi 2 Minute Curry. Woolworths sells the 5-pack (no price shown); Asian Pantry 5 x 79g $4.99.",
+    "confidence": "medium"
+  },
+  {
+    "id": "yumyum-grilled-chicken-stir-fry",
+    "brand": "YumYum",
+    "name": "Grilled Chicken Stir-Fry Style Noodles",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 60,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 2.59
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 2.59,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/yumyum-grilled-chicken-flavour-stir-fry-style-instant-noodles-60g-x-5",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/yumyum-grilled-chicken-flavour-stir-fry-style-instant-noodles-60g-x-5",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 1,
+    "vegetarian": null,
+    "style": "stir-fry",
+    "flavour": "Chicken",
+    "notes": "Dry stir-fry style YumYum; very cheap 5-pack. No reliable pack nutrition found.",
+    "confidence": "low"
+  },
+  {
+    "id": "yumyum-thai-spicy-seafood",
+    "brand": "YumYum",
+    "name": "Thai Spicy Seafood",
+    "origin": "Thailand",
+    "format": "packet",
+    "net_weight_g": 70,
+    "price_aud": null,
+    "multipack": {
+      "count": 5,
+      "price_aud": 3.09
+    },
+    "stores": [
+      "Umall"
+    ],
+    "store_prices": [
+      {
+        "store": "Umall",
+        "price_aud": 3.09,
+        "count": 5,
+        "url": "https://www.umall.com.au/products/yumyum-thai-spicy-seafood-instant-noodles-5-x-70g",
+        "checked": "2026-12-09",
+        "on_special": true
+      }
+    ],
+    "price_source": "https://www.umall.com.au/products/yumyum-thai-spicy-seafood-instant-noodles-5-x-70g",
+    "nutrition_per_pack": {
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
+    },
+    "nutrition_source": null,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 3,
+    "vegetarian": false,
+    "style": "soup",
+    "flavour": "Seafood",
+    "notes": "Spicy Thai seafood soup packet. No reliable pack nutrition found.",
+    "confidence": "low"
+  }
+]

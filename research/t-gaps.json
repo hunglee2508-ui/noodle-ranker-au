@@ -1,0 +1,86 @@
+[
+ {
+  "id": "nongshim-kimchi-ramyun",
+  "taste_rating": 4.8,
+  "rating_source": "https://www.theramenrater.com/2016/03/13/nongshim-kimchi-ramyun",
+  "notes": "Ramen Rater 4.75/5 (2016, #1969, pack; US-made Nongshim). 2012 re-review gave 4.0"
+ },
+ {
+  "id": "samyang-buldak-2x-spicy",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2022/11/07/4309-samyang-foods-buldak-2x-spicy-artificial-spicy-chicken-flavor-ramen-cup-united-states",
+  "notes": "Ramen Rater 3.5/5 (2022, #4309) - PROXY: cup version; pack review #2367 exists but score could not be read"
+ },
+ {
+  "id": "samyang-buldak-cheese",
+  "taste_rating": 3.8,
+  "rating_source": "https://theramenrater.com/2023/03/20/4420-samyang-buldak-cheese-artificial-spicy-chicken-flavor-ramen-united-states",
+  "notes": "Ramen Rater 3.75/5 (2023, #4420, US export pack). 2017 Korean pack #2364 gave 4.0"
+ },
+ {
+  "id": "nissin-cup-noodles-chicken",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2024/10/08/4993-nissin-cup-noodles-chicken-flavor-ramen-noodle-soup-united-states/",
+  "notes": "Ramen Rater 3.5/5 (2024, #4993, US cup version)"
+ },
+ {
+  "id": "a-sha-original-dry-noodles",
+  "taste_rating": 5,
+  "rating_source": "https://theramenrater.com/2016/06/10/2071-sha-tainan-noodle-original-sauce",
+  "notes": "Ramen Rater 5.0/5 (2016, #2071, A-Sha Tainan Noodle Original Sauce)"
+ },
+ {
+  "id": "maggi-2-minute-beef",
+  "taste_rating": 4,
+  "rating_source": "https://www.mightyape.co.nz/product/maggi-2-minute-noodles-beef-12-pack/26608838",
+  "notes": "No Ramen Rater review. Mighty Ape customer average ~4.05/5 (22 reviews: 11x5, 5x4, 3x3, 2x2, 1x1), same AU-made Maggi Beef 2 Minute"
+ },
+ {
+  "id": "maggi-fusian-teriyaki-cup",
+  "taste_rating": 3.9,
+  "rating_source": "https://reviews.shping.com/products/09556001267948/maggi-go-noodles-teriyaki-soupy-noodles-62g",
+  "notes": "No Ramen Rater review. Shping receipt-verified avg 3.9/5 (7 reviews), exact product (Teriyaki Soupy Noodles cup 62g)"
+ },
+ {
+  "id": "fantastic-chicken-noodle-cup",
+  "taste_rating": 3.8,
+  "rating_source": "https://www.theramenrater.com/2016/11/07/2231-fantastic-noodle-chicken-flavour/",
+  "notes": "Ramen Rater 3.75/5 (2016, #2231, cup)"
+ },
+ {
+  "id": "fantastic-beef-noodle-cup",
+  "taste_rating": 3,
+  "rating_source": "https://www.theramenrater.com/2017/01/03/2285-fantastic-noodles-beef-flavour/",
+  "notes": "Ramen Rater 3.0/5 (2017, #2285, tagged cup)"
+ },
+ {
+  "id": "trident-thai-chicken-noodle-soup",
+  "taste_rating": 4.1,
+  "rating_source": "https://blackboxreviews.co.nz/p/trident-chicken-flavour-thai-noodle-soup-50g/comment-page-1",
+  "notes": "No Ramen Rater review. Black Box Reviews (NZ) customer avg 4.1/5 (100 reviews), exact product 50g"
+ },
+ {
+  "id": "coles-chicken-instant-noodles",
+  "taste_rating": 2.7,
+  "rating_source": "https://www.inkl.com/news/australian-supermarket-instant-chicken-noodle-taste-test-the-best-tastes-legit-cooked",
+  "notes": "No Ramen Rater review. Guardian Australia office taste test: Coles Chicken Instant Noodles 5.4/10 -> 2.7/5 (tested as cup; same house-brand flavour)"
+ },
+ {
+  "id": "jinmailang-lanzhou-beef",
+  "taste_rating": 4,
+  "rating_source": "https://www.theramenrater.com/2014/01/22/1289-jinmailiang-braised-beef-noodles/",
+  "notes": "PROXY: Ramen Rater 4.0/5 (2014, #1289) for JinMaiLang Braised Beef Noodles pack; no review of the Lanzhou Ramen Fan variant found"
+ },
+ {
+  "id": "baixiang-pork-bone-soup",
+  "taste_rating": 2.5,
+  "rating_source": "https://www.theramenrater.com/2022/05/06/4142-baixiang-artificial-pork-bone-soup-flavor-instant-noodle-china/",
+  "notes": "Ramen Rater 2.5/5 (2022, #4142, bowl version of Baixiang pork bone soup)"
+ },
+ {
+  "id": "uni-president-braised-beef",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2018/12/22/3048-uni-president-beef",
+  "notes": "PROXY: Ramen Rater 3.5/5 (2018, #3048) for Uni-President Braised Beef Stir Noodle Bowl (China); no review of the classic braised beef soup pack found"
+ }
+]

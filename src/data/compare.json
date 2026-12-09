@@ -442,5 +442,233 @@
    "listing": "Seafood Noodle Cup",
    "checked": "2026-12-08"
   }
+ ],
+ "nongshim-shin-toomba-stir-fry": [
+  {
+   "store": "KMall09",
+   "price_aud": 7.1,
+   "count": 4,
+   "url": "https://kmall09.com.au/products/nongshim-shin-ramyun-stir-fry-toomba-flavour-137gx4pack",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shin Ramyun Stir Fry Toomba 4 pack",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Coles",
+   "price_aud": 8,
+   "count": 4,
+   "url": "https://www.coles.com.au/product/9955137",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shin Toomba Stir Fry",
+   "checked": "2026-12-08"
+  }
+ ],
+ "samyang-buldak-3x-spicy": [
+  {
+   "store": "KMall09",
+   "price_aud": 9.45,
+   "count": 5,
+   "url": "https://kmall09.com.au/products/kmall-8801073141896",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "2x Spicy Buldak Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "samyang-buldak-cream-carbonara": [
+  {
+   "store": "KMall09",
+   "price_aud": 9.55,
+   "count": 5,
+   "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EA%B9%8C%EB%A5%B4%EB%B3%B4-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-samyang-carbo-buldak-ramyeon-5pack-copy",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Carbonara Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 12.99,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-carbonara-hot-chicken-ramen-5-pack-650g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Carbonara Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "KMall09",
+   "price_aud": 9.45,
+   "count": 5,
+   "url": "https://kmall09.com.au/products/samyangsikpum-keurimkkareubo-buldakbokeummyeon-140g-5gaeip",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Cream Carbonara Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nongshim-zha-wang": [
+  {
+   "store": "Umall",
+   "price_aud": 10.79,
+   "count": 4,
+   "url": "https://www.umall.com.au/products/nongshim-zha-wang-jjajangmyeon-134g-x-4-packs",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Zha Wang Jjajangmyeon",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nongshim-shin-tom-yum": [
+  {
+   "store": "KMall09",
+   "price_aud": 6.2,
+   "count": 4,
+   "url": "https://kmall09.com.au/products/kmall-8801043014090",
+   "on_special": false,
+   "in_stock": false,
+   "listing": "Shin Ramyun Tom Yum 4 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-kimchi-ramen": [
+  {
+   "store": "Coles",
+   "price_aud": 7,
+   "count": 5,
+   "url": "https://www.coles.com.au/product/6161454",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Kimchi Ramen",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "KMall09",
+   "price_aud": 6.2,
+   "count": 5,
+   "url": "https://kmall09.com.au/products/kmall-8801045521329",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Kimchi Ramen 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-jin-jjambbong": [
+  {
+   "store": "Coles",
+   "price_aud": 12,
+   "count": 4,
+   "url": "https://www.coles.com.au/product/1564759",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Jin Jjambbong Spicy Seafood Noodle",
+   "checked": "2026-12-08"
+  }
+ ],
+ "mama-shrimp-tom-yum": [
+  {
+   "store": "Coles",
+   "price_aud": 5.75,
+   "count": 5,
+   "url": "https://www.coles.com.au/product/6475598",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Noodles Shrimp Tom Yum",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Umall",
+   "price_aud": 5.39,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g-x-5-packs-thai-spicy-shrimp-tom-yum-instant-ramen",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Shrimp Tom Yum Instant Noodles",
+   "checked": "2026-12-08"
+  },
+  {
+   "store": "Umall",
+   "price_aud": 1.49,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shrimp Tom Yum Instant Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "mama-minced-pork": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 0.99,
+   "count": 1,
+   "url": "https://asianpantry.com.au/products/mama-minced-pork-noodles-90g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Minced Pork Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "wai-wai-tom-yum-shrimp": [
+  {
+   "store": "Umall",
+   "price_aud": 0.79,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/wai-wai-tom-yum-shrimp-flavour-instant-noodles-60g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Tom Yum Shrimp",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-demae-black-garlic-tonkotsu": [
+  {
+   "store": "Umall",
+   "price_aud": 7.49,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/nissin-demae-ramen-black-garlic-oil-tonkotsu-flavour-instant-noodles-100g-pack-of-5",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Demae Ramen Black Garlic Oil Tonkotsu",
+   "checked": "2026-12-08"
+  }
+ ],
+ "sapporo-ichiban-shio": [
+  {
+   "store": "Umall",
+   "price_aud": 11.79,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/sapporo-ichiban-shio-ramen-instant-noodles-5-pack-500g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Shio Ramen 5-Pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "yumyum-grilled-chicken-stir-fry": [
+  {
+   "store": "Umall",
+   "price_aud": 2.59,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/yumyum-grilled-chicken-flavour-stir-fry-style-instant-noodles-60g-x-5",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Grilled Chicken Stir-Fry Style Instant Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "yumyum-thai-spicy-seafood": [
+  {
+   "store": "Umall",
+   "price_aud": 3.09,
+   "count": 5,
+   "url": "https://www.umall.com.au/products/yumyum-thai-spicy-seafood-instant-noodles-5-x-70g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Thai Spicy Seafood Instant Noodles",
+   "checked": "2026-12-08"
+  }
  ]
 }
