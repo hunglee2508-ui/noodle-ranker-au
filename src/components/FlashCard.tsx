@@ -27,7 +27,7 @@ export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) =>
         </div>
         {p.note && <div className="fc-note">{p.note}</div>}
         <div className="fc-recipe">
-          <span className="fc-rt">🍳 {rt(p.recipe.title)} · {p.recipe.minutes} min</span>
+          <span className="fc-rt">🍳 {rt(p.recipe.title)} · {p.recipe.minutes} {t('min')}</span>
           <div className="fc-adds">{p.recipe.adds.slice(0, 3).map((a) => <span key={a}>{rt(a)}</span>)}</div>
         </div>
         <button className="fc-btn" onClick={(e) => { e.stopPropagation(); onOpen(p); }} onPointerDown={(e) => e.stopPropagation()}>
@@ -49,7 +49,7 @@ export function RecipeSheet({ p, onClose, onOpenRanked }: { p: Pick; onClose: ()
         <h2>{p.name}</h2>
         <p className="meta">{p.price != null ? `$${p.price.toFixed(2)} ${t('a pack')}` : ''}{p.store ? ` ${t('at {x}', { x: p.store })}` : ''}</p>
         <ActionBar p={p} />
-        <h4>🍳 {rt(p.recipe.title)} · {p.recipe.minutes} min</h4>
+        <h4>🍳 {rt(p.recipe.title)} · {p.recipe.minutes} {t('min')}</h4>
         <div className="fc-adds big">{p.recipe.adds.map((a) => <span key={a}>{rt(a)}</span>)}</div>
         <ol className="steps">{p.recipe.steps.map((s) => <li key={s}>{rt(s)}</li>)}</ol>
         {p.rankedId && (

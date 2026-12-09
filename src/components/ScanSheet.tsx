@@ -12,7 +12,7 @@ declare global { interface Window { BarcodeDetector?: new (o: { formats: string[
 /** Point the camera at a noodle packet's barcode; look it up on Open Food Facts and match it to our noodles. */
 export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { scored: ScoredNoodle[]; onClose: () => void; onOpen: (p: Pick) => void; onRescan: () => void }) {
   const video = useRef<HTMLVideoElement>(null);
-  const [status, setStatus] = useState('Starting camera…');
+  const [status, setStatus] = useState(() => t('Starting camera…'));
   const [code, setCode] = useState<string | null>(null);
   const [found, setFound] = useState<string | null>(null);
   const [results, setResults] = useState<Pick[] | null>(null);
@@ -30,7 +30,7 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
         const v = video.current!;
         v.srcObject = stream;
         await v.play();
-        setStatus('Point at the barcode on the packet');
+        setStatus(t('Point at the barcode on the packet'));
         if (window.BarcodeDetector) {
           const det = new window.BarcodeDetector({ formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e'] });
           while (!stop) {
@@ -46,25 +46,25 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
           });
         }
       } catch {
-        setStatus('Camera not available. Type the noodle name instead.');
+        setStatus(t('Camera not available. Type the noodle name instead.'));
       }
     })();
-    return () => { stop = true; zxingControls?.stop(); stream?.getTracks().forEach((t) => t.stop()); };
+    return () => { stop = true; zxingControls?.stop(); stream?.getTracks().forEach((tr) => tr.stop()); };
   }, []);
 
   useEffect(() => {
     if (!code) return;
     const v = video.current;
-    (v?.srcObject as MediaStream | null)?.getTracks().forEach((t) => t.stop());
-    setStatus(`Barcode ${code}. Looking it up…`);
+    (v?.srcObject as MediaStream | null)?.getTracks().forEach((tr) => tr.stop());
+    setStatus(t('Barcode {x}. Looking it up…', { x: code }));
     // Remembered on this phone first, then our community list, then Open Food Facts.
     lookupBarcode(code)
       .then((name) => {
-        if (!name) { setStatus(`Barcode ${code} isn't in any noodle list yet. Add it below, or type the name.`); setResults([]); return; }
+        if (!name) { setStatus(t("Barcode {x} isn't in any noodle list yet. Add it below, or type the name.", { x: code })); setResults([]); return; }
         setFound(name);
         const r = searchPicks(name, scored);
         setResults(r);
-        setStatus(r.length ? `Scanned: ${name}` : `Scanned: ${name}. Not in Noodle Ranker yet.`);
+        setStatus(r.length ? t('Scanned: {x}', { x: name }) : t('Scanned: {x}. Not in Noodle Ranker yet.', { x: name }));
       })
       .catch(() => {
         queueScan(code);
@@ -79,12 +79,12 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet scan" onClick={(e) => e.stopPropagation()}>
-        <button className="close" onClick={onClose} aria-label="Close">×</button>
-        <h2>Scan a packet</h2>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
+        <h2>{t('Scan a packet')}</h2>
         {!code && <div className="viewfinder"><video ref={video} playsInline muted /><i /></div>}
         <p className="small">{status}</p>
-        {found && <p className="small">Open Food Facts says: <b>{found}</b></p>}
-        <input className="search" placeholder="Or type it: shin ramyun, kang shi fu beef…" value={q} onChange={(e) => setQ(e.target.value)} />
+        {found && <p className="small">{t('Open Food Facts says:')} <b>{found}</b></p>}
+        <input className="search" placeholder={t('Or type it: shin ramyun, kang shi fu beef…')} value={q} onChange={(e) => setQ(e.target.value)} />
         {list && list.length > 0 && (
           <div className="scan-results">
             {list.map((p) => <div key={p.key} className="scan-card"><FlashCard p={p} onOpen={onOpen} /></div>)}
@@ -95,7 +95,7 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
           adding ? <AddNoodle barcode={code} guess={found ?? undefined} onDone={() => {}} />
             : <button className="fc-btn wide" onClick={() => setAdding(true)}>➕ {t('Not right? Add this noodle')}</button>
         )}
-        {code && <button className="chip" onClick={onRescan}>Scan another</button>}
+        {code && <button className="chip" onClick={onRescan}>{t('Scan another')}</button>}
       </div>
     </div>
   );

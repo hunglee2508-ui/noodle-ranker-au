@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import feed from '../data/feed.json';
 
@@ -25,11 +26,11 @@ function loadInstagram() {
 const ago = (d: string | null) => {
   if (!d) return '';
   const days = Math.round((Date.now() - new Date(d + 'T00:00:00').getTime()) / 86400000);
-  if (days <= 0) return 'today';
-  if (days === 1) return 'yesterday';
-  if (days < 14) return `${days} days ago`;
-  if (days < 60) return `${Math.round(days / 7)} weeks ago`;
-  return `${Math.round(days / 30)} months ago`;
+  if (days <= 0) return t('today');
+  if (days === 1) return t('yesterday');
+  if (days < 14) return t('{n} days ago', { n: days });
+  if (days < 60) return t('{n} weeks ago', { n: Math.round(days / 7) });
+  return t('{n} months ago', { n: Math.round(days / 30) });
 };
 
 /** One post that only loads its embed once it scrolls near the screen, then fades in. */
@@ -47,11 +48,11 @@ function PostCard({ p, onBroken }: { p: Post; onBroken: () => void }) {
     if (!near || p.platform !== 'instagram') return;
     loadInstagram().then(() => window.instgrm?.Embeds.process());
     // Deleted or private posts render as a tiny "unavailable" box: drop those.
-    const t = window.setTimeout(() => {
+    const timer = window.setTimeout(() => {
       const f = ref.current?.querySelector('iframe');
       if (!f || f.offsetHeight < 260) onBroken();
     }, 7000);
-    return () => window.clearTimeout(t);
+    return () => window.clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [near, p.platform]);
 
@@ -63,14 +64,14 @@ function PostCard({ p, onBroken }: { p: Post; onBroken: () => void }) {
       </div>
       {near && p.platform === 'instagram' && (
         <blockquote className="instagram-media" data-instgrm-permalink={p.url} data-instgrm-version="14" style={{ margin: 0, width: '100%', minWidth: 0 }}>
-          <a href={p.url} target="_blank" rel="noreferrer">View this post on Instagram</a>
+          <a href={p.url} target="_blank" rel="noreferrer">{t('View this post on Instagram')}</a>
         </blockquote>
       )}
       {near && p.platform === 'youtube' && p.video_id && (
         <iframe
           className="yt"
           src={`https://www.youtube-nocookie.com/embed/${p.video_id}`}
-          title={p.title ?? 'YouTube video'}
+          title={p.title ?? t('YouTube video')}
           loading="lazy"
           allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
@@ -82,11 +83,11 @@ function PostCard({ p, onBroken }: { p: Post; onBroken: () => void }) {
 }
 
 /** Newest posts first for the given tags (any match). With no tags, the newest overall. */
-export default function ReelsFeed({ tags, limit = 6, title = 'Fresh off Instagram' }: { tags: string[]; limit?: number; title?: string }) {
+export default function ReelsFeed({ tags, limit = 6, title }: { tags: string[]; limit?: number; title?: string }) {
   const list = useMemo(() => {
     // Posts matching more of the picked tags (country + preset) come first; newest first within that.
-    const want = [...new Set(tags.map((t) => t.toLowerCase()))];
-    const hits = (p: Post) => p.tags.filter((t) => want.includes(t)).length;
+    const want = [...new Set(tags.map((tag) => tag.toLowerCase()))];
+    const hits = (p: Post) => p.tags.filter((tag) => want.includes(tag)).length;
     const pick = want.length ? posts.filter((p) => hits(p) > 0) : posts;
     return [...pick]
       .sort((a, b) => hits(b) - hits(a) || (b.published ?? '').localeCompare(a.published ?? ''))
@@ -98,8 +99,8 @@ export default function ReelsFeed({ tags, limit = 6, title = 'Fresh off Instagra
   if (!visible.length) return null;
   return (
     <section className="reels">
-      <h3>{title}</h3>
-      <p className="small">Best matches first, then newest. Posts by other people, shown with Instagram's own embed.</p>
+      <h3>{title ?? t('Fresh off Instagram')}</h3>
+      <p className="small">{t("Best matches first, then newest. Posts by other people, shown with Instagram's own embed.")}</p>
       <div className="reel-list">
         {visible.map((p) => <PostCard key={p.url} p={p} onBroken={() => setBroken((b) => new Set(b).add(p.url))} />)}
       </div>

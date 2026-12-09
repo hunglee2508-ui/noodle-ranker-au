@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import {
   CartesianGrid, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis,
 } from 'recharts';
@@ -18,17 +19,17 @@ export default function ScatterView({
   return (
     <div className="chart-wrap">
       <p className="chart-hint">
-        Top-left is the sweet spot: tasty and cheap. Bubble size = sodium. Tap a bubble to open it.
+        {t('Top-left is the sweet spot: tasty and cheap. Bubble size = sodium. Tap a bubble to open it.')}
       </p>
       <ResponsiveContainer width="100%" height={340}>
         <ScatterChart margin={{ top: 10, right: 16, bottom: 30, left: 0 }}>
           <CartesianGrid stroke="#eadfcd" />
           <XAxis
-            type="number" dataKey="x" name="Price" unit="$" tickFormatter={(v) => `$${v}`}
-            label={{ value: 'Price per pack (AUD)', position: 'bottom', offset: 10, fontSize: 12 }}
+            type="number" dataKey="x" name={t('Price')} unit="$" tickFormatter={(v) => `$${v}`}
+            label={{ value: t('Price per pack (AUD)'), position: 'bottom', offset: 10, fontSize: 12 }}
             fontSize={12}
           />
-          <YAxis type="number" dataKey="y" name="Taste" domain={[0, 5]} fontSize={12} width={32} />
+          <YAxis type="number" dataKey="y" name={t('Taste')} domain={[0, 5]} fontSize={12} width={32} />
           <ZAxis type="number" dataKey="z" range={[40, 400]} />
           <Tooltip
             cursor={{ strokeDasharray: '3 3' }}
@@ -38,7 +39,7 @@ export default function ScatterView({
               return (
                 <div className="tip">
                   <b>{p.n.brand} {p.n.name}</b>
-                  <div>${p.x.toFixed(2)} · {p.y}/5 · {p.n.nutrition_per_pack.sodium_mg ?? '?'} mg Na</div>
+                  <div>${p.x.toFixed(2)} · {p.y}/5 · {p.n.nutrition_per_pack.sodium_mg ?? '?'} {t('mg sodium')}</div>
                 </div>
               );
             }}

@@ -165,7 +165,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
               {near.map((x) => (
                 <li key={x.name + x.area}>
                   <a href={mapsFor(x.name === 'KMALL09' ? `KMall09 ${x.area}` : x.name)} target="_blank" rel="noreferrer">{x.name === 'KMALL09' ? 'KMall09' : x.name}</a>
-                  <span>{x.area}</span><b>{x.dist < 10 ? x.dist.toFixed(1) : Math.round(x.dist)} km</b>
+                  <span>{x.area}</span><b>{x.dist < 10 ? x.dist.toFixed(1) : Math.round(x.dist)} {t('km')}</b>
                 </li>
               ))}
             </ul>

@@ -56,7 +56,7 @@ const COUNTRY_THEME: Record<string, string> = {
   Thailand: 'thai', Malaysia: 'thai', Singapore: 'thai', Indonesia: 'indonesian',
 };
 
-const THEME_NAME: Record<string, string> = Object.fromEntries(MOODS.map((m) => [m.id, `${m.emoji} ${m.label}`]));
+const themeName = (id: string) => { const m = MOODS.find((x) => x.id === id); return m ? `${m.emoji} ${t(m.label)}` : undefined; };
 
 export default function App() {
   const [view, setView] = useState<View>('home');
@@ -120,8 +120,8 @@ export default function App() {
   useEffect(() => {
     const root = document.documentElement;
     const themed = view === 'explore' || view === 'noodles';
-    const t = view === 'explore' ? mood : theme;
-    if (themed && t) root.dataset.theme = t; else delete root.dataset.theme;
+    const th = view === 'explore' ? mood : theme;
+    if (themed && th) root.dataset.theme = th; else delete root.dataset.theme;
     if (themed && vibe) root.dataset.vibe = vibe; else delete root.dataset.vibe;
   }, [view, mood, theme, vibe]);
 
@@ -215,8 +215,8 @@ export default function App() {
 
   // Reels for whatever the person has picked: country theme + preset vibe.
   const reelTags = useMemo(() => {
-    const t = view === 'explore' ? mood : theme;
-    const themeTags = MOODS.find((m) => m.id === t)?.tags ?? [];
+    const th = view === 'explore' ? mood : theme;
+    const themeTags = MOODS.find((m) => m.id === th)?.tags ?? [];
     const vibeTags = VIBES.find((v) => v.id === vibe)?.tags ?? [];
     return [...themeTags, ...vibeTags];
   }, [view, mood, theme, vibe]);
@@ -249,7 +249,7 @@ export default function App() {
           <button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button>
           {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (
             <span className="theme-pill">
-              {THEME_NAME[view === 'explore' ? mood : theme!]}
+              {themeName(view === 'explore' ? mood : theme!)}
               {view === 'noodles' && <button aria-label={t('Clear country theme')} onClick={() => pickCountry('All')}>×</button>}
             </span>
           )}
@@ -306,7 +306,7 @@ export default function App() {
 
             {sub === 'ranked' && (
               <>
-                <p className="list-meta">{t('{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${country}` : ''}</p>
+                <p className="list-meta">{t('{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${t(country)}` : ''}</p>
                 <ol className="list">
                   {shown.map((n, i) => (
                     <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />
@@ -367,7 +367,7 @@ export default function App() {
             <h4>{t('Flavour')}</h4>
             <div className="chip-wrap">
               {[['All', 0] as [string, number], ...countByFlavour].map(([f]) => (
-                <button key={f} className={`chip sm ${flavour === f ? 'on' : ''}`} onClick={() => setFlavour(f)}>{f === 'All' ? t('Any') : f}</button>
+                <button key={f} className={`chip sm ${flavour === f ? 'on' : ''}`} onClick={() => setFlavour(f)}>{f === 'All' ? t('Any') : t(f)}</button>
               ))}
             </div>
             <h4>{t('How hot can you handle?')}</h4>
@@ -389,7 +389,7 @@ export default function App() {
             <h4>{t('Store')}</h4>
             <select className="sheet-select" value={store} onChange={(e) => setStore(e.target.value)}>
               <option value="All">{t('Any store')}</option>
-              {storeOptions.map((s) => <option key={s}>{s}</option>)}
+              {storeOptions.map((s) => <option key={s} value={s}>{s === 'Asian grocers' ? t('Asian grocers') : s}</option>)}
             </select>
             <h4>{t('Sort by')}</h4>
             <select className="sheet-select" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>

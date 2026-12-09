@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -45,10 +46,10 @@ export default function CardDeck<T>({
     const io = new IntersectionObserver(([e]) => { visible.current = e.isIntersecting; }, { threshold: 0.5 });
     io.observe(el);
     if (reduceMotion || n < 2) return () => io.disconnect();
-    const t = window.setInterval(() => {
+    const timer = window.setInterval(() => {
       if (visible.current && !document.hidden && Date.now() > pausedUntil.current && start.current == null) go('right');
     }, interval);
-    return () => { io.disconnect(); window.clearInterval(t); };
+    return () => { io.disconnect(); window.clearInterval(timer); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [n, interval]);
 
@@ -105,9 +106,9 @@ export default function CardDeck<T>({
       </div>
       {n > 1 && (
         <div className="deck-nav">
-          <button aria-label="Previous" onClick={() => { pause(); go('left'); }}>‹</button>
+          <button aria-label={t('Previous')} onClick={() => { pause(); go('left'); }}>‹</button>
           <span>{i + 1} / {n}</span>
-          <button aria-label="Next" onClick={() => { pause(); go('right'); }}>›</button>
+          <button aria-label={t('Next')} onClick={() => { pause(); go('right'); }}>›</button>
         </div>
       )}
     </div>

@@ -92,7 +92,7 @@ async function shareNoodle(p: Pick) {
   const file = new File([blob], `${p.brand}-${p.name}`.replace(/[^\w-]+/g, '-').slice(0, 60) + '.png', { type: 'image/png' });
   // Ranked noodles get their own link, which shows a preview card in chat apps.
   const url = p.key.startsWith('r-') ? `${location.origin}/n/${p.key.slice(2)}` : location.origin;
-  const text = `${p.brand} ${p.name} - found on Noodle Ranker ${url}`;
+  const text = `${t('{x} - found on Noodle Ranker', { x: `${p.brand} ${p.name}` })} ${url}`;
   if (navigator.canShare?.({ files: [file] })) {
     try { await navigator.share({ files: [file], text }); return; } catch { /* cancelled */ return; }
   }
@@ -135,11 +135,11 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
       <div className="sheet-backdrop" onClick={() => done(Math.floor((lo + hi) / 2))}>
         <div className="sheet rank-sheet" onClick={(e) => e.stopPropagation()}>
           <h2>{t('Which did you like more?')}</h2>
-          <p className="small">Up to {asked} quick picks puts it in your own top list.</p>
+          <p className="small">{t('Up to {n} quick picks puts it in your own top list.', { n: asked })}</p>
           <div className="rank-vs">
             <button onClick={() => pick(true)}><small>{p.brand}</small><b>{p.name}</b><em>{t('just tried')}</em></button>
-            <span>vs</span>
-            <button onClick={() => pick(false)}><small>{vs.brand}</small><b>{vs.name}</b><em>#{mid + 1} on your list</em></button>
+            <span>{t('vs')}</span>
+            <button onClick={() => pick(false)}><small>{vs.brand}</small><b>{vs.name}</b><em>{t('#{n} on your list', { n: mid + 1 })}</em></button>
           </div>
           <button className="chip" onClick={() => done(mid)}>{t('Too tough, about the same')}</button>
         </div>
@@ -149,18 +149,18 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
-        <button className="close" onClick={onClose} aria-label="Close">×</button>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
         <span className="brand">{p.brand}</span>
         <h2>{p.name}</h2>
-        <h4>How was it?</h4>
-        <div className="stars" role="radiogroup" aria-label="Your rating">
+        <h4>{t('How was it?')}</h4>
+        <div className="stars" role="radiogroup" aria-label={t('Your rating')}>
           {[1, 2, 3, 4, 5].map((n) => (
             <button key={n} role="radio" aria-checked={rating === n} className={n <= rating ? 'on' : ''} onClick={() => setRating(n)}>★</button>
           ))}
         </div>
-        <textarea className="search" rows={3} placeholder="Add egg next time, too salty, perfect with cheese…" value={note} onChange={(e) => setNote(e.target.value)} />
+        <textarea className="search" rows={3} placeholder={t('Add egg next time, too salty, perfect with cheese…')} value={note} onChange={(e) => setNote(e.target.value)} />
         <label className="photo-pick">
-          {photo ? <img src={photo} alt="Your photo" /> : <span>📸 Add a photo</span>}
+          {photo ? <img src={photo} alt={t('Your photo')} /> : <span>📸 {t('Add a photo')}</span>}
           <input type="file" accept="image/*" capture="environment" hidden
             onChange={async (e) => {
               const f = e.target.files?.[0];
@@ -173,7 +173,7 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
           <label className="check-row"><input type="checkbox" checked={sharePhoto} onChange={(e) => setSharePhoto(e.target.checked)} /> {t('Share my bowl photo with everyone')}</label>
         )}
         <button className="fc-btn wide" disabled={!rating || busy} onClick={save}>
-          {rating ? 'Check in' : 'Tap the stars to rate it'}
+          {rating ? t('Check in') : t('Tap the stars to rate it')}
         </button>
       </div>
     </div>
@@ -185,7 +185,7 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
 export function ActionBar({ p }: { p: Pick }) {
   const me = useMe();
   const [checking, setChecking] = useState(false);
-  const triedCount = me.tried.filter((t) => t.key === p.key).length;
+  const triedCount = me.tried.filter((c) => c.key === p.key).length;
   const [sharing, setSharing] = useState(false);
   const [burst, setBurst] = useState(false);
   return (

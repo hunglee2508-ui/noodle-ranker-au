@@ -42,7 +42,7 @@ export function grade(score: number | null | undefined) {
 export function ScoreBadge({ score, size = 'md' }: { score: number | null | undefined; size?: 'sm' | 'md' | 'lg' }) {
   const g = grade(score);
   return (
-    <span className={`sbadge ${g.tone} ${size}`} title={`Score ${score ?? '–'} out of 100`}>
+    <span className={`sbadge ${g.tone} ${size}`} title={t('Score {n} out of 100', { n: score ?? '–' })}>
       <b>{score ?? '–'}</b>
       <small>{t(g.word)}</small>
     </span>
@@ -55,7 +55,7 @@ export const HEAT_LABELS = ['No heat', 'Mild', 'Medium', 'Hot', 'Very hot', 'Ext
 export function HeatMeter({ level, compact = false }: { level: number; compact?: boolean }) {
   const lv = Math.max(0, Math.min(5, level));
   return (
-    <span className={`heat ${compact ? 'compact' : ''}`} role="img" aria-label={`Heat ${lv} of 5: ${HEAT_LABELS[lv]}`}>
+    <span className={`heat ${compact ? 'compact' : ''}`} role="img" aria-label={t('Heat {n} of 5: {x}', { n: lv, x: t(HEAT_LABELS[lv]) })}>
       <span className="heat-bars" aria-hidden="true">
         {[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= lv ? `on h${lv}` : ''} />)}
       </span>

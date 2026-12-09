@@ -32,7 +32,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
   const favs = useMemo(() => me.favs.map((k) => resolvePick(k, scored)).filter((p): p is Pick => !!p), [me.favs, scored]);
   const onSpecial = favs.filter((p) => p.special || (p.rankedId && specialIds.has(p.rankedId)));
   const badges = useMemo(() => badgesFor(me.tried, scored), [me.tried, scored]);
-  const unique = new Set(me.tried.map((t) => t.key)).size;
+  const unique = new Set(me.tried.map((c) => c.key)).size;
 
   // Shopping list: best single store, and the cheapest way to split the shop.
   const plan = useMemo(() => {
@@ -58,13 +58,13 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
   return (
     <div className="me">
       <section className="me-stats">
-        <div><b>{unique}</b><span>noodles tried</span></div>
-        <div><b>{badges.filter((b) => b.got).length}</b><span>badges</span></div>
-        <div><b>{me.favs.length}</b><span>saved</span></div>
+        <div><b>{unique}</b><span>{t('noodles tried')}</span></div>
+        <div><b>{badges.filter((b) => b.got).length}</b><span>{t('badges')}</span></div>
+        <div><b>{me.favs.length}</b><span>{t('saved')}</span></div>
       </section>
 
       {onSpecial.length > 0 && (
-        <div className="alert">🔔 {onSpecial.length} of your saved noodles {onSpecial.length === 1 ? 'is' : 'are'} on special: {onSpecial.map((p) => p.name).join(', ')}</div>
+        <div className="alert">🔔 {t(onSpecial.length === 1 ? '{n} of your saved noodles is on special: {x}' : '{n} of your saved noodles are on special: {x}', { n: onSpecial.length, x: onSpecial.map((p) => p.name).join(', ') })}</div>
       )}
 
       <AccountCard />
@@ -73,7 +73,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
       <section>
         <h2 className="home-title">{t('Language')}</h2>
-        <div className="chip-wrap" role="radiogroup" aria-label="Language">
+        <div className="chip-wrap" role="radiogroup" aria-label={t('Language')}>
           {LANGS.map((l) => (
             <button key={l.id} role="radio" aria-checked={lang === l.id} className={`chip sm ${lang === l.id ? 'on' : ''}`} onClick={() => setLang(l.id)}>{l.label}</button>
           ))}
@@ -82,16 +82,16 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
       <section>
         <h2 className="home-title">{t('Look')}</h2>
-        <div className="chip-wrap" role="radiogroup" aria-label="Light or dark">
-          {([['auto', `📱 ${t('Match phone')}`], ['light', `☀️ ${t('Light')}`], ['dark', `🌙 ${t('Dark')}`]] as const).map(([v, t]) => (
-            <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{t}</button>
+        <div className="chip-wrap" role="radiogroup" aria-label={t('Light or dark')}>
+          {([['auto', `📱 ${t('Match phone')}`], ['light', `☀️ ${t('Light')}`], ['dark', `🌙 ${t('Dark')}`]] as const).map(([v, label]) => (
+            <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{label}</button>
           ))}
         </div>
       </section>
 
       <section>
         <h2 className="home-title">{t('Where you shop')}</h2>
-        <p className="small">Pick your stores. Noodle lists then show your price next to the cheapest.</p>
+        <p className="small">{t('Pick your stores. Noodle lists then show your price next to the cheapest.')}</p>
         <div className="chip-wrap">
           {MY_STORE_OPTIONS.map((st) => (
             <button key={st} className={`chip sm ${me.myStores.includes(st) ? 'on' : ''}`} aria-pressed={me.myStores.includes(st)} onClick={() => me.toggleMyStore(st)}>
@@ -104,7 +104,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       {me.ranks.length > 0 && (
         <section>
           <h2 className="home-title">{t('Your top noodles')}</h2>
-          <p className="small">Built from your "which was better?" picks after each check-in.</p>
+          <p className="small">{t('Built from your "which was better?" picks after each check-in.')}</p>
           <ol className="me-list my-top">
             {me.ranks.map((k, i) => {
               const p = resolvePick(k, scored);
@@ -137,10 +137,10 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
           <ul className="me-list">
             {favs.map((p) => (
               <Row key={p.key} p={p} onOpen={setOpen}
-                right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">special</i>}</>} />
+                right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('special')}</i>}</>} />
             ))}
           </ul>
-        ) : <p className="small">Tap ♡ on any noodle to save it. You'll see here when it goes on special.</p>}
+        ) : <p className="small">{t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")}</p>}
       </section>
 
       <section>
@@ -150,19 +150,19 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
             <ul className="me-list">
               {plan.items.map((it) => (
                 <Row key={it.key} p={it.pick!} onOpen={setOpen}
-                  right={<button className="x" aria-label="Remove" onClick={(e) => { e.stopPropagation(); me.toggleList(it.key); }}>×</button>} />
+                  right={<button className="x" aria-label={t('Remove')} onClick={(e) => { e.stopPropagation(); me.toggleList(it.key); }}>×</button>} />
               ))}
             </ul>
             {plan.best && (
               <div className="plan">
-                <p><b>One shop:</b> {plan.best[0]} has {plan.best[1].have} of {plan.items.length}, about {money(plan.best[1].total)} for one of each.</p>
+                <p><b>{t('One shop:')}</b> {t('{x} has {n} of {m}, about {p} for one of each.', { x: plan.best[0], n: plan.best[1].have, m: plan.items.length, p: money(plan.best[1].total) })}</p>
                 {plan.split.length > 1 && (
                   <>
-                    <p><b>Cheapest split ({money(plan.splitTotal)}):</b></p>
+                    <p><b>{t('Cheapest split ({x}):', { x: money(plan.splitTotal) })}</b></p>
                     <ul>{plan.split.map(([store, g]) => <li key={store}>{store}: {g.names.join(', ')} ({money(g.total)})</li>)}</ul>
                   </>
                 )}
-                {plan.noPrice.length > 0 && <p className="small">No price yet for {plan.noPrice.join(', ')}.</p>}
+                {plan.noPrice.length > 0 && <p className="small">{t('No price yet for {x}.', { x: plan.noPrice.join(', ') })}</p>}
               </div>
             )}
             <div className="chip-wrap">
@@ -170,15 +170,15 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
               <button className="chip" onClick={me.clearList}>{t('Clear list')}</button>
             </div>
           </>
-        ) : <p className="small">Tap "Add to list" on any noodle. The app works out the cheapest store for the lot.</p>}
+        ) : <p className="small">{t('Tap "Add to list" on any noodle. The app works out the cheapest store for the lot.')}</p>}
       </section>
 
       <section>
         <h2 className="home-title">{t('Badges')}</h2>
         <div className="badges">
           {badges.map((b) => (
-            <div key={b.id} className={`badge ${b.got ? 'got' : ''}`} title={b.how}>
-              <span>{b.emoji}</span><b>{b.name}</b><small>{b.got ? 'Unlocked' : `${b.how} · ${b.progress}`}</small>
+            <div key={b.id} className={`badge ${b.got ? 'got' : ''}`} title={t(b.how)}>
+              <span>{b.emoji}</span><b>{t(b.name)}</b><small>{b.got ? t('Unlocked') : `${t(b.how)} · ${b.progress}`}</small>
             </div>
           ))}
         </div>
@@ -188,27 +188,27 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         <h2 className="home-title">{t('Noodle diary')}</h2>
         {me.tried.length ? (
           <ul className="diary">
-            {me.tried.map((t) => {
-              const p = resolvePick(t.key, scored);
+            {me.tried.map((c) => {
+              const p = resolvePick(c.key, scored);
               if (!p) return null;
               return (
-                <li key={t.key + t.date}>
-                  {t.photo && <img src={t.photo} alt="" />}
+                <li key={c.key + c.date}>
+                  {c.photo && <img src={c.photo} alt="" />}
                   <div>
-                    <small>{new Date(t.date).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' })}</small>
+                    <small>{new Date(c.date).toLocaleDateString(lang === 'en' ? 'en-AU' : lang, { day: 'numeric', month: 'short' })}</small>
                     <b onClick={() => setOpen(p)}>{p.brand} {p.name}</b>
-                    <span className="stars-static" aria-label={`${t.rating} stars`}>{'★'.repeat(t.rating)}{'☆'.repeat(5 - t.rating)}</span>
-                    {t.note && <p>{t.note}</p>}
+                    <span className="stars-static" aria-label={t('{n} stars', { n: c.rating })}>{'★'.repeat(c.rating)}{'☆'.repeat(5 - c.rating)}</span>
+                    {c.note && <p>{c.note}</p>}
                   </div>
-                  <button className="x" aria-label="Delete check-in" onClick={() => me.removeCheckin(t.key, t.date)}>×</button>
+                  <button className="x" aria-label={t('Delete check-in')} onClick={() => me.removeCheckin(c.key, c.date)}>×</button>
                 </li>
               );
             })}
           </ul>
-        ) : <p className="small">Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.</p>}
+        ) : <p className="small">{t('Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.')}</p>}
       </section>
 
-      <p className="small">Saved on this phone only.</p>
+      <p className="small">{t('Saved on this phone only.')}</p>
       {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
       <p className="small legal"><a href="/privacy.html">{t('Privacy')}</a> · <a href="/terms.html">{t('Terms')}</a></p>
     </div>

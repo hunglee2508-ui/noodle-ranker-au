@@ -13,9 +13,9 @@ export default function UpdateBanner() {
         .catch(() => {});
     };
     check();
-    const t = window.setInterval(check, 5 * 60 * 1000);
+    const timer = window.setInterval(check, 5 * 60 * 1000);
     document.addEventListener('visibilitychange', check);
-    return () => { window.clearInterval(t); document.removeEventListener('visibilitychange', check); };
+    return () => { window.clearInterval(timer); document.removeEventListener('visibilitychange', check); };
   }, []);
   if (!ready) return null;
   const update = async () => {

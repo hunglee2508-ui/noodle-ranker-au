@@ -34,7 +34,7 @@ const ALSO_KNOWN: Record<string, string> = {
 const perPack = (o: Offer) => o.price_aud / o.count;
 const inStock = (o: Offer) => o.in_stock !== false;
 // Asian Pantry titles often don't say the pack size, so a price there may be for a multipack.
-const packLabel = (o: Offer) => (o.count > 1 || o.store !== 'Asian Pantry' ? '/pack' : 'listing');
+const packLabel = (o: Offer) => (o.count > 1 || o.store !== 'Asian Pantry' ? t('/pack') : t('listing'));
 /** Cheapest per pack, preferring listings that are in stock. */
 const best = (p: Product) => {
   const pool = p.offers.some(inStock) ? p.offers.filter(inStock) : p.offers;
@@ -53,8 +53,8 @@ function Carousel({ items, onPick }: { items: Product[]; onPick: (p: Product) =>
           <button key={p.id} className="pcard" onClick={() => onPick(p)}>
             <div className="pimg">
               {p.image ? <img src={p.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { const el = e.currentTarget; el.style.display = 'none'; el.parentElement?.classList.add('noimg'); }} /> : <span>🍜</span>}
-              {p.offers.some((o) => o.on_special) && <i className="tag">special</i>}
-              {!p.offers.some(inStock) && <i className="tag out">sold out</i>}
+              {p.offers.some((o) => o.on_special) && <i className="tag">{t('special')}</i>}
+              {!p.offers.some(inStock) && <i className="tag out">{t('sold out')}</i>}
             </div>
             <small className="pbrand">{p.brand}</small>
             <b className="pname">{p.name}</b>
@@ -83,15 +83,15 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
   }, []);
 
   const groups = useMemo(() => {
-    const t = q.trim().toLowerCase();
+    const term = q.trim().toLowerCase();
     const list = products.filter((p) =>
       (brand === 'All' || p.brand === brand) &&
-      (!t || fuzzyMatch(haystack(p.brand, p.name, `${ALSO_KNOWN[p.brand] ?? ''} ${p.flavour ?? ''} ${p.origin ?? ''}`), t)));
+      (!term || fuzzyMatch(haystack(p.brand, p.name, `${ALSO_KNOWN[p.brand] ?? ''} ${p.flavour ?? ''} ${p.origin ?? ''}`), term)));
     const m = new Map<string, Product[]>();
     for (const p of list) m.set(p.brand, [...(m.get(p.brand) ?? []), p]);
     const rows = [...m.entries()].sort((a, b) => b[1].length - a[1].length);
     // Brands with only one or two noodles share a "More brands" row so the page stays short.
-    if (brand !== 'All' || t) return rows;
+    if (brand !== 'All' || term) return rows;
     const big = rows.filter(([, ps]) => ps.length >= 3);
     const small = rows.filter(([, ps]) => ps.length < 3).flatMap(([, ps]) => ps);
     return small.length ? [...big, ['More brands', small] as [string, Product[]]] : big;
@@ -99,26 +99,26 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
 
   const shownCount = groups.reduce((a, [, ps]) => a + ps.length, 0);
 
-  if (!products.length) return <p className="empty">Catalog is loading in soon.</p>;
+  if (!products.length) return <p className="empty">{t('Catalog is loading in soon.')}</p>;
 
   return (
     <div className="catalog">
       <p className="chart-hint">
-        {products.length} instant noodles found at Sydney grocers and online shops. Rows roll on their own; swipe to browse, tap for prices.
+        {t('{n} instant noodles found at Sydney grocers and online shops. Rows roll on their own; swipe to browse, tap for prices.', { n: products.length })}
       </p>
-      <input className="search" placeholder="Search all noodles: brand, flavour…" value={q} onChange={(e) => setQ(e.target.value)} />
+      <input className="search" placeholder={t('Search all noodles: brand, flavour…')} value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="chipscroll brandchips">
-        <button className={`chip sm ${brand === 'All' ? 'on' : ''}`} onClick={() => setBrand('All')}>All {products.length}</button>
+        <button className={`chip sm ${brand === 'All' ? 'on' : ''}`} onClick={() => setBrand('All')}>{t('All')} {products.length}</button>
         {brands.map(([b, c]) => (
           <button key={b} className={`chip sm ${brand === b ? 'on' : ''}`} onClick={() => setBrand(b)}>{b} {c}</button>
         ))}
       </div>
-      {q && <p className="small">{shownCount} match. Swipe through them, or scroll for every brand row.</p>}
+      {q && <p className="small">{t('{n} match. Swipe through them, or scroll for every brand row.', { n: shownCount })}</p>}
       {q && shownCount > 0 && (
         <CardDeck
           items={groups.flatMap(([, ps]) => ps).filter((p) => p.image).slice(0, 30).map(pickFromProduct)}
           keyOf={(p) => p.key}
-          label="Search results"
+          label={t('Search results')}
           render={(p) => <FlashCard p={p} onOpen={setRecipe} />}
         />
       )}
@@ -132,17 +132,17 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
 
       {groups.map(([b, ps]) => (
         <section key={b} className="brandrow">
-          <h3>{b} <small>{ps.length}</small></h3>
+          <h3>{b === 'More brands' ? t('More brands') : b} <small>{ps.length}</small></h3>
           <Carousel items={ps} onPick={setPicked} />
         </section>
       ))}
-      {!groups.length && <p className="empty">Nothing matches. Try another word.</p>}
+      {!groups.length && <p className="empty">{t('Nothing matches. Try another word.')}</p>}
 
       {recipe && <RecipeSheet p={recipe} onClose={() => setRecipe(null)} onOpenRanked={onOpenRanked} />}
       {picked && (
         <div className="sheet-backdrop" onClick={() => setPicked(null)}>
           <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            <button className="close" onClick={() => setPicked(null)} aria-label="Close">×</button>
+            <button className="close" onClick={() => setPicked(null)} aria-label={t('Close')}>×</button>
             {picked.image && <img className="sheetimg" src={picked.image} alt="" referrerPolicy="no-referrer" />}
             <span className="brand">{picked.brand}</span>
             <h2>{picked.name}</h2>
@@ -150,14 +150,14 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
               {[picked.flavour, picked.origin, picked.format, picked.net_weight_g ? `${picked.net_weight_g} g` : null].filter(Boolean).join(' · ')}
             </p>
             <ActionBar p={pickFromProduct(picked)} />
-            <h4>Prices</h4>
+            <h4>{t('Prices')}</h4>
             <table className="prices">
-              <thead><tr><th style={{ textAlign: 'left' }}>Store</th><th>Listing</th><th>Per pack</th></tr></thead>
+              <thead><tr><th style={{ textAlign: 'left' }}>{t('Store')}</th><th>{t('Listing')}</th><th>{t('Per pack')}</th></tr></thead>
               <tbody>
                 {[...picked.offers].sort((a, b) => perPack(a) - perPack(b)).map((o) => (
                   <tr key={o.store + o.count + o.price_aud}>
-                    <td>{o.url ? <a href={o.url} target="_blank" rel="noreferrer">{o.store}</a> : o.store}{o.on_special && ' 🏷'}{!inStock(o) && <small className="soldout"> sold out</small>}</td>
-                    <td>{o.count > 1 ? `${o.count} for ` : ''}${o.price_aud.toFixed(2)}</td>
+                    <td>{o.url ? <a href={o.url} target="_blank" rel="noreferrer">{o.store}</a> : o.store}{o.on_special && ' 🏷'}{!inStock(o) && <small className="soldout"> {t('sold out')}</small>}</td>
+                    <td>{o.count > 1 ? t('{n} for {x}', { n: o.count, x: `$${o.price_aud.toFixed(2)}` }) : `$${o.price_aud.toFixed(2)}`}</td>
                     <td>${perPack(o).toFixed(2)}</td>
                   </tr>
                 ))}
@@ -165,10 +165,10 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
             </table>
             {picked.ranked_id && (
               <button className="chip on" style={{ marginTop: 16 }} onClick={() => { const id = picked.ranked_id!; setPicked(null); onOpenRanked(id); }}>
-                See ranking, taste & nutrition
+                {t('See ranking, taste & nutrition')}
               </button>
             )}
-            <p className="small">Photos and prices from the store listings. Prices change, check the store.</p>
+            <p className="small">{t('Photos and prices from the store listings. Prices change, check the store.')}</p>
           </div>
         </div>
       )}

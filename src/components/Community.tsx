@@ -78,8 +78,8 @@ export function AddNoodle({ barcode, guess, onDone }: { barcode?: string | null;
         body: JSON.stringify({ barcode, brand, name, store, price: Number(price) || null, count: Number(count) || 1, photo }),
       });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok) setErr(j.error ?? 'Could not add it.'); else { setDone(true); onDone(); }
-    } catch { setErr('No connection. Try again.'); }
+      if (!r.ok) setErr(j.error ? t(j.error) : t('Could not add it.')); else { setDone(true); onDone(); }
+    } catch { setErr(t('No connection. Try again.')); }
     setBusy(false);
   };
 
@@ -88,7 +88,7 @@ export function AddNoodle({ barcode, guess, onDone }: { barcode?: string | null;
       <h4>{t('Add this noodle')}</h4>
       {barcode && <small className="acct-hint">{t('Barcode')} {barcode}</small>}
       <label>{t('Brand')}<input value={brand} onChange={(e) => setBrand(e.target.value)} placeholder="YumYum" maxLength={40} /></label>
-      <label>{t('Flavour / name')}<input value={name} onChange={(e) => setName(e.target.value)} placeholder="Chicken Flavour Instant Noodles" maxLength={100} /></label>
+      <label>{t('Flavour / name')}<input value={name} onChange={(e) => setName(e.target.value)} placeholder={t('Chicken Flavour Instant Noodles')} maxLength={100} /></label>
       <div className="add-row">
         <label>{t('Where')}<select value={store} onChange={(e) => setStore(e.target.value)}>{LOG_STORES.map((s) => <option key={s}>{s}</option>)}</select></label>
         <label>{t('Price')} $<input inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value.replace(/[^\d.]/g, ''))} placeholder="0.80" /></label>
@@ -108,7 +108,7 @@ export function AddNoodle({ barcode, guess, onDone }: { barcode?: string | null;
 export async function shareList(keys: string[], name?: string) {
   const r = await fetch('/api/lists', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ keys, name }) });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(j.error ?? 'Could not share.');
+  if (!r.ok) throw new Error(j.error ? t(j.error) : t('Could not share.'));
   const url = `${location.origin}/l/${j.id}`;
   const text = `${t('My noodle shopping list')}: ${url}`;
   if (navigator.share) await navigator.share({ title: 'Noodle Ranker', text, url }).catch(() => {});
@@ -126,7 +126,7 @@ export function SharedListSheet({ id, onClose }: { id: string; onClose: () => vo
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
-        <button className="close" onClick={onClose} aria-label="Close">×</button>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
         <h2>{t('Shared shopping list')}</h2>
         {list === null && <p className="small">…</p>}
         {list === 'missing' && <p className="small">{t('This list link has expired or is wrong.')}</p>}

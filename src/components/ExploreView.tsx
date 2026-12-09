@@ -30,9 +30,9 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
   const mood = moodById(moodId);
 
   const picks = useMemo(() => {
-    const t = q.trim().toLowerCase();
-    if (!t) return recommend(scored, mood.ranked, mood.catalog);
-    const hit = (s: string) => s.toLowerCase().includes(t);
+    const term = q.trim().toLowerCase();
+    if (!term) return recommend(scored, mood.ranked, mood.catalog);
+    const hit = (s: string) => s.toLowerCase().includes(term);
     const ranked = scored.filter((n) => hit(`${n.brand} ${n.name} ${n.origin} ${n.flavour ?? ''}`))
       .sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 10).map((n) => pickFromRanked(n));
     const seen = new Set(ranked.map((p) => p.rankedId));
@@ -42,9 +42,9 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
   }, [q, scored, mood]);
 
   const reelTags = useMemo(() => {
-    const t = q.trim();
-    if (!t) return mood.tags;
-    const tags = SEARCH_TAGS.filter(([re]) => re.test(t)).map(([, tag]) => tag);
+    const term = q.trim();
+    if (!term) return mood.tags;
+    const tags = SEARCH_TAGS.filter(([re]) => re.test(term)).map(([, tag]) => tag);
     return tags.length ? tags : mood.tags;
   }, [q, mood]);
 

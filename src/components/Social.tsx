@@ -238,7 +238,7 @@ export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClos
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
-        <button className="close" onClick={onClose} aria-label="Close">×</button>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
         {p === null && <p className="small">…</p>}
         {p === 'missing' && <p className="small">{t('This profile is private or gone.')}</p>}
         {p && p !== 'missing' && (
@@ -299,11 +299,11 @@ export function InstallGuide() {
       <div>
         <b>{t('Put Noodle Ranker on your home screen')}</b>
         {ios
-          ? (() => { const [a, b] = t('Tap {icon} Share at the bottom of Safari, then Add to Home Screen.').split('{icon}'); return <small>{a}<span className="ios-share" aria-label="Share">⬆︎</span>{b}</small>; })()
+          ? (() => { const [a, b] = t('Tap {icon} Share at the bottom of Safari, then Add to Home Screen.').split('{icon}'); return <small>{a}<span className="ios-share" aria-label={t('Share')}>⬆︎</span>{b}</small>; })()
           : <small>{t('Opens full screen, works offline, and can buzz you when your noodles are on special.')}</small>}
       </div>
       {!ios && bip && <button className="fc-btn" onClick={async () => { await bip.prompt(); close(); }}>{t('Install')}</button>}
-      <button className="install-x" onClick={close} aria-label="Close">×</button>
+      <button className="install-x" onClick={close} aria-label={t('Close')}>×</button>
     </div>
   );
 }

@@ -99,8 +99,8 @@ export function CookCard({ n }: { n: ScoredNoodle }) {
       <h4>{t('How to cook it')}</h4>
       <div className="cook-facts">
         <span><b>{emoji}</b><small>{t(how)}</small></span>
-        {c.water_ml != null && <span><b>{c.water_ml} ml</b><small>{t('water')}</small></span>}
-        {c.minutes != null && <span><b>{c.minutes} min</b><small>{t('cook time')}</small></span>}
+        {c.water_ml != null && <span><b>{c.water_ml} {t('ml')}</b><small>{t('water')}</small></span>}
+        {c.minutes != null && <span><b>{c.minutes} {t('min')}</b><small>{t('cook time')}</small></span>}
       </div>
       {c.steps && <p className="cook-steps">{c.steps}</p>}
       {proTip(n) && <p className="cook-tip">💡 {t(proTip(n)!)}</p>}

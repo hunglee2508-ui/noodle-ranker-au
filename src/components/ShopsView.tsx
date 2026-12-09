@@ -57,48 +57,48 @@ export default function ShopsView() {
       if (s.lat == null || s.lng == null) continue;
       const c = KIND_COLOUR[s.kind] ?? '#1B1A55';
       L.circleMarker([s.lat, s.lng], { radius: 8, color: '#1B1A55', weight: 2, fillColor: c, fillOpacity: 1 })
-        .bindPopup(`<b>${label(s)}</b><br>${s.area}<br><a href="${mapsUrl(s)}" target="_blank" rel="noreferrer">Directions</a>`)
+        .bindPopup(`<b>${label(s)}</b><br>${s.area}<br><a href="${mapsUrl(s)}" target="_blank" rel="noreferrer">${t('Directions')}</a>`)
         .addTo(g);
       pts.push([s.lat, s.lng]);
     }
     if (spot) {
-      L.circleMarker([spot.lat, spot.lng], { radius: 9, color: '#fff', weight: 3, fillColor: '#1E8E4E', fillOpacity: 1 }).bindPopup('You').addTo(g);
+      L.circleMarker([spot.lat, spot.lng], { radius: 9, color: '#fff', weight: 3, fillColor: '#1E8E4E', fillOpacity: 1 }).bindPopup(t('You')).addTo(g);
       const near = list.slice(0, 3).filter((s) => s.lat != null).map((s) => [s.lat!, s.lng!] as L.LatLngTuple);
       m.fitBounds(L.latLngBounds([[spot.lat, spot.lng], ...near]).pad(0.25));
     } else if (pts.length) m.fitBounds(L.latLngBounds(pts).pad(0.1));
   }, [list, spot]);
 
   const locate = () => {
-    if (!navigator.geolocation) { setErr('Location is not available on this device.'); return; }
+    if (!navigator.geolocation) { setErr(t('Location is not available on this device.')); return; }
     navigator.geolocation.getCurrentPosition(
       (p) => { setSpot({ lat: p.coords.latitude, lng: p.coords.longitude }); setErr(null); },
-      () => setErr('Location is off. Allow it in your browser to sort by distance.'),
+      () => setErr(t('Location is off. Allow it in your browser to sort by distance.')),
       { timeout: 10000, maximumAge: 600000 },
     );
   };
 
   return (
     <div className="shops">
-      <div className="shops-map" ref={mapEl} aria-label="Map of Sydney Asian grocers" />
+      <div className="shops-map" ref={mapEl} aria-label={t('Map of Sydney Asian grocers')} />
       <div className="shops-bar">
         <button className={`chip sm ${spot ? 'on' : ''}`} onClick={locate}>📍 {spot ? t('Sorted by distance') : t('Nearest to me')}</button>
         <div className="chipscroll">
           {['All', ...kinds].map((k) => (
             <button key={k} className={`chip sm ${kind === k ? 'on' : ''}`} onClick={() => setKind(k)}>
-              {k !== 'All' && <i className="kdot" style={{ background: KIND_COLOUR[k] ?? '#1B1A55' }} />}{k}
+              {k !== 'All' && <i className="kdot" style={{ background: KIND_COLOUR[k] ?? '#1B1A55' }} />}{t(k)}
             </button>
           ))}
         </div>
       </div>
       {err && <p className="small pc-err">{err}</p>}
-      <p className="chart-hint">{list.length} Sydney grocers for instant noodles. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.</p>
+      <p className="chart-hint">{t("{n} Sydney grocers for instant noodles. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.", { n: list.length })}</p>
       <ul className="shop-list">
         {list.map((s) => (
           <li key={s.name + s.area}>
             <a href={mapsUrl(s)} target="_blank" rel="noreferrer">
               <i className="kdot" style={{ background: KIND_COLOUR[s.kind] ?? '#1B1A55' }} />
-              <span className="shop-main"><b>{label(s)}</b><span>{s.area} · {s.kind}</span>{s.note && <small>{s.note}</small>}</span>
-              {'dist' in s && Number.isFinite((s as { dist: number }).dist) && <em>{(s as { dist: number }).dist < 10 ? (s as { dist: number }).dist.toFixed(1) : Math.round((s as { dist: number }).dist)} km</em>}
+              <span className="shop-main"><b>{label(s)}</b><span>{s.area} · {t(s.kind)}</span>{s.note && <small>{s.note}</small>}</span>
+              {'dist' in s && Number.isFinite((s as { dist: number }).dist) && <em>{(s as { dist: number }).dist < 10 ? (s as { dist: number }).dist.toFixed(1) : Math.round((s as { dist: number }).dist)} {t('km')}</em>}
             </a>
           </li>
         ))}

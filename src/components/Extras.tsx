@@ -25,8 +25,8 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
     try { localStorage.setItem(SEEN, JSON.stringify(ids)); } catch { /* ignore */ }
     setShow({ emoji: fresh.emoji, name: fresh.name });
     navigator.vibrate?.(60);
-    const t = window.setTimeout(() => setShow(null), 3200);
-    return () => window.clearTimeout(t);
+    const timer = window.setTimeout(() => setShow(null), 3200);
+    return () => window.clearTimeout(timer);
   }, [got]);
   if (!show) return null;
   const colours = ['#D7261E', '#FFD23F', '#1E8E4E', '#0047A0', '#E86A10', '#B5179E'];
@@ -42,7 +42,7 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
       <div className="celebrate-card">
         <span>{show.emoji}</span>
         <small>{t('New badge')}</small>
-        <b>{show.name}</b>
+        <b>{t(show.name)}</b>
       </div>
     </div>
   );
@@ -75,11 +75,11 @@ export function DealAlerts({ specialIds, updated }: { specialIds: Set<string>; u
     if (!specialIds.size && !hits.length) return;
     ran.current = true;
     if (!hits.length) return;
-    const body = hits.length === 1 ? `${hits[0].title} is on special this week.` : `${hits.length} of your saved noodles are on special: ${hits.slice(0, 3).map((h) => h.title).join(', ')}${hits.length > 3 ? '…' : ''}`;
+    const body = hits.length === 1 ? t('{x} is on special this week.', { x: hits[0].title }) : t('{n} of your saved noodles are on special: {x}', { n: hits.length, x: `${hits.slice(0, 3).map((h) => h.title).join(', ')}${hits.length > 3 ? '…' : ''}` });
     navigator.serviceWorker?.getRegistration().then((reg) => {
       const opts = { body, icon: './icons/icon-192.png', badge: './icons/icon-192.png', tag: 'noodle-deals' };
-      if (reg) return reg.showNotification('🍜 Noodle deal', opts);
-      new Notification('🍜 Noodle deal', opts);
+      if (reg) return reg.showNotification(`🍜 ${t('Noodle deal')}`, opts);
+      new Notification(`🍜 ${t('Noodle deal')}`, opts);
     }).catch(() => {});
     me.markAlerted(hits.map((h) => h.tag));
   }, [me, specialIds, updated]);
@@ -114,12 +114,12 @@ export function CompareTray({ scored, onOpenRanked }: { scored: ScoredNoodle[]; 
       <button className="compare-tray" onClick={() => (picks.length === 2 ? setOpen(true) : undefined)}>
         <span className="ct-thumbs">{picks.map((p) => <Thumb key={p.key} src={p.image} brand={p.brand} className="ct-thumb" />)}</span>
         <b>{picks.length === 2 ? t('Compare these two') : t('Pick one more to compare')}</b>
-        <span className="ct-x" role="button" aria-label="Clear compare" onClick={(e) => { e.stopPropagation(); me.clearCompare(); }}>×</span>
+        <span className="ct-x" role="button" aria-label={t('Clear compare')} onClick={(e) => { e.stopPropagation(); me.clearCompare(); }}>×</span>
       </button>
       {open && picks.length === 2 && (
         <div className="sheet-backdrop" onClick={() => setOpen(false)}>
           <div className="sheet compare-sheet" onClick={(e) => e.stopPropagation()}>
-            <button className="close" onClick={() => setOpen(false)} aria-label="Close">×</button>
+            <button className="close" onClick={() => setOpen(false)} aria-label={t('Close')}>×</button>
             <h2>{t('Head to head')}</h2>
             <div className="cmp-head">
               {picks.map((p) => (
@@ -140,7 +140,7 @@ export function CompareTray({ scored, onOpenRanked }: { scored: ScoredNoodle[]; 
                   return (
                     <tr key={label}>
                       <td className={win === 0 ? 'win' : ''}>{fmt(label, a)}</td>
-                      <th>{label}</th>
+                      <th>{t(label)}</th>
                       <td className={win === 1 ? 'win' : ''}>{fmt(label, b)}</td>
                     </tr>
                   );
@@ -180,7 +180,7 @@ export function OfflineScans({ scored, onOpen }: { scored: ScoredNoodle[]; onOpe
           );
         })}
       </ul>
-      <button className="install-x" onClick={clear} aria-label="Close">×</button>
+      <button className="install-x" onClick={clear} aria-label={t('Close')}>×</button>
     </div>
   );
 }
