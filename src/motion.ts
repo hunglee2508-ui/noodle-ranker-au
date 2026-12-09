@@ -22,7 +22,10 @@ export function useAutoRoll<T extends HTMLElement>(count: number, every = 2800) 
       const gap = parseFloat(getComputedStyle(el).columnGap) || 12;
       const step = card ? card.offsetWidth + gap : 180;
       const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
+      // iOS Safari cancels a smooth scroll that fights scroll-snap, so lift the snap while it glides.
+      el.style.scrollSnapType = 'none';
       el.scrollTo({ left: atEnd ? 0 : el.scrollLeft + step, behavior: 'smooth' });
+      window.setTimeout(() => { el.style.scrollSnapType = ''; }, 700);
     }, every);
     return () => {
       io.disconnect(); window.clearInterval(tick); window.clearTimeout(resume);
