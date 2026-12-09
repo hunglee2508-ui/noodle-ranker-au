@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useMemo, useState, type ReactNode } from 'react';
 import type { ScoredNoodle } from '../types';
 import { MOODS, moodById } from '../moods';
@@ -49,17 +50,17 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
 
   return (
     <div className="explore">
-      <input className="search" type="search" placeholder="Search: kang shi fu, buldak, cheese" value={q} onChange={(e) => setQ(e.target.value)} />
+      <input className="search" type="search" placeholder={t('Search: kang shi fu, buldak, cheese')} value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="chipscroll moods" role="radiogroup" aria-label="Craving">
         {MOODS.map((m) => (
           <button key={m.id} role="radio" aria-checked={m.id === mood.id && !q} className={`mood ${m.id === mood.id && !q ? 'on' : ''}`} onClick={() => { setQ(''); setMood(m.id); }}>
-            <span>{m.emoji}</span>{m.label}
+            <span>{m.emoji}</span>{t(m.label)}
           </button>
         ))}
       </div>
       {controls}
       <div className="deck-caption">
-        <b>{q ? `${picks.length} picks for “${q}”` : `${mood.label} picks`}</b>
+        <b>{q ? `${picks.length} picks for “${q}”` : t('{x} picks', { x: t(mood.label) })}</b>
         <span>{q ? 'Swipe for more' : mood.blurb}</span>
       </div>
       {picks.length ? (

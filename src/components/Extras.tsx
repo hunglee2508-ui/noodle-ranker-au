@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { useMe, resolvePick, badgesFor } from '../me';
@@ -38,7 +39,7 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
       ))}
       <div className="celebrate-card">
         <span>{show.emoji}</span>
-        <small>New badge</small>
+        <small>{t('New badge')}</small>
         <b>{show.name}</b>
       </div>
     </div>
@@ -104,14 +105,14 @@ export function CompareTray({ scored, onOpenRanked }: { scored: ScoredNoodle[]; 
     <>
       <button className="compare-tray" onClick={() => (picks.length === 2 ? setOpen(true) : undefined)}>
         <span className="ct-thumbs">{picks.map((p) => <Thumb key={p.key} src={p.image} brand={p.brand} className="ct-thumb" />)}</span>
-        <b>{picks.length === 2 ? 'Compare these two' : 'Pick one more to compare'}</b>
+        <b>{picks.length === 2 ? t('Compare these two') : t('Pick one more to compare')}</b>
         <span className="ct-x" role="button" aria-label="Clear compare" onClick={(e) => { e.stopPropagation(); me.clearCompare(); }}>×</span>
       </button>
       {open && picks.length === 2 && (
         <div className="sheet-backdrop" onClick={() => setOpen(false)}>
           <div className="sheet compare-sheet" onClick={(e) => e.stopPropagation()}>
             <button className="close" onClick={() => setOpen(false)} aria-label="Close">×</button>
-            <h2>Head to head</h2>
+            <h2>{t('Head to head')}</h2>
             <div className="cmp-head">
               {picks.map((p) => (
                 <button key={p.key} onClick={() => { if (p.rankedId) { setOpen(false); onOpenRanked(p.rankedId); } }}>
@@ -138,7 +139,7 @@ export function CompareTray({ scored, onOpenRanked }: { scored: ScoredNoodle[]; 
                 })}
               </tbody>
             </table>
-            <button className="chip" onClick={() => { me.clearCompare(); setOpen(false); }}>Clear compare</button>
+            <button className="chip" onClick={() => { me.clearCompare(); setOpen(false); }}>{t('Clear compare')}</button>
           </div>
         </div>
       )}

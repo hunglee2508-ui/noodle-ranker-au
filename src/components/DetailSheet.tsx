@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
 import { ActionBar } from './Actions';
@@ -78,14 +79,14 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         {altList.length > 0 && onOpen && (
           <section className="alts">
-            <h4>{(n.scores.overall ?? 0) < 62 ? 'Try instead' : 'Similar, but better'}</h4>
+            <h4>{(n.scores.overall ?? 0) < 62 ? t('Try instead') : t('Similar, but better')}</h4>
             <ul>
               {altList.map(({ x, why }) => (
                 <li key={x.id}>
                   <button onClick={() => onOpen(x)}>
                     <Thumb src={photoOf[x.id]} brand={x.brand} name={x.name} className="alt-thumb" />
                     <span className="alt-body">
-                      <small>{why}</small>
+                      <small>{t(why)}</small>
                       <b>{x.brand.replace(/\s*\(.*\)/, '')} {x.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '')}</b>
                       <em>{x.scores.unitPrice != null ? `$${x.scores.unitPrice.toFixed(2)}` : ''}{x.scores.cheapestAt ? ` · ${x.scores.cheapestAt}` : ''}</em>
                     </span>

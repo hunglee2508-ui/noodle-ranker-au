@@ -1,3 +1,4 @@
+import { fuzzyMatch, haystack } from './search';
 import catalog from './data/catalog.json';
 import photos from './data/photos.json';
 import type { ScoredNoodle } from './types';
@@ -92,7 +93,9 @@ export function searchPicks(text: string, scored: ScoredNoodle[], limit = 5): Pi
     for (const w of want) if (have.has(w)) hit++;
     return hit / want.size;
   };
-  const ranked = scored.map((n) => ({ s: score(`${n.brand} ${n.name}`) + 0.05, p: () => pickFromRanked(n) }));
-  const cat = products.map((p) => ({ s: score(`${p.brand} ${p.name}`), p: () => pickFromProduct(p) }));
+  // Exact word overlap first; a fuzzy match (typo, nickname, Chinese name) still counts.
+  const fz = (brand: string, name: string) => (fuzzyMatch(haystack(brand, name), text) ? 0.5 : 0);
+  const ranked = scored.map((n) => ({ s: Math.max(score(`${n.brand} ${n.name}`), fz(n.brand, n.name)) + 0.05, p: () => pickFromRanked(n) }));
+  const cat = products.map((p) => ({ s: Math.max(score(`${p.brand} ${p.name}`), fz(p.brand, p.name)), p: () => pickFromProduct(p) }));
   return [...ranked, ...cat].filter((x) => x.s >= 0.34).sort((a, b) => b.s - a.s).slice(0, limit).map((x) => x.p());
 }

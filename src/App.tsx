@@ -1,7 +1,9 @@
+import { t } from './i18n';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
+import { fuzzyMatch, haystack, suggest } from './search';
 import { BadgeCelebration, DealAlerts, CompareTray } from './components/Extras';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
@@ -105,7 +107,12 @@ export default function App() {
     if (themed && vibe) root.dataset.vibe = vibe; else delete root.dataset.vibe;
   }, [view, mood, theme, vibe]);
 
-  const go = (v: View, s?: Sub) => { setView(v); if (s) setSub(s); window.scrollTo({ top: 0 }); };
+  // Tapping the tab you're already on glides back to the top, like Instagram.
+  const go = (v: View, s?: Sub) => {
+    navigator.vibrate?.(8);
+    if (v === view && (!s || s === sub)) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    setView(v); if (s) setSub(s); window.scrollTo({ top: 0 });
+  };
 
   const [specials, setSpecials] = useState<Specials | null>(null);
   const loadSpecials = () =>
@@ -149,7 +156,7 @@ export default function App() {
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = scored.filter((n) => {
-      if (q && !`${n.brand} ${n.name} ${n.origin}`.toLowerCase().includes(q)) return false;
+      if (q && !fuzzyMatch(haystack(n.brand, n.name, `${n.origin} ${n.flavour ?? ''} ${n.style ?? ''}`), q)) return false;
       if (store !== 'All' && !n.stores.some((s) => s.toLowerCase().includes(store.toLowerCase()))) return false;
       if (style === 'cup' && n.format !== 'cup') return false;
       if (style !== 'All' && style !== 'cup' && n.style !== style) return false;
@@ -189,7 +196,7 @@ export default function App() {
     <div className="vibes" role="radiogroup" aria-label="Rank by">
       {VIBES.map((v) => (
         <button key={v.label} role="radio" aria-checked={vibe === v.id && !custom} className={`vibe ${vibe === v.id && !custom ? 'on' : ''}`} onClick={() => pickVibe(v.id)}>
-          <span>{v.emoji}</span>{v.label}
+          <span>{v.emoji}</span>{t(v.label)}
         </button>
       ))}
     </div>
@@ -201,11 +208,11 @@ export default function App() {
         <header className="hero home-hero">
           <div className="hero-inner">
             <h1>Noodle Ranker</h1>
-            <p className="sub">{baseNoodles.length} ranked · {products.length} on Sydney shelves</p>
+            <p className="sub">{t('{n} ranked · {x} on Sydney shelves', { n: baseNoodles.length, x: products.length })}</p>
           </div>
           <button className="hero-search" onClick={() => go('explore')}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-            Find a noodle, brand or flavour
+            {t('Find a noodle, brand or flavour')}
           </button>
         </header>
       ) : (
@@ -223,7 +230,7 @@ export default function App() {
       <UpdateBanner />
       <PullIndicator {...pull} />
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
-        <Suspense fallback={<div className="loading" aria-label="Loading" />}>
+        <Suspense fallback={<div className="loading" aria-label="Loading"><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked} />
         )}
@@ -239,7 +246,7 @@ export default function App() {
         {view === 'noodles' && (
           <>
             <div className="subtabs">
-              {([['ranked', 'Ranked'], ['all', `All ${products.length}`], ['best', 'Best of'], ['chart', 'Chart'], ['shops', 'Shops']] as const).map(([s, label]) => (
+              {([['ranked', t('Ranked')], ['all', t('All {n}', { n: products.length })], ['best', t('Best of')], ['chart', t('Chart')], ['shops', t('Shops')]] as const).map(([s, label]) => (
                 <button key={s} className={sub === s ? 'on' : ''} onClick={() => setSub(s)}>{label}</button>
               ))}
             </div>
@@ -249,17 +256,17 @@ export default function App() {
                 {vibeBar}
                 <div className="chipscroll countries">
                   {specialIds.size > 0 && (
-                    <button className={`chip sm deal ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>🏷 Deals {specialIds.size}</button>
+                    <button className={`chip sm deal ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>🏷 {t('Deals {n}', { n: specialIds.size })}</button>
                   )}
-                  <button className={`chip sm ${country === 'All' ? 'on' : ''}`} onClick={() => pickCountry('All')}>All countries</button>
+                  <button className={`chip sm ${country === 'All' ? 'on' : ''}`} onClick={() => pickCountry('All')}>{t('All countries')}</button>
                   {countByCountry.map(([c, k]) => (
-                    <button key={c} className={`chip sm ${country === c ? 'on' : ''}`} onClick={() => pickCountry(c)}>{c} {k}</button>
+                    <button key={c} className={`chip sm ${country === c ? 'on' : ''}`} onClick={() => pickCountry(c)}>{t(c)} {k}</button>
                   ))}
                 </div>
                 <div className="search-row">
-                  <input className="search" type="search" placeholder="Search brand or flavour" value={query} onChange={(e) => setQuery(e.target.value)} />
+                  <input className="search" type="search" placeholder={t('Search brand or flavour')} value={query} onChange={(e) => setQuery(e.target.value)} />
                   <button className={`filters-btn ${activeFilters ? 'on' : ''}`} onClick={() => setFiltersOpen(true)}>
-                    Filters{activeFilters ? ` (${activeFilters})` : ''}
+                    {t('Filters')}{activeFilters ? ` (${activeFilters})` : ''}
                   </button>
                 </div>
               </section>
@@ -267,12 +274,20 @@ export default function App() {
 
             {sub === 'ranked' && (
               <>
-                <p className="list-meta">{shown.length} noodles · ranked by {custom ? 'your mix' : (VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase()}{country !== 'All' ? ` · ${country}` : ''}</p>
+                <p className="list-meta">{t('{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${country}` : ''}</p>
                 <ol className="list">
                   {shown.map((n, i) => (
                     <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />
                   ))}
-                  {shown.length === 0 && <p className="empty">No noodles match. Clear a filter or pick another country.</p>}
+                  {shown.length === 0 && (() => {
+                    const vocab = [...new Set(baseNoodles.flatMap((n) => [n.brand.replace(/\s*\(.*\)/, ''), ...n.name.split(/\s+/)]).filter((w) => w.length > 3))];
+                    const hint = query.trim() ? suggest(query, vocab) : null;
+                    return (
+                      <p className="empty">
+                        {hint ? <>{t('Did you mean')} <button className="linkish" onClick={() => setQuery(hint)}>{hint}</button>?</> : 'No noodles match. Clear a filter or pick another country.'}
+                      </p>
+                    );
+                  })()}
                 </ol>
                 <div className="pad"><ReelsFeed tags={reelTags} title="Related reels & posts" /></div>
               </>
@@ -293,18 +308,18 @@ export default function App() {
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
 
       <nav className="bottom-nav" aria-label="Main">
-        <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>Home</button>
-        <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>Explore</button>
-        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>Scan</button>
-        <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>Noodles</button>
-        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>Me</button>
+        <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>{t('Home')}</button>
+        <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{t('Explore')}</button>
+        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>{t('Scan')}</button>
+        <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>{t('Noodles')}</button>
+        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>{t('Me')}</button>
       </nav>
 
       {filtersOpen && (
         <div className="sheet-backdrop" onClick={() => setFiltersOpen(false)}>
           <div className="sheet filters-sheet" onClick={(e) => e.stopPropagation()}>
             <button className="close" onClick={() => setFiltersOpen(false)} aria-label="Close">×</button>
-            <h2>Filters</h2>
+            <h2>{t('Filters')}</h2>
             <h4>Style</h4>
             <div className="chip-wrap">
               {[['All', 'Any'], ['soup', '🍜 Soup'], ['dry', '🥢 Dry'], ['stir-fry', '🔥 Stir-fry'], ['cup', '🥤 Cup'], ['snack', '🍿 Snack']].map(([v, t]) => (
@@ -349,7 +364,7 @@ export default function App() {
             ))}
             <div className="sheet-actions">
               <button className="chip" onClick={() => { setStore('All'); setStyle('All'); setFlavour('All'); setMaxSpice(3); setVegOnly(false); setSort('overall'); setCustom(null); }}>Clear filters</button>
-              <button className="fc-btn" onClick={() => setFiltersOpen(false)}>Show {shown.length} noodles</button>
+              <button className="fc-btn" onClick={() => setFiltersOpen(false)}>{t('Show {n} noodles', { n: shown.length })}</button>
             </div>
           </div>
         </div>

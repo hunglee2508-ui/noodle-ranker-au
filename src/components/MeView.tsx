@@ -1,3 +1,4 @@
+import { t, LANGS, useLang } from '../i18n';
 import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { useMe, resolvePick, offersFor, badgesFor } from '../me';
@@ -20,6 +21,7 @@ function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (
 const MY_STORE_OPTIONS = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall', 'Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian Pantry'];
 
 export default function MeView({ scored, specialIds, onOpenRanked, look, setLook }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; look: 'auto' | 'light' | 'dark'; setLook: (l: 'auto' | 'light' | 'dark') => void }) {
+  const { lang, setLang } = useLang();
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
 
@@ -62,16 +64,25 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       )}
 
       <section>
-        <h2 className="home-title">Look</h2>
+        <h2 className="home-title">{t('Language')}</h2>
+        <div className="chip-wrap" role="radiogroup" aria-label="Language">
+          {LANGS.map((l) => (
+            <button key={l.id} role="radio" aria-checked={lang === l.id} className={`chip sm ${lang === l.id ? 'on' : ''}`} onClick={() => setLang(l.id)}>{l.label}</button>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="home-title">{t('Look')}</h2>
         <div className="chip-wrap" role="radiogroup" aria-label="Light or dark">
-          {([['auto', '📱 Match phone'], ['light', '☀️ Light'], ['dark', '🌙 Dark']] as const).map(([v, t]) => (
+          {([['auto', `📱 ${t('Match phone')}`], ['light', `☀️ ${t('Light')}`], ['dark', `🌙 ${t('Dark')}`]] as const).map(([v, t]) => (
             <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{t}</button>
           ))}
         </div>
       </section>
 
       <section>
-        <h2 className="home-title">Where you shop</h2>
+        <h2 className="home-title">{t('Where you shop')}</h2>
         <p className="small">Pick your stores. Noodle lists then show your price next to the cheapest.</p>
         <div className="chip-wrap">
           {MY_STORE_OPTIONS.map((st) => (
@@ -84,7 +95,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
       {me.ranks.length > 0 && (
         <section>
-          <h2 className="home-title">Your top noodles</h2>
+          <h2 className="home-title">{t('Your top noodles')}</h2>
           <p className="small">Built from your "which was better?" picks after each check-in.</p>
           <ol className="me-list my-top">
             {me.ranks.map((k, i) => {
@@ -102,7 +113,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       )}
 
       <section>
-        <h2 className="home-title">Deal alerts</h2>
+        <h2 className="home-title">{t('Deal alerts')}</h2>
         <p className="small">Get a phone notification when a noodle you saved goes on special. Checked each time you open the app.</p>
         <button className={`chip sm ${me.alerts ? 'on' : ''}`} onClick={async () => {
           if (me.alerts) { me.setAlerts(false); return; }
@@ -113,7 +124,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">Saved</h2>
+        <h2 className="home-title">{t('Saved')}</h2>
         {favs.length ? (
           <ul className="me-list">
             {favs.map((p) => (
@@ -125,7 +136,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">Shopping list</h2>
+        <h2 className="home-title">{t('Shopping list')}</h2>
         {plan.items.length ? (
           <>
             <ul className="me-list">
@@ -152,7 +163,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">Badges</h2>
+        <h2 className="home-title">{t('Badges')}</h2>
         <div className="badges">
           {badges.map((b) => (
             <div key={b.id} className={`badge ${b.got ? 'got' : ''}`} title={b.how}>
@@ -163,7 +174,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">Noodle diary</h2>
+        <h2 className="home-title">{t('Noodle diary')}</h2>
         {me.tried.length ? (
           <ul className="diary">
             {me.tried.map((t) => {

@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useState } from 'react';
 import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
@@ -124,14 +125,14 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
     return (
       <div className="sheet-backdrop" onClick={() => done(Math.floor((lo + hi) / 2))}>
         <div className="sheet rank-sheet" onClick={(e) => e.stopPropagation()}>
-          <h2>Which did you like more?</h2>
+          <h2>{t('Which did you like more?')}</h2>
           <p className="small">Up to {asked} quick picks puts it in your own top list.</p>
           <div className="rank-vs">
-            <button onClick={() => pick(true)}><small>{p.brand}</small><b>{p.name}</b><em>just tried</em></button>
+            <button onClick={() => pick(true)}><small>{p.brand}</small><b>{p.name}</b><em>{t('just tried')}</em></button>
             <span>vs</span>
             <button onClick={() => pick(false)}><small>{vs.brand}</small><b>{vs.name}</b><em>#{mid + 1} on your list</em></button>
           </div>
-          <button className="chip" onClick={() => done(mid)}>Too tough, about the same</button>
+          <button className="chip" onClick={() => done(mid)}>{t('Too tough, about the same')}</button>
         </div>
       </div>
     );
@@ -174,20 +175,23 @@ export function ActionBar({ p }: { p: Pick }) {
   const [checking, setChecking] = useState(false);
   const triedCount = me.tried.filter((t) => t.key === p.key).length;
   const [sharing, setSharing] = useState(false);
+  const [burst, setBurst] = useState(false);
   return (
     <div className="actions">
-      <button className={me.isFav(p.key) ? 'on' : ''} onClick={() => me.toggleFav(p.key)} aria-pressed={me.isFav(p.key)}>
-        {me.isFav(p.key) ? '♥ Saved' : '♡ Save'}
+      <button className={`fav-btn ${me.isFav(p.key) ? 'on' : ''} ${burst ? 'burst' : ''}`} aria-pressed={me.isFav(p.key)}
+        onClick={() => { if (!me.isFav(p.key)) { setBurst(true); navigator.vibrate?.([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
+        {burst && <span className="hearts" aria-hidden="true">{Array.from({ length: 8 }, (_, i) => <i key={i} style={{ ['--a' as string]: `${i * 45}deg` }}>♥</i>)}</span>}
+        {me.isFav(p.key) ? `♥ ${t('Saved')}` : `♡ ${t('Save')}`}
       </button>
-      <button onClick={() => setChecking(true)}>{triedCount ? `✓ Tried ×${triedCount}` : '✓ Tried it'}</button>
+      <button onClick={() => { navigator.vibrate?.(8); setChecking(true); }}>{triedCount ? `✓ ${t('Tried it')} ×${triedCount}` : `✓ ${t('Tried it')}`}</button>
       <button className={me.inList(p.key) ? 'on' : ''} onClick={() => me.toggleList(p.key)} aria-pressed={me.inList(p.key)}>
-        {me.inList(p.key) ? '🛒 On list' : '🛒 Add to list'}
+        {me.inList(p.key) ? `🛒 ${t('On list')}` : `🛒 ${t('Add to list')}`}
       </button>
       <button disabled={sharing} onClick={async () => { setSharing(true); try { await shareNoodle(p); } finally { setSharing(false); } }}>
-        {sharing ? 'Making…' : '↗ Share'}
+        {sharing ? '…' : `↗ ${t('Share')}`}
       </button>
-      <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => me.toggleCompare(p.key)} aria-pressed={me.compare.includes(p.key)}>
-        {me.compare.includes(p.key) ? '⚖️ In compare' : me.compare.length === 1 ? '⚖️ Compare with the other one' : '⚖️ Compare'}
+      <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => { navigator.vibrate?.(8); me.toggleCompare(p.key); }} aria-pressed={me.compare.includes(p.key)}>
+        {me.compare.includes(p.key) ? `⚖️ ${t('In compare')}` : me.compare.length === 1 ? `⚖️ ${t('Compare with the other one')}` : `⚖️ ${t('Compare')}`}
       </button>
       {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
     </div>

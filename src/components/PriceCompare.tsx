@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useState } from 'react';
 import type { Noodle } from '../types';
 import { priceBoard, LOG_STORES, storeSearchUrl } from '../prices';
@@ -82,8 +83,8 @@ export default function PriceCompare({ n }: { n: Noodle }) {
   return (
     <section className="pc">
       <div className="pc-head">
-        <h4>Compare prices</h4>
-        <small>Per pack, cheapest first</small>
+        <h4>{t('Compare prices')}</h4>
+        <small>{t('Per pack, cheapest first')}</small>
       </div>
 
       {board.rows.length > 0 ? (
@@ -107,7 +108,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
                 </div>
                 <div className="pc-price">
                   <b>{money(r.perPack)}</b>
-                  {isLow ? <small className="pc-best">Cheapest</small>
+                  {isLow ? <small className="pc-best">{t('Cheapest_badge')}</small>
                     : <small className="pc-diff">+{money(diff)}{low ? ` (+${Math.round((diff / low) * 100)}%)` : ''}</small>}
                 </div>
                 <div className="pc-go">
@@ -121,13 +122,33 @@ export default function PriceCompare({ n }: { n: Noodle }) {
         </ul>
       ) : <p className="small">No online prices yet. Log one below if you see it in a shop.</p>}
 
+      {dates.size > 1 && (() => {
+        // Lowest per-pack price on each snapshot date, as a small line.
+        const byDate = [...dates].sort().map((d) => ({ d, p: Math.min(...allPoints.filter((x) => x.d === d).map((x) => x.p)) }));
+        const lo = Math.min(...byDate.map((x) => x.p)), hi = Math.max(...byDate.map((x) => x.p));
+        const W = 280, H = 56, pad = 6;
+        const X = (i: number) => pad + (i * (W - pad * 2)) / Math.max(1, byDate.length - 1);
+        const Y = (v: number) => (hi === lo ? H / 2 : pad + ((hi - v) * (H - pad * 2)) / (hi - lo));
+        const path = byDate.map((x, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(x.p).toFixed(1)}`).join(' ');
+        return (
+          <figure className="pc-hist" aria-label={t('Price history')}>
+            <figcaption>{t('Price history')}</figcaption>
+            <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none">
+              <path d={path} fill="none" stroke="#E59A12" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
+              {byDate.map((x, i) => <circle key={x.d} cx={X(i)} cy={Y(x.p)} r={x.p === lo ? 4 : 2.5} fill={x.p === lo ? '#1E8E4E' : '#E59A12'} />)}
+            </svg>
+            <div className="pc-hist-axis"><span>{dm(byDate[0].d)}</span><span>{money(hi)} – {money(lo)}</span><span>{dm(byDate[byDate.length - 1].d)}</span></div>
+          </figure>
+        );
+      })()}
+
       {lowest && dates.size > 1 && (
-        <p className="pc-low">Lowest we've seen: <b>{money(lowest.p)}</b> at {lowest.st} on {dm(lowest.d)}</p>
+        <p className="pc-low">{t("Lowest we've seen")}: <b>{money(lowest.p)}</b> at {lowest.st} on {dm(lowest.d)}</p>
       )}
 
       <div className="pc-near">
         {!spot ? (
-          <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? 'Finding you…' : '📍 Shops near me'}</button>
+          <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? 'Finding you…' : `📍 ${t('Shops near me')}`}</button>
         ) : (
           <>
             <small>Closest {asianStockist ? 'Asian grocers' : 'grocers'} (approx. distance):</small>
@@ -168,7 +189,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
       )}
 
       {!open ? (
-        <button className="pc-log" onClick={() => setOpen(true)}>Saw it somewhere? Add the price</button>
+        <button className="pc-log" onClick={() => setOpen(true)}>{t('Saw it somewhere? Add the price')}</button>
       ) : (
         <div className="pc-form">
           <label>Store

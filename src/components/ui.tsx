@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useState } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
@@ -43,7 +44,7 @@ export function ScoreBadge({ score, size = 'md' }: { score: number | null | unde
   return (
     <span className={`sbadge ${g.tone} ${size}`} title={`Score ${score ?? '–'} out of 100`}>
       <b>{score ?? '–'}</b>
-      <small>{g.word}</small>
+      <small>{t(g.word)}</small>
     </span>
   );
 }

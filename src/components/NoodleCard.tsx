@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge } from './ui';
 import { priceBoard } from '../prices';
@@ -34,9 +35,9 @@ export default function NoodleCard({
         <div className="row-meta">
           <b>{money(low?.perPack ?? n.scores.unitPrice)}</b>
           {low && <span>{low.store}</span>}
-          {storeCount > 1 && <span className="row-stores">{storeCount} stores</span>}
+          {storeCount > 1 && <span className="row-stores">{t('{n} stores', { n: storeCount })}</span>}
           {n.spice > 0 && <span>{'🌶'.repeat(n.spice)}</span>}
-          {special && <span className="row-deal">Deal</span>}
+          {special && <span className="row-deal">{t('Deal')}</span>}
           {n.vegetarian && <span>🌱</span>}
         </div>
         {mine && mine !== low && (
@@ -52,5 +53,5 @@ export default function NoodleCard({
 }
 
 function Mini({ label, v }: { label: string; v: number | null }) {
-  return <span className={`mini ${label.toLowerCase()}`}><i style={{ width: `${v ?? 0}%` }} />{label}</span>;
+  return <span className={`mini ${label.toLowerCase()}`}><i style={{ width: `${v ?? 0}%` }} />{t(label)}</span>;
 }

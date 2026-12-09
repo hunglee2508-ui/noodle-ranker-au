@@ -1,3 +1,4 @@
+import { fuzzyMatch, haystack } from '../search';
 import { useAutoRoll } from '../motion';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import catalog from '../data/catalog.json';
@@ -82,7 +83,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
     const t = q.trim().toLowerCase();
     const list = products.filter((p) =>
       (brand === 'All' || p.brand === brand) &&
-      (!t || `${p.brand} ${ALSO_KNOWN[p.brand] ?? ''} ${p.name} ${p.flavour ?? ''} ${p.origin ?? ''}`.toLowerCase().includes(t)));
+      (!t || fuzzyMatch(haystack(p.brand, p.name, `${ALSO_KNOWN[p.brand] ?? ''} ${p.flavour ?? ''} ${p.origin ?? ''}`), t)));
     const m = new Map<string, Product[]>();
     for (const p of list) m.set(p.brand, [...(m.get(p.brand) ?? []), p]);
     const rows = [...m.entries()].sort((a, b) => b[1].length - a[1].length);

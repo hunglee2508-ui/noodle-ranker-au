@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useState } from 'react';
 
 /** Shows a banner when a newer version of the app has been published, and loads it on tap. */
@@ -28,7 +29,7 @@ export default function UpdateBanner() {
   };
   return (
     <button className="update-banner" onClick={update}>
-      ✨ New version ready <b>Tap to update</b>
+      ✨ {t('New version ready')} <b>{t('Tap to update')}</b>
     </button>
   );
 }

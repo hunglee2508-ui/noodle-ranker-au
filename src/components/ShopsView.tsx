@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
@@ -80,7 +81,7 @@ export default function ShopsView() {
     <div className="shops">
       <div className="shops-map" ref={mapEl} aria-label="Map of Sydney Asian grocers" />
       <div className="shops-bar">
-        <button className={`chip sm ${spot ? 'on' : ''}`} onClick={locate}>📍 {spot ? 'Sorted by distance' : 'Nearest to me'}</button>
+        <button className={`chip sm ${spot ? 'on' : ''}`} onClick={locate}>📍 {spot ? t('Sorted by distance') : t('Nearest to me')}</button>
         <div className="chipscroll">
           {['All', ...kinds].map((k) => (
             <button key={k} className={`chip sm ${kind === k ? 'on' : ''}`} onClick={() => setKind(k)}>

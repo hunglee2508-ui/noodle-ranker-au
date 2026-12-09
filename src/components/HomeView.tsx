@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useAutoRoll } from '../motion';
 import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
@@ -46,14 +47,14 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
     <div className="home">
       <section>
         <div className="sec-head">
-          <h2 className="home-title">Deals this week</h2>
+          <h2 className="home-title">{t('Deals this week')}</h2>
           <span className="sec-count">{deals.length}</span>
         </div>
         <div className="rail" role="list" ref={railRef}>
           {deals.map((p) => (
             <button key={p.key} role="listitem" className="dcard" onClick={() => setOpen(p)}>
               <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" />
-              {p.special && <i className="dcard-tag">Deal</i>}
+              {p.special && <i className="dcard-tag">{t('Deal')}</i>}
               <small>{p.brand.replace(/\s*\(.*\)\s*/, '')}</small>
               <b className="dcard-name">{p.name}</b>
               <span className="dcard-price">{p.price != null ? `$${p.price.toFixed(2)}` : '–'}<em>{p.store ?? ''}</em></span>
@@ -63,11 +64,11 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
       </section>
 
       <section>
-        <h2 className="home-title">What are you craving?</h2>
+        <h2 className="home-title">{t('What are you craving?')}</h2>
         <div className="cravings">
           {MOODS.map((m) => (
             <button key={m.id} className={`crave t-${m.id}`} onClick={() => onMood(m.id)}>
-              <span>{m.emoji}</span>{m.label}
+              <span>{m.emoji}</span>{t(m.label)}
             </button>
           ))}
         </div>
@@ -75,14 +76,14 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
 
       {notw && (
         <section>
-          <h2 className="home-title">Noodle of the week</h2>
+          <h2 className="home-title">{t('Noodle of the week')}</h2>
           <button className="notw" onClick={() => setOpen(notw)}>
             <Thumb src={notw.image} brand={notw.brand} name={notw.name} className="notw-img" />
             <div className="notw-body">
               <small>{notw.brand}</small>
               <h3>{notw.name}</h3>
               <p>{notw.price != null ? `$${notw.price.toFixed(2)} a pack` : ''}{notw.store ? ` at ${notw.store}` : ''}</p>
-              <p className="notw-recipe">Make it: <b>{notw.recipe.title}</b></p>
+              <p className="notw-recipe">{t('Make it:')} <b>{notw.recipe.title}</b></p>
             </div>
             {notw.score != null && <ScoreBadge score={notw.score} />}
           </button>
