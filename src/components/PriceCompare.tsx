@@ -56,18 +56,18 @@ export default function PriceCompare({ n }: { n: Noodle }) {
     const prev = pts[pts.length - 2];
     const d = now - prev[1];
     if (Math.abs(d) < 0.01) return null;
-    return { up: d > 0, text: `${d > 0 ? '▲' : '▼'} ${money(Math.abs(d))} since ${dm(prev[0])}` };
+    return { up: d > 0, text: `${d > 0 ? '▲' : '▼'} ${money(Math.abs(d))} ${t('since {x}', { x: dm(prev[0]) })}` };
   };
 
   const [spot, setSpot] = useState(lastSpot);
   const [locErr, setLocErr] = useState<string | null>(null);
   const [locating, setLocating] = useState(false);
   const findNear = () => {
-    if (!navigator.geolocation) { setLocErr('Location is not available on this device.'); return; }
+    if (!navigator.geolocation) { setLocErr(t('Location is not available on this device.')); return; }
     setLocating(true); setLocErr(null);
     navigator.geolocation.getCurrentPosition(
       (p) => { lastSpot = { lat: p.coords.latitude, lng: p.coords.longitude }; setSpot(lastSpot); setLocating(false); },
-      () => { setLocErr('Location is off. Allow it in your browser to see nearby shops.'); setLocating(false); },
+      () => { setLocErr(t('Location is off. Allow it in your browser to see nearby shops.')); setLocating(false); },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
     );
   };
@@ -103,13 +103,13 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             return (
               <li key={r.store} className={`pc-row ${isLow ? 'low' : ''} ${r.inStock ? '' : 'out'}`}>
                 <div className="pc-store">
-                  <b>{r.url ? <a className="pc-link" href={r.url} target="_blank" rel="noreferrer">{r.store}</a> : r.store}{mineStore && <span className="pc-mine" title="One of your stores">★</span>}</b>
+                  <b>{r.url ? <a className="pc-link" href={r.url} target="_blank" rel="noreferrer">{r.store}</a> : r.store}{mineStore && <span className="pc-mine" title={t('One of your stores')}>★</span>}</b>
                   <small>
                     {r.label}
-                    {r.deal && <em className="pc-deal">Deal</em>}
-                    {!r.inStock && <em className="pc-out">Sold out</em>}
-                    {(() => { const t = trend(r.store, r.perPack); return t ? <em className={`pc-trend ${t.up ? 'up' : 'down'}`}>{t.text}</em> : null; })()}
-                    {r.mine && <em className="pc-you">You, {r.mine.slice(5).split('-').reverse().join('/')}</em>}
+                    {r.deal && <em className="pc-deal">{t('Deal')}</em>}
+                    {!r.inStock && <em className="pc-out">{t('Sold out')}</em>}
+                    {(() => { const tr = trend(r.store, r.perPack); return tr ? <em className={`pc-trend ${tr.up ? 'up' : 'down'}`}>{tr.text}</em> : null; })()}
+                    {r.mine && <em className="pc-you">{t('You, {x}', { x: r.mine.slice(5).split('-').reverse().join('/') })}</em>}
                     {!r.mine && r.checked && <em className={`pc-when ${seenAgo(r.checked).old ? 'old' : ''}`}>{seenAgo(r.checked).text}</em>}
                   </small>
                   <span className="pc-bar"><i style={{ width: `${high ? Math.max(8, (r.perPack / high) * 100) : 0}%` }} /></span>
@@ -121,15 +121,15 @@ export default function PriceCompare({ n }: { n: Noodle }) {
                     : <small className="pc-diff">+{money(diff)}{low ? ` (+${Math.round((diff / low) * 100)}%)` : ''}</small>}
                 </div>
                 <div className="pc-go">
-                  {r.url ? <a href={r.url} target="_blank" rel="noreferrer" aria-label={`Open ${r.store} listing`}>↗</a>
-                    : r.mine ? <button aria-label={`Remove your ${r.store} price`} onClick={() => me.removePrice(key, r.store)}>×</button>
+                  {r.url ? <a href={r.url} target="_blank" rel="noreferrer" aria-label={t('Open {x} listing', { x: r.store })}>↗</a>
+                    : r.mine ? <button aria-label={t('Remove your {x} price', { x: r.store })} onClick={() => me.removePrice(key, r.store)}>×</button>
                     : null}
                 </div>
               </li>
             );
           })}
         </ul>
-      ) : <p className="small">No online prices yet. Log one below if you see it in a shop.</p>}
+      ) : <p className="small">{t('No online prices yet. Log one below if you see it in a shop.')}</p>}
 
       {dates.size > 1 && (() => {
         // Lowest per-pack price on each snapshot date, as a small line.
@@ -152,15 +152,15 @@ export default function PriceCompare({ n }: { n: Noodle }) {
       })()}
 
       {lowest && dates.size > 1 && (
-        <p className="pc-low">{t("Lowest we've seen")}: <b>{money(lowest.p)}</b> at {lowest.st} on {dm(lowest.d)}</p>
+        <p className="pc-low">{t("Lowest we've seen")}: <b>{money(lowest.p)}</b> {t('at {x} on {d}', { x: lowest.st, d: dm(lowest.d) })}</p>
       )}
 
       <div className="pc-near">
         {!spot ? (
-          <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? 'Finding you…' : `📍 ${t('Shops near me')}`}</button>
+          <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? t('Finding you…') : `📍 ${t('Shops near me')}`}</button>
         ) : (
           <>
-            <small>Closest {asianStockist ? 'Asian grocers' : 'grocers'} (approx. distance):</small>
+            <small>{asianStockist ? t('Closest Asian grocers (approx. distance):') : t('Closest grocers (approx. distance):')}</small>
             <ul>
               {near.map((x) => (
                 <li key={x.name + x.area}>
@@ -172,7 +172,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             {chainsHere.length > 0 && (
               <div className="pc-chips">
                 {chainsHere.map((c) => (
-                  <a key={c} className="chip sm" href={`https://www.google.com/maps/search/${encodeURIComponent(c + ' supermarket')}/@${spot.lat},${spot.lng},14z`} target="_blank" rel="noreferrer">📍 Nearest {c}</a>
+                  <a key={c} className="chip sm" href={`https://www.google.com/maps/search/${encodeURIComponent(c + ' supermarket')}/@${spot.lat},${spot.lng},14z`} target="_blank" rel="noreferrer">📍 {t('Nearest {x}', { x: c })}</a>
                 ))}
               </div>
             )}
@@ -183,7 +183,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
 
       {board.instore.length > 0 && (
         <div className="pc-instore">
-          <small>Also sold at. 🛒 opens the store's website, 📍 opens Maps:</small>
+          <small>{t("Also sold at. 🛒 opens the store's website, 📍 opens Maps:")}</small>
           <div className="pc-chips">
             {board.instore.map((s) => {
               const web = storeSearchUrl(s, n);
@@ -201,22 +201,22 @@ export default function PriceCompare({ n }: { n: Noodle }) {
         <button className="pc-log" onClick={() => setOpen(true)}>{t('Saw it somewhere? Add the price')}</button>
       ) : (
         <div className="pc-form">
-          <label>Store
+          <label>{t('Store')}
             <select value={store} onChange={(e) => setStore(e.target.value)}>
               {LOG_STORES.map((s) => <option key={s}>{s}</option>)}
             </select>
           </label>
-          <label>Price $
+          <label>{t('Price')} $
             <input inputMode="decimal" placeholder="1.20" value={price} onChange={(e) => setPrice(e.target.value.replace(/[^\d.]/g, ''))} />
           </label>
-          <label>Packs
+          <label>{t('Packs')}
             <input inputMode="numeric" value={count} onChange={(e) => setCount(e.target.value.replace(/\D/g, ''))} />
           </label>
           <div className="pc-form-actions">
-            <button className="chip" onClick={() => setOpen(false)}>Cancel</button>
-            <button className="fc-btn" onClick={save} disabled={!(Number(price) > 0)}>Save price</button>
+            <button className="chip" onClick={() => setOpen(false)}>{t('Cancel')}</button>
+            <button className="fc-btn" onClick={save} disabled={!(Number(price) > 0)}>{t('Save price')}</button>
           </div>
-          <small>Saved on this phone only.</small>
+          <small>{t('Saved on this phone only.')}</small>
         </div>
       )}
     </section>

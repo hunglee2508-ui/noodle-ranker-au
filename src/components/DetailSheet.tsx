@@ -50,7 +50,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
   return (
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
-        <button className="close" onClick={onClose} aria-label="Close">×</button>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
         <div className="detail-top">
           <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="detail-thumb" />
           <div>
@@ -74,14 +74,14 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         <div className="kpis">
           <div><ScoreBadge score={n.scores.overall} size="lg" /><span>{t('Overall')}</span></div>
-          <div><b>{n.taste_rating != null ? `${n.taste_rating}/5` : '–'}</b><span>Taste</span></div>
-          <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>Per pack</span></div>
-          <div><b>{n.scores.health ?? '–'}</b><span>Health</span></div>
+          <div><b className={n.taste_rating == null ? 'kpi-none' : ''}>{n.taste_rating != null ? `${n.taste_rating}/5` : t('No review yet')}</b><span>{t('Taste')}</span></div>
+          <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>{t('Per pack')}</span></div>
+          <div><b>{n.scores.health ?? '–'}</b><span>{t('Health')}</span></div>
         </div>
 
         <div className="breakdown">
           {([['Taste', n.scores.taste], ['Value', n.scores.value], ['Health', n.scores.health]] as const).map(([l, v]) => (
-            <div key={l} className="bk"><span>{l}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ width: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
+            <div key={l} className="bk"><span>{t(l)}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ width: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
           ))}
         </div>
 
@@ -129,22 +129,22 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         {sodiumPct != null && (
           <div className="sodium">
             <div className="sodium-head">
-              <span>Sodium vs daily target</span><b>{sodiumPct}%</b>
+              <span>{t('Sodium vs daily target')}</span><b>{sodiumPct}%</b>
             </div>
             <div className="track big">
               <div className="fill sodiumfill" style={{ width: `${Math.min(100, sodiumPct)}%` }} />
             </div>
-            <small>One pack = {sodium} mg of the {SODIUM_TARGET} mg suggested daily target.</small>
+            <small>{t('One pack = {n} mg of the {x} mg suggested daily target.', { n: sodium ?? '', x: SODIUM_TARGET })}</small>
           </div>
         )}
 
-        <h4>Nutrition</h4>
+        <h4>{t('Nutrition')}</h4>
         <table>
-          <thead><tr><th /><th>Per pack</th><th>Per 100 g</th></tr></thead>
+          <thead><tr><th /><th>{t('Per pack')}</th><th>{t('Per 100 g')}</th></tr></thead>
           <tbody>
             {ROWS.map(([k, label, unit, d]) => (
               <tr key={k}>
-                <td>{label}</td>
+                <td>{label.startsWith(' ') ? '  ' : ''}{t(label.trim())}</td>
                 <td>{fmt(n.nutrition_per_pack[k], d)} {unit}</td>
                 <td>{fmt(per100g(n, n.nutrition_per_pack[k]), d)} {unit}</td>
               </tr>
@@ -154,13 +154,13 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         {n.notes && <p className="notes">{n.notes}</p>}
 
-        <h4>Sources</h4>
+        <h4>{t('Sources')}</h4>
         <ul className="sources">
-          {n.price_source && <li><a href={n.price_source} target="_blank" rel="noreferrer">Price</a></li>}
-          {n.nutrition_source && <li><a href={n.nutrition_source} target="_blank" rel="noreferrer">Nutrition</a></li>}
-          {n.rating_source && <li><a href={n.rating_source} target="_blank" rel="noreferrer">Rating</a></li>}
+          {n.price_source && <li><a href={n.price_source} target="_blank" rel="noreferrer">{t('Price')}</a></li>}
+          {n.nutrition_source && <li><a href={n.nutrition_source} target="_blank" rel="noreferrer">{t('Nutrition')}</a></li>}
+          {n.rating_source && <li><a href={n.rating_source} target="_blank" rel="noreferrer">{t('Rating')}</a></li>}
         </ul>
-        <p className="small">Data confidence: {n.confidence}</p>
+        <p className="small">{t('Data confidence:')} {n.confidence}</p>
       </div>
     </div>
   );

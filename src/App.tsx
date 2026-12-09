@@ -222,7 +222,7 @@ export default function App() {
   }, [view, mood, theme, vibe]);
 
   const vibeBar = (
-    <div className="vibes" role="radiogroup" aria-label="Rank by">
+    <div className="vibes" role="radiogroup" aria-label={t('Rank by')}>
       {VIBES.map((v) => (
         <button key={v.label} role="radio" aria-checked={vibe === v.id && !custom} className={`vibe ${vibe === v.id && !custom ? 'on' : ''}`} onClick={() => pickVibe(v.id)}>
           <span>{v.emoji}</span>{t(v.label)}
@@ -250,7 +250,7 @@ export default function App() {
           {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (
             <span className="theme-pill">
               {THEME_NAME[view === 'explore' ? mood : theme!]}
-              {view === 'noodles' && <button aria-label="Clear country theme" onClick={() => pickCountry('All')}>×</button>}
+              {view === 'noodles' && <button aria-label={t('Clear country theme')} onClick={() => pickCountry('All')}>×</button>}
             </span>
           )}
         </header>
@@ -259,7 +259,7 @@ export default function App() {
       <UpdateBanner />
       <PullIndicator {...pull} />
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
-        <Suspense fallback={<div className="loading" aria-label="Loading"><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
+        <Suspense fallback={<div className="loading" aria-label={t('Loading')}><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}
             onScan={() => { setScanKey((k) => k + 1); setScanning(true); }} onSeeAll={() => { go('noodles'); setSub('ranked'); }} />
@@ -316,24 +316,24 @@ export default function App() {
                     const hint = query.trim() ? suggest(query, vocab) : null;
                     return (
                       <p className="empty">
-                        {hint ? <>{t('Did you mean')} <button className="linkish" onClick={() => setQuery(hint)}>{hint}</button>?</> : 'No noodles match. Clear a filter or pick another country.'}
+                        {hint ? <>{t('Did you mean')} <button className="linkish" onClick={() => setQuery(hint)}>{hint}</button>?</> : t('No noodles match. Clear a filter or pick another country.')}
                       </p>
                     );
                   })()}
                 </ol>
-                <div className="pad"><ReelsFeed tags={reelTags} title="Related reels & posts" /></div>
+                <div className="pad"><ReelsFeed tags={reelTags} title={t('Related reels & posts')} /></div>
               </>
             )}
             {sub === 'all' && <CatalogView onOpenRanked={openRanked} />}
             {sub === 'best' && <BestOfView data={shown} onPick={setSelected} />}
             {sub === 'chart' && <ScatterView data={shown} onPick={setSelected} />}
-            {sub === 'shops' && <Suspense fallback={<p className="empty">Loading map…</p>}><ShopsView /></Suspense>}
+            {sub === 'shops' && <Suspense fallback={<p className="empty">{t('Loading map…')}</p>}><ShopsView /></Suspense>}
           </>
         )}
               </Suspense>
       </main>
 
-      <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
+      <footer>{t('Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.')}</footer>
 
       {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); clearDeep(); }} />}
       {profile && <ProfileSheet id={profile} onOpenRanked={(id) => { setProfile(null); openRanked(id); }} onClose={() => { setProfile(null); clearDeep(); }} />}
@@ -345,10 +345,10 @@ export default function App() {
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
 
-      <nav className="bottom-nav" aria-label="Main">
+      <nav className="bottom-nav" aria-label={t('Main')}>
         <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>{t('Home')}</button>
         <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{t('Explore')}</button>
-        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label="Scan a noodle barcode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>{t('Scan')}</button>
+        <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label={t('Scan a noodle barcode')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>{t('Scan')}</button>
         <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>{t('Noodles')}</button>
         <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>{t('Me')}</button>
       </nav>
@@ -356,18 +356,18 @@ export default function App() {
       {filtersOpen && (
         <div className="sheet-backdrop" onClick={() => setFiltersOpen(false)}>
           <div className="sheet filters-sheet" onClick={(e) => e.stopPropagation()}>
-            <button className="close" onClick={() => setFiltersOpen(false)} aria-label="Close">×</button>
+            <button className="close" onClick={() => setFiltersOpen(false)} aria-label={t('Close')}>×</button>
             <h2>{t('Filters')}</h2>
-            <h4>Style</h4>
+            <h4>{t('Style')}</h4>
             <div className="chip-wrap">
-              {[['All', 'Any'], ['soup', '🍜 Soup'], ['dry', '🥢 Dry'], ['stir-fry', '🔥 Stir-fry'], ['cup', '🥤 Cup'], ['snack', '🍿 Snack']].map(([v, t]) => (
-                <button key={v} className={`chip sm ${style === v ? 'on' : ''}`} onClick={() => setStyle(v)}>{t}</button>
+              {[['All', 'Any'], ['soup', '🍜 Soup'], ['dry', '🥢 Dry'], ['stir-fry', '🔥 Stir-fry'], ['cup', '🥤 Cup'], ['snack', '🍿 Snack']].map(([v, l]) => (
+                <button key={v} className={`chip sm ${style === v ? 'on' : ''}`} onClick={() => setStyle(v)}>{t(l)}</button>
               ))}
             </div>
-            <h4>Flavour</h4>
+            <h4>{t('Flavour')}</h4>
             <div className="chip-wrap">
               {[['All', 0] as [string, number], ...countByFlavour].map(([f]) => (
-                <button key={f} className={`chip sm ${flavour === f ? 'on' : ''}`} onClick={() => setFlavour(f)}>{f === 'All' ? 'Any' : f}</button>
+                <button key={f} className={`chip sm ${flavour === f ? 'on' : ''}`} onClick={() => setFlavour(f)}>{f === 'All' ? t('Any') : f}</button>
               ))}
             </div>
             <h4>{t('How hot can you handle?')}</h4>
@@ -386,31 +386,31 @@ export default function App() {
               ))}
             </div>
             <small className="acct-hint">{t('Only noodles we could confirm. Always check the pack if it matters for you.')}</small>
-            <h4>Store</h4>
+            <h4>{t('Store')}</h4>
             <select className="sheet-select" value={store} onChange={(e) => setStore(e.target.value)}>
-              <option value="All">Any store</option>
+              <option value="All">{t('Any store')}</option>
               {storeOptions.map((s) => <option key={s}>{s}</option>)}
             </select>
-            <h4>Sort by</h4>
+            <h4>{t('Sort by')}</h4>
             <select className="sheet-select" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
-              <option value="overall">Overall score</option>
-              <option value="taste">Taste</option>
-              <option value="value">Value ($/100g)</option>
-              <option value="health">Health</option>
-              <option value="price">Cheapest pack</option>
-              <option value="sodium">Lowest sodium</option>
+              <option value="overall">{t('Overall score')}</option>
+              <option value="taste">{t('Taste')}</option>
+              <option value="value">{t('Value ($/100g)')}</option>
+              <option value="health">{t('Health')}</option>
+              <option value="price">{t('Cheapest pack')}</option>
+              <option value="sodium">{t('Lowest sodium')}</option>
             </select>
-            <h4>Your own mix</h4>
+            <h4>{t('Your own mix')}</h4>
             {(['taste', 'value', 'health'] as const).map((k) => (
               <label key={k} className="slider">
-                <span>{k === 'value' ? 'Value' : k[0].toUpperCase() + k.slice(1)}</span>
+                <span>{t(k === 'taste' ? 'Taste' : k === 'value' ? 'Value' : 'Health')}</span>
                 <input type="range" min={0} max={3} step={1} value={activeWeights[k]}
                   onChange={(e) => setCustom({ ...activeWeights, [k]: Number(e.target.value) })} />
                 <b>{activeWeights[k]}×</b>
               </label>
             ))}
             <div className="sheet-actions">
-              <button className="chip" onClick={() => { setStore('All'); setStyle('All'); setFlavour('All'); setMaxSpice(5); setDiet([]); setSort('overall'); setCustom(null); }}>Clear filters</button>
+              <button className="chip" onClick={() => { setStore('All'); setStyle('All'); setFlavour('All'); setMaxSpice(5); setDiet([]); setSort('overall'); setCustom(null); }}>{t('Clear filters')}</button>
               <button className="fc-btn" onClick={() => setFiltersOpen(false)}>{t('Show {n} noodles', { n: shown.length })}</button>
             </div>
           </div>

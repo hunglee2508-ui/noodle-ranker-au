@@ -1149,3 +1149,4 @@ html[data-dark] .cook-tip { background: #1F1E57; border-color: #5A58B0; }
 body:has(.float-timer) .install, body:has(.compare-tray) .install, body:has(.offline-scans) .install { display: none; }
 body:has(.compare-tray) .float-timer { bottom: calc(150px + env(safe-area-inset-bottom)); }
 .view-intro { font-size: 13px; color: var(--muted); margin: 4px 2px 10px; line-height: 1.4; }
+.kpi-none { font-size: 13px !important; line-height: 1.2; }

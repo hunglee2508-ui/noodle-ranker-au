@@ -1,4 +1,5 @@
 import type { ScoredNoodle } from '../types';
+import { t } from '../i18n';
 
 interface List {
   title: string;
@@ -21,7 +22,7 @@ const LISTS: List[] = [
   { title: 'Best cup', blurb: 'Just add hot water.', filter: (n) => n.format === 'cup', score: overall, show: showOverall },
   { title: 'Best spicy 🌶🌶+', blurb: 'Tastiest of the hot ones.', filter: (n) => n.spice >= 2, score: (n) => n.scores.taste, show: tasteThenPrice },
   { title: 'Best under $1 a pack', blurb: 'Tastiest at a buck or less.', filter: (n) => n.scores.unitPrice != null && n.scores.unitPrice <= 1, score: (n) => n.scores.taste, show: tasteThenPrice },
-  { title: 'Healthiest', blurb: 'Lowest sodium and sat fat per 100 g.', filter: () => true, score: (n) => n.scores.health, show: (n) => `${n.nutrition_per_pack.sodium_mg ?? '?'} mg sodium` },
+  { title: 'Healthiest', blurb: 'Lowest sodium and sat fat per 100 g.', filter: () => true, score: (n) => n.scores.health, show: (n) => t('{n} mg sodium', { n: n.nutrition_per_pack.sodium_mg ?? '?' }) },
   { title: 'Best Korean', blurb: '', filter: (n) => n.origin === 'South Korea', score: overall, show: showOverall },
   { title: 'Best Indonesian', blurb: '', filter: (n) => n.origin === 'Indonesia', score: overall, show: showOverall },
   { title: 'Best Thai & Malaysian', blurb: '', filter: (n) => n.origin === 'Thailand' || n.origin === 'Malaysia' || n.origin === 'Singapore', score: overall, show: showOverall },
@@ -44,8 +45,8 @@ export default function BestOfView({ data, onPick }: { data: ScoredNoodle[]; onP
         if (!top.length) return null;
         return (
           <section key={l.title} className="best">
-            <h3>{l.title}</h3>
-            {l.blurb && <p>{l.blurb}</p>}
+            <h3>{t(l.title)}</h3>
+            {l.blurb && <p>{t(l.blurb)}</p>}
             <ol>
               {top.map((n, i) => (
                 <li key={n.id} onClick={() => onPick(n)}>

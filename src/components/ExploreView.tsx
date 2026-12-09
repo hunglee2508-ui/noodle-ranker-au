@@ -51,7 +51,7 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
   return (
     <div className="explore">
       <input className="search" type="search" placeholder={t('Search: kang shi fu, buldak, cheese')} value={q} onChange={(e) => setQ(e.target.value)} />
-      <div className="chipscroll moods" role="radiogroup" aria-label="Craving">
+      <div className="chipscroll moods" role="radiogroup" aria-label={t('Craving')}>
         {MOODS.map((m) => (
           <button key={m.id} role="radio" aria-checked={m.id === mood.id && !q} className={`mood ${m.id === mood.id && !q ? 'on' : ''}`} onClick={() => { setQ(''); setMood(m.id); }}>
             <span>{m.emoji}</span>{t(m.label)}
@@ -60,15 +60,15 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
       </div>
       {controls}
       <div className="deck-caption">
-        <b>{q ? `${picks.length} picks for “${q}”` : t('{x} picks', { x: t(mood.label) })}</b>
-        <span>{q ? 'Swipe for more' : mood.blurb}</span>
+        <b>{q ? t('{n} picks for “{x}”', { n: picks.length, x: q }) : t('{x} picks', { x: t(mood.label) })}</b>
+        <span>{q ? t('Swipe for more') : t(mood.blurb)}</span>
       </div>
       {picks.length ? (
-        <CardDeck items={picks} keyOf={(p) => p.key} label="Recommendations"
+        <CardDeck items={picks} keyOf={(p) => p.key} label={t('Recommendations')}
           render={(p) => <FlashCard p={p} onOpen={setOpen} />} />
-      ) : <p className="empty">Nothing found. Try another word.</p>}
+      ) : <p className="empty">{t('Nothing found. Try another word.')}</p>}
 
-      <ReelsFeed tags={[...reelTags, ...extraTags]} title="Latest reels & posts" />
+      <ReelsFeed tags={[...reelTags, ...extraTags]} title={t('Latest reels & posts')} />
 
       {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
     </div>

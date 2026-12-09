@@ -38,13 +38,13 @@ export default function NoodleCard({
           {storeCount > 1 && <span className="row-stores">{t('{n} stores', { n: storeCount })}</span>}
           {n.spice > 0 && <HeatMeter level={n.spice} compact />}
           {special && <span className="row-deal">{t('Deal')}</span>}
-          {n.vegan ? <span title="Vegan">🥦</span> : n.vegetarian && <span title="Vegetarian">🌱</span>}
-          {n.halal && <span title="Halal">☪️</span>}
+          {n.vegan ? <span title={t('Vegan')}>🥦</span> : n.vegetarian && <span title={t('Vegetarian')}>🌱</span>}
+          {n.halal && <span title={t('Halal')}>☪️</span>}
         </div>
         {mine && mine !== low && (
           <div className="row-mine">★ {mine.store}: {money(mine.perPack)} <em>+{money(mine.perPack - (low?.perPack ?? 0))}</em></div>
         )}
-        <div className="row-mini" aria-label="Taste, value and health">
+        <div className="row-mini" aria-label={t('Taste, value and health')}>
           <Mini label="Taste" v={n.scores.taste} /><Mini label="Value" v={n.scores.value} /><Mini label="Health" v={n.scores.health} />
         </div>
       </div>

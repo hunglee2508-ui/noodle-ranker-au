@@ -26,7 +26,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
     const flyer: Pick[] = (specials?.items ?? []).flatMap((s) => {
       const n = byId.get(s.id);
       if (!n) return [];
-      const p = pickFromRanked(n, true, `${s.count > 1 ? `${s.count} for ` : ''}$${s.price_aud.toFixed(2)} at ${storeName(s.store)}${s.note ? ` (${s.note})` : ''}`);
+      const p = pickFromRanked(n, true, `${s.count > 1 ? `${t('{n} for', { n: s.count })} ` : ''}$${s.price_aud.toFixed(2)} ${t('at {x}', { x: storeName(s.store) })}${s.note ? ` (${s.note})` : ''}`);
       return [{ ...p, price: s.price_aud / s.count, store: storeName(s.store) }];
     });
     const shop = products
@@ -114,7 +114,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
             <div className="notw-body">
               <small>{notw.brand}</small>
               <h3>{notw.name}</h3>
-              <p>{notw.price != null ? `$${notw.price.toFixed(2)} a pack` : ''}{notw.store ? ` at ${notw.store}` : ''}</p>
+              <p>{notw.price != null ? `$${notw.price.toFixed(2)} ${t('a pack')}` : ''}{notw.store ? ` ${t('at {x}', { x: notw.store })}` : ''}</p>
               <p className="notw-recipe">{t('Make it:')} <b>{rt(notw.recipe.title)}</b></p>
               {notw.voted > 0 && <p className="notw-votes">🗳️ {t('Voted in by {n} people', { n: notw.voted })}</p>}
             </div>
