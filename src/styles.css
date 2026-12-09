@@ -1183,3 +1183,10 @@ html[data-dark] .thumb:not(.packet) { background: #EDE9F7; }
 html[data-theme] .hero.slim { background-size: 220px auto; }
 .thumb.packet > b { font-size: clamp(12px, 3vw, 20px); }
 .thumb.packet > small { font-weight: 800; }
+
+/* Country/mood themes: colour the header and accents only; the page itself stays the usual
+   yellow (light) or navy (dark), so switching tabs never feels like a different app. */
+html[data-theme] { --bg: #FFD23F !important; --on-bg: #1B1A55 !important; background: #FFD23F !important; background-image: none !important; }
+html[data-theme][data-dark] { --bg: #12113A !important; --on-bg: #F1EFFF !important; background: #12113A !important; }
+html[data-theme] body { background: transparent; }
+html[data-theme] .hero { box-shadow: inset 0 -6px 0 var(--accent); }
