@@ -22,5 +22,5 @@ export async function withPreview(env: Env, request: Request, tags: { title: str
     .on('title', { element: (e) => { e.setInnerContent(tags.title); } })
     .on('head', { element: (e) => { e.prepend(head, { html: true }); } })
     .transform(page);
-  return new Response(out.body, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+  return new Response(out.body, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' } });
 }
