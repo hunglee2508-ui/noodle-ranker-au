@@ -101,12 +101,13 @@ export function AccountCard() {
   const me = useMe();
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [hidden, setHidden] = useState(() => { try { return !!localStorage.getItem('noodle-hide-public'); } catch { return false; } });
+  const [formOpen, setFormOpen] = useState(false);
   if (!me.user) {
     return (
       <section className="acct">
         <h2 className="home-title">{t('Your account')}</h2>
         <p className="small">{t('Optional. Syncs your saved noodles, list and check-ins across phone and desktop, adds your ratings to the community score, and lets you add missing noodles.')}</p>
-        <AccountForm />
+        {formOpen ? <AccountForm /> : <button className="fc-btn wide" onClick={() => setFormOpen(true)}>{t('Sign in or create an account')}</button>}
       </section>
     );
   }

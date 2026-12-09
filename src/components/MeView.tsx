@@ -57,11 +57,18 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
   return (
     <div className="me">
-      <section className="me-stats">
-        <div><b>{unique}</b><span>{t('noodles tried')}</span></div>
-        <div><b>{badges.filter((b) => b.got).length}</b><span>{t('badges')}</span></div>
-        <div><b>{me.favs.length}</b><span>{t('saved')}</span></div>
-      </section>
+      {unique === 0 && me.favs.length === 0 ? (
+        <section className="me-start">
+          <span aria-hidden="true">🍜</span>
+          <div><b>{t('Start here')}</b><small>{t("Scan a packet, save a noodle or tick one you've tried. Your stats and badges show up here.")}</small></div>
+        </section>
+      ) : (
+        <section className="me-stats">
+          <div><b>{unique}</b><span>{t('noodles tried')}</span></div>
+          <div><b>{badges.filter((b) => b.got).length}</b><span>{t('badges')}</span></div>
+          <div><b>{me.favs.length}</b><span>{t('saved')}</span></div>
+        </section>
+      )}
 
       {onSpecial.length > 0 && (
         <div className="alert">🔔 {t(onSpecial.length === 1 ? '{n} of your saved noodles is on special: {x}' : '{n} of your saved noodles are on special: {x}', { n: onSpecial.length, x: onSpecial.map((p) => p.name).join(', ') })}</div>
@@ -126,7 +133,12 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         <button className={`chip sm ${me.alerts ? 'on' : ''}`} onClick={async () => {
           if (me.alerts) { me.setAlerts(false); disablePush(); return; }
           const problem = await enablePush([...me.favs, ...me.list]);
-          if (problem) { alert(t(problem)); return; }
+          if (problem) {
+            // iPhone in Safari: show the add-to-Home-Screen steps instead of a plain message.
+            if (/iPhone|iPad|iPod/.test(navigator.userAgent) && !(window as unknown as { PushManager?: unknown }).PushManager) window.dispatchEvent(new Event('noodle-install-help'));
+            else alert(t(problem));
+            return;
+          }
           me.setAlerts(true);
         }}>{me.alerts ? `🔔 ${t('Alerts on')}` : `🔕 ${t('Turn on deal alerts')}`}</button>
       </section>

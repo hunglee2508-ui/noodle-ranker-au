@@ -75,7 +75,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         <div className="kpis">
           <div><ScoreBadge score={n.scores.overall} size="lg" /><span>{t('Overall')}</span></div>
-          <div><b className={n.taste_rating == null ? 'kpi-none' : ''}>{n.taste_rating != null ? `${n.taste_rating}/5` : t('No review yet')}</b><span>{t('Taste')}</span></div>
+          <div><b className={n.taste_rating == null ? 'kpi-none' : ''}>{n.taste_rating != null ? `${n.taste_rating}/5` : t('No review yet')}</b><span>{n.taste_from_community ? t('Taste · {n} people', { n: n.taste_from_community }) : t('Taste')}</span></div>
           <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>{t('Per pack')}</span></div>
           <div><b>{n.scores.health ?? '–'}</b><span>{t('Health')}</span></div>
         </div>

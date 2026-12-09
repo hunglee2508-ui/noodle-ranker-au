@@ -278,6 +278,7 @@ interface BIPEvent extends Event { prompt: () => Promise<void>; userChoice: Prom
 export function InstallGuide({ fromLink = false }: { fromLink?: boolean }) {
   const [bip, setBip] = useState<BIPEvent | null>(null);
   const [show, setShow] = useState(false);
+  const [help, setHelp] = useState(false);
   const standalone = typeof window !== 'undefined' && (matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true);
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
   const seen = () => { try { return Number(localStorage.getItem('noodle-install-seen') ?? 0); } catch { return 0; } };
@@ -285,12 +286,15 @@ export function InstallGuide({ fromLink = false }: { fromLink?: boolean }) {
     if (standalone) return;
     const onBip = (e: Event) => { e.preventDefault(); setBip(e as BIPEvent); };
     window.addEventListener('beforeinstallprompt', onBip);
+    // Deal alerts on iPhone need the app on the Home Screen: show the steps when asked.
+    const onHelp = () => { setHelp(true); setShow(true); };
+    window.addEventListener('noodle-install-help', onHelp);
     // Show after a couple of visits, not on the very first, and at most once a fortnight.
     let visits = 0;
     try { visits = Number(localStorage.getItem('noodle-visits') ?? 0) + 1; localStorage.setItem('noodle-visits', String(visits)); } catch { /* ignore */ }
     // Someone opened a shared link: offer the app after they've had a look. Otherwise from the 2nd visit, once a fortnight.
     const t0 = window.setTimeout(() => { if (fromLink || (visits >= 2 && Date.now() - seen() > 14 * 86400_000)) setShow(true); }, fromLink ? 4000 : 6000);
-    return () => { window.removeEventListener('beforeinstallprompt', onBip); window.clearTimeout(t0); };
+    return () => { window.removeEventListener('beforeinstallprompt', onBip); window.removeEventListener('noodle-install-help', onHelp); window.clearTimeout(t0); };
   }, []);
   if (standalone || !show || (!ios && !bip)) return null;
   const close = () => { setShow(false); try { localStorage.setItem('noodle-install-seen', String(Date.now())); } catch { /* ignore */ } };
@@ -298,7 +302,7 @@ export function InstallGuide({ fromLink = false }: { fromLink?: boolean }) {
     <div className="install" role="dialog" aria-label={t('Install the app')}>
       <img src="/icons/icon-192.png" alt="" />
       <div>
-        <b>{fromLink ? t('Get the Noodle Ranker app, free') : t('Put Noodle Ranker on your home screen')}</b>
+        <b>{help ? t('Deal alerts need the app on your Home Screen') : fromLink ? t('Get the Noodle Ranker app, free') : t('Put Noodle Ranker on your home screen')}</b>
         {ios
           ? (() => { const [a, b] = t('Tap {icon} Share at the bottom of Safari, then Add to Home Screen.').split('{icon}'); return <small>{a}<span className="ios-share" aria-label={t('Share')}>⬆︎</span>{b}</small>; })()
           : <small>{t('Opens full screen, works offline, and can buzz you when your noodles are on special.')}</small>}

@@ -5,7 +5,8 @@ import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
 import { fuzzyMatch, haystack, suggest } from './search';
 import { BadgeCelebration, DealAlerts, CompareTray, OfflineScans, DealsPopup } from './components/Extras';
-import { SharedListSheet } from './components/Community';
+import { SharedListSheet, loadRatings } from './components/Community';
+import { loadSeen } from './seen';
 import { ProfileSheet, InstallGuide } from './components/Social';
 import Welcome from './components/Welcome';
 import { FloatingTimer } from './components/Cook';
@@ -144,10 +145,25 @@ export default function App() {
     await Promise.all([loadSpecials(), navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {})]);
   });
 
+  // Community data: star ratings fill a missing taste score once 5+ people have rated it,
+  // and shelf prices people logged show up in every price list.
+  const [community, setCommunity] = useState<Record<string, [number, number]>>({});
+  const [, setSeenTick] = useState(0);
+  useEffect(() => {
+    loadRatings().then((r) => setCommunity(r ?? {}));
+    loadSeen().then(() => setSeenTick((x) => x + 1));
+  }, []);
+  const withCommunity = useMemo(() => baseNoodles.map((n) => {
+    const c = community[`r-${n.id}`];
+    return n.taste_rating == null && c && c[1] >= 5
+      ? { ...n, taste_rating: Math.round(c[0] * 10) / 10, rating_source: null, taste_from_community: c[1] }
+      : n;
+  }), [community]);
+
   // Merge this week's specials into the store prices.
   const noodles = useMemo(() => {
-    if (!specials) return baseNoodles;
-    return baseNoodles.map((n) => {
+    if (!specials) return withCommunity;
+    return withCommunity.map((n) => {
       const mine = specials.items.filter((s) => s.id === n.id && s.price_aud > 0);
       if (!mine.length) return n;
       const extra = mine.map((s) => ({
@@ -157,7 +173,7 @@ export default function App() {
       const stores = [...new Set([...n.stores, ...extra.map((e) => e.store)])];
       return { ...n, stores, store_prices: [...n.store_prices, ...extra] };
     });
-  }, [specials]);
+  }, [specials, withCommunity]);
   const specialIds = useMemo(() => new Set(specials?.items.map((s) => s.id) ?? []), [specials]);
   const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
   const openRanked = (id: string) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); };

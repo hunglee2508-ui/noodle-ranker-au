@@ -1,7 +1,8 @@
 name: Send deal alerts
 on:
   schedule:
-    - cron: '13 22 * * 6' # Sunday 9:13 am Sydney (summer), after the weekly specials are published
+    - cron: '13 0 * * 3' # Wednesday 11:13 am Sydney (summer), after the midweek specials are published
+    - cron: '13 0 * * 6' # Saturday 11:13 am Sydney (summer), after the weekend specials are published
   workflow_dispatch:
 jobs:
   push:

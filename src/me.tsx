@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useRef, useState, type R
 import type { ScoredNoodle } from './types';
 import { products, pickFromProduct, pickFromRanked, type Pick } from './picks';
 import type { Product } from './components/CatalogView';
+import { shareSeen } from './seen';
 import type { LoggedPrice } from './prices';
 
 /** Everything the person saves lives on their phone (localStorage). Signing in also syncs it to their account. */
@@ -134,7 +135,11 @@ export function MeProvider({ children }: { children: ReactNode }) {
       setData((d) => ({ ...d, tried: [c, ...d.tried] }));
       if (user) api('/api/ratings', { method: 'POST', body: JSON.stringify({ key: c.key, rating: c.rating }) });
     },
-    logPrice: (lp) => setData((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] })),
+    logPrice: (lp) => {
+      setData((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] }));
+      // Signed in: share it so others see the shelf price too.
+      if (user) shareSeen({ key: lp.key, store: lp.store, price: lp.price, count: lp.count });
+    },
     removePrice: (key, store) => setData((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
     toggleMyStore: (st) => setData((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
     placeRank: (key, index) => setData((d) => { const r = d.ranks.filter((x) => x !== key); r.splice(Math.max(0, Math.min(index, r.length)), 0, key); return { ...d, ranks: r }; }),

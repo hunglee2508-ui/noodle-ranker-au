@@ -54,6 +54,10 @@
         <b>Noodle Ranker</b>
       </div>
     </div>
+    <script>
+      // Opening animation only on the first open of a session, not every time you switch back.
+      try { if (sessionStorage.getItem('noodle-splashed')) document.getElementById('splash').remove(); else sessionStorage.setItem('noodle-splashed', '1'); } catch (e) {}
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

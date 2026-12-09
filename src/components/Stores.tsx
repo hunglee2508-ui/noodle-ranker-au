@@ -106,7 +106,7 @@ export function StoreSheet({ store, scored, specials, onClose, onOpenRanked }: {
         </>)}
         {shelf.length > 0 && (<>
           <h4>{t('Also on the shelf')}</h4>
-          <p className="small">{t('Sold here, but the shop has no online prices. Check in store.')}</p>
+          <p className="small">{t('Seen a price here? Open a noodle and tap Log a price. Signed-in prices are shared with everyone.')}</p>
           <ul className="top-picks store-list">{shelf.slice(0, 20).map((x) => <Row key={x.n.id} x={x} />)}</ul>
         </>)}
         {!priced.length && !shelf.length && <p className="small">{t('No noodles listed for this shop yet.')}</p>}

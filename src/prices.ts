@@ -1,3 +1,4 @@
+import { seenPrices } from './seen';
 import type { Noodle } from './types';
 import compare from './data/compare.json';
 import { storeName } from './stores';
@@ -12,6 +13,7 @@ export interface PriceRow {
   mine?: string; // date, when the person logged this price themselves
   checked?: string | null; // YYYY-MM-DD the price was last seen
   per100?: number | null; // price per 100 g, when the pack weight is known
+  seenBy?: number; // shelf price other people logged in the shop
 }
 
 export interface PriceBoard {
@@ -83,6 +85,11 @@ export function priceBoard(n: Noodle, logged: LoggedPrice[] = []): PriceBoard {
   const src = sourceStore(n.price_source);
   if (src && n.price_aud != null) add(row(src, n.price_aud, 1, n.price_source, false));
   if (src && n.multipack) add(row(src, n.multipack.price_aud, n.multipack.count, n.price_source, false));
+  // Shelf prices other people saw (only where there's no better source for that shop).
+  for (const sp of seenPrices().filter((x) => x.k === `r-${n.id}`)) {
+    if (best.has(storeName(sp.store))) continue;
+    add({ ...row(sp.store, sp.per, 1, null, false, true, undefined, new Date(sp.at).toISOString().slice(0, 10)), seenBy: sp.n });
+  }
   for (const l of logged.filter((l) => l.key === `r-${n.id}`)) add(row(l.store, l.price, l.count, null, false, true, l.date));
 
   for (const r of best.values()) if (!r.url) r.url = storeSearchUrl(r.store, n);

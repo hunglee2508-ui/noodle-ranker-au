@@ -96,7 +96,18 @@ export default function ReelsFeed({ tags, limit = 6, title }: { tags: string[]; 
 
   const [broken, setBroken] = useState<Set<string>>(new Set());
   const visible = list.filter((p) => !broken.has(p.url)).slice(0, limit);
+  // Folded by default: Instagram embeds load slowly and often show as bare links.
+  const [open, setOpen] = useState(false);
   if (!visible.length) return null;
+  if (!open) {
+    return (
+      <button className="reels-cta" onClick={() => setOpen(true)}>
+        <span aria-hidden="true">🎬</span>
+        <span><b>{title ?? t('Fresh off Instagram')}</b><small>{t('{n} noodle reels and posts on Instagram', { n: visible.length })}</small></span>
+        <em aria-hidden="true">›</em>
+      </button>
+    );
+  }
   return (
     <section className="reels">
       <h3>{title ?? t('Fresh off Instagram')}</h3>

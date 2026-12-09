@@ -15,6 +15,7 @@ export const onRequestDelete: PagesFunction<Env> = async ({ request, env }) => {
     env.DB.prepare('DELETE FROM lists WHERE user_id = ?').bind(u.id),
     env.DB.prepare('DELETE FROM submissions WHERE user_id = ?').bind(u.id),
     env.DB.prepare('DELETE FROM bowls WHERE user_id = ?').bind(u.id),
+    env.DB.prepare('DELETE FROM seen_prices WHERE user_id = ?').bind(u.id),
     env.DB.prepare('DELETE FROM votes WHERE user_id = ?').bind(u.id),
     env.DB.prepare('DELETE FROM follows WHERE follower = ? OR followee = ?').bind(u.id, u.id),
     env.DB.prepare('DELETE FROM reports WHERE user_id = ?').bind(u.id),

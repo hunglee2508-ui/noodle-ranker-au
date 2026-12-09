@@ -1266,3 +1266,10 @@ html[data-dark] .deals-pop li button { background: #2A2970; }
 @media (prefers-reduced-motion: reduce) { .deals-pop, .deals-pop-top > span { animation: none; } }
 body:has(.deals-pop) .install { display: none; }
 html[data-dark] .acct-tabs button.on { background: #FFD23F; color: #1B1A55; }
+.pc-seen { font-style: normal; font-size: 11px; color: var(--green); margin-left: 6px; font-weight: 700; }
+.reels-cta { width: 100%; display: flex; gap: 12px; align-items: center; text-align: left; margin: 14px 0; padding: 12px 14px; border-radius: 16px;
+  border: 2px solid var(--ink); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
+.reels-cta > span:first-child { font-size: 26px; } .reels-cta b { display: block; } .reels-cta small { color: var(--muted); font-size: 13px; }
+.reels-cta em { margin-left: auto; font-style: normal; font-size: 24px; }
+.me-start { display: flex; gap: 14px; align-items: center; padding: 16px; border: 2px dashed var(--ink); border-radius: 18px; background: var(--card); }
+.me-start > span { font-size: 36px; } .me-start b { display: block; font-size: 17px; } .me-start small { color: var(--muted); font-size: 13px; line-height: 1.4; }

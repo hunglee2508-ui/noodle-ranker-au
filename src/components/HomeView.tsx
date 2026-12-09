@@ -98,16 +98,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
         <span><b>{t('Holding a packet?')}</b><small>{t('Scan the barcode to see its score and the cheapest shop.')}</small></span>
       </button>
 
-      <section>
-        <h2 className="home-title">{t('What are you craving?')}</h2>
-        <div className="cravings">
-          {MOODS.map((m) => (
-            <button key={m.id} className={`crave t-${m.id}`} onClick={() => onMood(m.id)}>
-              <span>{m.emoji}</span>{t(m.label)}
-            </button>
-          ))}
-        </div>
-      </section>
+      {/* Cravings live on the Explore tab now, to keep Home short. */}
 
       {notw && (
         <section>

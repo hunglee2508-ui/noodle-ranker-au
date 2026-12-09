@@ -110,6 +110,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
                     {!r.inStock && <em className="pc-out">{t('Sold out')}</em>}
                     {(() => { const tr = trend(r.store, r.perPack); return tr ? <em className={`pc-trend ${tr.up ? 'up' : 'down'}`}>{tr.text}</em> : null; })()}
                     {r.mine && <em className="pc-you">{t('You, {x}', { x: r.mine.slice(5).split('-').reverse().join('/') })}</em>}
+                    {r.seenBy != null && <em className="pc-seen">👀 {t('seen in store')}</em>}
                     {!r.mine && r.checked && <em className={`pc-when ${seenAgo(r.checked).old ? 'old' : ''}`}>{seenAgo(r.checked).text}</em>}
                   </small>
                   <span className="pc-bar"><i style={{ width: `${high ? Math.max(8, (r.perPack / high) * 100) : 0}%` }} /></span>
@@ -216,7 +217,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             <button className="chip" onClick={() => setOpen(false)}>{t('Cancel')}</button>
             <button className="fc-btn" onClick={save} disabled={!(Number(price) > 0)}>{t('Save price')}</button>
           </div>
-          <small>{t('Saved on this phone only.')}</small>
+          <small>{(me.user ? t('Shared with everyone, so they see shelf prices too.') : t('Saved on this phone only. Sign in to share it with everyone.'))}</small>
         </div>
       )}
     </section>
