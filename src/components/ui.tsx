@@ -1,5 +1,5 @@
 import { t } from '../i18n';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
 const HUES = ['#D7261E', '#1B1A55', '#E86A10', '#1E7F4F', '#7B2CBF', '#0B6E99', '#B5179E', '#8C5A00'];
@@ -60,6 +60,24 @@ export function HeatMeter({ level, compact = false }: { level: number; compact?:
         {[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= lv ? `on h${lv}` : ''} />)}
       </span>
       {!compact && <b>{t(HEAT_LABELS[lv])}</b>}
+    </span>
+  );
+}
+
+/* ---------- Search hint that rolls through ideas, like the big delivery apps ---------- */
+const HINTS = ['Shin Ramyun', 'Buldak', 'Mi Goreng', 'cheesy ramen', 'tom yum', 'under $1', '짜장면', '红烧牛肉面', 'Mì Hảo Hảo', 'spicy'];
+
+export function RollingHint({ lead }: { lead: string }) {
+  const [i, setI] = useState(0);
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const id = window.setInterval(() => setI((x) => (x + 1) % HINTS.length), 2200);
+    return () => window.clearInterval(id);
+  }, []);
+  return (
+    <span className="roll-hint">
+      <span>{lead}</span>
+      <span className="roll-word-box"><span key={i} className="roll-word">{HINTS[i]}</span></span>
     </span>
   );
 }

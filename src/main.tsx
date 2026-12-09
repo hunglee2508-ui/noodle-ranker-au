@@ -18,6 +18,14 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 );
 
+// Fade out the opening animation once the app has drawn, but show it for at least ~1s.
+{
+  const splash = document.getElementById('splash');
+  const hide = () => { splash?.classList.add('gone'); window.setTimeout(() => splash?.remove(), 450); };
+  // performance.now() counts from when the page started opening.
+  requestAnimationFrame(() => window.setTimeout(hide, Math.max(150, 1100 - performance.now())));
+}
+
 // Offline/installable support. Fails quietly where service workers aren't allowed (e.g. sandboxed previews).
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   window.addEventListener('load', () => {

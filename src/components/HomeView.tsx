@@ -8,6 +8,7 @@ import { storeName } from '../stores';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, ScoreBadge } from './ui';
 import { WeekVote, useVote } from './Social';
+import { ShopByStore } from './Stores';
 import photosData from '../data/photos.json';
 const photoOf = photosData as Record<string, string>;
 
@@ -89,6 +90,8 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
           ))}
         </ol>
       </section>
+
+      <ShopByStore scored={scored} specials={specials} onOpenRanked={onOpenRanked} />
 
       <button className="scan-cta" onClick={onScan}>
         <span aria-hidden="true">📷</span>

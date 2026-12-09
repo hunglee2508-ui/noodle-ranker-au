@@ -4,7 +4,7 @@ import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
 import { fuzzyMatch, haystack, suggest } from './search';
-import { BadgeCelebration, DealAlerts, CompareTray, OfflineScans } from './components/Extras';
+import { BadgeCelebration, DealAlerts, CompareTray, OfflineScans, DealsPopup } from './components/Extras';
 import { SharedListSheet } from './components/Community';
 import { ProfileSheet, InstallGuide } from './components/Social';
 import Welcome from './components/Welcome';
@@ -13,7 +13,7 @@ import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
 import NoodleCard from './components/NoodleCard';
-import { HEAT_LABELS } from './components/ui';
+import { HEAT_LABELS, RollingHint } from './components/ui';
 import DetailSheet from './components/DetailSheet';
 const ScatterView = lazy(() => import('./components/ScatterView'));
 const ShopsView = lazy(() => import('./components/ShopsView'));
@@ -241,7 +241,7 @@ export default function App() {
           </div>
           <button className="hero-search" onClick={() => go('explore')}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-            {t('Find a noodle, brand or flavour')}
+            <RollingHint lead={t('Search')} />
           </button>
         </header>
       ) : (
@@ -337,8 +337,12 @@ export default function App() {
 
       {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); clearDeep(); }} />}
       {profile && <ProfileSheet id={profile} onOpenRanked={(id) => { setProfile(null); openRanked(id); }} onClose={() => { setProfile(null); clearDeep(); }} />}
-      {!arrivedByLink && welcomeSeen && <InstallGuide />}
+      {(arrivedByLink || welcomeSeen) && <InstallGuide fromLink={arrivedByLink} />}
       <FloatingTimer />
+      {!arrivedByLink && welcomeSeen && view === 'home' && (
+        <DealsPopup specials={specials} scored={scored} onOpenRanked={openRanked}
+          onSeeAll={() => { go('noodles'); setSub('ranked'); setSpecialsOnly(true); }} />
+      )}
       <OfflineScans scored={scored} onOpen={(p) => (p.rankedId ? openRanked(p.rankedId) : setScanPick(p))} />
       {!arrivedByLink && <Welcome />}
       <CompareTray scored={scored} onOpenRanked={openRanked} />

@@ -275,7 +275,7 @@ export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClos
 /* ---------- Install guide ---------- */
 interface BIPEvent extends Event { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> }
 
-export function InstallGuide() {
+export function InstallGuide({ fromLink = false }: { fromLink?: boolean }) {
   const [bip, setBip] = useState<BIPEvent | null>(null);
   const [show, setShow] = useState(false);
   const standalone = typeof window !== 'undefined' && (matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true);
@@ -288,7 +288,8 @@ export function InstallGuide() {
     // Show after a couple of visits, not on the very first, and at most once a fortnight.
     let visits = 0;
     try { visits = Number(localStorage.getItem('noodle-visits') ?? 0) + 1; localStorage.setItem('noodle-visits', String(visits)); } catch { /* ignore */ }
-    const t0 = window.setTimeout(() => { if (visits >= 2 && Date.now() - seen() > 14 * 86400_000) setShow(true); }, 6000);
+    // Someone opened a shared link: offer the app after they've had a look. Otherwise from the 2nd visit, once a fortnight.
+    const t0 = window.setTimeout(() => { if (fromLink || (visits >= 2 && Date.now() - seen() > 14 * 86400_000)) setShow(true); }, fromLink ? 4000 : 6000);
     return () => { window.removeEventListener('beforeinstallprompt', onBip); window.clearTimeout(t0); };
   }, []);
   if (standalone || !show || (!ios && !bip)) return null;
@@ -297,7 +298,7 @@ export function InstallGuide() {
     <div className="install" role="dialog" aria-label={t('Install the app')}>
       <img src="/icons/icon-192.png" alt="" />
       <div>
-        <b>{t('Put Noodle Ranker on your home screen')}</b>
+        <b>{fromLink ? t('Get the Noodle Ranker app, free') : t('Put Noodle Ranker on your home screen')}</b>
         {ios
           ? (() => { const [a, b] = t('Tap {icon} Share at the bottom of Safari, then Add to Home Screen.').split('{icon}'); return <small>{a}<span className="ios-share" aria-label={t('Share')}>⬆︎</span>{b}</small>; })()
           : <small>{t('Opens full screen, works offline, and can buzz you when your noodles are on special.')}</small>}

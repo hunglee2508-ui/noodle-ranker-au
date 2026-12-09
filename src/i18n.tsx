@@ -83,6 +83,31 @@ const zh: Dict = {
   'Search: kang shi fu, buldak, cheese': '搜索：康师傅、火鸡面、芝士', '{x} picks': '{x}推荐',
   Chinese: '中式', Korean: '韩式', Spicy: '辣', Cheesy: '芝士', Japanese: '日式', 'Thai & tom yum': '泰式冬阴功', 'Mi goreng': '印尼炒面', Soupy: '汤面', 'Under $1': '$1 以下',
   // Added: social, cook, push, filters
+    '1 noodle on special right now': '现在有 1 款泡面特价',
+    'Shopping at…?': '今天去哪家买？',
+    'Pick a shop to see its noodles and deals.': '选一家店，看看那里的泡面和特价。',
+    'Korean grocer': '韩国超市',
+    'Asian supermarket': '亚洲超市',
+    'Thai & Asian grocer': '泰国及亚洲杂货店',
+    'Asian grocer': '亚洲杂货店',
+    'Supermarket': '超市',
+    'On the shelf, no online price': '店里有，网上没价格',
+    '{n} noodles': '{n} 款泡面',
+    'Deals here this week': '本周这里的特价',
+    'Best noodles here': '这里最好的泡面',
+    'Show all {n}': '显示全部 {n} 款',
+    'Also on the shelf': '店里还有',
+    'Sold here, but the shop has no online prices. Check in store.': '这家店有卖，但网上没有价格，请到店查看。',
+    'No noodles listed for this shop yet.': '这家店暂时还没有泡面信息。',
+    'Search': '搜索',
+    "This week's deals": '本周特价',
+    "This week's noodle deals": '本周泡面特价',
+    '{n} noodles on special right now': '现在有 {n} 款泡面特价',
+    'You saved this': '你收藏过',
+    'See all deals': '查看全部特价',
+    'Get the Noodle Ranker app, free': '免费获取 Noodle Ranker 应用',
+    'Scan to see prices & where to buy': '扫码看价格和哪里买',
+    'Google sign-in does not work inside Instagram or other app browsers. Tap ⋯ and choose Open in browser, or sign up with email below.': '在 Instagram 等应用内浏览器里无法用 Google 登录。点 ⋯ 选「在浏览器中打开」，或在下面用邮箱注册。',
     'packet': '袋装',
     'bowl': '碗装',
     'cup': '杯装',
@@ -537,6 +562,31 @@ const vi: Dict = {
   'Search: kang shi fu, buldak, cheese': 'Tìm: kang shi fu, buldak, phô mai', '{x} picks': 'Gợi ý {x}',
   Chinese: 'Trung Quốc', Korean: 'Hàn Quốc', Spicy: 'Cay', Cheesy: 'Phô mai', Japanese: 'Nhật Bản', 'Thai & tom yum': 'Thái & tom yum', 'Mi goreng': 'Mì xào', Soupy: 'Có nước', 'Under $1': 'Dưới $1',
   // Added: social, cook, push, filters
+    '1 noodle on special right now': 'Đang có 1 loại mì giảm giá',
+    'Shopping at…?': 'Hôm nay mua ở đâu?',
+    'Pick a shop to see its noodles and deals.': 'Chọn một cửa hàng để xem mì và khuyến mãi ở đó.',
+    'Korean grocer': 'Tiệm Hàn Quốc',
+    'Asian supermarket': 'Siêu thị châu Á',
+    'Thai & Asian grocer': 'Tiệm Thái & châu Á',
+    'Asian grocer': 'Tiệm châu Á',
+    'Supermarket': 'Siêu thị',
+    'On the shelf, no online price': 'Có ở tiệm, chưa có giá online',
+    '{n} noodles': '{n} loại mì',
+    'Deals here this week': 'Khuyến mãi tuần này ở đây',
+    'Best noodles here': 'Mì ngon nhất ở đây',
+    'Show all {n}': 'Xem hết {n}',
+    'Also on the shelf': 'Cũng có trên kệ',
+    'Sold here, but the shop has no online prices. Check in store.': 'Có bán ở đây nhưng tiệm không có giá online. Xem tại tiệm nhé.',
+    'No noodles listed for this shop yet.': 'Chưa có mì nào cho cửa hàng này.',
+    'Search': 'Tìm',
+    "This week's deals": 'Khuyến mãi tuần này',
+    "This week's noodle deals": 'Mì khuyến mãi tuần này',
+    '{n} noodles on special right now': 'Đang có {n} loại mì giảm giá',
+    'You saved this': 'Bạn đã lưu',
+    'See all deals': 'Xem tất cả khuyến mãi',
+    'Get the Noodle Ranker app, free': 'Tải app Noodle Ranker miễn phí',
+    'Scan to see prices & where to buy': 'Quét để xem giá và nơi bán',
+    'Google sign-in does not work inside Instagram or other app browsers. Tap ⋯ and choose Open in browser, or sign up with email below.': 'Không đăng nhập Google được trong trình duyệt của Instagram hay app khác. Bấm ⋯ rồi chọn Mở bằng trình duyệt, hoặc đăng ký bằng email bên dưới.',
     'packet': 'gói',
     'bowl': 'tô',
     'cup': 'ly',
@@ -991,6 +1041,31 @@ const ko: Dict = {
   'Search: kang shi fu, buldak, cheese': '검색: 캉스푸, 불닭, 치즈', '{x} picks': '{x} 추천',
   Chinese: '중국', Korean: '한국', Spicy: '매운맛', Cheesy: '치즈', Japanese: '일본', 'Thai & tom yum': '태국 똠얌', 'Mi goreng': '미고렝', Soupy: '국물', 'Under $1': '$1 이하',
   // Added: social, cook, push, filters
+    '1 noodle on special right now': '지금 할인 중인 라면 1개',
+    'Shopping at…?': '오늘 어디서 장 봐요?',
+    'Pick a shop to see its noodles and deals.': '가게를 골라 거기 라면과 할인을 확인하세요.',
+    'Korean grocer': '한국 마트',
+    'Asian supermarket': '아시안 마트',
+    'Thai & Asian grocer': '태국·아시안 마트',
+    'Asian grocer': '아시안 식료품점',
+    'Supermarket': '슈퍼마켓',
+    'On the shelf, no online price': '매장에 있음, 온라인 가격 없음',
+    '{n} noodles': '라면 {n}개',
+    'Deals here this week': '이번 주 이 가게 할인',
+    'Best noodles here': '여기서 제일 좋은 라면',
+    'Show all {n}': '{n}개 모두 보기',
+    'Also on the shelf': '매장에 더 있어요',
+    'Sold here, but the shop has no online prices. Check in store.': '여기서 팔지만 온라인 가격은 없어요. 매장에서 확인하세요.',
+    'No noodles listed for this shop yet.': '아직 이 가게에 등록된 라면이 없어요.',
+    'Search': '검색',
+    "This week's deals": '이번 주 할인',
+    "This week's noodle deals": '이번 주 라면 할인',
+    '{n} noodles on special right now': '지금 할인 중인 라면 {n}개',
+    'You saved this': '저장한 라면',
+    'See all deals': '할인 전체 보기',
+    'Get the Noodle Ranker app, free': 'Noodle Ranker 앱 무료로 받기',
+    'Scan to see prices & where to buy': '스캔해서 가격과 파는 곳 보기',
+    'Google sign-in does not work inside Instagram or other app browsers. Tap ⋯ and choose Open in browser, or sign up with email below.': "인스타그램 같은 앱 안 브라우저에서는 구글 로그인이 안 돼요. ⋯ 를 눌러 '브라우저에서 열기'를 선택하거나 아래에서 이메일로 가입하세요.",
     'packet': '봉지',
     'bowl': '용기',
     'cup': '컵',
@@ -1397,6 +1472,12 @@ export function rt(en: string): string {
   return current === 'en' ? en : RECIPE_TR[en]?.[current] ?? en;
 }
 
+const LANG_FONTS: Partial<Record<Lang, string>> = {
+  zh: 'family=ZCOOL+QingKe+HuangYou&family=Noto+Sans+SC:wght@400;700;900',
+  ko: 'family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700;900',
+  vi: 'family=Be+Vietnam+Pro:wght@400;600;700;800;900',
+};
+
 const Ctx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({ lang: current, setLang: () => {} });
 
 export function LangProvider({ children }: { children: ReactNode }) {
@@ -1406,6 +1487,14 @@ export function LangProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
     try { localStorage.setItem('noodle-lang', lang); } catch { /* ignore */ }
+    // Load this language's heading and body fonts only when someone picks it.
+    const fam = LANG_FONTS[lang];
+    if (fam && !document.getElementById(`font-${lang}`)) {
+      const l = document.createElement('link');
+      l.id = `font-${lang}`; l.rel = 'stylesheet';
+      l.href = `https://fonts.googleapis.com/css2?${fam}&display=swap`;
+      document.head.appendChild(l);
+    }
   }, [lang]);
   return <Ctx.Provider value={{ lang, setLang: setLangState }}>{children}</Ctx.Provider>;
 }

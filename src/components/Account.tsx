@@ -77,11 +77,16 @@ export function GoogleButton({ onDone }: { onDone?: () => void }) {
         },
       });
       const dark = document.documentElement.dataset.look === 'dark' || (document.documentElement.dataset.look !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-      window.google.accounts.id.renderButton(box.current, { theme: dark ? 'filled_black' : 'outline', size: 'large', shape: 'pill', text: 'continue_with', width: Math.min(360, box.current.clientWidth || 320) });
+      window.google.accounts.id.renderButton(box.current, { theme: dark ? 'filled_black' : 'outline', size: 'large', shape: 'pill', text: 'continue_with', width: Math.max(200, Math.min(360, Math.floor(box.current.getBoundingClientRect().width) || 260)) });
       setReady(true);
     });
     return () => { live = false; };
   }, []);
+  // Instagram, Facebook, TikTok etc. open links in their own browser, where Google blocks sign-in.
+  const inApp = /Instagram|FBAN|FBAV|TikTok|musical_ly|Line\/|KAKAOTALK|Snapchat/i.test(navigator.userAgent);
+  if (inApp) {
+    return <p className="inapp-note">{t('Google sign-in does not work inside Instagram or other app browsers. Tap ⋯ and choose Open in browser, or sign up with email below.')}</p>;
+  }
   return (
     <div className={`google-wrap ${ready ? 'on' : ''}`}>
       <div ref={box} className="google-btn" />

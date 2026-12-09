@@ -26,7 +26,7 @@ export default function CardDeck<T>({
   const start = useRef<number | null>(null);
   const n = items.length;
 
-  useEffect(() => { setI(0); }, [items]);
+  useEffect(() => { setI(0); pausedUntil.current = 0; }, [items]);
 
   const go = (dir: 'right' | 'left') => {
     if (n < 2 || leaving) return;
@@ -43,7 +43,7 @@ export default function CardDeck<T>({
   useEffect(() => {
     const el = box.current;
     if (!el) return;
-    const io = new IntersectionObserver(([e]) => { visible.current = e.isIntersecting; }, { threshold: 0.5 });
+    const io = new IntersectionObserver(([e]) => { visible.current = e.isIntersecting; }, { threshold: 0.15 });
     io.observe(el);
     if (reduceMotion || n < 2) return () => io.disconnect();
     const timer = window.setInterval(() => {
@@ -51,7 +51,7 @@ export default function CardDeck<T>({
     }, interval);
     return () => { io.disconnect(); window.clearInterval(timer); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [n, interval]);
+  }, [n, interval, items]);
 
   if (!n) return null;
 

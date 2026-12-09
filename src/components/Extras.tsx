@@ -4,9 +4,12 @@ import type { ScoredNoodle } from '../types';
 import { syncWatch } from '../push';
 import { useMe, resolvePick, badgesFor } from '../me';
 import { products, searchPicks, type Pick } from '../picks';
+import { priceBoard } from '../prices';
 import { resolveQueue, queued, setQueue, type QueuedScan } from '../scancache';
 import { Thumb, ScoreBadge } from './ui';
 import { reduceMotion } from '../motion';
+import photosData from '../data/photos.json';
+const photoOf = photosData as Record<string, string>;
 
 /* ---------- Confetti when a new badge is earned ---------- */
 const SEEN = 'noodle-badges-seen';
@@ -181,6 +184,62 @@ export function OfflineScans({ scored, onOpen }: { scored: ScoredNoodle[]; onOpe
         })}
       </ul>
       <button className="install-x" onClick={clear} aria-label={t('Close')}>×</button>
+    </div>
+  );
+}
+
+/* ---------- Once-a-week "this week's deals" pop-up for people who already know the app ---------- */
+interface WeekSpecials { updated: string; items: { id: string; store: string; price_aud: number; count: number }[] }
+
+export function DealsPopup({ specials, scored, onOpenRanked, onSeeAll }: {
+  specials: WeekSpecials | null; scored: ScoredNoodle[]; onOpenRanked: (id: string) => void; onSeeAll: () => void;
+}) {
+  const me = useMe();
+  const [closed, setClosed] = useState(false);
+  const seenKey = 'noodle-deals-popup-seen';
+  const lastSeen = (() => { try { return localStorage.getItem(seenKey); } catch { return null; } })();
+  // This week's flyer specials plus shop listings marked on special, one entry per noodle.
+  const { picks, count } = useMemo(() => {
+    if (!specials) return { picks: [], count: 0 };
+    const mine = new Set([...me.favs, ...me.list].filter((k) => k.startsWith('r-')).map((k) => k.slice(2)));
+    const flyer = new Map(specials.items.filter((i) => i.price_aud > 0).map((i) => [i.id, { store: i.store, per: i.price_aud / i.count }]));
+    const all: { n: ScoredNoodle; store: string; per: number; saved: boolean }[] = [];
+    for (const n of scored) {
+      const f = flyer.get(n.id);
+      const row = f ? null : priceBoard(n, me.prices).rows.find((r) => r.deal);
+      if (f) all.push({ n, store: f.store, per: f.per, saved: mine.has(n.id) });
+      else if (row) all.push({ n, store: row.store, per: row.perPack, saved: mine.has(n.id) });
+    }
+    all.sort((a, b) => Number(b.saved) - Number(a.saved) || (b.n.scores.overall ?? 0) - (a.n.scores.overall ?? 0));
+    return { picks: all.slice(0, 3), count: all.length };
+  }, [specials, scored, me.favs, me.list, me.prices]);
+  if (closed || !specials || lastSeen === specials.updated || picks.length === 0) return null;
+  const close = () => { setClosed(true); try { localStorage.setItem(seenKey, specials.updated); } catch { /* ignore */ } };
+  return (
+    <div className="sheet-backdrop deals-pop-back" onClick={close}>
+      <div className="deals-pop" role="dialog" aria-label={t("This week's deals")} onClick={(e) => e.stopPropagation()}>
+        <div className="deals-pop-top">
+          <span aria-hidden="true">🔥</span>
+          <h2>{t("This week's noodle deals")}</h2>
+          <p>{count === 1 ? t('1 noodle on special right now') : t('{n} noodles on special right now', { n: count })}</p>
+        </div>
+        <ul>
+          {picks.map(({ n, store, per, saved }) => (
+            <li key={n.id}>
+              <button onClick={() => { close(); onOpenRanked(n.id); }}>
+                <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="alt-thumb" />
+                <span className="tp-body">
+                  <small>{saved ? `❤️ ${t('You saved this')}` : n.brand.replace(/\s*\(.*\)/, '')}</small>
+                  <b>{n.name.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '')}</b>
+                  <em>${per.toFixed(2)} {t('a pack')} · {store}</em>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ul>
+        <button className="fc-btn wide" onClick={() => { close(); onSeeAll(); }}>{t('See all deals')}</button>
+        <button className="deals-pop-x" onClick={close} aria-label={t('Close')}>×</button>
+      </div>
     </div>
   );
 }

@@ -3,6 +3,7 @@ import { useState } from 'react';
 import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
 import { postBowl } from './Social';
+import qrcode from 'qrcode-generator';
 
 /* ---------- Share card: a story-sized image of one noodle ---------- */
 
@@ -16,21 +17,41 @@ function loadImg(src: string): Promise<HTMLImageElement | null> {
   });
 }
 
+/** Shop photos can't be drawn onto a canvas directly, so fetch them through our own server. */
+const viaProxy = (src: string) => (src.startsWith('http') && !src.startsWith(location.origin) ? `/api/img?u=${encodeURIComponent(src)}` : src);
+
+/** Word wrap that also breaks Chinese/Korean text, which has no spaces. */
 function wrap(ctx: CanvasRenderingContext2D, text: string, x: number, y: number, maxW: number, lh: number, maxLines: number) {
-  const words = text.split(/\s+/);
+  const tokens = text.match(/[　-鿿가-힯]|[^\s　-鿿가-힯]+\s*|\s+/g) ?? [text];
+  const lines: string[] = [];
   let line = '';
-  let lines = 0;
-  for (const w of words) {
-    const test = line ? `${line} ${w}` : w;
-    if (ctx.measureText(test).width > maxW && line) {
-      ctx.fillText(line, x, y + lines * lh);
-      line = w;
-      if (++lines >= maxLines - 1) break;
-    } else line = test;
+  for (const tok of tokens) {
+    const test = line + tok;
+    if (ctx.measureText(test.trimEnd()).width > maxW && line.trim()) { lines.push(line.trimEnd()); line = tok.trimStart(); }
+    else line = test;
   }
-  ctx.fillText(line, x, y + lines * lh);
-  return lines + 1;
+  if (line.trim()) lines.push(line.trimEnd());
+  const shown = lines.slice(0, maxLines);
+  if (lines.length > maxLines) {
+    let last = shown[maxLines - 1];
+    while (last.length > 1 && ctx.measureText(last + '…').width > maxW) last = last.slice(0, -1);
+    shown[maxLines - 1] = last + '…';
+  }
+  shown.forEach((l, k) => ctx.fillText(l, x, y + k * lh));
+  return shown.length;
 }
+
+/** A QR code that opens this noodle in the app, drawn with the canvas. */
+function drawQr(ctx: CanvasRenderingContext2D, url: string, x: number, y: number, size: number) {
+  const q = qrcode(0, 'M');
+  q.addData(url); q.make();
+  const n = q.getModuleCount(), cell = size / n;
+  ctx.fillStyle = '#fff'; ctx.fillRect(x - 14, y - 14, size + 28, size + 28);
+  ctx.fillStyle = '#1B1A55';
+  for (let r = 0; r < n; r++) for (let c2 = 0; c2 < n; c2++) if (q.isDark(r, c2)) ctx.fillRect(x + c2 * cell, y + r * cell, Math.ceil(cell), Math.ceil(cell));
+}
+
+const linkFor = (p: Pick) => (p.key.startsWith('r-') ? `${location.origin}/n/${p.key.slice(2)}` : location.origin);
 
 export async function makeShareCard(p: Pick): Promise<Blob | null> {
   const W = 1080, H = 1920;
@@ -38,45 +59,52 @@ export async function makeShareCard(p: Pick): Promise<Blob | null> {
   c.width = W; c.height = H;
   const ctx = c.getContext('2d')!;
   await document.fonts?.ready;
-  // packet yellow + red top with tear seal
+  const cjk = '"Noto Sans SC", "Noto Sans KR", "PingFang SC", "Apple SD Gothic Neo", sans-serif';
+  // packet yellow + red top with a wavy noodle edge
   ctx.fillStyle = '#FFD23F'; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = '#D7261E'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W, 0); ctx.lineTo(W, 380);
-  for (let x = W; x >= 0; x -= 40) { ctx.lineTo(x, 380); ctx.lineTo(x - 20, 410); }
-  ctx.lineTo(0, 380); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = '#D7261E'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W, 0); ctx.lineTo(W, 390);
+  for (let x = W; x > -60; x -= 60) ctx.quadraticCurveTo(x - 15, 420, x - 30, 390), ctx.quadraticCurveTo(x - 45, 360, x - 60, 390);
+  ctx.lineTo(0, 0); ctx.closePath(); ctx.fill();
   ctx.fillStyle = '#FFD23F'; ctx.font = '120px "Dela Gothic One", sans-serif';
   ctx.fillText('Noodle', 70, 170); ctx.fillText('Ranker', 70, 300);
-  ctx.fillStyle = '#fff'; ctx.font = '700 40px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#fff'; ctx.font = `700 40px "Plus Jakarta Sans", ${cjk}`;
   ctx.fillText(t("Tonight's noodle:"), 70, 360);
   // white sticker card
-  const x0 = 70, y0 = 480, cw = W - 140, ch = 1240;
+  const x0 = 70, y0 = 470, cw = W - 140, ch = 1100;
   ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.roundRect(x0 + 16, y0 + 16, cw, ch, 48); ctx.fill();
   ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(x0, y0, cw, ch, 48); ctx.fill();
   ctx.strokeStyle = '#1B1A55'; ctx.lineWidth = 8; ctx.stroke();
-  const img = p.image ? await loadImg(p.image) : null;
+  const img = p.image ? (await loadImg(viaProxy(p.image))) : null;
   if (img) {
-    const box = 620, s = Math.min(box / img.width, box / img.height);
+    const box = 560, s = Math.min(box / img.width, box / img.height);
     ctx.drawImage(img, x0 + (cw - img.width * s) / 2, y0 + 40, img.width * s, img.height * s);
   } else {
-    ctx.font = '300px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('🍜', W / 2, y0 + 440); ctx.textAlign = 'left';
+    ctx.font = '280px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('🍜', W / 2, y0 + 400); ctx.textAlign = 'left';
   }
-  let y = y0 + 760;
-  ctx.fillStyle = '#4b4a7a'; ctx.font = '700 40px "Plus Jakarta Sans", sans-serif'; ctx.fillText(p.brand.toUpperCase(), x0 + 50, y);
-  ctx.fillStyle = '#1B1A55'; ctx.font = '64px "Dela Gothic One", sans-serif';
-  // Name below the brand; the price goes one clear line under its last line.
-  const nameTop = y + 90;
-  const nameLines = wrap(ctx, p.name, x0 + 50, nameTop, cw - 100, 76, 3);
-  y = nameTop + (nameLines - 1) * 76 + 96;
-  ctx.fillStyle = '#D7261E'; ctx.font = '800 60px "Plus Jakarta Sans", sans-serif';
-  if (p.price != null) ctx.fillText(`$${p.price.toFixed(2)} ${t('a pack')}${p.store ? ` ${t('at {x}', { x: p.store })}` : ''}`, x0 + 50, y);
   if (p.score != null) {
     ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.arc(x0 + cw - 110, y0 + 110, 80, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#FFD23F'; ctx.font = '72px "Dela Gothic One", sans-serif'; ctx.textAlign = 'center';
     ctx.fillText(String(p.score), x0 + cw - 110, y0 + 135); ctx.textAlign = 'left';
   }
-  ctx.fillStyle = '#1B1A55'; ctx.font = '700 44px "Plus Jakarta Sans", sans-serif';
-  wrap(ctx, `🍳 ${t('Make it:')} ${rt(p.recipe.title)}`, x0 + 50, y + 90, cw - 100, 56, 2);
-  ctx.font = '700 40px "Plus Jakarta Sans", sans-serif';
-  ctx.fillText('noodle-ranker-au.pages.dev', 70, H - 90);
+  const tx = x0 + 50, tw = cw - 100;
+  let y = y0 + 680;
+  ctx.fillStyle = '#4b4a7a'; ctx.font = `700 38px "Plus Jakarta Sans", ${cjk}`;
+  wrap(ctx, p.brand.replace(/\s*\(.*\)/, '').toUpperCase(), tx, y, tw, 46, 1);
+  ctx.fillStyle = '#1B1A55'; ctx.font = `62px "Dela Gothic One", ${cjk}`;
+  const name = p.name.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '');
+  const nameLines = wrap(ctx, name, tx, y + 84, tw, 74, 2);
+  y = y + 84 + (nameLines - 1) * 74 + 88;
+  ctx.fillStyle = '#D7261E'; ctx.font = `800 54px "Plus Jakarta Sans", ${cjk}`;
+  if (p.price != null) { wrap(ctx, `$${p.price.toFixed(2)} ${t('a pack')}${p.store ? ` ${t('at {x}', { x: p.store })}` : ''}`, tx, y, tw, 62, 1); y += 84; }
+  ctx.fillStyle = '#1B1A55'; ctx.font = `700 40px "Plus Jakarta Sans", ${cjk}`;
+  wrap(ctx, `🍳 ${t('Make it:')} ${rt(p.recipe.title)}`, tx, y, tw, 52, 2);
+  // Footer: QR code that opens this noodle, plus the address
+  const qr = 210, qx = W - 70 - qr, qy = H - 70 - qr;
+  drawQr(ctx, linkFor(p), qx, qy, qr);
+  ctx.fillStyle = '#1B1A55'; ctx.font = `800 44px "Plus Jakarta Sans", ${cjk}`;
+  wrap(ctx, t('Scan to see prices & where to buy'), 70, H - 190, qx - 110, 54, 2);
+  ctx.font = '700 36px "Plus Jakarta Sans", sans-serif';
+  ctx.fillText('noodle-ranker-au.pages.dev', 70, H - 74);
   return new Promise((resolve) => {
     try { c.toBlob((b) => resolve(b), 'image/png'); } catch { resolve(null); }
   });
@@ -91,7 +119,7 @@ async function shareNoodle(p: Pick) {
   if (!blob) return;
   const file = new File([blob], `${p.brand}-${p.name}`.replace(/[^\w-]+/g, '-').slice(0, 60) + '.png', { type: 'image/png' });
   // Ranked noodles get their own link, which shows a preview card in chat apps.
-  const url = p.key.startsWith('r-') ? `${location.origin}/n/${p.key.slice(2)}` : location.origin;
+  const url = linkFor(p);
   const text = `${t('{x} - found on Noodle Ranker', { x: `${p.brand} ${p.name}` })} ${url}`;
   if (navigator.canShare?.({ files: [file] })) {
     try { await navigator.share({ files: [file], text }); return; } catch { /* cancelled */ return; }
