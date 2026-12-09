@@ -1,0 +1,1185 @@
+[
+  {
+    "id": "nongshim-shin-ramyun",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面",
+      "vi": "Mì Shin Ramyun",
+      "ko": "신라면"
+    }
+  },
+  {
+    "id": "nongshim-shin-ramyun-black",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 黑",
+      "vi": "Mì Shin Ramyun Black",
+      "ko": "신라면 블랙"
+    }
+  },
+  {
+    "id": "nongshim-neoguri",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "浣熊 辣味海鲜乌冬面",
+      "vi": "Mì Neoguri hải sản cay",
+      "ko": "너구리 얼큰한맛"
+    }
+  },
+  {
+    "id": "nongshim-chapagetti",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "炸酱面",
+      "vi": "Mì tương đen Chapagetti",
+      "ko": "짜파게티"
+    }
+  },
+  {
+    "id": "nongshim-ansungtangmyun",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "安城汤面",
+      "vi": "Mì Ansungtangmyun",
+      "ko": "안성탕면"
+    }
+  },
+  {
+    "id": "nongshim-kimchi-ramyun",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "泡菜拉面",
+      "vi": "Mì kim chi",
+      "ko": "김치라면"
+    }
+  },
+  {
+    "id": "nongshim-soon-veggie-ramyun",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "素菜拉面",
+      "vi": "Mì chay Soon Veggie",
+      "ko": "순 베지라면"
+    }
+  },
+  {
+    "id": "samyang-buldak-hot-chicken",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "火鸡面 原味",
+      "vi": "Mì gà cay Buldak vị truyền thống",
+      "ko": "불닭볶음면"
+    }
+  },
+  {
+    "id": "samyang-buldak-2x-spicy",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "两倍辣火鸡面",
+      "vi": "Mì gà cay Buldak cay gấp đôi",
+      "ko": "핵불닭볶음면"
+    }
+  },
+  {
+    "id": "samyang-buldak-carbonara",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "卡邦尼火鸡面",
+      "vi": "Mì gà cay Buldak vị carbonara",
+      "ko": "까르보불닭볶음면"
+    }
+  },
+  {
+    "id": "samyang-buldak-cheese",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "芝士火鸡面",
+      "vi": "Mì gà cay Buldak vị phô mai",
+      "ko": "치즈불닭볶음면"
+    }
+  },
+  {
+    "id": "samyang-ramen-original",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "三养拉面 辣味",
+      "vi": "Mì Samyang vị cay",
+      "ko": "삼양라면 매운맛"
+    }
+  },
+  {
+    "id": "ottogi-jin-ramen-mild",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "金拉面 原味",
+      "vi": "Mì Jin Ramen vị dịu",
+      "ko": "진라면 순한맛"
+    }
+  },
+  {
+    "id": "ottogi-jin-ramen-hot",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "金拉面 辣味",
+      "vi": "Mì Jin Ramen vị cay",
+      "ko": "진라면 매운맛"
+    }
+  },
+  {
+    "id": "ottogi-yeul-ramen",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "烈拉面",
+      "vi": "Mì Yeul Ramen siêu cay",
+      "ko": "열라면"
+    }
+  },
+  {
+    "id": "ottogi-cheese-ramen",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "芝士拉面",
+      "vi": "Mì phô mai",
+      "ko": "치즈라면"
+    }
+  },
+  {
+    "id": "paldo-bibim-men",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "韩式拌面",
+      "vi": "Mì trộn Bibim Men chua cay",
+      "ko": "비빔면"
+    }
+  },
+  {
+    "id": "paldo-jjajangmen",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "一品炸酱面",
+      "vi": "Mì tương đen Ilpoom Jjajangmen",
+      "ko": "일품짜장면"
+    }
+  },
+  {
+    "id": "indomie-mi-goreng-original",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 原味",
+      "vi": "Mì Goreng vị truyền thống",
+      "ko": "미고랭 오리지널"
+    }
+  },
+  {
+    "id": "indomie-mi-goreng-hot-spicy",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 香辣味",
+      "vi": "Mì Goreng vị cay nồng",
+      "ko": "미고랭 핫앤스파이시"
+    }
+  },
+  {
+    "id": "indomie-mi-goreng-bbq-chicken",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 烧烤鸡味",
+      "vi": "Mì Goreng vị gà nướng BBQ",
+      "ko": "미고랭 바비큐 치킨"
+    }
+  },
+  {
+    "id": "indomie-mi-goreng-rendang",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 仁当牛肉味",
+      "vi": "Mì Goreng vị bò Rendang",
+      "ko": "미고랭 른당"
+    }
+  },
+  {
+    "id": "indomie-soto-mie",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "索多鸡汤面",
+      "vi": "Mì Soto vị gà",
+      "ko": "소토 미"
+    }
+  },
+  {
+    "id": "mi-sedaap-mi-goreng",
+    "brand_i18n": {
+      "zh": "Mi Sedaap",
+      "vi": "Mi Sedaap",
+      "ko": "미세다프"
+    },
+    "name_i18n": {
+      "zh": "捞面 原味",
+      "vi": "Mì Goreng vị truyền thống",
+      "ko": "미고랭"
+    }
+  },
+  {
+    "id": "mama-tom-yum-shrimp-creamy",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "奶油冬阴功虾味面",
+      "vi": "Mì tôm Tom Yum vị kem",
+      "ko": "크리미 새우 똠얌"
+    }
+  },
+  {
+    "id": "mama-pork-flavour",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "猪肉味面",
+      "vi": "Mì vị thịt heo",
+      "ko": "돼지고기맛 라면"
+    }
+  },
+  {
+    "id": "mykuali-penang-white-curry",
+    "brand_i18n": {
+      "zh": "麦可利",
+      "vi": "MyKuali",
+      "ko": "마이쿠알리"
+    },
+    "name_i18n": {
+      "zh": "槟城白咖喱面",
+      "vi": "Mì cà ri trắng Penang",
+      "ko": "페낭 화이트 커리 누들"
+    }
+  },
+  {
+    "id": "mykuali-penang-red-tom-yum-goong",
+    "brand_i18n": {
+      "zh": "麦可利",
+      "vi": "MyKuali",
+      "ko": "마이쿠알리"
+    },
+    "name_i18n": {
+      "zh": "槟城红冬阴功面",
+      "vi": "Mì Tom Yum Goong đỏ Penang",
+      "ko": "페낭 레드 똠얌꿍 누들"
+    }
+  },
+  {
+    "id": "prima-taste-singapore-laksa-la-mian",
+    "brand_i18n": {
+      "zh": "百胜厨",
+      "vi": "Prima Taste",
+      "ko": "프리마 테이스트"
+    },
+    "name_i18n": {
+      "zh": "新加坡叻沙拉面",
+      "vi": "Mì Laksa Singapore",
+      "ko": "싱가포르 락사 라미엔"
+    }
+  },
+  {
+    "id": "nissin-demae-ramen-sesame-oil",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 麻油味",
+      "vi": "Mì Demae Ramen vị dầu mè",
+      "ko": "데마에 라멘 참기름맛"
+    }
+  },
+  {
+    "id": "nissin-cup-noodles-chicken",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 鸡肉味",
+      "vi": "Mì ly Cup Noodles vị gà",
+      "ko": "컵누들 치킨맛"
+    }
+  },
+  {
+    "id": "nissin-ufo-yakisoba",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "U.F.O. 炒面",
+      "vi": "Mì xào U.F.O. Yakisoba",
+      "ko": "U.F.O. 야키소바"
+    }
+  },
+  {
+    "id": "myojo-ippei-chan-yakisoba",
+    "brand_i18n": {
+      "zh": "明星",
+      "vi": "Myojo",
+      "ko": "묘조"
+    },
+    "name_i18n": {
+      "zh": "一平夜店炒面",
+      "vi": "Mì xào Ippei-chan Yatai Yakisoba",
+      "ko": "잇페이짱 야타이 야키소바"
+    }
+  },
+  {
+    "id": "nissin-raoh-tonkotsu",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "拉王 豚骨味",
+      "vi": "Mì Raoh vị xương heo Tonkotsu",
+      "ko": "라오 돈코츠"
+    }
+  },
+  {
+    "id": "a-sha-original-dry-noodles",
+    "brand_i18n": {
+      "zh": "阿舍",
+      "vi": "A-Sha",
+      "ko": "아샤"
+    },
+    "name_i18n": {
+      "zh": "台南干面 原味",
+      "vi": "Mì khô Đài Nam vị truyền thống",
+      "ko": "타이난 건면 오리지널"
+    }
+  },
+  {
+    "id": "koka-tom-yum",
+    "brand_i18n": {
+      "zh": "可口",
+      "vi": "Koka",
+      "ko": "코카"
+    },
+    "name_i18n": {
+      "zh": "冬阴功面",
+      "vi": "Mì Tom Yum",
+      "ko": "똠얌 라면"
+    }
+  },
+  {
+    "id": "maggi-2-minute-chicken",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 鸡肉味",
+      "vi": "Mì 2 phút vị gà",
+      "ko": "2분 라면 치킨맛"
+    }
+  },
+  {
+    "id": "maggi-2-minute-beef",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 牛肉味",
+      "vi": "Mì 2 phút vị bò",
+      "ko": "2분 라면 소고기맛"
+    }
+  },
+  {
+    "id": "maggi-2-minute-curry",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 咖喱味",
+      "vi": "Mì 2 phút vị cà ri",
+      "ko": "2분 라면 카레맛"
+    }
+  },
+  {
+    "id": "maggi-2-minute-oriental",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 东方风味",
+      "vi": "Mì 2 phút vị phương Đông",
+      "ko": "2분 라면 오리엔탈맛"
+    }
+  },
+  {
+    "id": "maggi-fusian-teriyaki-cup",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "Fusian 日式照烧汤面杯",
+      "vi": "Mì ly Fusian vị Teriyaki Nhật",
+      "ko": "퓨시안 데리야키 컵라면"
+    }
+  },
+  {
+    "id": "fantastic-chicken-noodle-cup",
+    "brand_i18n": {
+      "zh": "Fantastic",
+      "vi": "Fantastic",
+      "ko": "판타스틱"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味杯面",
+      "vi": "Mì ly vị gà",
+      "ko": "치킨맛 컵라면"
+    }
+  },
+  {
+    "id": "fantastic-beef-noodle-cup",
+    "brand_i18n": {
+      "zh": "Fantastic",
+      "vi": "Fantastic",
+      "ko": "판타스틱"
+    },
+    "name_i18n": {
+      "zh": "牛肉味杯面",
+      "vi": "Mì ly vị bò",
+      "ko": "소고기맛 컵라면"
+    }
+  },
+  {
+    "id": "suimin-chicken-noodle-cup",
+    "brand_i18n": {
+      "zh": "Suimin",
+      "vi": "Suimin",
+      "ko": "수이민"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味杯面",
+      "vi": "Mì ly vị gà",
+      "ko": "치킨맛 컵라면"
+    }
+  },
+  {
+    "id": "trident-thai-chicken-noodle-soup",
+    "brand_i18n": {
+      "zh": "Trident",
+      "vi": "Trident",
+      "ko": "트라이던트"
+    },
+    "name_i18n": {
+      "zh": "泰式鸡汤面",
+      "vi": "Mì súp gà kiểu Thái",
+      "ko": "태국식 치킨 누들 수프"
+    }
+  },
+  {
+    "id": "coles-chicken-instant-noodles",
+    "brand_i18n": {
+      "zh": "Coles",
+      "vi": "Coles",
+      "ko": "콜스"
+    },
+    "name_i18n": {
+      "zh": "Simply 鸡肉味方便面",
+      "vi": "Mì gói Simply vị gà",
+      "ko": "심플리 치킨맛 라면"
+    }
+  },
+  {
+    "id": "woolworths-chicken-instant-noodles",
+    "brand_i18n": {
+      "zh": "Woolworths",
+      "vi": "Woolworths",
+      "ko": "울워스"
+    },
+    "name_i18n": {
+      "zh": "Essentials 鸡肉味汤面",
+      "vi": "Mì súp Essentials vị gà",
+      "ko": "에센셜 치킨맛 라면"
+    }
+  },
+  {
+    "id": "nongshim-shin-cup",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 杯面",
+      "vi": "Mì ly Shin Ramyun",
+      "ko": "신라면 컵"
+    }
+  },
+  {
+    "id": "indomie-mi-goreng-cup",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 杯面",
+      "vi": "Mì ly Mi Goreng",
+      "ko": "미고랭 컵"
+    }
+  },
+  {
+    "id": "mamee-monster-noodle-snack-chicken",
+    "brand_i18n": {
+      "zh": "妈咪",
+      "vi": "Mamee",
+      "ko": "마미"
+    },
+    "name_i18n": {
+      "zh": "怪兽点心面 鸡肉味",
+      "vi": "Snack mì Monster vị gà",
+      "ko": "몬스터 누들 스낵 치킨맛"
+    }
+  },
+  {
+    "id": "nissin-cup-noodles-seafood",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 海鲜味",
+      "vi": "Mì ly Cup Noodles vị hải sản",
+      "ko": "컵누들 씨푸드"
+    }
+  },
+  {
+    "id": "indomie-mi-goreng-satay",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 沙爹味",
+      "vi": "Mì Goreng vị sa tế",
+      "ko": "미고랭 사테"
+    }
+  },
+  {
+    "id": "samyang-buldak-habanero-lime",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "哈瓦那辣椒青柠火鸡面",
+      "vi": "Mì gà cay Buldak vị ớt Habanero chanh",
+      "ko": "하바네로 라임 불닭볶음면"
+    }
+  },
+  {
+    "id": "nongshim-champong",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "海鲜炒码面",
+      "vi": "Mì hải sản cay Champong",
+      "ko": "맛짬뽕"
+    }
+  },
+  {
+    "id": "yumyum-chicken",
+    "brand_i18n": {
+      "zh": "养养",
+      "vi": "YumYum",
+      "ko": "얌얌"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味方便面",
+      "vi": "Mì vị gà",
+      "ko": "치킨맛 라면"
+    }
+  },
+  {
+    "id": "ottogi-sesame-ramen",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "芝麻拉面",
+      "vi": "Mì vị mè",
+      "ko": "참깨라면"
+    }
+  },
+  {
+    "id": "nongshim-shin-red-super-spicy",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 超辣红",
+      "vi": "Mì Shin Ramyun The Red siêu cay",
+      "ko": "신라면 더 레드"
+    }
+  },
+  {
+    "id": "nongshim-shin-toomba-stir-fry",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 Toomba 奶油干拌面",
+      "vi": "Mì trộn Shin Ramyun Toomba",
+      "ko": "신라면 툼바"
+    }
+  },
+  {
+    "id": "samyang-buldak-3x-spicy",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "三倍辣火鸡面",
+      "vi": "Mì gà cay Buldak cay gấp ba",
+      "ko": "3배 매운 불닭볶음면"
+    }
+  },
+  {
+    "id": "samyang-buldak-cream-carbonara",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "奶油卡邦尼火鸡面",
+      "vi": "Mì gà cay Buldak vị kem carbonara",
+      "ko": "크림까르보불닭볶음면"
+    }
+  },
+  {
+    "id": "nongshim-zha-wang",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "炸王炸酱面",
+      "vi": "Mì tương đen Zha Wang",
+      "ko": "짜왕"
+    }
+  },
+  {
+    "id": "paldo-lobster-ramen",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "龙虾拉面",
+      "vi": "Mì tôm hùm",
+      "ko": "랍스터라면"
+    }
+  },
+  {
+    "id": "paldo-teumsae-ramen",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "缝隙辣拉面",
+      "vi": "Mì Teumsae siêu cay",
+      "ko": "틈새라면"
+    }
+  },
+  {
+    "id": "paldo-gomtang",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "牛骨汤面",
+      "vi": "Mì nước xương bò Gomtang",
+      "ko": "곰탕면"
+    }
+  },
+  {
+    "id": "nongshim-shin-tom-yum",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 冬阴功",
+      "vi": "Mì Shin Ramyun Tom Yum",
+      "ko": "신라면 똠얌"
+    }
+  },
+  {
+    "id": "nongshim-shin-light",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 非油炸",
+      "vi": "Mì Shin Ramyun Light không chiên",
+      "ko": "신라면 건면"
+    }
+  },
+  {
+    "id": "ottogi-kimchi-ramen",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "泡菜拉面",
+      "vi": "Mì kim chi",
+      "ko": "김치라면"
+    }
+  },
+  {
+    "id": "ottogi-jin-jjambbong",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "真炒码面",
+      "vi": "Mì hải sản cay Jin Jjambbong",
+      "ko": "진짬뽕"
+    }
+  },
+  {
+    "id": "mama-shrimp-tom-yum",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "冬阴功虾味面",
+      "vi": "Mì tôm Tom Yum",
+      "ko": "새우 똠얌"
+    }
+  },
+  {
+    "id": "mama-minced-pork",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "猪肉末味面",
+      "vi": "Mì vị thịt heo bằm",
+      "ko": "다진 돼지고기맛 라면"
+    }
+  },
+  {
+    "id": "wai-wai-tom-yum-shrimp",
+    "brand_i18n": {
+      "zh": "Wai Wai",
+      "vi": "Wai Wai",
+      "ko": "와이와이"
+    },
+    "name_i18n": {
+      "zh": "冬阴功虾味面",
+      "vi": "Mì tôm Tom Yum",
+      "ko": "똠얌 새우맛 라면"
+    }
+  },
+  {
+    "id": "wai-wai-oriental",
+    "brand_i18n": {
+      "zh": "Wai Wai",
+      "vi": "Wai Wai",
+      "ko": "와이와이"
+    },
+    "name_i18n": {
+      "zh": "东方风味方便面",
+      "vi": "Mì vị phương Đông",
+      "ko": "오리엔탈 라면"
+    }
+  },
+  {
+    "id": "nissin-demae-kyushu-tonkotsu",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 九州猪骨浓汤味",
+      "vi": "Mì Demae Ramen vị xương heo Kyushu",
+      "ko": "데마에 라멘 규슈 돈코츠맛"
+    }
+  },
+  {
+    "id": "nissin-demae-black-garlic-tonkotsu",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 黑蒜油猪骨浓汤味",
+      "vi": "Mì Demae Ramen vị xương heo dầu tỏi đen",
+      "ko": "데마에 라멘 흑마늘 돈코츠맛"
+    }
+  },
+  {
+    "id": "nissin-demae-five-spice-beef",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 五香牛肉味",
+      "vi": "Mì Demae Ramen vị bò ngũ vị hương",
+      "ko": "데마에 라멘 오향 소고기맛"
+    }
+  },
+  {
+    "id": "sapporo-ichiban-shio",
+    "brand_i18n": {
+      "zh": "札幌一番",
+      "vi": "Sapporo Ichiban",
+      "ko": "삿포로 이치방"
+    },
+    "name_i18n": {
+      "zh": "盐味拉面",
+      "vi": "Mì Ramen vị muối Shio",
+      "ko": "시오 라멘"
+    }
+  },
+  {
+    "id": "maggi-kari-hot-spicy",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "马来西亚香辣咖喱面",
+      "vi": "Mì cà ri cay Malaysia",
+      "ko": "말레이시아 매운 카레 라면"
+    }
+  },
+  {
+    "id": "yumyum-grilled-chicken-stir-fry",
+    "brand_i18n": {
+      "zh": "养养",
+      "vi": "YumYum",
+      "ko": "얌얌"
+    },
+    "name_i18n": {
+      "zh": "香辣烤鸡风味炒面",
+      "vi": "Mì xào vị gà nướng",
+      "ko": "구운 치킨 볶음면"
+    }
+  },
+  {
+    "id": "yumyum-thai-spicy-seafood",
+    "brand_i18n": {
+      "zh": "养养",
+      "vi": "YumYum",
+      "ko": "얌얌"
+    },
+    "name_i18n": {
+      "zh": "泰式香辣海鲜面",
+      "vi": "Mì hải sản cay kiểu Thái",
+      "ko": "태국식 매운 해물 라면"
+    }
+  },
+  {
+    "id": "master-kong-braised-beef",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "红烧牛肉面",
+      "vi": "Mì bò kho",
+      "ko": "홍샤오 소고기면"
+    }
+  },
+  {
+    "id": "master-kong-spicy-beef",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "香辣牛肉面",
+      "vi": "Mì bò cay",
+      "ko": "매운 소고기면"
+    }
+  },
+  {
+    "id": "master-kong-seafood",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "海鲜面",
+      "vi": "Mì hải sản",
+      "ko": "해물면"
+    }
+  },
+  {
+    "id": "master-kong-pickled-cabbage-beef",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "老坛酸菜牛肉面",
+      "vi": "Mì bò dưa cải chua",
+      "ko": "라오탄 쏸차이 소고기면"
+    }
+  },
+  {
+    "id": "tang-daren-seafood-tonkotsu",
+    "brand_i18n": {
+      "zh": "汤达人",
+      "vi": "Tang Daren",
+      "ko": "탕다런"
+    },
+    "name_i18n": {
+      "zh": "海鲜豚骨拉面",
+      "vi": "Mì ramen hải sản xương heo",
+      "ko": "해물 돈코츠 라멘"
+    }
+  },
+  {
+    "id": "jinmailang-lanzhou-beef",
+    "brand_i18n": {
+      "zh": "今麦郎",
+      "vi": "Jinmailang",
+      "ko": "진마이랑"
+    },
+    "name_i18n": {
+      "zh": "拉面范 兰州牛肉面",
+      "vi": "Mì bò Lan Châu",
+      "ko": "란저우 소고기면"
+    }
+  },
+  {
+    "id": "baixiang-pork-bone-soup",
+    "brand_i18n": {
+      "zh": "白象",
+      "vi": "Baixiang",
+      "ko": "바이샹"
+    },
+    "name_i18n": {
+      "zh": "招牌猪骨汤面",
+      "vi": "Mì nước xương heo",
+      "ko": "돼지뼈 탕면"
+    }
+  },
+  {
+    "id": "uni-president-braised-beef",
+    "brand_i18n": {
+      "zh": "统一",
+      "vi": "Uni-President",
+      "ko": "퉁이"
+    },
+    "name_i18n": {
+      "zh": "红烧牛肉面",
+      "vi": "Mì bò kho",
+      "ko": "홍샤오 소고기면"
+    }
+  },
+  {
+    "id": "wei-lih-zha-jiang-mian",
+    "brand_i18n": {
+      "zh": "维力",
+      "vi": "Wei Lih",
+      "ko": "웨이리"
+    },
+    "name_i18n": {
+      "zh": "炸酱面",
+      "vi": "Mì tương đen",
+      "ko": "짜장면"
+    }
+  },
+  {
+    "id": "doll-fried-noodle-chilli-sauce",
+    "brand_i18n": {
+      "zh": "公仔",
+      "vi": "Doll",
+      "ko": "돌"
+    },
+    "name_i18n": {
+      "zh": "炒面 辣椒酱味",
+      "vi": "Mì xào vị tương ớt",
+      "ko": "볶음면 칠리소스맛"
+    }
+  },
+  {
+    "id": "haidilao-sesame-paste-noodle-sheets",
+    "brand_i18n": {
+      "zh": "海底捞",
+      "vi": "Haidilao",
+      "ko": "하이디라오"
+    },
+    "name_i18n": {
+      "zh": "麻酱红油面皮",
+      "vi": "Mì lá dầu ớt sốt mè",
+      "ko": "마장 홍유 면피"
+    }
+  },
+  {
+    "id": "haohuanluo-luosifen-crayfish",
+    "brand_i18n": {
+      "zh": "好欢螺",
+      "vi": "Haohuanluo",
+      "ko": "하오환뤄"
+    },
+    "name_i18n": {
+      "zh": "柳州螺蛳粉 小龙虾味",
+      "vi": "Bún ốc Liễu Châu vị tôm hùm đất",
+      "ko": "류저우 뤄쓰펀 가재맛"
+    }
+  }
+]

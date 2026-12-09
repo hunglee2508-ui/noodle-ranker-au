@@ -83,6 +83,7 @@ const zh: Dict = {
   'Search: kang shi fu, buldak, cheese': '搜索：康师傅、火鸡面、芝士', '{x} picks': '{x}推荐',
   Chinese: '中式', Korean: '韩式', Spicy: '辣', Cheesy: '芝士', Japanese: '日式', 'Thai & tom yum': '泰式冬阴功', 'Mi goreng': '印尼炒面', Soupy: '汤面', 'Under $1': '$1 以下',
   // Added: social, cook, push, filters
+    "Tonight's noodle:": '今晚吃这个：',
     '1 vote': '1 票',
     'Tap {icon} Share at the bottom of Safari, then Add to Home Screen.': '点 Safari 底部的 {icon} 分享，然后选「添加到主屏幕」。',
   "How hot can you handle?": "你能吃多辣？",
@@ -404,6 +405,7 @@ const vi: Dict = {
   'Search: kang shi fu, buldak, cheese': 'Tìm: kang shi fu, buldak, phô mai', '{x} picks': 'Gợi ý {x}',
   Chinese: 'Trung Quốc', Korean: 'Hàn Quốc', Spicy: 'Cay', Cheesy: 'Phô mai', Japanese: 'Nhật Bản', 'Thai & tom yum': 'Thái & tom yum', 'Mi goreng': 'Mì xào', Soupy: 'Có nước', 'Under $1': 'Dưới $1',
   // Added: social, cook, push, filters
+    "Tonight's noodle:": 'Tối nay ăn:',
     '1 vote': '1 phiếu',
     'Tap {icon} Share at the bottom of Safari, then Add to Home Screen.': 'Bấm {icon} Chia sẻ ở dưới Safari, rồi chọn Thêm vào Màn hình chính.',
   "How hot can you handle?": "Bạn ăn cay được tới đâu?",
@@ -725,6 +727,7 @@ const ko: Dict = {
   'Search: kang shi fu, buldak, cheese': '검색: 캉스푸, 불닭, 치즈', '{x} picks': '{x} 추천',
   Chinese: '중국', Korean: '한국', Spicy: '매운맛', Cheesy: '치즈', Japanese: '일본', 'Thai & tom yum': '태국 똠얌', 'Mi goreng': '미고렝', Soupy: '국물', 'Under $1': '$1 이하',
   // Added: social, cook, push, filters
+    "Tonight's noodle:": '오늘 밤 라면:',
     '1 vote': '1표',
     'Tap {icon} Share at the bottom of Safari, then Add to Home Screen.': "Safari 하단의 {icon} 공유를 누르고 '홈 화면에 추가'를 선택하세요.",
   "How hot can you handle?": "어디까지 매운 거 먹어요?",

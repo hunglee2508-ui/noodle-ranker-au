@@ -1,4 +1,4 @@
-import { t } from '../i18n';
+import { t, rt } from '../i18n';
 import { useState } from 'react';
 import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
@@ -45,8 +45,8 @@ export async function makeShareCard(p: Pick): Promise<Blob | null> {
   ctx.lineTo(0, 380); ctx.closePath(); ctx.fill();
   ctx.fillStyle = '#FFD23F'; ctx.font = '120px "Dela Gothic One", sans-serif';
   ctx.fillText('Noodle', 70, 170); ctx.fillText('Ranker', 70, 300);
-  ctx.fillStyle = '#fff'; ctx.font = '700 40px "M PLUS Rounded 1c", sans-serif';
-  ctx.fillText("Tonight's noodle:", 70, 360);
+  ctx.fillStyle = '#fff'; ctx.font = '700 40px "Plus Jakarta Sans", sans-serif';
+  ctx.fillText(t("Tonight's noodle:"), 70, 360);
   // white sticker card
   const x0 = 70, y0 = 480, cw = W - 140, ch = 1240;
   ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.roundRect(x0 + 16, y0 + 16, cw, ch, 48); ctx.fill();
@@ -60,20 +60,23 @@ export async function makeShareCard(p: Pick): Promise<Blob | null> {
     ctx.font = '300px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('🍜', W / 2, y0 + 440); ctx.textAlign = 'left';
   }
   let y = y0 + 760;
-  ctx.fillStyle = '#4b4a7a'; ctx.font = '700 40px "M PLUS Rounded 1c", sans-serif'; ctx.fillText(p.brand.toUpperCase(), x0 + 50, y);
+  ctx.fillStyle = '#4b4a7a'; ctx.font = '700 40px "Plus Jakarta Sans", sans-serif'; ctx.fillText(p.brand.toUpperCase(), x0 + 50, y);
   ctx.fillStyle = '#1B1A55'; ctx.font = '64px "Dela Gothic One", sans-serif';
-  y += wrap(ctx, p.name, x0 + 50, y + 80, cw - 100, 76, 3) * 76 + 50;
-  ctx.fillStyle = '#D7261E'; ctx.font = '800 60px "M PLUS Rounded 1c", sans-serif';
-  if (p.price != null) ctx.fillText(`$${p.price.toFixed(2)} a pack${p.store ? ` at ${p.store}` : ''}`, x0 + 50, y);
+  // Name below the brand; the price goes one clear line under its last line.
+  const nameTop = y + 90;
+  const nameLines = wrap(ctx, p.name, x0 + 50, nameTop, cw - 100, 76, 3);
+  y = nameTop + (nameLines - 1) * 76 + 96;
+  ctx.fillStyle = '#D7261E'; ctx.font = '800 60px "Plus Jakarta Sans", sans-serif';
+  if (p.price != null) ctx.fillText(`$${p.price.toFixed(2)} ${t('a pack')}${p.store ? ` ${t('at {x}', { x: p.store })}` : ''}`, x0 + 50, y);
   if (p.score != null) {
     ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.arc(x0 + cw - 110, y0 + 110, 80, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#FFD23F'; ctx.font = '72px "Dela Gothic One", sans-serif'; ctx.textAlign = 'center';
     ctx.fillText(String(p.score), x0 + cw - 110, y0 + 135); ctx.textAlign = 'left';
   }
-  ctx.fillStyle = '#1B1A55'; ctx.font = '700 44px "M PLUS Rounded 1c", sans-serif';
-  wrap(ctx, `🍳 Make it: ${p.recipe.title}`, x0 + 50, y + 90, cw - 100, 56, 2);
-  ctx.font = '700 40px "M PLUS Rounded 1c", sans-serif';
-  ctx.fillText('noodle-ranker-au.netlify.app', 70, H - 90);
+  ctx.fillStyle = '#1B1A55'; ctx.font = '700 44px "Plus Jakarta Sans", sans-serif';
+  wrap(ctx, `🍳 ${t('Make it:')} ${rt(p.recipe.title)}`, x0 + 50, y + 90, cw - 100, 56, 2);
+  ctx.font = '700 40px "Plus Jakarta Sans", sans-serif';
+  ctx.fillText('noodle-ranker-au.pages.dev', 70, H - 90);
   return new Promise((resolve) => {
     try { c.toBlob((b) => resolve(b), 'image/png'); } catch { resolve(null); }
   });
