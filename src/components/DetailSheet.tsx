@@ -60,7 +60,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           </div>
         </div>
         <p className="meta">
-          {n.origin} · {n.style ?? ''} {n.format} · {n.flavour ?? ''} · {n.net_weight_g ?? '?'} g
+          {t(n.origin)} · {n.style ? t(n.style) : ''} {t(n.format)} · {n.flavour ? t(n.flavour) : ''} · {n.net_weight_g ?? '?'} g
         </p>
         <div className="diet-row">
           <HeatMeter level={n.spice} />

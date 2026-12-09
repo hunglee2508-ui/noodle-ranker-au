@@ -1,3 +1,4 @@
+import rankedRaw from './data/noodles.json';
 import { fuzzyMatch, haystack } from './search';
 import catalog from './data/catalog.json';
 import photos from './data/photos.json';
@@ -48,10 +49,12 @@ export function pickFromRanked(n: ScoredNoodle, special = false, note: string | 
 
 export function pickFromProduct(p: Product): Pick {
   const o = perPack(p);
+  // A shop listing of a ranked noodle uses the ranked noodle's (translated) name.
+  const r = p.ranked_id ? (rankedRaw as { id: string; brand: string; name: string }[]).find((x) => x.id === p.ranked_id) : null;
   return {
     key: `c-${p.id}`,
-    brand: p.brand,
-    name: p.name,
+    brand: r?.brand ?? p.brand,
+    name: r?.name ?? p.name,
     image: p.image,
     price: o.price_aud / o.count,
     store: o.store,

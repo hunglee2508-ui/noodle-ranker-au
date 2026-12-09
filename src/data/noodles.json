@@ -65,6 +65,16 @@
     "flavour": "Beef",
     "notes": "5pk $5 is a recurring special (Oct 2025), full price higher. Nutrition per pack derived from AU per-100g x120g. Rater scores vary 2-4 across reviews.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面",
+      "vi": "Mì Shin Ramyun",
+      "ko": "신라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": false,
@@ -125,6 +135,16 @@
     "flavour": "Beef",
     "notes": "4pk 520g, $6 is half-price special (was $12). Beef bone broth. Weight from 4x130g. Woolworths AU per-100g (1750kJ, 8.9P, 12.0F, 5.9sat, 68C, 4.1sug, 1500mg Na) x1.3 for 130g pack. Page's own serving size field looked wrong (503g) so per-100g used. Price from Woolworths search API.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 黑",
+      "vi": "Mì Shin Ramyun Black",
+      "ko": "신라면 블랙"
+    },
     "vegan": false,
     "halal": null,
     "msg": false,
@@ -174,6 +194,16 @@
     "flavour": "Seafood",
     "notes": "Woolworths page titled Neoguri Mild but nutrition is 120g pack. Rater 4.0 is Oceania/Europe export version. $5 5pk is a sale price.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "浣熊 辣味海鲜乌冬面",
+      "vi": "Mì Neoguri hải sản cay",
+      "ko": "너구리 얼큰한맛"
+    },
     "vegan": false,
     "halal": null,
     "msg": false,
@@ -233,6 +263,16 @@
     "flavour": "Black bean",
     "notes": "Bowl 114g nutrition derived from per-100g (page per-serve was wrong). Packet 5pk also sold; rating is for packet version.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "炸酱面",
+      "vi": "Mì tương đen Chapagetti",
+      "ko": "짜파게티"
+    },
     "vegan": false,
     "halal": null,
     "msg": false,
@@ -287,6 +327,16 @@
     "flavour": "Beef",
     "notes": "Ramen Rater re-review 3.75/5 (Korean-made, 2011). Not found at Woolworths. No AU price or nutrition found. knuspr.de (DE retailer) per 100g x1.25: 1779kJ, prot 8.2, fat 14, sat 7, carb 66, sugar 2.9, salt 4.7g (sodium = salt/2.5). Cross-checks with FairPrice SG per-serve fat 18 / sat 8.8 / carb 82 / sugar 3.6 / prot 10.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "安城汤面",
+      "vi": "Mì Ansungtangmyun",
+      "ko": "안성탕면"
+    },
     "vegan": false,
     "halal": null,
     "msg": false,
@@ -336,6 +386,16 @@
     "flavour": "Kimchi",
     "notes": "Energy not shown on AU page. Sodium very high (2270mg). 5pk $5 is sale price. Woolworths AU NIP: per-serve values given except energy; energy = 1750 kJ/100g x1.2. Woolworths NZ (5-pack) shows 2180 kJ/serve (1820/100g), so energy could be ~2100-2180. Ramen Rater 4.75/5 (2016, #1969, pack; US-made Nongshim). 2012 re-review gave 4.0",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "泡菜拉面",
+      "vi": "Mì kim chi",
+      "ko": "김치라면"
+    },
     "vegan": false,
     "halal": null,
     "msg": false,
@@ -395,6 +455,16 @@
     "flavour": "Vegetable",
     "notes": "Vegan-registered (UK). AU nutrition page unreliable (listed 502g serve); not used. Ramen Rater 5.0/5 (2015, #1824 Soon Veggie cup; pack #1308 not checked) Non-AU data. Fitatu per-100g (430kcal, 9P, 14F, 6.8sat, 67C, 3sug) x1.12 for 112g; kJ derived from kcal x4.184. Sodium not found. Vegan per Woolworths NZ listing (100% vegan ingredients). Woolworths NZ 5-pack 560g (=5x112g) per 100g x1.12: 1810kJ, prot 9.0, fat 14.0, sat 6.8, carb 67, sugar 3.0, sodium 1640mg. 112g single confirmed by gurkerl.at/knuspr.de/asiamarket.ie.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "素菜拉面",
+      "vi": "Mì chay Soon Veggie",
+      "ko": "순 베지라면"
+    },
     "vegan": true,
     "halal": null,
     "msg": false,
@@ -454,6 +524,16 @@
     "flavour": "Chicken",
     "notes": "Coles 5pk $7.50 from older deal. Nutrition from NZ Woolworths label (AU spudshed confirms 2343kJ). Rating is US version.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "火鸡面 原味",
+      "vi": "Mì gà cay Buldak vị truyền thống",
+      "ko": "불닭볶음면"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -512,6 +592,16 @@
     "flavour": "Chicken",
     "notes": "Price from Umall (Asian grocer) listing; no AU nutrition found. Woolworths ran $5 5pk special earlier. AU retailer label, per 140g serve (1 pack). Spudshed listed $9.49 for 5x140g but not verified as a major-supermarket price, so omitted. Ramen Rater 3.5/5 (2022, #4309) - PROXY: cup version; pack review #2367 exists but score could not be read",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "两倍辣火鸡面",
+      "vi": "Mì gà cay Buldak cay gấp đôi",
+      "ko": "핵불닭볶음면"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -569,6 +659,16 @@
     "flavour": "Cheese & creamy",
     "notes": "Bowl 105g, price Jun 2026. Rating is the cup version. Contains milk.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "卡邦尼火鸡面",
+      "vi": "Mì gà cay Buldak vị carbonara",
+      "ko": "까르보불닭볶음면"
+    },
     "vegan": false,
     "halal": true,
     "msg": true,
@@ -626,6 +726,16 @@
     "flavour": "Cheese & creamy",
     "notes": "Umall price; Woolworths ran $5 5pk special. No AU nutrition or direct rating found. Woolworths AU label per 140g serve (1 pack). 5-pack $12.50 via Woolworths search API. Ramen Rater 3.75/5 (2023, #4420, US export pack). 2017 Korean pack #2364 gave 4.0",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "芝士火鸡面",
+      "vi": "Mì gà cay Buldak vị phô mai",
+      "ko": "치즈불닭볶음면"
+    },
     "vegan": false,
     "halal": true,
     "msg": null,
@@ -674,6 +784,16 @@
     "flavour": "Beef",
     "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution. Ramen Rater 5.0/5 (2017, #2511 Samyang Ramen Classic Edition cup)",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "三养拉面 辣味",
+      "vi": "Mì Samyang vị cay",
+      "ko": "삼양라면 매운맛"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -733,6 +853,16 @@
     "flavour": "Beef",
     "notes": "Price range 4.95-5.79 at grocers; Coles/Woolworths price not confirmed. Rater scores 3.75-5.0 across 2025-26 reviews. Contains beef.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "金拉面 原味",
+      "vi": "Mì Jin Ramen vị dịu",
+      "ko": "진라면 순한맛"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -792,6 +922,16 @@
     "flavour": "Beef",
     "notes": "Coles and Woolworths both $7.00 (90-day avg $6.30).",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "金拉面 辣味",
+      "vi": "Mì Jin Ramen vị cay",
+      "ko": "진라면 매운맛"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -846,6 +986,16 @@
     "flavour": "Beef",
     "notes": "Umall stocks it; price not captured. Weight from memory. Morrisons UK (5x120g) per 100g x1.2: 1754kJ, fat 12.5, sat 6.7, carb 67.5, sugar 4.2, prot 9.2, salt 3.7g (sodium = salt/2.5).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "烈拉面",
+      "vi": "Mì Yeul Ramen siêu cay",
+      "ko": "열라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -903,6 +1053,16 @@
     "flavour": "Cheese & creamy",
     "notes": "4x111g $8.59 on Woolworths Everyday Market (third-party seller). Product page had no nutrition table. Ramen Rater 4.0/5 (2016). Woolworths NZ 'Otoki Cheese Ramen Mild 444g' (4x111g) per-serve (111g) values, read from search snippet (page fetch failed). Spicy variant differs.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "芝士拉面",
+      "vi": "Mì phô mai",
+      "ko": "치즈라면"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -947,6 +1107,16 @@
     "flavour": "Sweet & sour chilli",
     "notes": "Cold spicy-sweet noodles. 5x130g (SG listing). AU price not found. Rating avg of 4.5 (bowl) and 3.75 (pack re-review). US label per 130g pack (530kcal). kJ derived from kcal x4.184. UK label differs slightly (2405kJ, 23.7g fat per 130g). Not AU label.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "韩式拌面",
+      "vi": "Mì trộn Bibim Men chua cay",
+      "ko": "비빔면"
+    },
     "vegan": true,
     "halal": null,
     "msg": null,
@@ -1004,6 +1174,16 @@
     "flavour": "Black bean",
     "notes": "Umall 4x200g $8.29 (was $10.29). No nutrition or rating found. Ramen Rater 4.0/5 (2012 re-review, pack version) Only 580kcal per 200g container found (fatsecret, user-submitted); kJ derived. Woolworths marketplace sells 4x200g at $9.69 (Umall Australia) but page had no nutrition table. US label per serving 7.05oz (200g): 580 kcal (=2427 kJ, matches existing), fat 19, sat 5, sodium 1630, carb 88, sugar 8, protein 13.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "一品炸酱面",
+      "vi": "Mì tương đen Ilpoom Jjajangmen",
+      "ko": "일품짜장면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -1065,6 +1245,16 @@
     "flavour": "Savoury & soy",
     "notes": "Supermarket 5pk often 2 for $7 at Coles; Asian grocer 40-box cheapest. Nutrition from NZ label, AU label may differ slightly.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 原味",
+      "vi": "Mì Goreng vị truyền thống",
+      "ko": "미고랭 오리지널"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -1122,6 +1312,16 @@
     "flavour": "Savoury & soy",
     "notes": "Weight 80g per FairPrice listing. Ramen Rater 4.0/5 (2009, #49 Mi Goreng Pedas Hot Fried Noodles). Verified 4.0; re-review exists but score not seen Woolworths AU table per serve (1 pack, ~170g prepared; 5x80g pack). Page's saturated fat value is inconsistent (higher than total fat) so sat fat left null; total fat 16.8g looks consistent with energy. Single-pack price is $1.00-ish at some stores but not verified.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 香辣味",
+      "vi": "Mì Goreng vị cay nồng",
+      "ko": "미고랭 핫앤스파이시"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -1167,6 +1367,16 @@
     "flavour": "Chicken",
     "notes": "Rating attribution from snippet; verify. Ramen Rater 5.0/5 (#723 BBQ Chicken pack, per his Indomie list). Replaces old unverified 4.0",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 烧烤鸡味",
+      "vi": "Mì Goreng vị gà nướng BBQ",
+      "ko": "미고랭 바비큐 치킨"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -1214,6 +1424,16 @@
     "flavour": "Beef",
     "notes": "Weight 91g per Asian Pantry listing. Ramen Rater 5.0/5 (2012, #715 Indonesian import) Indonesian 91g pack, per package (1 serving): 420 kcal x4.184, fat 19, sat 9, prot 9, carb 54, sugar 9, sodium 1180mg. asianpantry.com.au lists same 91g product but no NIP.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 仁当牛肉味",
+      "vi": "Mì Goreng vị bò Rendang",
+      "ko": "미고랭 른당"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -1258,6 +1478,16 @@
     "flavour": "Chicken",
     "notes": "Ramen Rater 1.5/5 (2010 review, formulation may have changed). No AU price or nutrition found; not in Woolworths Indomie search results. FatSecret AU entry 'Soto Mie (Indomie)' per 1 serving (70 g): 300 kcal, fat 10 g, carbs 46 g, protein 7 g. kJ converted from kcal (300 x 4.184). No sat fat, sugars or sodium listed. 70 g matches the Indonesian pack. FairPrice SG sells a 78 g Soto pack, so the AU pack may be 75-78 g. These values were not scaled to that weight. Corroborated by id.theasianparent.com, which gives 300 kcal per pack for Indomie Soto Mie. User-entered database values, not a label photo.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "索多鸡汤面",
+      "vi": "Mì Soto vị gà",
+      "ko": "소토 미"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -1305,6 +1535,16 @@
     "flavour": "Savoury & soy",
     "notes": "Woolworths 5-pack $3.00. Nutrition per serve (180g prepared, 5 servings per 5-pack = 1 pack). Pack net weight not shown on page. Rating is for 2011 Indonesian 'Perisa Asli' review, extracted by summariser, verify.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Mi Sedaap",
+      "vi": "Mi Sedaap",
+      "ko": "미세다프"
+    },
+    "name_i18n": {
+      "zh": "捞面 原味",
+      "vi": "Mì Goreng vị truyền thống",
+      "ko": "미고랭"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -1359,6 +1599,16 @@
     "flavour": "Tom yum",
     "notes": "Nutrition is for regular (clear) Tom Yum, not Creamy. Coles/Woolworths sell regular Tom Yum 5pk 450g at $5.75. Ramen Rater 5.0/5 (2025, #5382 pack)",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "奶油冬阴功虾味面",
+      "vi": "Mì tôm Tom Yum vị kem",
+      "ko": "크리미 새우 똠얌"
+    },
     "vegan": false,
     "halal": true,
     "msg": true,
@@ -1424,6 +1674,16 @@
     "flavour": "Pork",
     "notes": "Contains pork flavour. Ramen Rater 3.5/5 (2013 re-review, jumbo pack) Data is for the Woolworths 90g Jumbo pork pack (per serve = whole pack as prepared). 5x90g pack was on special $3.50 (was $5.75). If the app's pack is the smaller 55-60g size, scale down (US label 60g: 280kcal, 1330-1380mg Na).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "猪肉味面",
+      "vi": "Mì vị thịt heo",
+      "ko": "돼지고기맛 라면"
+    },
     "vegan": false,
     "halal": false,
     "msg": null,
@@ -1468,6 +1728,16 @@
     "flavour": "Curry & laksa",
     "notes": "Contains milk (non-dairy creamer with caseinate). 4x110g packs. Tuk Tuk Mart UK per 100g x1.1: 1920kJ, fat 24.5, sat 17.1, carb 52.3, sugar 10.3, prot 10.5, salt 3.8g (sodium = salt/2.5).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "麦可利",
+      "vi": "MyKuali",
+      "ko": "마이쿠알리"
+    },
+    "name_i18n": {
+      "zh": "槟城白咖喱面",
+      "vi": "Mì cà ri trắng Penang",
+      "ko": "페낭 화이트 커리 누들"
+    },
     "vegan": false,
     "halal": true,
     "msg": null,
@@ -1512,6 +1782,16 @@
     "flavour": "Tom yum",
     "notes": "Ramen Rater 2.5/5 for 2021 new formulation (older formulations rated higher in earlier reviews). Not stocked at Woolworths (search 0 results). No price or nutrition found. asiamarket.ie per 100g x1.05: 347 kcal, fat 13.4, carb 51.2, prot 8.3, 'Salt 1845mg' (unit suggests sodium; treated as sodium mg/100g). No sat fat/sugars. Retailer data looks loose.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "麦可利",
+      "vi": "MyKuali",
+      "ko": "마이쿠알리"
+    },
+    "name_i18n": {
+      "zh": "槟城红冬阴功面",
+      "vi": "Mì Tom Yum Goong đỏ Penang",
+      "ko": "페낭 레드 똠얌꿍 누들"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -1569,6 +1849,16 @@
     "flavour": "Curry & laksa",
     "notes": "Weight 185g (178g for Curry). Contains prawn and milk. Ramen Rater 5.0/5 (2014 re-review; wholegrain version also 5.0) Singapore FairPrice label per 185g pack (694kcal). US label lists 2 servings x 350kcal, consistent. Not AU label.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "百胜厨",
+      "vi": "Prima Taste",
+      "ko": "프리마 테이스트"
+    },
+    "name_i18n": {
+      "zh": "新加坡叻沙拉面",
+      "vi": "Mì Laksa Singapore",
+      "ko": "싱가포르 락사 라미엔"
+    },
     "vegan": false,
     "halal": true,
     "msg": false,
@@ -1623,6 +1913,16 @@
     "flavour": "Savoury & soy",
     "notes": "AU Woolworths label. Contains sesame oil; vegetarian status unverified. Ramen Rater 4.5/5 (2016, #2086 pack; cup version #2189 is 4.0)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 麻油味",
+      "vi": "Mì Demae Ramen vị dầu mè",
+      "ko": "데마에 라멘 참기름맛"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -1678,6 +1978,16 @@
     "flavour": "Chicken",
     "notes": "Nutrition NZ, AU label may differ; figures may be for prepared weight. Ramen Rater 3.5/5 (2024, #4993, US cup version)",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 鸡肉味",
+      "vi": "Mì ly Cup Noodles vị gà",
+      "ko": "컵누들 치킨맛"
+    },
     "vegan": false,
     "halal": null,
     "msg": true,
@@ -1722,6 +2032,16 @@
     "flavour": "Savoury & soy",
     "notes": "Japan import; one listing shows 123g at $9.49. Ramen Rater 3.75/5 (2012, #738 original UFO yakisoba) NikanKitchen (EU import label) per 100g x1.28: 1816kJ, fat 16.3, sat 7.8, carb 64.5, sugar 2, prot 7.3, salt 4.61g (sodium = salt/2.5). Matches Japanese label 556kcal / fat 20.9 / carb 82.6 / prot 9.4 / sodium 2.3g (e-fujiyakuhin.jp). Newer JP listing (greenbeans.com) shows salt 5.4g (~2160mg sodium).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "U.F.O. 炒面",
+      "vi": "Mì xào U.F.O. Yakisoba",
+      "ko": "U.F.O. 야키소바"
+    },
     "vegan": false,
     "halal": false,
     "msg": null,
@@ -1766,6 +2086,16 @@
     "flavour": "Savoury & soy",
     "notes": "Several flavours (130g Salt Sauce also $5.39). Ramen Rater 5.0/5 (2019, #3231) US export label (Myojo Ippei-chan Yakisoba, 4.77 oz / ~135 g, product of Japan), per container: 600 kcal, fat 27 g, sat fat 12 g, sodium 1910 mg, carbs 78 g, sugars 7 g, protein 11 g. The Albertsons/Acme listing (acmemarkets.com/shop/product-details.127050164.html) confirms 600 kcal, fat 27 g, sodium 1910 mg and protein 11 g. kJ = 600 x 4.184. Japanese domestic label (sundrug-online.com/en/products/4902881048651), 135 g: 602 kcal, protein 9.9 g, fat 26.8 g, carbs 80.2 g, salt 4.6 g (= 1840 mg sodium), no sat fat or sugars. No AU retailer page (Umall/AGO/Asian Pantry/KMall09) listed the original Ippei-chan yakisoba or a 127 g pack. Umall/AGO only carry the 166 g Ebi Shio variant. 127 g appears to be the Mentaiko variant (Yami), not the original. Recorded the 135 g pack.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "明星",
+      "vi": "Myojo",
+      "ko": "묘조"
+    },
+    "name_i18n": {
+      "zh": "一平夜店炒面",
+      "vi": "Mì xào Ippei-chan Yatai Yakisoba",
+      "ko": "잇페이짱 야타이 야키소바"
+    },
     "vegan": false,
     "halal": false,
     "msg": null,
@@ -1823,6 +2153,16 @@
     "flavour": "Pork",
     "notes": "Non-fried noodle. Woolworths sells Nissin Tonkotsu Ramen 5pk (different product, 1840kJ/100g). Ramen Rater 5.0/5 (2015, #1864 Raoh Umami Tonkotsu)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "拉王 豚骨味",
+      "vi": "Mì Raoh vị xương heo Tonkotsu",
+      "ko": "라오 돈코츠"
+    },
     "vegan": false,
     "halal": false,
     "msg": null,
@@ -1871,6 +2211,16 @@
     "flavour": "Savoury & soy",
     "notes": "Air-dried, sold at Costco AU 12x95g. Woolworths sells A-Sha Hot Ones cup 72g at $3.50. Costco AU NIP, per-serve (95g) column; row labels missing on page, read in standard AU NIP order (energy, protein, fat, sat, carb, sugar, sodium). Sat-fat row inconsistent (2.7 serve vs 0.5/100g) so left null; US label says sat 0.4g. Ramen Rater 5.0/5 (2016, #2071, A-Sha Tainan Noodle Original Sauce)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "阿舍",
+      "vi": "A-Sha",
+      "ko": "아샤"
+    },
+    "name_i18n": {
+      "zh": "台南干面 原味",
+      "vi": "Mì khô Đài Nam vị truyền thống",
+      "ko": "타이난 건면 오리지널"
+    },
     "vegan": true,
     "halal": null,
     "msg": false,
@@ -1915,6 +2265,16 @@
     "flavour": "Tom yum",
     "notes": "Contains shrimp powder. AU availability unconfirmed. Ramen Rater 4.0/5 (2017, #2551 KOKA Signature Tom Yum)",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "可口",
+      "vi": "Koka",
+      "ko": "코카"
+    },
+    "name_i18n": {
+      "zh": "冬阴功面",
+      "vi": "Mì Tom Yum",
+      "ko": "똠얌 라면"
+    },
     "vegan": false,
     "halal": true,
     "msg": null,
@@ -1964,6 +2324,16 @@
     "flavour": "Chicken",
     "notes": "Price = IGA regular 5pk $5.00 / 5 (was on special $2.50 per 5pk; 12pk $10 at IGA). Nutrition is per serve as prepared (1 pack); sugars listed as <1g so left null. 72g from IGA 12x72g listing. Ramen Rater 3.25/5 (2017, #2396; Fiji-sourced pack, not AU)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 鸡肉味",
+      "vi": "Mì 2 phút vị gà",
+      "ko": "2분 라면 치킨맛"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -2009,6 +2379,16 @@
     "flavour": "Beef",
     "notes": "Price and weight not found; IGA label snippet truncated before total fat and sugars. Per serve as prepared. Official MAGGI AU per serve (1 noodle cake, prepared). Sugars shown as '<1g' on maggi.com.au; IGA (igashop.com.au) lists 1g and 1370kJ. Net weight not stated on either page (NZ/older listings say 5x74g), so not filled. No Ramen Rater review. Mighty Ape customer average ~4.05/5 (22 reviews: 11x5, 5x4, 3x3, 2x2, 1x1), same AU-made Maggi Beef 2 Minute",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 牛肉味",
+      "vi": "Mì 2 phút vị bò",
+      "ko": "2분 라면 소고기맛"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -2054,6 +2434,16 @@
     "flavour": "Curry & laksa",
     "notes": "Ramen Rater 4.0/5 is for the Fiji-made 2-Minute Curry (2017), not confirmed to be the AU version. Woolworths search for Maggi 2 Minute curry returned 0 results. Official AU panel, 'per serve as prepared' = 1 noodle pack (380 g prepared). AU curry 5-pack is now sold as 'Kari Hot & Spicy Malaysian Curry' 5x79g; the old 72 g curry pack was not found. Woolworths listing 6026163 shows 1410 kJ, carbs 47.1 g, sugars 3.8 g, sodium 1270 mg.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 咖喱味",
+      "vi": "Mì 2 phút vị cà ri",
+      "ko": "2분 라면 카레맛"
+    },
     "vegan": null,
     "halal": null,
     "msg": true,
@@ -2100,6 +2490,16 @@
     "flavour": "Savoury & soy",
     "notes": "Per serve as prepared (1 noodle cake + sachet); sugars <1g so null. Price and weight not found.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "两分钟面 东方风味",
+      "vi": "Mì 2 phút vị phương Đông",
+      "ko": "2분 라면 오리엔탈맛"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -2145,6 +2545,16 @@
     "flavour": "Savoury & soy",
     "notes": "Price is IGA shelf price; Woolworths stocks it (stock 053301) but price not shown. Sodium cut off in snippet. Per serve as prepared (360g). Official AU panel, serves 1 (360 g prepared). Sodium 1100 mg per serve (305 mg/100g). IGA/myfoodlink listing shows the same values. Now sold as 'MAGGI Teriyaki Soupy Noodles', same recipe. No Ramen Rater review. Shping receipt-verified avg 3.9/5 (7 reviews), exact product (Teriyaki Soupy Noodles cup 62g)",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "Fusian 日式照烧汤面杯",
+      "vi": "Mì ly Fusian vị Teriyaki Nhật",
+      "ko": "퓨시안 데리야키 컵라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -2190,6 +2600,16 @@
     "flavour": "Chicken",
     "notes": "Per pack as prepared (380g serving, 1 per pack). Price not shown on fetched page; sibling Beef cup is $1.75 at Woolworths. NZ label says product of Thailand and vegan, not confirmed for AU. Ramen Rater 3.75/5 (2016, #2231, cup)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Fantastic",
+      "vi": "Fantastic",
+      "ko": "판타스틱"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味杯面",
+      "vi": "Mì ly vị gà",
+      "ko": "치킨맛 컵라면"
+    },
     "vegan": true,
     "halal": null,
     "msg": true,
@@ -2243,6 +2663,16 @@
     "flavour": "Beef",
     "notes": "Per pack as prepared (380g). Price from Woolworths via grocerize, 90-day avg also $1.75. Origin assumed same as chicken cup, unverified for beef. Ramen Rater 3.0/5 (2017, #2285, tagged cup)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Fantastic",
+      "vi": "Fantastic",
+      "ko": "판타스틱"
+    },
+    "name_i18n": {
+      "zh": "牛肉味杯面",
+      "vi": "Mì ly vị bò",
+      "ko": "소고기맛 컵라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -2289,6 +2719,16 @@
     "flavour": "Chicken",
     "notes": "Price $1.90 at Coles; IGA $2.39; Woolworths 2 for $4. Per pack as prepared (380g). Thailand origin from sibling Suimin cup labels, not this SKU. Ramen Rater 2.5/5 (2017, #2296 Suimin Noodles With Chicken Flavour cup)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Suimin",
+      "vi": "Suimin",
+      "ko": "수이민"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味杯面",
+      "vi": "Mì ly vị gà",
+      "ko": "치킨맛 컵라면"
+    },
     "vegan": false,
     "halal": null,
     "msg": true,
@@ -2342,6 +2782,16 @@
     "flavour": "Chicken",
     "notes": "Gluten-free Thai soup with noodles; price at both Coles and Woolworths $1.25 (sometimes $1.00 at Coles). Only energy found. Origin not confirmed. Spice level a guess. Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values. Open Food Facts AU barcode 9310182300067, per serving 360 g prepared (1 x 50 g pack), packaging data. OFF stores sodium as 1310 'g'; it is clearly 1310 mg. Protein is missing. Other sources do not agree: Woolworths/Grocerize 805 kJ; caloriecounter.com.au 852 kJ, 4 g protein, 1.6 g fat, 42.8 g carbs; CalorieKing 732 kJ, 3.2 g protein, 1.2 g fat, 1280 mg sodium. There may be several recipe versions. FatSecret NZ 'Trident Chicken Flavour Thai Noodle Soup' per serve (360 g prepared, i.e. one 50 g pack): 828 kJ, protein 3.60 g, fat 3.20 g, carbs 38.20 g, sugar 1.40 g, sodium 1310 mg. Matches the caller's known values exactly; protein 3.6 g is the new field. This page has no sat fat row (null here only means 'not on this page'; keep the existing 1.4 g). Other databases show older formulations (CalorieKing AU: protein 3.2 g, 732 kJ; caloriecounter.com.au: protein 4 g, 852 kJ). No Ramen Rater review. Black Box Reviews (NZ) customer avg 4.1/5 (100 reviews), exact product 50g",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Trident",
+      "vi": "Trident",
+      "ko": "트라이던트"
+    },
+    "name_i18n": {
+      "zh": "泰式鸡汤面",
+      "vi": "Mì súp gà kiểu Thái",
+      "ko": "태국식 치킨 누들 수프"
+    },
     "vegan": null,
     "halal": null,
     "msg": true,
@@ -2389,6 +2839,16 @@
     "flavour": "Chicken",
     "notes": "5x85g for $1.90 divided by 5. Coles also sells a 70g chicken cup at $1.00 (no added MSG). Nutrition not found. Open Food Facts, packaging data per serving of 460 g prepared (1 x 85 g pack): 378 kcal. Grocerize (Coles listing 3023476) also shows 378 Cal per serve. An older version on caloriecounter.com.au showed 394 kcal, 16.6 g fat, 1316 mg sodium. No Ramen Rater review. Guardian Australia office taste test: Coles Chicken Instant Noodles 5.4/10 -> 2.7/5 (tested as cup; same house-brand flavour)",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Coles",
+      "vi": "Coles",
+      "ko": "콜스"
+    },
+    "name_i18n": {
+      "zh": "Simply 鸡肉味方便面",
+      "vi": "Mì gói Simply vị gà",
+      "ko": "심플리 치킨맛 라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -2442,6 +2902,16 @@
     "flavour": "Chicken",
     "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found). Panel found only per 250 g serving: 168 kJ, protein 1.5 g, fat 0.2 g, sat fat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg (per 100 mL: fat 0.1 g, sat 0.1 g). The page does not show servings per pack, so the per-pack fat could not be worked out. Typical 50 g soup mix makes 1 L (4 serves), which would give fat about 0.8 g and sat fat about 1.0 g, but this is not confirmed. No Woolworths Essentials chicken noodle CUP label found. The only Essentials match is 'Woolworths Essentials Soup Chicken Noodle 50g' (packet simmer soup, made in Australia), listed on woolworths.co.nz with serving size 250 g prepared. Per serving: energy 168 kJ, protein 1.5 g, fat 0.2 g, sat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg. Per 100 g prepared: 67 kJ, 0.6 g, 0.1 g, 0.1 g, 3.2 g, 0.2 g, 290 mg. Servings per pack were not shown, so per-pack values were not computed. If the pack makes 4 x 250 mL (typical for 1 L soup mixes; not confirmed), per pack = 672 kJ, 6 g protein, 0.8 g fat, 1.0 g sat fat, 32 g carbs, 2 g sugars, 2900 mg sodium. The caller's existing values (620 kJ, protein 10, carbs 28.8, sugars 10, sodium 2680) do not match this panel and could not be verified anywhere. Product identity is uncertain.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "Woolworths",
+      "vi": "Woolworths",
+      "ko": "울워스"
+    },
+    "name_i18n": {
+      "zh": "Essentials 鸡肉味汤面",
+      "vi": "Mì súp Essentials vị gà",
+      "ko": "에센셜 치킨맛 라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -2497,6 +2967,16 @@
     "flavour": "Beef",
     "notes": "Price is inferred: Woolworths half-price deal $1.25 implies regular ~$2.50; Umall online $2.39. Nutrition is NZ label per 68g pack (not AU). Ramen Rater 3.0/5 is a 2011 review. Vegetarian flag is a guess, unverified.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 杯面",
+      "vi": "Mì ly Shin Ramyun",
+      "ko": "신라면 컵"
+    },
     "vegan": null,
     "halal": null,
     "msg": false,
@@ -2541,6 +3021,16 @@
     "flavour": "Savoury & soy",
     "notes": "Price is for the Hot & Spicy 70g cup at Coles and Woolworths ($1.90); original 75g cup lowest found $1.49 at an independent. Ramen Rater reviewed it as #1856 but rating not retrieved. Spice level a guess. Ramen Rater 5.0/5 (#1856 Indomie Mi Goreng instant cup, per his Indomie list) Woolworths AU, 75g cup, serve ~160g prepared = 1 cup. Page showed sodium 70mg per serve (typo) vs 420mg/100g; 672mg derived from 420mg x1.6.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 杯面",
+      "vi": "Mì ly Mi Goreng",
+      "ko": "미고랭 컵"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -2585,6 +3075,16 @@
     "flavour": "Chicken",
     "notes": "Dry crunchy snack, not cooked. Nutrition is Singapore label per 25g, not AU. Woolworths lists BBQ and chicken variants but no price retrieved. ProductReview AU has 30 reviews, many say recipe changed; no star score extracted. Ramen Rater 4.0/5 (2014, #1351, as a snack noodle)",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "妈咪",
+      "vi": "Mamee",
+      "ko": "마미"
+    },
+    "name_i18n": {
+      "zh": "怪兽点心面 鸡肉味",
+      "vi": "Snack mì Monster vị gà",
+      "ko": "몬스터 누들 스낵 치킨맛"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -2629,6 +3129,16 @@
     "flavour": "Seafood",
     "notes": "Woolworths marketplace listing 'Seafood Flavour Big Cup 104g' $7.80 (third-party, likely imported, price unreliable). Rating is the Singapore version (2024). Standard 74g/72g Spicy Seafood cup is $2.99 marketplace. No nutrition found. Seafood ingredient assumed from name. AU/NZ-labelled Nissin Cup Noodles Seafood 72 g (made in China), per serving 332 g prepared (1 cup). HK version is also 72 g (nissinfoods.com.hk): 312 kcal, 8.1 g protein, 13.0 g fat, 6.0 g sat, 40.7 g carbs, 2.6 g sugars, 1269 mg sodium. The 104 g size is the Japanese BIG cup; its panel was not found.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "合味道 海鲜味",
+      "vi": "Mì ly Cup Noodles vị hải sản",
+      "ko": "컵누들 씨푸드"
+    },
     "vegan": false,
     "halal": null,
     "msg": true,
@@ -2686,6 +3196,16 @@
     "flavour": "Savoury & soy",
     "notes": "Mi goreng with satay (peanut) sauce sachet. Nutrition = OFF prepared per-100g x 170g serving (one 80g pack). Ramen Rater 5.0 (satay re-review).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "营多",
+      "vi": "Indomie",
+      "ko": "인도미"
+    },
+    "name_i18n": {
+      "zh": "捞面 沙爹味",
+      "vi": "Mì Goreng vị sa tế",
+      "ko": "미고랭 사테"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -2733,6 +3253,16 @@
     "flavour": "Chicken",
     "notes": "Woolworths 5x135g $12.50, AU label per 135g serve (protein equals fat on page, minor doubt). Ramen Rater 3.75/5 (US version, 2023).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "哈瓦那辣椒青柠火鸡面",
+      "vi": "Mì gà cay Buldak vị ớt Habanero chanh",
+      "ko": "하바네로 라임 불닭볶음면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -2789,6 +3319,16 @@
     "flavour": "Seafood",
     "notes": "Smoky spicy seafood (jjamppong) soup with cuttlefish flakes. US-label nutrition (570 kcal).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "海鲜炒码面",
+      "vi": "Mì hải sản cay Champong",
+      "ko": "맛짬뽕"
+    },
     "vegan": false,
     "halal": null,
     "msg": false,
@@ -2833,6 +3373,16 @@
     "flavour": "Chicken",
     "notes": "Regular 60g YumYum chicken soup packet (Wan Thai Foods). Sold at Thai grocers such as Thai Kee; no Australian online listing with a price found. Nutrition = Open Food Facts prepared per-100g values x 380g serving (EU label). Comes with seasoning, chilli powder and garlic oil sachets. Ramen Rater 3.5 (#541, 2011).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "养养",
+      "vi": "YumYum",
+      "ko": "얌얌"
+    },
+    "name_i18n": {
+      "zh": "鸡肉味方便面",
+      "vi": "Mì vị gà",
+      "ko": "치킨맛 라면"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -2889,6 +3439,16 @@
     "flavour": "Savoury & soy",
     "notes": "Nutty sesame broth with egg block and sesame chilli oil. Contains egg and beef. 5-pack $10.79 on special (was $15.19), sold out at check. Energy converted from 490 kcal (US label).",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "芝麻拉面",
+      "vi": "Mì vị mè",
+      "ko": "참깨라면"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -2954,6 +3514,16 @@
     "flavour": "Spicy chilli",
     "notes": "About twice as hot as regular Shin. Nutrition from NZ PAKnSAVE label. Umall lists it as \"Shin Ramyun Super Spicy\" 5-pack.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 超辣红",
+      "vi": "Mì Shin Ramyun The Red siêu cay",
+      "ko": "신라면 더 레드"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -3019,6 +3589,16 @@
     "flavour": "Cheese & creamy",
     "notes": "Creamy spicy \"Toowoomba\" pasta-style stir fry. Contains almond. Nutrition = EU per-100g x 137g. Ramen Rater only reviewed the US microwave tray (2.0 when made correctly), so no packet rating.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 Toomba 奶油干拌面",
+      "vi": "Mì trộn Shin Ramyun Toomba",
+      "ko": "신라면 툼바"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -3084,6 +3664,16 @@
     "flavour": "Chicken",
     "notes": "About 13,200 SHU per Ramen Rater. $9.59 on special (was $11.29), sold out at check. Energy from 560 kcal.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "三倍辣火鸡面",
+      "vi": "Mì gà cay Buldak cay gấp ba",
+      "ko": "3배 매운 불닭볶음면"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -3149,6 +3739,16 @@
     "flavour": "Cheese & creamy",
     "notes": "Creamier, milder version of Carbo Buldak. Umall sells a 135g x5 variant ($10.79 special). Nutrition per 140g packet from UK retailer table (sodium shown as 1550mg).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "三养",
+      "vi": "Samyang",
+      "ko": "삼양"
+    },
+    "name_i18n": {
+      "zh": "奶油卡邦尼火鸡面",
+      "vi": "Mì gà cay Buldak vị kem carbonara",
+      "ko": "크림까르보불닭볶음면"
+    },
     "vegan": null,
     "halal": true,
     "msg": null,
@@ -3205,6 +3805,16 @@
     "flavour": "Black bean",
     "notes": "Premium thick-noodle jjajang (black bean) with oyster-flavoured sauce. Partial US-label nutrition (610 kcal). Ramen Rater called it the best jjajang he had tried.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "炸王炸酱面",
+      "vi": "Mì tương đen Zha Wang",
+      "ko": "짜왕"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -3270,6 +3880,16 @@
     "flavour": "Seafood",
     "notes": "Spicy seafood broth with lobster/shrimp extract. US-label nutrition (510 kcal); sugars not listed. Ramen Rater has only reviewed the King Cup bowl versions.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "龙虾拉面",
+      "vi": "Mì tôm hùm",
+      "ko": "랍스터라면"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -3335,6 +3955,16 @@
     "flavour": "Spicy chilli",
     "notes": "Very spicy (about 9,400 SHU per Ramen Rater) red ramyun based on Teumsae restaurant. US-label nutrition (490 kcal).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "缝隙辣拉面",
+      "vi": "Mì Teumsae siêu cay",
+      "ko": "틈새라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -3391,6 +4021,16 @@
     "flavour": "Beef",
     "notes": "Mild milky beef-bone broth, not spicy - kid friendly. US-label nutrition (430 kcal); Canadian label lists 1700mg sodium.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "八道",
+      "vi": "Paldo",
+      "ko": "팔도"
+    },
+    "name_i18n": {
+      "zh": "牛骨汤面",
+      "vi": "Mì nước xương bò Gomtang",
+      "ko": "곰탕면"
+    },
     "vegan": false,
     "halal": null,
     "msg": true,
@@ -3456,6 +4096,16 @@
     "flavour": "Tom yum",
     "notes": "Shin soup with tom yum paste (lemongrass, lime, chilli; contains fish). Partial nutrition = EU per-100g x 123g.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 冬阴功",
+      "vi": "Mì Shin Ramyun Tom Yum",
+      "ko": "신라면 똠얌"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -3512,6 +4162,16 @@
     "flavour": "Beef",
     "notes": "Non-fried noodles, about 75% less fat than regular Shin. Contains anchovy. Ramen Rater 5.0.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "农心",
+      "vi": "Nongshim",
+      "ko": "농심"
+    },
+    "name_i18n": {
+      "zh": "辛拉面 非油炸",
+      "vi": "Mì Shin Ramyun Light không chiên",
+      "ko": "신라면 건면"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -3568,6 +4228,16 @@
     "flavour": "Kimchi",
     "notes": "Spicy-sour kimchi broth. Cheapest Korean 5-pack on Umall at check. Nutrition from Woolworths NZ label.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "泡菜拉面",
+      "vi": "Mì kim chi",
+      "ko": "김치라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -3624,6 +4294,16 @@
     "flavour": "Seafood",
     "notes": "Thick wide noodles in smoky spicy seafood broth with liquid base. Partial nutrition = UK per-100g x 130g. Umall lists it as \"Jin Ramen Spicy Seafood\".",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "不倒翁",
+      "vi": "Ottogi",
+      "ko": "오뚜기"
+    },
+    "name_i18n": {
+      "zh": "真炒码面",
+      "vi": "Mì hải sản cay Jin Jjambbong",
+      "ko": "진짬뽕"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -3697,6 +4377,16 @@
     "flavour": "Tom yum",
     "notes": "Classic clear (non-creamy) Mama tom yum, 90g jumbo pack. Woolworths lists per-100g energy for the prepared bowl; pack energy scaled from that (about 490g prepared). Ramen Rater 3.75 (60g pack).",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "冬阴功虾味面",
+      "vi": "Mì tôm Tom Yum",
+      "ko": "새우 똠얌"
+    },
     "vegan": false,
     "halal": null,
     "msg": true,
@@ -3750,6 +4440,16 @@
     "flavour": "Pork",
     "notes": "Thai \"moo sub\" minced pork packet, a Thai-household staple. Asian Pantry URL says 90g but listing is 60g. Nutrition from Thai label (280 kcal).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "妈妈",
+      "vi": "Mama",
+      "ko": "마마"
+    },
+    "name_i18n": {
+      "zh": "猪肉末味面",
+      "vi": "Mì vị thịt heo bằm",
+      "ko": "다진 돼지고기맛 라면"
+    },
     "vegan": false,
     "halal": false,
     "msg": null,
@@ -3804,6 +4504,16 @@
     "flavour": "Tom yum",
     "notes": "Thai Wai Wai (Thai President Foods) sour-spicy tom yum. Woolworths stocks it (no price shown). Energy = 1890 kJ/100g x 60g.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "Wai Wai",
+      "vi": "Wai Wai",
+      "ko": "와이와이"
+    },
+    "name_i18n": {
+      "zh": "冬阴功虾味面",
+      "vi": "Mì tôm Tom Yum",
+      "ko": "똠얌 새우맛 라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": true,
@@ -3848,6 +4558,16 @@
     "flavour": "Savoury & soy",
     "notes": "Plain pre-seasoned Thai Wai Wai block - can be eaten as soup or dry. Woolworths range item; price not shown at check. Energy = 1970 kJ/100g x 60g.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "Wai Wai",
+      "vi": "Wai Wai",
+      "ko": "와이와이"
+    },
+    "name_i18n": {
+      "zh": "东方风味方便面",
+      "vi": "Mì vị phương Đông",
+      "ko": "오리엔탈 라면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -3905,6 +4625,16 @@
     "flavour": "Pork",
     "notes": "Creamy pork-bone broth. Umall lists 100g; Nissin HK lists 98g per pack. Woolworths also sells a Nissin Tonkotsu Ramen 5-pack (Hong Kong).",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 九州猪骨浓汤味",
+      "vi": "Mì Demae Ramen vị xương heo Kyushu",
+      "ko": "데마에 라멘 규슈 돈코츠맛"
+    },
     "vegan": false,
     "halal": false,
     "msg": true,
@@ -3969,6 +4699,16 @@
     "flavour": "Pork",
     "notes": "Tonkotsu with roasted black garlic oil - Ramen Rater top-ten regular, 5.0 (#3899). Umall single listing is a 72g variant.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 黑蒜油猪骨浓汤味",
+      "vi": "Mì Demae Ramen vị xương heo dầu tỏi đen",
+      "ko": "데마에 라멘 흑마늘 돈코츠맛"
+    },
     "vegan": false,
     "halal": false,
     "msg": true,
@@ -4025,6 +4765,16 @@
     "flavour": "Beef",
     "notes": "Classic HK Demae with star anise/five-spice beef broth. Umall lists 100g x5 ($7.19, was $9.19); Nissin HK lists 90g x5.",
     "confidence": "high",
+    "brand_i18n": {
+      "zh": "日清",
+      "vi": "Nissin",
+      "ko": "닛신"
+    },
+    "name_i18n": {
+      "zh": "出前一丁 五香牛肉味",
+      "vi": "Mì Demae Ramen vị bò ngũ vị hương",
+      "ko": "데마에 라멘 오향 소고기맛"
+    },
     "vegan": false,
     "halal": null,
     "msg": true,
@@ -4081,6 +4831,16 @@
     "flavour": "Savoury & soy",
     "notes": "Light salt-based broth with sesame sachet. Nutrition is from the US-made Shio Ramen label (460 kcal); sodium not captured. Umall pack may be the Japanese version.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "札幌一番",
+      "vi": "Sapporo Ichiban",
+      "ko": "삿포로 이치방"
+    },
+    "name_i18n": {
+      "zh": "盐味拉面",
+      "vi": "Mì Ramen vị muối Shio",
+      "ko": "시오 라멘"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4138,6 +4898,16 @@
     "flavour": "Curry & laksa",
     "notes": "Malaysian-recipe Maggi Kari (10-spice curry broth), separate from the Aussie Maggi 2 Minute Curry. Woolworths sells the 5-pack (no price shown); Asian Pantry 5 x 79g $4.99.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "美极",
+      "vi": "Maggi",
+      "ko": "매기"
+    },
+    "name_i18n": {
+      "zh": "马来西亚香辣咖喱面",
+      "vi": "Mì cà ri cay Malaysia",
+      "ko": "말레이시아 매운 카레 라면"
+    },
     "vegan": null,
     "halal": true,
     "msg": true,
@@ -4194,6 +4964,16 @@
     "flavour": "Chicken",
     "notes": "Dry stir-fry style YumYum; very cheap 5-pack. No reliable pack nutrition found.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "养养",
+      "vi": "YumYum",
+      "ko": "얌얌"
+    },
+    "name_i18n": {
+      "zh": "香辣烤鸡风味炒面",
+      "vi": "Mì xào vị gà nướng",
+      "ko": "구운 치킨 볶음면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4250,6 +5030,16 @@
     "flavour": "Seafood",
     "notes": "Spicy Thai seafood soup packet. No reliable pack nutrition found.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "养养",
+      "vi": "YumYum",
+      "ko": "얌얌"
+    },
+    "name_i18n": {
+      "zh": "泰式香辣海鲜面",
+      "vi": "Mì hải sản cay kiểu Thái",
+      "ko": "태국식 매운 해물 라면"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -4307,6 +5097,16 @@
     "flavour": "Beef",
     "notes": "Nutrition is the Woolworths AU label for the 106g KSF Braised Beef 5-pack (same product; Umall lists 104g/106g). Woolworths shelf price not shown on page. A second Umall listing (master-kong-braised-beef-noodles-104g-x-5-packs) was previously seen at $4.39 (asiangroceronline mirror showed $4.19 sale/$5.49 regular, out of stock) - not re-verified, so only the verified $5.69 listing is in store_prices. Rating is Ramen Rater #1504 (EAN 6900873058624); #629 also 4.25. Single bowl 110g is $1.69 at Umall (different format).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "红烧牛肉面",
+      "vi": "Mì bò kho",
+      "ko": "홍샤오 소고기면"
+    },
     "vegan": null,
     "halal": null,
     "msg": true,
@@ -4363,6 +5163,16 @@
     "flavour": "Spicy chilli",
     "notes": "Non-AU retailer data (asiamarket.ie, per 100g: 1997kJ, 8.5P, 23.8F, 57.9C, salt 5g) multiplied by 1.04 for 104g pack; sodium derived from salt x400. Sat fat and sugars not published. A single 127g Master Kong Spicy Beef pack is also $2.79 at Umall (master-kang-spicy-beef-instant-noodles-127g).",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "香辣牛肉面",
+      "vi": "Mì bò cay",
+      "ko": "매운 소고기면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4420,6 +5230,16 @@
     "flavour": "Seafood",
     "notes": "Nutrition per 98g serve from Woolworths NZ label for the same stockcode (6040603) that Woolworths AU lists as KSF Seafood 5-pack (AU page nutrition not fetched). Umall price verified via search/suggest.json. Ramen Rater #1572 = 3.75; #1649 (Master Kong Seafood Flavour cooking noodles) = 4.25.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "海鲜面",
+      "vi": "Mì hải sản",
+      "ko": "해물면"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
@@ -4476,6 +5296,16 @@
     "flavour": "Pickled & sour",
     "notes": "Umall sells only the 30-pack carton (6 x 5 packs of 117g), about $0.94/pack; no single 5-pack found. Nutrition not found. Rating is the US cup/bowl version (#5391, 4.0) and may differ slightly from the Chinese packet; Ramen Rater also reviewed the sauerkraut bowl (#3412). Spice level is a judgement call (mild chilli). Canadian export label for Master Kong Beef Flavour with Pickled Vegetable Soup Noodle (585 g = 5 x 117 g, barcode 06937962107116). Serving = 1/2 pack: 250 kcal, fat 11 g, sat 5 g, carbs 32 g, sugars 1 g, protein 5 g, sodium 1220 mg. These values were doubled for the whole pack. Canadian rounding applies. The Chinese 营养成分表 was not found.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "康师傅",
+      "vi": "Khang Sư Phụ",
+      "ko": "캉스푸"
+    },
+    "name_i18n": {
+      "zh": "老坛酸菜牛肉面",
+      "vi": "Mì bò dưa cải chua",
+      "ko": "라오탄 쏸차이 소고기면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4532,6 +5362,16 @@
     "flavour": "Seafood",
     "notes": "Umall shows $8.59 marked down from $9.89; page says out of stock with pre-order. Rating is for the sister variant Tang Master Pork Bone Japanese Rich Broth (#5658, 4.75), NOT the seafood tonkotsu itself - treat as indicative only. Nutrition not published on Umall and no label found. Other Umall Tang Daren items: Borscht bowl 136g $3.89, Volcano Spicy Tonkotsu cup 90g $2.39, Korean Spicy Beef bowl 136g $3.59. UK retailer transcription for Unif Tangdaren Seafood 統一湯達人海鮮拉麵 113 g, per 100g: 1669 kJ, protein 8.7 g, fat 16.9 g, sat 0 g (probably wrong, so left null), carbs 52.7 g, sugars 1.8 g, salt 1.927 g (sodium 771 mg). Values multiplied by 1.13. The source is the seafood ramen; it does not say 'tonkotsu'. Sodium looks low for this kind of product.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "汤达人",
+      "vi": "Tang Daren",
+      "ko": "탕다런"
+    },
+    "name_i18n": {
+      "zh": "海鲜豚骨拉面",
+      "vi": "Mì ramen hải sản xương heo",
+      "ko": "해물 돈코츠 라멘"
+    },
     "vegan": false,
     "halal": false,
     "msg": null,
@@ -4588,6 +5428,16 @@
     "flavour": "Beef",
     "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59. Not found. Searched English and Chinese (今麦郎 拉面范 兰州牛肉面 营养成分表) and found only generic Lanzhou ramen data. Not found. Umall and Asian Grocer Online product pages (5 x 125 g) show no nutrition panel or barcode. Weee! lists a Jinmailang Lanzhou Ramen 125 g non-fried pack with no nutrition data. Chinese searches (营养成分表, JD) gave no label for 拉面范 兰州牛肉面. Open Food Facts search is blocked to the fetch tool. Other Jinmailang beef products exist but were not used, because they are different products. PROXY: Ramen Rater 4.0/5 (2014, #1289) for JinMaiLang Braised Beef Noodles pack; no review of the Lanzhou Ramen Fan variant found",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "今麦郎",
+      "vi": "Jinmailang",
+      "ko": "진마이랑"
+    },
+    "name_i18n": {
+      "zh": "拉面范 兰州牛肉面",
+      "vi": "Mì bò Lan Châu",
+      "ko": "란저우 소고기면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4641,6 +5491,16 @@
     "flavour": "Pork",
     "notes": "UK retailer per-100g (1911.7kJ, 9.9P, 19.8F, 9.9 sat, 59.5C, 2.8 sugars, salt 5.3g) x1.08; sodium = salt x400 x1.08. A second UK source (tradewindsorientalshop) gives similar values (1879kJ, 19.5F). Umall handle is white-elephant-...; page name Baixiang Signature Pork Bone Soup. Other Umall Baixiang: Old Hen Soup 116g $2.89, Lamb Soup 103g x5 $5.49, Braised Beef 107g x5 $5.69, Spicy Beef cup 102g $2.39. No Ramen Rater review found. Ramen Rater 2.5/5 (2022, #4142, bowl version of Baixiang pork bone soup)",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "白象",
+      "vi": "Baixiang",
+      "ko": "바이샹"
+    },
+    "name_i18n": {
+      "zh": "招牌猪骨汤面",
+      "vi": "Mì nước xương heo",
+      "ko": "돼지뼈 탕면"
+    },
     "vegan": null,
     "halal": false,
     "msg": null,
@@ -4697,6 +5557,16 @@
     "flavour": "Beef",
     "notes": "Umall listing verified. No label for this exact SKU found; nearest data is Unif 100 Roasted Beef 103g (tuktukmart.co.uk: 1938kJ, 22.2g fat, 10.2g sat per 100g) which is a different product so not used. No matching Ramen Rater review. Other Umall Uni-President: Spicy Beef 97g x5 $5.29, Tomato King Beef 126g x5 $8.59. Not found. The umall listing (5 x 100 g, product of China; image code suggests barcode 6925303710118) has no panel text. The Open Food Facts page for 6925303710118 (统一红烧牛肉面 5x108g) has only an image, no values. The Taiwan 'Unif 100 紅燒牛肉麵 108g' panel is a different product and was not used. Read from the EU-export pack panel photo on Open Food Facts: per 100 g 2095 kJ, fat 24.0, sat 11.0, carbs 61.0, sugars 5.0, protein 10.0, salt 2.3 g (sodium = salt/2.5). Pack 108 g (5x108g). PROXY: Ramen Rater 3.5/5 (2018, #3048) for Uni-President Braised Beef Stir Noodle Bowl (China); no review of the classic braised beef soup pack found",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "统一",
+      "vi": "Uni-President",
+      "ko": "퉁이"
+    },
+    "name_i18n": {
+      "zh": "红烧牛肉面",
+      "vi": "Mì bò kho",
+      "ko": "홍샤오 소고기면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4753,6 +5623,16 @@
     "flavour": "Black bean",
     "notes": "Umall clearance $6.09 for 5 packs, out of stock / pre-order. Nutrition from UK retailer per-100g (2080kJ, 9.3P, 28F, 13 sat, 50C, 1.2 sugars, salt 4g) x0.9 for 90g noodle block; sodium = salt x400 x0.9. Rating is the 2011 pack re-review (3.75); Ramen Rater gave the Wei Lih Jah Jan Men bowl (#1727) 5.0 and later called the pack an honorary mention in his Top Ten Taiwan 2025. Eaten as noodles with paste sachet plus a small soup. Vegetarian status unverified (UK listing unsure).",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "维力",
+      "vi": "Wei Lih",
+      "ko": "웨이리"
+    },
+    "name_i18n": {
+      "zh": "炸酱面",
+      "vi": "Mì tương đen",
+      "ko": "짜장면"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4806,6 +5686,16 @@
     "flavour": "Spicy chilli",
     "notes": "Swap-in: Doll Sesame Oil packet was not found on Umall search (Umall Doll range is stir-fried noodles and mini bowls). Reference for the original Doll Sesame Oil (100g, HK): 471kcal/1971kJ, 9.8P, 22.2F, 14.4 sat, 58C, 2.0 sugars, ~1833mg Na per pack (sayweee.com/en/product/Doll-Instant-Noodle-Sesame-Oil-Flv-5-Packs/2113780), Ramen Rater #3900 = 4.0 - add as a separate record only if AU stock is confirmed. No nutrition found for the chilli sauce fried noodle. Other Umall Doll: Soybean Paste Stir-Fried 104g $2.69, Black Pepper Beef Stir-Fried Noodles King 107g $2.19, Seafood Oyster Sauce 118g $2.19. Official Doll HK page, barcode 4892333101464, net weight 120 g, 1 serving per pack: 486 kcal (2033 kJ). The 112 g size given in our list was not found on the brand site. A 4-pack version is 105 g per pack.",
     "confidence": "medium",
+    "brand_i18n": {
+      "zh": "公仔",
+      "vi": "Doll",
+      "ko": "돌"
+    },
+    "name_i18n": {
+      "zh": "炒面 辣椒酱味",
+      "vi": "Mì xào vị tương ớt",
+      "ko": "볶음면 칠리소스맛"
+    },
     "vegan": null,
     "halal": null,
     "msg": true,
@@ -4862,6 +5752,16 @@
     "flavour": "Savoury & soy",
     "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json). Not found. The umall 117 g listing has no panel text, and searches in Chinese (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Search stopped early when the tool usage limit was hit. Not found. Umall page (Haidilao Chili Oil Noodle Sheets Sesame Paste 117g) confirms the 117 g pack but has no nutrition panel. A 127 g cup version (Umall/AGO/Weee!) also has no panel. Chinese searches (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Similar products (A Kuan, BaiJia sesame broad noodles) were not used.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "海底捞",
+      "vi": "Haidilao",
+      "ko": "하이디라오"
+    },
+    "name_i18n": {
+      "zh": "麻酱红油面皮",
+      "vi": "Mì lá dầu ớt sốt mè",
+      "ko": "마장 홍유 면피"
+    },
     "vegan": null,
     "halal": null,
     "msg": null,
@@ -4915,6 +5815,16 @@
     "flavour": "Spicy chilli",
     "notes": "Umall clearance $4.99 (was $5.29); out of stock / pre-order. Page title says 300g, URL says 320g. Nutrition left null: two sources conflict (joybuy.co.uk 300g crayfish: 1084kJ, 19.3F, 30.4C, 5.5P, salt 1.06g per 100g; tokopoint 320g crayfish: 1400kJ, 16.9F, 39C, 6.8P, salt 4.9g per 100g) and it is unclear whether values are per 100g dry kit or prepared. No Ramen Rater review of Haohuanluo; other luosifen he scored: Liu Quan 3.25, Luosiking 3.75, Happysnail crayfish 0.0 (smell). Contains river snail extract, peanuts, soy, wheat-free rice noodles. Other Umall luosifen: Li Ziqi 335g $5.39, Luo Ba Wang 315g $4.49. UK retailer (crayfish-flavour URL, description says 300g). The table is labelled 'per 100g' but reads like a whole-pack panel: 850 kcal, fat 38, sat 9, carbs 109, sugars 4, protein 18, sodium 6300 mg, and macros add up to 850 kcal. Other retailers do not agree: Joybuy crayfish 300g per 100g is 1084 kJ, fat 19.3, sat 3.0, carbs 30.4, sugars 1.88, protein 5.53, salt 1.06 g. Tokopoint crayfish 320g per 100g is 1400 kJ, protein 6.8, fat 16.9, carbs 39, sugars 0.9.",
     "confidence": "low",
+    "brand_i18n": {
+      "zh": "好欢螺",
+      "vi": "Haohuanluo",
+      "ko": "하오환뤄"
+    },
+    "name_i18n": {
+      "zh": "柳州螺蛳粉 小龙虾味",
+      "vi": "Bún ốc Liễu Châu vị tôm hùm đất",
+      "ko": "류저우 뤄쓰펀 가재맛"
+    },
     "vegan": false,
     "halal": null,
     "msg": null,
