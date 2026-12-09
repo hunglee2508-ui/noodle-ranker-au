@@ -165,7 +165,9 @@ export function WeekVote({ scored, onOpenRanked, vote }: { scored: ScoredNoodle[
 
 /* ---------- Friends and top tasters ---------- */
 interface Taster { id: string; name: string; n: number }
-interface FriendRow { id: string; name: string; k: string | null; rating: number | null; updated: number | null }
+interface FriendRow { id: string; name: string; k: string | null; rating: number | null; updated: number | null; reacts?: string | null; mine?: string | null }
+interface CrewRow { id: string; name: string; n: number }
+const REACTS = ['🔥', '😋', '🤤', '🌶️', '🤢'];
 
 export async function shareProfile(id: string, name: string) {
   const url = `${location.origin}/u/${id}`;
@@ -176,9 +178,15 @@ export async function shareProfile(id: string, name: string) {
 
 export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) => void }) {
   const me = useMe();
-  const [data, setData] = useState<{ top: Taster[]; friends: FriendRow[] } | null>(null);
+  const [data, setData] = useState<{ top: Taster[]; friends: FriendRow[]; crew?: CrewRow[]; me?: string | null } | null>(null);
   const [open, setOpen] = useState<string | null>(null);
-  useEffect(() => { call<{ top: Taster[]; friends: FriendRow[] }>('/api/social').then((r) => r.ok && setData(r.data)); }, [me.user?.id]);
+  useEffect(() => { call<{ top: Taster[]; friends: FriendRow[]; crew?: CrewRow[]; me?: string | null }>('/api/social').then((r) => r.ok && setData(r.data)); }, [me.user?.id]);
+  const react = async (f: FriendRow, emoji: string) => {
+    const next = f.mine === emoji ? null : emoji;
+    navigator.vibrate?.(8);
+    setData((d) => d && { ...d, friends: d.friends.map((x) => (x.id === f.id && x.k === f.k ? { ...x, mine: next, reacts: (x.reacts ?? '').replace(f.mine ?? '\u0000', '') + (next ?? '') } : x)) });
+    await call('/api/react', { method: 'POST', body: JSON.stringify({ owner: f.id, key: f.k, emoji: next }) });
+  };
   const feed = (data?.friends ?? []).filter((f) => f.k);
   const following = [...new Map((data?.friends ?? []).map((f) => [f.id, f.name])).entries()];
   return (
@@ -200,10 +208,29 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
                   <span className="acct-avatar sm" aria-hidden="true">{f.name.slice(0, 1).toUpperCase()}</span>
                   <span><b>{f.name}</b> {t('rated')} {l.brand} {l.name} <em>{'★'.repeat(f.rating ?? 0)}</em><small>{f.updated ? ago(f.updated) : ''}</small></span>
                 </button>
+                <span className="reacts">
+                  {REACTS.map((e) => {
+                    const c = [...(f.reacts ?? '')].join('').split(e).length - 1;
+                    return <button key={e} className={f.mine === e ? 'on' : ''} onClick={() => react(f, e)} aria-label={e}>{e}{c > 0 && <small>{c}</small>}</button>;
+                  })}
+                </span>
               </li>
             );
           })}
         </ul>
+      )}
+      {data?.crew && data.crew.length >= 2 && (
+        <>
+          <h4>⚔️ {t('Crew battle: new noodles this month')}</h4>
+          <ol className="tasters crew">
+            {data.crew.map((p, i) => (
+              <li key={p.id} className={p.id === data.me ? 'me' : ''}><button onClick={() => p.id !== data.me && setOpen(p.id)}>
+                <span className="taster-rank">{['🥇', '🥈', '🥉'][i] ?? i + 1}</span>
+                <b>{p.id === data.me ? t('You') : p.name}</b><em>{t('{n} noodles rated', { n: p.n })}</em>
+              </button></li>
+            ))}
+          </ol>
+        </>
       )}
       {data && data.top.length >= 3 && (
         <>

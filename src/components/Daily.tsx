@@ -1,0 +1,401 @@
+import { useEffect, useMemo, useState } from 'react';
+import { t, rt } from '../i18n';
+import { useMe } from '../me';
+import { dayId, dayNumber, dailyPick } from '../daily';
+import { priceBoard } from '../prices';
+import { recipeFor } from '../recipes';
+import type { ScoredNoodle } from '../types';
+import { Thumb, ScoreBadge, HEAT_LABELS } from './ui';
+import { enablePush, disablePush } from '../push';
+import photosData from '../data/photos.json';
+import feed from '../data/feed.json';
+
+const photoOf = photosData as Record<string, string>;
+const clean = (s: string) => s.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '');
+const cleanBrand = (s: string) => s.replace(/\s*\(.*\)/, '');
+const read = <T,>(k: string, d: T): T => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) ?? '{}') }; } catch { return d; } };
+const write = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* full */ } };
+const money = (n: number) => `$${n.toFixed(2)}`;
+
+function Sheet({ onClose, children, label }: { onClose: () => void; children: React.ReactNode; label: string }) {
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet daily-sheet" role="dialog" aria-label={label} onClick={(e) => e.stopPropagation()}>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
+        {children}
+      </div>
+    </div>
+  );
+}
+
+async function shareText(text: string) {
+  if (navigator.share) { try { await navigator.share({ text }); return; } catch { return; } }
+  await navigator.clipboard?.writeText(text);
+  alert(t('Copied. Paste it anywhere.'));
+}
+
+/* ======================= Noodle-dle: guess today's noodle ======================= */
+interface DleState { day: string; guesses: string[] }
+interface DleStats { played: number; won: number; streak: number; best: number; last: string | null }
+const DLE = 'noodle-dle-v1', DLE_STATS = 'noodle-dle-stats-v1', MAX = 6;
+
+function priceBand(n: ScoredNoodle) {
+  const p = n.scores.unitPrice;
+  if (p == null) return t('price unknown');
+  if (p < 1) return t('under $1 a pack');
+  if (p < 2) return t('$1–2 a pack');
+  if (p < 3) return t('$2–3 a pack');
+  return t('over $3 a pack');
+}
+
+function useDle(scored: ScoredNoodle[]) {
+  const day = dayId();
+  const pool = useMemo(() => scored.filter((n) => photoOf[n.id] && n.taste_rating != null), [scored]);
+  const answer = useMemo(() => dailyPick(day, 'dle', pool, 1)[0], [day, pool]);
+  const [st, setSt] = useState<DleState>(() => { const s = read<DleState>(DLE, { day, guesses: [] }); return s.day === day ? s : { day, guesses: [] }; });
+  const [stats, setStats] = useState<DleStats>(() => read<DleStats>(DLE_STATS, { played: 0, won: 0, streak: 0, best: 0, last: null }));
+  const won = !!answer && st.guesses.includes(answer.id);
+  const done = won || st.guesses.length >= MAX;
+  const guess = (id: string) => {
+    if (done || st.guesses.includes(id)) return;
+    const next = { day, guesses: [...st.guesses, id] };
+    setSt(next); write(DLE, next);
+    const nowWon = id === answer?.id, nowDone = nowWon || next.guesses.length >= MAX;
+    if (nowDone) {
+      const yesterday = dayId(Date.now() - 86400_000);
+      const streak = nowWon ? (stats.last === yesterday ? stats.streak + 1 : 1) : 0;
+      const s2 = { played: stats.played + 1, won: stats.won + (nowWon ? 1 : 0), streak, best: Math.max(stats.best, streak), last: nowWon ? day : stats.last };
+      setStats(s2); write(DLE_STATS, s2);
+      navigator.vibrate?.(nowWon ? [20, 60, 20, 60, 40] : 30);
+    }
+  };
+  return { day, answer, pool, st, stats, won, done, guess };
+}
+
+function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
+  const g = useDle(scored);
+  const [q, setQ] = useState('');
+  const a = g.answer;
+  if (!a) return <p className="small">{t('Loading…')}</p>;
+  const byId = new Map(scored.map((n) => [n.id, n]));
+  const clues = [
+    `🌏 ${t(a.origin)}`,
+    `📦 ${t(a.format)}${a.style ? ` · ${t(a.style)}` : ''}`,
+    `🌶 ${t(HEAT_LABELS[Math.min(5, a.spice)])}`,
+    `💸 ${priceBand(a)}`,
+    `👅 ${a.flavour ? t(a.flavour) : '?'}`,
+    `🔤 ${t('Brand starts with {x}', { x: (a.brand_en ?? a.brand).charAt(0) })}`,
+  ];
+  const shown = g.done ? clues.length : Math.min(clues.length, g.st.guesses.length + 1);
+  const blur = g.done ? 0 : Math.max(4, 26 - g.st.guesses.length * 5);
+  const ql = q.trim().toLowerCase();
+  const sugg = ql.length < 2 ? [] : scored.filter((n) => `${n.brand} ${n.name} ${n.brand_en ?? ''} ${n.name_en ?? ''}`.toLowerCase().includes(ql) && !g.st.guesses.includes(n.id)).slice(0, 6);
+  const mark = (id: string) => (id === a.id ? '🟩' : byId.get(id)?.origin === a.origin ? '🟨' : '⬛');
+  const share = () => shareText(`Noodle-dle #${dayNumber(g.day)} ${g.won ? g.st.guesses.length : 'X'}/${MAX}\n${g.st.guesses.map(mark).join('')}\n${location.origin}`);
+  return (
+    <>
+      <h2>🎯 Noodle-dle <small className="dle-num">#{dayNumber(g.day)}</small></h2>
+      <p className="small">{t('Guess today\'s noodle in 6 tries. Each wrong guess unlocks a clue and un-blurs the pack.')}</p>
+      <div className="dle-photo"><img src={photoOf[a.id]} alt="" style={{ filter: `blur(${blur}px)` }} /></div>
+      <ul className="dle-clues">{clues.slice(0, shown).map((c) => <li key={c}>{c}</li>)}</ul>
+      {g.st.guesses.length > 0 && (
+        <ul className="dle-guesses">
+          {g.st.guesses.map((id) => {
+            const n = byId.get(id);
+            if (!n) return null;
+            const ap = a.scores.unitPrice ?? 0, np = n.scores.unitPrice ?? 0;
+            return (
+              <li key={id} className={id === a.id ? 'right' : ''}>
+                <span>{mark(id)}</span><b>{cleanBrand(n.brand)} {clean(n.name)}</b>
+                {id !== a.id && <small>{n.origin === a.origin ? t('same country') : t('other country')} · {t('heat')} {n.spice === a.spice ? '=' : n.spice < a.spice ? '↑' : '↓'} · {t('price')} {Math.abs(np - ap) < 0.15 ? '≈' : np < ap ? '↑' : '↓'}</small>}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {!g.done ? (
+        <div className="dle-input">
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('Type a noodle or brand…')} aria-label={t('Your guess')} />
+          {sugg.length > 0 && (
+            <ul className="dle-sugg">{sugg.map((n) => (
+              <li key={n.id}><button onClick={() => { g.guess(n.id); setQ(''); }}>{cleanBrand(n.brand)} <b>{clean(n.name)}</b></button></li>
+            ))}</ul>
+          )}
+          <small className="acct-hint">{t('{n} of {m} guesses left', { n: MAX - g.st.guesses.length, m: MAX })}</small>
+        </div>
+      ) : (
+        <div className={`dle-result ${g.won ? 'won' : ''}`}>
+          <b>{g.won ? `🎉 ${t('Got it in {n}!', { n: g.st.guesses.length })}` : `😵 ${t('It was {x}', { x: `${cleanBrand(a.brand)} ${clean(a.name)}` })}`}</b>
+          <small>{t('Streak {n} · Best {m} · Won {w} of {p}', { n: g.stats.streak, m: g.stats.best, w: g.stats.won, p: g.stats.played })}</small>
+          <div className="chip-wrap">
+            <button className="fc-btn" onClick={share}>↗ {t('Share result')}</button>
+            <button className="chip sm" onClick={() => onOpenRanked(a.id)}>{t('See this noodle')}</button>
+          </div>
+          <small>{t('New noodle tomorrow.')}</small>
+        </div>
+      )}
+    </>
+  );
+}
+
+/* ======================= Daily face-off ======================= */
+function deviceId() {
+  try {
+    let d = localStorage.getItem('noodle-device');
+    if (!d) { d = [...crypto.getRandomValues(new Uint8Array(12))].map((b) => b.toString(16).padStart(2, '0')).join(''); localStorage.setItem('noodle-device', d); }
+    return d;
+  } catch { return ''; }
+}
+interface Face { day: string; counts: Record<string, number>; mine: string | null; winners: { day: string; k: string; n: number }[] }
+
+function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
+  const day = dayId();
+  const pool = useMemo(() => [...scored].filter((n) => photoOf[n.id]).sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 60), [scored]);
+  const pair = useMemo(() => dailyPick(day, 'face', pool, 2), [day, pool]);
+  const [f, setF] = useState<Face | null>(null);
+  useEffect(() => { fetch(`/api/faceoff?device=${deviceId()}`, { credentials: 'same-origin' }).then((r) => r.json()).then(setF).catch(() => {}); }, []);
+  const vote = async (id: string) => {
+    navigator.vibrate?.(12);
+    const r = await fetch('/api/faceoff', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key: `r-${id}`, device: deviceId() }) }).then((x) => x.json()).catch(() => null);
+    if (r?.counts) setF((s) => ({ ...(s ?? { day, winners: [] }), counts: r.counts, mine: r.mine }));
+  };
+  const total = pair.reduce((s, n) => s + (f?.counts[`r-${n.id}`] ?? 0), 0);
+  const byId = new Map(scored.map((n) => [n.id, n]));
+  return (
+    <>
+      <h2>⚔️ {t('Daily face-off')}</h2>
+      <p className="small">{t('One vote a day. Which would you rather eat right now?')}</p>
+      <div className="face">
+        {pair.map((n, i) => {
+          const c = f?.counts[`r-${n.id}`] ?? 0, pct = total ? Math.round((c / total) * 100) : 0, mine = f?.mine === `r-${n.id}`;
+          return (
+            <div key={n.id} className="face-side">
+              <button className={`face-card ${mine ? 'mine' : ''}`} onClick={() => vote(n.id)}>
+                <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
+                <small>{cleanBrand(n.brand)}</small>
+                <b>{clean(n.name)}</b>
+                {f?.mine && <span className="face-pct">{pct}%</span>}
+              </button>
+              <button className="linkish" onClick={() => onOpenRanked(n.id)}>{t('Details')}</button>
+              {i === 0 && <span className="face-vs" aria-hidden="true">VS</span>}
+            </div>
+          );
+        })}
+      </div>
+      {f?.mine && <p className="small center">{t('{n} votes today. Change your mind any time before midnight.', { n: total })}</p>}
+      {f && f.winners.length > 0 && (
+        <>
+          <h4>{t('This week\'s winners')}</h4>
+          <ul className="face-winners">{f.winners.map((w) => {
+            const n = byId.get(w.k.slice(2));
+            return n ? <li key={w.day}><span>{new Date(`${w.day}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short' })}</span><b>{cleanBrand(n.brand)} {clean(n.name)}</b><small>{w.n} 🗳️</small></li> : null;
+          })}</ul>
+        </>
+      )}
+    </>
+  );
+}
+
+/* ======================= Higher or lower ======================= */
+function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
+  const pool = useMemo(() => scored.filter((n) => n.scores.unitPrice != null && photoOf[n.id]), [scored]);
+  const rnd = () => pool[Math.floor(Math.random() * pool.length)];
+  const [cur, setCur] = useState(() => rnd());
+  const [next, setNext] = useState(() => rnd());
+  const [score, setScore] = useState(0);
+  const [reveal, setReveal] = useState<null | boolean>(null);
+  const [best, setBest] = useState(() => read<{ best: number }>('noodle-hl', { best: 0 }).best);
+  if (!cur || !next) return null;
+  const pick = (higher: boolean) => {
+    if (reveal != null) return;
+    const a = cur.scores.unitPrice!, b = next.scores.unitPrice!;
+    const right = Math.abs(a - b) < 0.005 || (higher ? b > a : b < a);
+    setReveal(right);
+    navigator.vibrate?.(right ? 10 : [30, 40, 30]);
+    window.setTimeout(() => {
+      if (right) {
+        const s = score + 1; setScore(s);
+        if (s > best) { setBest(s); write('noodle-hl', { best: s }); }
+        setCur(next); let nn = rnd(); while (nn.id === next.id && pool.length > 1) nn = rnd(); setNext(nn);
+      } else { setScore(0); setCur(rnd()); setNext(rnd()); }
+      setReveal(null);
+    }, 1300);
+  };
+  const Card = ({ n, hidden }: { n: ScoredNoodle; hidden?: boolean }) => (
+    <div className="hl-card">
+      <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
+      <small>{cleanBrand(n.brand)}</small><b>{clean(n.name)}</b>
+      <span className={`hl-price ${hidden && reveal == null ? 'q' : ''} ${hidden && reveal != null ? (reveal ? 'ok' : 'bad') : ''}`}>
+        {hidden && reveal == null ? '?' : money(n.scores.unitPrice!)}
+      </span>
+      {!hidden && <small>{t('a pack')} · {n.scores.cheapestAt ?? ''}</small>}
+    </div>
+  );
+  return (
+    <>
+      <h2>💸 {t('Higher or lower')}</h2>
+      <p className="small">{t('Is the next noodle dearer or cheaper per pack? Keep the streak going.')}</p>
+      <div className="hl-score"><b>{score}</b><small>{t('streak')}</small><b>{best}</b><small>{t('best')}</small></div>
+      <div className="hl">
+        <Card n={cur} />
+        <Card n={next} hidden />
+      </div>
+      <div className="hl-btns">
+        <button className="fc-btn" disabled={reveal != null} onClick={() => pick(true)}>⬆️ {t('Higher')}</button>
+        <button className="fc-btn" disabled={reveal != null} onClick={() => pick(false)}>⬇️ {t('Lower')}</button>
+      </div>
+      {reveal === false && <p className="small center">😬 {t('Nope! Back to zero.')}</p>}
+    </>
+  );
+}
+
+/* ======================= Noodle of the day ======================= */
+export function useNoodleOfDay(scored: ScoredNoodle[]) {
+  return useMemo(() => dailyPick(dayId(), 'notd', scored.filter((n) => (n.taste_rating ?? 0) >= 4), 1)[0], [scored]);
+}
+
+function NoodleOfDay({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
+  const me = useMe();
+  const n = useNoodleOfDay(scored);
+  if (!n) return null;
+  const r = recipeFor(n);
+  return (
+    <>
+      <h2>🍜 {t('Noodle of the day')}</h2>
+      <button className="notd-card" onClick={() => onOpenRanked(n.id)}>
+        <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
+        <span><small>{cleanBrand(n.brand)}</small><b>{clean(n.name)}</b><em>{n.taste_rating}/5 · {n.scores.unitPrice != null ? `${money(n.scores.unitPrice)} ${t('a pack')}` : ''}</em></span>
+        <ScoreBadge score={n.scores.overall} />
+      </button>
+      <h4>⏱ {rt(r.title)} · {r.minutes} min</h4>
+      <p className="small">{t('You need:')} {r.adds.map((a) => rt(a)).join(', ')}</p>
+      <ol className="recipe-steps">{r.steps.map((s) => <li key={s}>{rt(s)}</li>)}</ol>
+      <label className="check-row">
+        <input type="checkbox" checked={me.nightly} onChange={async (e) => {
+          const on = e.target.checked;
+          if (on) {
+            const problem = await enablePush([...me.favs, ...me.list], true);
+            if (problem) { alert(t(problem)); return; }
+          } else if (!me.alerts) disablePush();
+          me.setNightly(on);
+        }} />
+        🌙 {t('Send me a late-night noodle pick at 9pm')}
+      </label>
+    </>
+  );
+}
+
+/* ======================= Flash deal of the day ======================= */
+export function useFlashDeal(scored: ScoredNoodle[]) {
+  const me = useMe();
+  return useMemo(() => {
+    let best: { n: ScoredNoodle; per: number; store: string; deal: boolean } | null = null;
+    for (const n of scored) {
+      if ((n.scores.overall ?? 0) < 55) continue;
+      const row = priceBoard(n, me.prices).rows.find((r) => r.deal);
+      if (row && (!best || row.perPack < best.per)) best = { n, per: row.perPack, store: row.store, deal: true };
+    }
+    if (best) return best;
+    // No specials today: the cheapest good noodle per pack.
+    for (const n of scored) {
+      const c = n.scores.unitPrice;
+      if (c != null && (n.scores.overall ?? 0) >= 60 && (!best || c < best.per)) best = { n, per: c, store: n.scores.cheapestAt ?? '', deal: false };
+    }
+    return best;
+  }, [scored, me.prices]);
+}
+
+/* ======================= What can I make tonight? ======================= */
+const TOPPINGS: [string, string[]][] = [
+  ['🥚 Egg', ['egg']], ['🧀 Cheese', ['cheese']], ['🥫 Spam / ham', ['spam', 'ham', 'luncheon']], ['🥬 Kimchi', ['kimchi']],
+  ['🧅 Spring onion', ['spring onion', 'scallion', 'green onion']], ['🥛 Milk', ['milk']], ['🥄 Mayo', ['mayo']], ['🌿 Nori', ['nori', 'seaweed']],
+  ['🍗 Chicken', ['chicken']], ['🥟 Dumplings', ['dumpling']], ['🥬 Bok choy', ['bok choy', 'pak choy', 'greens']], ['🌭 Sausage', ['sausage', 'frank']],
+  ['🧄 Garlic', ['garlic']], ['🌶 Chilli oil', ['chilli', 'chili']], ['🍋 Lime', ['lime', 'lemon']], ['🥜 Peanut butter', ['peanut']],
+];
+
+function Tonight({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
+  const me = useMe();
+  const [have, setHave] = useState<string[]>(() => read<{ have: string[] }>('noodle-fridge', { have: [] }).have);
+  const toggle = (k: string) => setHave((h) => { const n = h.includes(k) ? h.filter((x) => x !== k) : [...h, k]; write('noodle-fridge', { have: n }); return n; });
+  const words = TOPPINGS.filter(([k]) => have.includes(k)).flatMap(([, w]) => w);
+  const ideas = useMemo(() => {
+    const mineKeys = new Set([...me.favs, ...Object.keys(me.pantry ?? {}).filter((k) => (me.pantry?.[k] ?? 0) > 0), ...(me.diary ?? []).slice(0, 20).map((d) => d.key)]);
+    let list = scored.filter((n) => mineKeys.has(`r-${n.id}`));
+    const fromMine = list.length > 0;
+    if (!fromMine) list = [...scored].sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 40);
+    const seen = new Set<string>();
+    return list.map((n) => {
+      const r = recipeFor(n);
+      const got = r.adds.filter((a) => words.some((w) => a.toLowerCase().includes(w)));
+      const need = r.adds.filter((a) => !got.includes(a));
+      return { n, r, got, need, score: got.length * 2 - need.length + (me.pantry?.[`r-${n.id}`] ? 2 : 0) };
+    }).sort((a, b) => b.score - a.score).filter((x) => { if (seen.has(x.r.title)) return false; seen.add(x.r.title); return true; }).slice(0, 3).map((x) => ({ ...x, fromMine }));
+  }, [scored, words.join('|'), me.favs, me.pantry, me.diary]);
+  return (
+    <>
+      <h2>🍳 {t('What can I make tonight?')}</h2>
+      <p className="small">{t('Tick what\'s in your fridge. Ideas use your saved, pantry and recent noodles first.')}</p>
+      <div className="chip-wrap">{TOPPINGS.map(([k]) => <button key={k} className={`chip sm ${have.includes(k) ? 'on' : ''}`} onClick={() => toggle(k)}>{t(k)}</button>)}</div>
+      <ul className="tonight">
+        {ideas.map(({ n, r, got, need }) => (
+          <li key={n.id}>
+            <button onClick={() => onOpenRanked(n.id)}>
+              <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="alt-thumb" />
+              <span className="tp-body">
+                <b>{rt(r.title)}</b>
+                <small>{cleanBrand(n.brand)} {clean(n.name)} · {r.minutes} min</small>
+                {got.length > 0 && <em className="have">✓ {got.map((a) => rt(a)).join(', ')}</em>}
+                {need.length > 0 && <em>{t('Need:')} {need.map((a) => rt(a)).join(', ')}</em>}
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+/* ======================= The "Today" strip on Home ======================= */
+type Which = 'dle' | 'face' | 'hl' | 'notd' | 'tonight';
+
+export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void; onOpenShops: () => void }) {
+  const [open, setOpen] = useState<Which | null>(null);
+  const day = dayId();
+  const dle = read<DleState>(DLE, { day: '', guesses: [] });
+  const dleStats = read<DleStats>(DLE_STATS, { played: 0, won: 0, streak: 0, best: 0, last: null });
+  const dleDone = dle.day === day && dle.guesses.length > 0 && (dleStats.last === day || dle.guesses.length >= MAX);
+  const flash = useFlashDeal(scored);
+  const notd = useNoodleOfDay(scored);
+  const go = (id: string) => { setOpen(null); onOpenRanked(id); };
+  const reel = useMemo(() => [...(feed as { url: string; published?: string; tags?: string[] }[])].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''))[0], []);
+  const cards: { k: Which | 'flash' | 'shops' | 'reel'; icon: string; title: string; sub: string; hot?: boolean }[] = [
+    { k: 'dle', icon: '🎯', title: 'Noodle-dle', sub: dleDone ? `✓ ${t('Done · streak {n}', { n: dleStats.streak })}` : t('Guess today\'s noodle'), hot: !dleDone },
+    { k: 'face', icon: '⚔️', title: t('Face-off'), sub: t('Vote today\'s battle') },
+    { k: 'hl', icon: '💸', title: t('Higher or lower'), sub: t('Guess the price') },
+    { k: 'notd', icon: '🍜', title: t('Noodle of the day'), sub: notd ? clean(notd.name) : '' },
+    ...(flash ? [{ k: 'flash' as const, icon: '⚡', title: flash.deal ? t('Flash deal') : t('Cheapest today'), sub: `${money(flash.per)} · ${clean(flash.n.name)}` }] : []),
+    { k: 'tonight', icon: '🍳', title: t('Tonight?'), sub: t('Use what\'s in the fridge') },
+    { k: 'shops', icon: '🌙', title: t('Open now'), sub: t('Grocers near you') },
+    ...(reel ? [{ k: 'reel' as const, icon: '📺', title: t('Newest reel'), sub: reel.tags?.slice(0, 2).map((x) => `#${x}`).join(' ') ?? '' }] : []),
+  ];
+  return (
+    <section className="today">
+      <h2 className="home-title">{t('Today')} <small>{new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'short' })}</small></h2>
+      <div className="today-rail">
+        {cards.map((c) => (
+          <button key={c.k} className={`today-card ${c.hot ? 'hot' : ''}`}
+            onClick={() => (c.k === 'flash' ? onOpenRanked(flash!.n.id) : c.k === 'shops' ? onOpenShops() : c.k === 'reel' ? window.open(reel!.url, '_blank', 'noopener') : setOpen(c.k))}>
+            <span className="today-icon" aria-hidden="true">{c.icon}</span>
+            <b>{c.title}</b>
+            <small>{c.sub}</small>
+          </button>
+        ))}
+      </div>
+      {open === 'dle' && <Sheet label="Noodle-dle" onClose={() => setOpen(null)}><NoodleDle scored={scored} onOpenRanked={go} /></Sheet>}
+      {open === 'face' && <Sheet label={t('Daily face-off')} onClose={() => setOpen(null)}><FaceOff scored={scored} onOpenRanked={go} /></Sheet>}
+      {open === 'hl' && <Sheet label={t('Higher or lower')} onClose={() => setOpen(null)}><HigherLower scored={scored} /></Sheet>}
+      {open === 'notd' && <Sheet label={t('Noodle of the day')} onClose={() => setOpen(null)}><NoodleOfDay scored={scored} onOpenRanked={go} /></Sheet>}
+      {open === 'tonight' && <Sheet label={t('What can I make tonight?')} onClose={() => setOpen(null)}><Tonight scored={scored} onOpenRanked={go} /></Sheet>}
+    </section>
+  );
+}

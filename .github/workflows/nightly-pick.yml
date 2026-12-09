@@ -1,0 +1,11 @@
+name: Late-night noodle pick
+on:
+  schedule:
+    - cron: '3 10 * * *' # 9:03 pm Sydney (summer time)
+  workflow_dispatch:
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send tonight's noodle pick to phones that opted in
+        run: curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/nightly

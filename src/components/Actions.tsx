@@ -216,6 +216,7 @@ export function ActionBar({ p }: { p: Pick }) {
   const triedCount = me.tried.filter((c) => c.key === p.key).length;
   const [sharing, setSharing] = useState(false);
   const [burst, setBurst] = useState(false);
+  const [ateFlash, setAteFlash] = useState(false);
   return (
     <div className="actions">
       <button className={`fav-btn ${me.isFav(p.key) ? 'on' : ''} ${burst ? 'burst' : ''}`} aria-pressed={me.isFav(p.key)}
@@ -233,6 +234,17 @@ export function ActionBar({ p }: { p: Pick }) {
       <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => { navigator.vibrate?.(8); me.toggleCompare(p.key); }} aria-pressed={me.compare.includes(p.key)}>
         {me.compare.includes(p.key) ? `⚖️ ${t('In compare')}` : me.compare.length === 1 ? `⚖️ ${t('Compare with the other one')}` : `⚖️ ${t('Compare')}`}
       </button>
+      <div className="ate-row">
+        <button className="ate-btn" onClick={() => { navigator.vibrate?.([8, 40, 8]); me.ate(p.key, p.price ?? null); setAteFlash(true); window.setTimeout(() => setAteFlash(false), 1600); }}>
+          {ateFlash ? `🔥 ${t('Logged!')}` : `🍜 ${t('Ate one')}`}
+        </button>
+        <span className="pantry" aria-label={t('Packs at home')}>
+          <small>{t('At home')}</small>
+          <button onClick={() => me.setPantry(p.key, (me.pantry?.[p.key] ?? 0) - 1)} aria-label={t('One less')}>−</button>
+          <b>{me.pantry?.[p.key] ?? 0}</b>
+          <button onClick={() => me.setPantry(p.key, (me.pantry?.[p.key] ?? 0) + 1)} aria-label={t('One more')}>+</button>
+        </span>
+      </div>
       {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
     </div>
   );

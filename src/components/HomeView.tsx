@@ -9,14 +9,15 @@ import { RecipeSheet } from './FlashCard';
 import { Thumb, ScoreBadge } from './ui';
 import { WeekVote, useVote } from './Social';
 import { ShopByStore } from './Stores';
+import { TodayStrip } from './Daily';
 import photosData from '../data/photos.json';
 const photoOf = photosData as Record<string, string>;
 
 interface Specials { updated: string; items: { id: string; store: string; price_aud: number; count: number; url?: string; note?: string }[] }
 
 
-export default function HomeView({ scored, specials, onMood, onOpenRanked, onScan, onSeeAll }: {
-  scored: ScoredNoodle[]; specials: Specials | null; onMood: (id: string) => void; onOpenRanked: (id: string) => void; onScan: () => void; onSeeAll: () => void;
+export default function HomeView({ scored, specials, onMood, onOpenRanked, onScan, onSeeAll, onOpenShops }: {
+  scored: ScoredNoodle[]; specials: Specials | null; onMood: (id: string) => void; onOpenRanked: (id: string) => void; onScan: () => void; onSeeAll: () => void; onOpenShops: () => void;
 }) {
   const [open, setOpen] = useState<Pick | null>(null);
   const railRef = useAutoRoll<HTMLDivElement>(15, 2800);
@@ -53,6 +54,8 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
 
   return (
     <div className="home">
+      <TodayStrip scored={scored} onOpenRanked={onOpenRanked} onOpenShops={onOpenShops} />
+
       <section>
         <div className="sec-head">
           <h2 className="home-title">{t('Deals this week')}</h2>

@@ -55,10 +55,12 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
 export function DealAlerts({ specialIds, updated }: { specialIds: Set<string>; updated: string | null }) {
   const me = useMe();
   const ran = useRef(false);
-  const watchKey = me.alerts ? [...me.favs, ...me.list].join('|') : '';
+  // Saved, listed and pantry noodles are all watched for deals.
+  const watchKey = me.alerts || me.nightly ? [...me.favs, ...me.list, ...Object.keys(me.pantry ?? {})].join('|') + `#${me.nightly ? 1 : 0}` : '';
   useEffect(() => {
     if (!watchKey) return;
-    const id = window.setTimeout(() => syncWatch(watchKey.split('|')), 2000);
+    const [keys] = watchKey.split('#');
+    const id = window.setTimeout(() => syncWatch(me.alerts ? keys.split('|').filter(Boolean) : [], me.nightly), 2000);
     return () => window.clearTimeout(id);
   }, [watchKey]);
   useEffect(() => {

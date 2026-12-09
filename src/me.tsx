@@ -7,8 +7,10 @@ import type { LoggedPrice } from './prices';
 
 /** Everything the person saves lives on their phone (localStorage). Signing in also syncs it to their account. */
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[] }
-const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [] };
+/** One noodle eaten (diary), with the price per pack paid if known. */
+export interface Ate { key: string; at: string; price?: number | null }
+interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean }
+const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [], diary: [], pantry: {}, nightly: false };
 const KEY = 'noodle-ranker-me-v1';
 
 function load(): MeData {
@@ -24,6 +26,10 @@ interface MeApi extends MeData {
   checkin: (c: Checkin) => void;
   removeCheckin: (k: string, date: string) => void;
   logPrice: (p: LoggedPrice) => void;
+  ate: (key: string, price?: number | null) => void;
+  unAte: (at: string) => void;
+  setPantry: (key: string, count: number) => void;
+  setNightly: (on: boolean) => void;
   removePrice: (key: string, store: string) => void;
   toggleMyStore: (s: string) => void;
   placeRank: (key: string, index: number) => void;
@@ -55,6 +61,8 @@ function merge(a: MeData, b: MeData): MeData {
     myStores: u(a.myStores, b.myStores, (x) => x),
     ranks: u(b.ranks, a.ranks, (x) => x),
     alerted: u(a.alerted, b.alerted, (x) => x).slice(-200),
+    diary: u(a.diary ?? [], b.diary ?? [], (x) => `${x.key}@${x.at}`).sort((x, y) => y.at.localeCompare(x.at)).slice(0, 1000),
+    pantry: { ...(a.pantry ?? {}), ...(b.pantry ?? {}) },
     compare: a.compare,
   };
 }
@@ -140,6 +148,14 @@ export function MeProvider({ children }: { children: ReactNode }) {
       // Signed in: share it so others see the shelf price too.
       if (user) shareSeen({ key: lp.key, store: lp.store, price: lp.price, count: lp.count });
     },
+    ate: (key, price) => setData((d) => {
+      const left = d.pantry?.[key];
+      const pantry = left ? { ...d.pantry, [key]: Math.max(0, left - 1) } : d.pantry ?? {};
+      return { ...d, diary: [{ key, at: new Date().toISOString(), price: price ?? null }, ...(d.diary ?? [])].slice(0, 1000), pantry };
+    }),
+    unAte: (at) => setData((d) => ({ ...d, diary: (d.diary ?? []).filter((x) => x.at !== at) })),
+    setPantry: (key, count) => setData((d) => { const p = { ...(d.pantry ?? {}) }; if (count > 0) p[key] = Math.min(99, count); else delete p[key]; return { ...d, pantry: p }; }),
+    setNightly: (on) => setData((d) => ({ ...d, nightly: on })),
     removePrice: (key, store) => setData((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
     toggleMyStore: (st) => setData((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
     placeRank: (key, index) => setData((d) => { const r = d.ranks.filter((x) => x !== key); r.splice(Math.max(0, Math.min(index, r.length)), 0, key); return { ...d, ranks: r }; }),

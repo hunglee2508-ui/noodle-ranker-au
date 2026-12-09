@@ -20,13 +20,23 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
   const top = await env.DB.prepare(`SELECT u.id, u.name, COUNT(*) AS n FROM checkins c JOIN users u ON u.id = c.user_id
     WHERE c.updated > ? AND u.hide_public = 0 GROUP BY u.id ORDER BY n DESC LIMIT 10`).bind(Date.now() - MONTH).all();
   let friends: unknown[] = [];
+  let crew: unknown[] = [];
   if (u) {
-    const { results } = await env.DB.prepare(`SELECT u.id, u.name, c.noodle_key AS k, c.rating, c.updated FROM follows f
-      JOIN users u ON u.id = f.followee LEFT JOIN checkins c ON c.user_id = u.id
-      WHERE f.follower = ? AND u.hide_public = 0 ORDER BY c.updated DESC LIMIT 40`).bind(u.id).all();
+    const { results } = await env.DB.prepare(`SELECT u.id, u.name, c.noodle_key AS k, c.rating, c.updated,
+        (SELECT GROUP_CONCAT(r.emoji, '') FROM reactions r WHERE r.owner = u.id AND r.noodle_key = c.noodle_key) AS reacts,
+        (SELECT r.emoji FROM reactions r WHERE r.owner = u.id AND r.noodle_key = c.noodle_key AND r.reactor = ?) AS mine
+      FROM follows f JOIN users u ON u.id = f.followee LEFT JOIN checkins c ON c.user_id = u.id
+      WHERE f.follower = ? AND u.hide_public = 0 ORDER BY c.updated DESC LIMIT 40`).bind(u.id, u.id).all();
     friends = results;
+    // Crew battle: you and the people you follow, new noodles rated this month.
+    const now = new Date(), monthStart = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1);
+    const c = await env.DB.prepare(`SELECT u.id, u.name, COUNT(c.noodle_key) AS n FROM users u
+        LEFT JOIN checkins c ON c.user_id = u.id AND c.updated >= ?
+      WHERE u.id = ? OR u.id IN (SELECT followee FROM follows WHERE follower = ?)
+      GROUP BY u.id ORDER BY n DESC LIMIT 20`).bind(monthStart, u.id, u.id).all();
+    crew = c.results;
   }
-  return json({ top: top.results, friends });
+  return json({ top: top.results, friends, crew, me: u?.id ?? null });
 };
 
 /** Follow or unfollow someone: { id, follow: true|false }. */

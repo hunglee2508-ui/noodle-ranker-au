@@ -23,6 +23,8 @@ const TABLES = [
   `CREATE INDEX IF NOT EXISTS follows_followee ON follows(followee)`,
   `CREATE TABLE IF NOT EXISTS push_subs (endpoint TEXT PRIMARY KEY, user_id TEXT, p256dh TEXT, auth TEXT, watch TEXT NOT NULL DEFAULT '[]', msg TEXT, sent TEXT NOT NULL DEFAULT '[]', created INTEGER NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS seen_prices (noodle_key TEXT NOT NULL, store TEXT NOT NULL, user_id TEXT NOT NULL, price REAL NOT NULL, count INTEGER NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (noodle_key, store, user_id))`,
+  `CREATE TABLE IF NOT EXISTS faceoff (day TEXT NOT NULL, voter TEXT NOT NULL, pick TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (day, voter))`,
+  `CREATE TABLE IF NOT EXISTS reactions (owner TEXT NOT NULL, noodle_key TEXT NOT NULL, reactor TEXT NOT NULL, emoji TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (owner, noodle_key, reactor))`,
   `CREATE TABLE IF NOT EXISTS settings (k TEXT PRIMARY KEY, v TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS errors (id INTEGER PRIMARY KEY AUTOINCREMENT, message TEXT, where_ TEXT, agent TEXT, created INTEGER NOT NULL)`,
 ];
@@ -30,6 +32,7 @@ const COLUMNS = [
   `ALTER TABLE submissions ADD COLUMN hidden INTEGER NOT NULL DEFAULT 0`,
   `ALTER TABLE users ADD COLUMN google_sub TEXT`,
   `ALTER TABLE users ADD COLUMN hide_public INTEGER NOT NULL DEFAULT 0`,
+  `ALTER TABLE push_subs ADD COLUMN nightly INTEGER NOT NULL DEFAULT 0`,
 ];
 
 let done: Promise<void> | null = null;

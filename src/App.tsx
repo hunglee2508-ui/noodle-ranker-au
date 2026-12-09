@@ -278,7 +278,8 @@ export default function App() {
         <Suspense fallback={<div className="loading" aria-label={t('Loading')}><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}
-            onScan={() => { setScanKey((k) => k + 1); setScanning(true); }} onSeeAll={() => { go('noodles'); setSub('ranked'); }} />
+            onScan={() => { setScanKey((k) => k + 1); setScanning(true); }} onSeeAll={() => { go('noodles'); setSub('ranked'); }}
+            onOpenShops={() => { go('noodles'); setSub('shops'); }} />
         )}
 
         {view === 'explore' && (

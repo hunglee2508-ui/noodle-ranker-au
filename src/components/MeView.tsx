@@ -1,4 +1,5 @@
 import { AccountCard } from './Account';
+import { DiaryCard, Challenges, PantryCard } from './Habits';
 import { enablePush, disablePush } from '../push';
 import { FriendsSection, AdminPanel } from './Social';
 import { shareList } from './Community';
@@ -74,6 +75,9 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         <div className="alert">🔔 {t(onSpecial.length === 1 ? '{n} of your saved noodles is on special: {x}' : '{n} of your saved noodles are on special: {x}', { n: onSpecial.length, x: onSpecial.map((p) => p.name).join(', ') })}</div>
       )}
 
+      <DiaryCard scored={scored} onOpenRanked={onOpenRanked} />
+      <Challenges scored={scored} />
+      <PantryCard scored={scored} onOpenRanked={onOpenRanked} />
       <AccountCard />
       <AdminPanel />
       <FriendsSection onOpenRanked={onOpenRanked} />
