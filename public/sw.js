@@ -1,10 +1,10 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v5';
+const CACHE = 'noodle-ranker-v6';
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest'])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/index.html', '/manifest.webmanifest'])));
   self.skipWaiting();
 });
 
@@ -35,10 +35,15 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req)));
     return;
   }
+  // Shared links (/n/, /l/, /u/): network first so the page is fresh, cached app when offline.
+  if (req.mode === 'navigate' && /^\/(n|l|u)\//.test(url.pathname)) {
+    e.respondWith(fetch(req).catch(() => caches.match('/index.html')));
+    return;
+  }
   if (req.mode === 'navigate') {
     e.respondWith(
-      caches.match('./index.html').then((cached) => {
-        const fresh = fetch(req).then((r) => { put('./index.html', r.clone()); return r; }).catch(() => cached);
+      caches.match('/index.html').then((cached) => {
+        const fresh = fetch(req).then((r) => { put('/index.html', r.clone()); return r; }).catch(() => cached);
         return cached || fresh;
       }),
     );

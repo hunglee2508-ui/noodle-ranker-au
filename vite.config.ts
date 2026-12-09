@@ -10,7 +10,7 @@ export default defineConfig({
     { name: 'version-file', generateBundle() { this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ build: BUILD }) }); } },
   ],
   define: { __BUILD__: JSON.stringify(BUILD) },
-  base: './',
+  base: '/',
   build: {
     rollupOptions: {
       output: {
