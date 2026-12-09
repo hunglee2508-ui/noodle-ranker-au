@@ -1,8 +1,15 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
+const BUILD = String(Date.now());
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    react(),
+    // version.json lets an open app notice that a newer build was published.
+    { name: 'version-file', generateBundle() { this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ build: BUILD }) }); } },
+  ],
+  define: { __BUILD__: JSON.stringify(BUILD) },
   base: './',
   build: {
     rollupOptions: {

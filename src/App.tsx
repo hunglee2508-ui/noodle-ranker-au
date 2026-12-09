@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
+import UpdateBanner from './components/UpdateBanner';
 import { BadgeCelebration, DealAlerts, CompareTray } from './components/Extras';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
@@ -219,6 +220,7 @@ export default function App() {
         </header>
       )}
 
+      <UpdateBanner />
       <PullIndicator {...pull} />
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
         <Suspense fallback={<div className="loading" aria-label="Loading" />}>

@@ -1,7 +1,7 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v2';
+const CACHE = 'noodle-ranker-v3';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest'])));
@@ -25,6 +25,7 @@ self.addEventListener('fetch', (e) => {
   const fonts = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (!sameOrigin && !fonts) return;
 
+  if (sameOrigin && url.pathname.endsWith('version.json')) return; // always from the network
   if (sameOrigin && url.pathname.endsWith('specials.json')) {
     e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req)));
     return;
