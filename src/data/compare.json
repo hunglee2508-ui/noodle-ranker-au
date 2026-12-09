@@ -7,7 +7,8 @@
    "url": "https://kmall09.com.au/products/shinramyun-multi",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shin Ramyun 5 pack"
+   "listing": "Shin Ramyun 5 pack",
+   "checked": "2026-12-08"
   },
   {
    "store": "Asian Pantry",
@@ -16,7 +17,8 @@
    "url": "https://asianpantry.com.au/products/nongshim-shin-ramyun-5-pack-600g",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shin Ramyun 5 pack"
+   "listing": "Shin Ramyun 5 pack",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -25,7 +27,8 @@
    "url": "https://www.coles.com.au/product/3581293",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shin Ramyun Noodle"
+   "listing": "Shin Ramyun Noodle",
+   "checked": "2026-12-08"
   },
   {
    "store": "Aldi",
@@ -34,7 +37,8 @@
    "url": "https://www.aldi.com.au/product/nong-shim-shin-ramyun-shin-ramyun-noodles-4-pack-480g-000000000000370635",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shin Ramyun Noodles 4 Pack"
+   "listing": "Shin Ramyun Noodles 4 Pack",
+   "checked": "2026-12-09"
   }
  ],
  "nongshim-shin-ramyun-black": [
@@ -45,7 +49,8 @@
    "url": "https://www.coles.com.au/product/4209094",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shin Ramyun Black"
+   "listing": "Shin Ramyun Black",
+   "checked": "2026-12-08"
   },
   {
    "store": "KMall09",
@@ -54,7 +59,8 @@
    "url": "https://kmall09.com.au/products/50-off%F0%9F%94%A5-shin-ramyun-black-4packs-copy",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shin Ramyun Black 4 pack"
+   "listing": "Shin Ramyun Black 4 pack",
+   "checked": "2026-12-08"
   }
  ],
  "nongshim-ansungtangmyun": [
@@ -65,7 +71,8 @@
    "url": "https://www.umall.com.au/products/nongshim-ansung-tangmyun-noodle-soup-125g-x-5-packs",
    "on_special": false,
    "in_stock": true,
-   "listing": "Ansung Tangmyun Noodle Soup"
+   "listing": "Ansung Tangmyun Noodle Soup",
+   "checked": "2026-12-08"
   }
  ],
  "nongshim-kimchi-ramyun": [
@@ -76,7 +83,8 @@
    "url": "https://www.coles.com.au/product/3992833",
    "on_special": false,
    "in_stock": true,
-   "listing": "Kimchi Ramyun Noodle Soup"
+   "listing": "Kimchi Ramyun Noodle Soup",
+   "checked": "2026-12-08"
   }
  ],
  "nongshim-soon-veggie-ramyun": [
@@ -87,7 +95,8 @@
    "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%88%9C%EB%9D%BC%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-5%EA%B0%9C%EC%9E%85-nongshim-soon-ramen-multi-pack-5-packs",
    "on_special": false,
    "in_stock": false,
-   "listing": "Soon Veggie Ramyun 5 pack"
+   "listing": "Soon Veggie Ramyun 5 pack",
+   "checked": "2026-12-08"
   }
  ],
  "samyang-buldak-2x-spicy": [
@@ -98,7 +107,8 @@
    "url": "https://kmall09.com.au/products/kmall-8801073141896",
    "on_special": false,
    "in_stock": true,
-   "listing": "2x Spicy Buldak Hot Chicken Ramen 5 pack"
+   "listing": "2x Spicy Buldak Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
   },
   {
    "store": "Umall",
@@ -107,7 +117,8 @@
    "url": "https://www.umall.com.au/products/samyang-2x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
    "on_special": true,
    "in_stock": true,
-   "listing": "2x Spicy Hot Chicken Ramen"
+   "listing": "2x Spicy Hot Chicken Ramen",
+   "checked": "2026-12-08"
   },
   {
    "store": "Asian Pantry",
@@ -116,7 +127,8 @@
    "url": "https://asianpantry.com.au/products/samyang-2x-spicy-chicken-ramen-5-pack-700g",
    "on_special": false,
    "in_stock": true,
-   "listing": "Buldak 2x Spicy Chicken Ramen 5 pack"
+   "listing": "Buldak 2x Spicy Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
   }
  ],
  "samyang-buldak-cheese": [
@@ -127,7 +139,8 @@
    "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EC%B9%98%EC%A6%88-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-samyang-cheese-buldak-ramyeon",
    "on_special": false,
    "in_stock": false,
-   "listing": "Buldak Cheese Hot Chicken Ramen 5 pack"
+   "listing": "Buldak Cheese Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
   },
   {
    "store": "Asian Pantry",
@@ -136,7 +149,8 @@
    "url": "https://asianpantry.com.au/products/samyang-cheese-hot-chicken-ramen-5-pack",
    "on_special": false,
    "in_stock": true,
-   "listing": "Buldak Cheese Hot Chicken Ramen 5 pack"
+   "listing": "Buldak Cheese Hot Chicken Ramen 5 pack",
+   "checked": "2026-12-08"
   }
  ],
  "ottogi-yeul-ramen": [
@@ -147,7 +161,8 @@
    "url": "https://www.coles.com.au/product/1447722",
    "on_special": false,
    "in_stock": true,
-   "listing": "Yeul Ramen"
+   "listing": "Yeul Ramen",
+   "checked": "2026-12-08"
   }
  ],
  "ottogi-cheese-ramen": [
@@ -158,7 +173,8 @@
    "url": "https://www.coles.com.au/product/3883215",
    "on_special": false,
    "in_stock": true,
-   "listing": "Cheese Ramen"
+   "listing": "Cheese Ramen",
+   "checked": "2026-12-08"
   },
   {
    "store": "Umall",
@@ -167,7 +183,8 @@
    "url": "https://www.umall.com.au/products/ottogi-cheese-ramen-111g-x-4-packs",
    "on_special": true,
    "in_stock": true,
-   "listing": "Cheese Ramen"
+   "listing": "Cheese Ramen",
+   "checked": "2026-12-08"
   }
  ],
  "indomie-mi-goreng-hot-spicy": [
@@ -178,7 +195,8 @@
    "url": "https://kmall09.com.au/products/kmall-0089686171686",
    "on_special": false,
    "in_stock": false,
-   "listing": "Hot & Spicy Mi Goreng 5 pack"
+   "listing": "Hot & Spicy Mi Goreng 5 pack",
+   "checked": "2026-12-08"
   },
   {
    "store": "Umall",
@@ -187,7 +205,8 @@
    "url": "https://www.umall.com.au/products/indomie-mi-goreng-hot-spicy-instant-noodles-80g-x-5-packs",
    "on_special": true,
    "in_stock": true,
-   "listing": "Mi Goreng Hot & Spicy"
+   "listing": "Mi Goreng Hot & Spicy",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -196,7 +215,8 @@
    "url": "https://www.coles.com.au/product/1573738",
    "on_special": false,
    "in_stock": true,
-   "listing": "Mi Goreng Hot & Spicy Instant"
+   "listing": "Mi Goreng Hot & Spicy Instant",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -205,7 +225,8 @@
    "url": "https://www.coles.com.au/product/1598160",
    "on_special": false,
    "in_stock": true,
-   "listing": "Mi Goreng Hot & Spicy Instant Noodles"
+   "listing": "Mi Goreng Hot & Spicy Instant Noodles",
+   "checked": "2026-12-08"
   }
  ],
  "mama-tom-yum-shrimp-creamy": [
@@ -216,7 +237,8 @@
    "url": "https://www.umall.com.au/products/mama-shrimp-creamy-tom-yum-flavour-instant-noodles-90g",
    "on_special": false,
    "in_stock": true,
-   "listing": "Shrimp Creamy Tom Yum Instant Noodles"
+   "listing": "Shrimp Creamy Tom Yum Instant Noodles",
+   "checked": "2026-12-08"
   }
  ],
  "mama-pork-flavour": [
@@ -227,7 +249,8 @@
    "url": "https://www.coles.com.au/product/6475601",
    "on_special": false,
    "in_stock": true,
-   "listing": "Noodles Pork"
+   "listing": "Noodles Pork",
+   "checked": "2026-12-08"
   },
   {
    "store": "Umall",
@@ -236,7 +259,8 @@
    "url": "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs",
    "on_special": true,
    "in_stock": true,
-   "listing": "Pork Flavour Instant Noodles"
+   "listing": "Pork Flavour Instant Noodles",
+   "checked": "2026-12-08"
   },
   {
    "store": "KMall09",
@@ -245,7 +269,8 @@
    "url": "https://kmall09.com.au/products/kmall-8850987149320",
    "on_special": false,
    "in_stock": true,
-   "listing": "Pork Noodles 5 pack"
+   "listing": "Pork Noodles 5 pack",
+   "checked": "2026-12-08"
   }
  ],
  "mykuali-penang-white-curry": [
@@ -256,7 +281,8 @@
    "url": "https://www.umall.com.au/products/mykuali-penang-white-curry-noodle-4-packs",
    "on_special": false,
    "in_stock": false,
-   "listing": "Penang White Curry Noodle"
+   "listing": "Penang White Curry Noodle",
+   "checked": "2026-12-08"
   }
  ],
  "nissin-cup-noodles-chicken": [
@@ -267,7 +293,8 @@
    "url": "https://www.coles.com.au/product/9315394",
    "on_special": false,
    "in_stock": true,
-   "listing": "Chicken Noodle Cup"
+   "listing": "Chicken Noodle Cup",
+   "checked": "2026-12-08"
   }
  ],
  "maggi-2-minute-chicken": [
@@ -278,7 +305,8 @@
    "url": "https://www.coles.com.au/product/5366972",
    "on_special": true,
    "in_stock": true,
-   "listing": "2 Minute Instant Noodles Chicken Flavour"
+   "listing": "2 Minute Instant Noodles Chicken Flavour",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -287,7 +315,8 @@
    "url": "https://www.coles.com.au/product/1616626",
    "on_special": false,
    "in_stock": true,
-   "listing": "2 Minute Instant Noodles Chicken Flavour"
+   "listing": "2 Minute Instant Noodles Chicken Flavour",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -296,7 +325,8 @@
    "url": "https://www.coles.com.au/product/6767470",
    "on_special": false,
    "in_stock": true,
-   "listing": "2 Minute Noodles Chicken Value"
+   "listing": "2 Minute Noodles Chicken Value",
+   "checked": "2026-12-08"
   }
  ],
  "maggi-2-minute-beef": [
@@ -307,7 +337,8 @@
    "url": "https://www.coles.com.au/product/1616637",
    "on_special": false,
    "in_stock": true,
-   "listing": "2 Minute Beef Flavour Noodles"
+   "listing": "2 Minute Beef Flavour Noodles",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -316,7 +347,8 @@
    "url": "https://www.coles.com.au/product/5366983",
    "on_special": true,
    "in_stock": true,
-   "listing": "2 Minute Instant Noodles Beef Flavour"
+   "listing": "2 Minute Instant Noodles Beef Flavour",
+   "checked": "2026-12-08"
   }
  ],
  "maggi-2-minute-curry": [
@@ -327,7 +359,8 @@
    "url": "https://www.coles.com.au/product/1034289",
    "on_special": false,
    "in_stock": true,
-   "listing": "2 Minute Curry Instant Noodles"
+   "listing": "2 Minute Curry Instant Noodles",
+   "checked": "2026-12-08"
   }
  ],
  "maggi-2-minute-oriental": [
@@ -338,7 +371,8 @@
    "url": "https://www.coles.com.au/product/7560965",
    "on_special": true,
    "in_stock": true,
-   "listing": "2 Minute Instant Noodles Oriental Flavour"
+   "listing": "2 Minute Instant Noodles Oriental Flavour",
+   "checked": "2026-12-08"
   }
  ],
  "suimin-chicken-noodle-cup": [
@@ -349,7 +383,8 @@
    "url": "https://www.coles.com.au/product/6861445",
    "on_special": false,
    "in_stock": true,
-   "listing": "Chicken Noodle Cup"
+   "listing": "Chicken Noodle Cup",
+   "checked": "2026-12-08"
   }
  ],
  "indomie-mi-goreng-cup": [
@@ -360,7 +395,8 @@
    "url": "https://www.coles.com.au/product/8364420",
    "on_special": false,
    "in_stock": true,
-   "listing": "Mi Goreng Noodle Cup"
+   "listing": "Mi Goreng Noodle Cup",
+   "checked": "2026-12-08"
   }
  ],
  "mamee-monster-noodle-snack-chicken": [
@@ -371,7 +407,8 @@
    "url": "https://www.coles.com.au/product/5203581",
    "on_special": false,
    "in_stock": true,
-   "listing": "Monster Noodle Snack Chicken"
+   "listing": "Monster Noodle Snack Chicken",
+   "checked": "2026-12-08"
   }
  ],
  "nissin-cup-noodles-seafood": [
@@ -382,7 +419,8 @@
    "url": "https://kmall09.com.au/products/kmall-4897878100057",
    "on_special": false,
    "in_stock": true,
-   "listing": "Cup Noodles Seafood"
+   "listing": "Cup Noodles Seafood",
+   "checked": "2026-12-08"
   },
   {
    "store": "Umall",
@@ -391,7 +429,8 @@
    "url": "https://www.umall.com.au/products/nissin-cup-noodles-seafood-flavor-72g",
    "on_special": true,
    "in_stock": true,
-   "listing": "Cup Noodles Seafood"
+   "listing": "Cup Noodles Seafood",
+   "checked": "2026-12-08"
   },
   {
    "store": "Coles",
@@ -400,7 +439,8 @@
    "url": "https://www.coles.com.au/product/9316400",
    "on_special": false,
    "in_stock": true,
-   "listing": "Seafood Noodle Cup"
+   "listing": "Seafood Noodle Cup",
+   "checked": "2026-12-08"
   }
  ]
 }

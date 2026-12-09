@@ -28,6 +28,13 @@ const mapsFor = (store: string) => {
 };
 
 /** Every store's price for one noodle, side by side, with the gap to the cheapest. */
+/** "checked today", "checked 3 days ago" ... older than a month is flagged. */
+function seenAgo(date: string) {
+  const days = Math.max(0, Math.floor((Date.now() - new Date(`${date}T12:00:00+11:00`).getTime()) / 86400_000));
+  const text = days === 0 ? t('checked today') : days === 1 ? t('checked yesterday') : days < 60 ? t('checked {n} days ago', { n: days }) : t('checked {n} months ago', { n: Math.floor(days / 30) });
+  return { text, old: days > 30 };
+}
+
 export default function PriceCompare({ n }: { n: Noodle }) {
   const me = useMe();
   const key = `r-${n.id}`;
@@ -84,7 +91,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
     <section className="pc">
       <div className="pc-head">
         <h4>{t('Compare prices')}</h4>
-        <small>{t('Per pack, cheapest first')}</small>
+        <small>{t('Per pack, cheapest first')}{n.net_weight_g ? ` · ${n.net_weight_g}g ${t('pack')}` : ''}</small>
       </div>
 
       {board.rows.length > 0 ? (
@@ -103,11 +110,13 @@ export default function PriceCompare({ n }: { n: Noodle }) {
                     {!r.inStock && <em className="pc-out">Sold out</em>}
                     {(() => { const t = trend(r.store, r.perPack); return t ? <em className={`pc-trend ${t.up ? 'up' : 'down'}`}>{t.text}</em> : null; })()}
                     {r.mine && <em className="pc-you">You, {r.mine.slice(5).split('-').reverse().join('/')}</em>}
+                    {!r.mine && r.checked && <em className={`pc-when ${seenAgo(r.checked).old ? 'old' : ''}`}>{seenAgo(r.checked).text}</em>}
                   </small>
                   <span className="pc-bar"><i style={{ width: `${high ? Math.max(8, (r.perPack / high) * 100) : 0}%` }} /></span>
                 </div>
                 <div className="pc-price">
                   <b>{money(r.perPack)}</b>
+                  {r.per100 != null && <small className="pc-100">{money(r.per100)}/100g</small>}
                   {isLow ? <small className="pc-best">{t('Cheapest_badge')}</small>
                     : <small className="pc-diff">+{money(diff)}{low ? ` (+${Math.round((diff / low) * 100)}%)` : ''}</small>}
                 </div>

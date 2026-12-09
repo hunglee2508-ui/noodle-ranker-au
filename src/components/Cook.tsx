@@ -73,6 +73,19 @@ const METHOD: Record<string, [string, string]> = {
   none: ['🍿', 'No cooking'],
 };
 
+/** Tips from people who eat a lot of noodles, on top of the pack's instructions. */
+function proTip(n: ScoredNoodle): string | null {
+  const id = n.id;
+  if (/buldak/.test(id)) return 'Pro tip: drain but keep about 6-8 tbsp of water before adding the sauce, so it coats instead of clumping. A slice of cheese or a fried egg tames the heat.';
+  if (/mi-goreng/.test(id)) return 'Pro tip: drain fully, mix the oils and sauces in the bowl first, then toss. A fried egg on top is the classic move.';
+  if (/chapagetti|jjajang/.test(id)) return 'Pro tip: leave about 8 tbsp of water before stirring in the powder. Mix with Neoguri for Ram-don (jjapaguri).';
+  if (/shin|jin-ramen|neoguri|yeul/.test(id)) return 'Pro tip: crack an egg in for the last minute and add spring onion. Use a little less water for a richer soup.';
+  if (n.cook?.method === 'boil_drain') return 'Pro tip: keep a few spoonfuls of the cooking water to loosen the sauce.';
+  if (n.cook?.method === 'pour') return 'Pro tip: cover the cup with its lid or a plate while it soaks so it cooks evenly.';
+  if (n.cook?.method === 'boil') return 'Pro tip: cook the noodles 30 seconds less than the pack says; they keep softening in the hot soup.';
+  return null;
+}
+
 /** How to cook it, straight from the pack, with a one-tap timer. */
 export function CookCard({ n }: { n: ScoredNoodle }) {
   const tm = useSyncExternalStore(subscribe, snap);
@@ -90,6 +103,7 @@ export function CookCard({ n }: { n: ScoredNoodle }) {
         {c.minutes != null && <span><b>{c.minutes} min</b><small>{t('cook time')}</small></span>}
       </div>
       {c.steps && <p className="cook-steps">{c.steps}</p>}
+      {proTip(n) && <p className="cook-tip">💡 {t(proTip(n)!)}</p>}
       {c.minutes != null && (
         mine
           ? <button className="fc-btn wide ghost" onClick={stopTimer}>{t('Stop timer')}</button>

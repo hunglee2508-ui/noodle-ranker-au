@@ -1,7 +1,8 @@
 // Merge research/cat-*.json (store listings) into src/data/catalog.json:
 // one entry per product (brand + name + weight), with every store offer and the best photo.
 // Usage: node scripts/build-catalog.mjs
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PHOTO_OVERRIDES } from './photo-overrides.mjs';
@@ -43,7 +44,14 @@ const files = readdirSync(dir).filter((f) => /^cat-.*\.json$/.test(f)).sort();
 const byKey = new Map();
 let listings = 0;
 
+// When each source file was last refreshed: its last git commit, else its file time.
+const fileDate = (f) => {
+  try { const d = execSync(`git log -1 --format=%cs -- "research/${f}"`, { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); if (d) return d; } catch { /* not a repo */ }
+  return statSync(join(dir, f)).mtime.toISOString().slice(0, 10);
+};
+
 for (const f of files) {
+  const checkedOn = fileDate(f);
   let arr;
   try { arr = JSON.parse(readFileSync(join(dir, f), 'utf8')); } catch (e) { console.warn(`skip ${f}: ${e.message}`); continue; }
   for (const r of arr) {
@@ -56,6 +64,7 @@ for (const f of files) {
     const offer = {
       store: r.store ?? 'Unknown',
       price_aud: r.price_aud,
+      checked: r.checked ?? checkedOn,
       count: num(r.pack_count) && r.pack_count > 0 ? r.pack_count : 1,
       url: r.url ?? null,
       on_special: !!r.on_special,
@@ -134,7 +143,7 @@ for (const n of ranked) {
     if (extra.length > 0 && !exact) continue;
     // Asian Pantry lists multipacks as one item; skip listings that can't be a single pack.
     const bad = (o) => o.count === 1 && o.price_aud > 3.5 && p.format === 'packet';
-    for (const o of p.offers.filter((o) => !bad(o))) rows.push({ store: o.store, price_aud: o.price_aud, count: o.count, url: o.url ?? null, on_special: !!o.on_special, in_stock: o.in_stock !== false, listing: p.name });
+    for (const o of p.offers.filter((o) => !bad(o))) rows.push({ store: o.store, price_aud: o.price_aud, count: o.count, url: o.url ?? null, on_special: !!o.on_special, in_stock: o.in_stock !== false, listing: p.name, checked: o.checked ?? null });
   }
   if (rows.length) compare[n.id] = rows;
 }
@@ -142,5 +151,10 @@ writeFileSync(join(root, 'src/data/compare.json'), JSON.stringify(compare, null,
 const multi = Object.values(compare).filter((r) => new Set(r.map((x) => x.store)).size > 1).length;
 console.log(`price compare: ${Object.keys(compare).length} ranked noodles with catalog prices, ${multi} at 2+ stores`);
 
+// Direct pack-shot links found by hand for noodles no catalog listing covers.
+const extraDir = join(root, 'research-extra');
+if (existsSync(extraDir)) for (const f of readdirSync(extraDir).filter((x) => /^photos.*\.json$/.test(x))) {
+  for (const [id, url] of Object.entries(JSON.parse(readFileSync(join(extraDir, f), 'utf8')))) if (!photos[id] && typeof url === 'string' && url.startsWith('https://')) photos[id] = url;
+}
 writeFileSync(join(root, 'src/data/photos.json'), JSON.stringify(photos, null, 1) + '\n');
 console.log(`ranked noodles with a photo: ${Object.keys(photos).length}/${ranked.length}`);

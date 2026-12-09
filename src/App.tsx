@@ -70,6 +70,9 @@ export default function App() {
     return { noodle: m?.[1] === 'n' ? m[2] : null, list: m?.[1] === 'l' ? m[2] : q.get('list'), user: m?.[1] === 'u' ? m[2] : null, specials: q.get('specials') === '1' };
   }, []);
   const clearDeep = () => history.replaceState(null, '', '/');
+  // Someone opened a shared link: show them that thing, no intro or install popups this visit.
+  const arrivedByLink = !!(deep.noodle || deep.list || deep.user);
+  const welcomeSeen = (() => { try { return !!localStorage.getItem('noodle-welcome-seen'); } catch { return true; } })();
   const [sharedList, setSharedList] = useState<string | null>(deep.list);
   const [profile, setProfile] = useState<string | null>(deep.user);
   useReveal(appRef);
@@ -258,11 +261,13 @@ export default function App() {
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
         <Suspense fallback={<div className="loading" aria-label="Loading"><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
         {view === 'home' && (
-          <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked} />
+          <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}
+            onScan={() => { setScanKey((k) => k + 1); setScanning(true); }} onSeeAll={() => { go('noodles'); setSub('ranked'); }} />
         )}
 
         {view === 'explore' && (
           <>
+            <p className="view-intro">{t('Not sure what you want? Browse by mood and vibe here. For the full ranked list, use the Noodles tab.')}</p>
             <ExploreView scored={scored} mood={mood} setMood={setTheme} extraTags={VIBES.find((v) => v.id === vibe)?.tags ?? []} onOpenRanked={openRanked} controls={vibeBar} />
           </>
         )}
@@ -271,6 +276,7 @@ export default function App() {
 
         {view === 'noodles' && (
           <>
+            <p className="view-intro">{t('Every noodle, ranked. Sort, filter, compare prices and shops.')}</p>
             <div className="subtabs">
               {([['ranked', t('Ranked')], ['all', t('All {n}', { n: products.length })], ['best', t('Best of')], ['chart', t('Chart')], ['shops', t('Shops')]] as const).map(([s, label]) => (
                 <button key={s} className={sub === s ? 'on' : ''} onClick={() => setSub(s)}>{label}</button>
@@ -331,10 +337,10 @@ export default function App() {
 
       {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); clearDeep(); }} />}
       {profile && <ProfileSheet id={profile} onOpenRanked={(id) => { setProfile(null); openRanked(id); }} onClose={() => { setProfile(null); clearDeep(); }} />}
-      <InstallGuide />
+      {!arrivedByLink && welcomeSeen && <InstallGuide />}
       <FloatingTimer />
       <OfflineScans scored={scored} onOpen={(p) => (p.rankedId ? openRanked(p.rankedId) : setScanPick(p))} />
-      <Welcome />
+      {!arrivedByLink && <Welcome />}
       <CompareTray scored={scored} onOpenRanked={openRanked} />
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />

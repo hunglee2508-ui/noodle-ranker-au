@@ -48,6 +48,10 @@ export function BowlGallery({ k }: { k: string }) {
   const [adding, setAdding] = useState(false);
   const load = () => fetch(`/api/bowls?key=${encodeURIComponent(k)}`).then((r) => (r.ok ? r.json() : [])).then(setBowls).catch(() => setBowls([]));
   useEffect(() => { load(); }, [k]);
+  // Nobody has posted yet: one small button instead of an empty section.
+  if (bowls && bowls.length === 0 && !adding) {
+    return <button className="chip sm bowl-first" onClick={() => setAdding(true)}>📸 {t('Be the first to share a bowl of this')}</button>;
+  }
   return (
     <section className="bowls">
       <div className="sec-head">
@@ -55,7 +59,6 @@ export function BowlGallery({ k }: { k: string }) {
         <button className="chip xs" onClick={() => setAdding((a) => !a)}>📸 {t('Add yours')}</button>
       </div>
       {adding && (me.user ? <BowlUpload k={k} onDone={() => { setAdding(false); load(); }} /> : <AccountForm reason={t('Sign in to share a photo of your bowl.')} />)}
-      {bowls && bowls.length === 0 && !adding && <p className="small">{t('No bowls yet. Cook it, snap it, be first.')}</p>}
       {bowls && bowls.length > 0 && (
         <div className="bowl-rail">
           {bowls.map((b) => (
@@ -119,6 +122,16 @@ export function WeekVote({ scored, onOpenRanked, vote }: { scored: ScoredNoodle[
   }, [scored, vote.v?.week]);
   const total = options.reduce((s, n) => s + (vote.v?.counts[`r-${n.id}`] ?? 0), 0);
   const voted = !!vote.v?.mine;
+  const [open, setOpen] = useState(false);
+  if (!voted && !open) {
+    return (
+      <button className="vote-cta" onClick={() => setOpen(true)}>
+        <span aria-hidden="true">🗳️</span>
+        <span><b>{t('Vote: next noodle of the week')}</b><small>{total > 0 ? t('{n} votes so far', { n: total }) : t('4 noodles, one vote. Takes 2 seconds.')}</small></span>
+        <em aria-hidden="true">›</em>
+      </button>
+    );
+  }
   return (
     <section className="vote">
       <div className="sec-head">
@@ -192,7 +205,7 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
           })}
         </ul>
       )}
-      {data && data.top.length > 0 && (
+      {data && data.top.length >= 3 && (
         <>
           <h4>{t('Top tasters this month')}</h4>
           <ol className="tasters">

@@ -10,6 +10,8 @@ export interface PriceRow {
   deal: boolean;
   inStock: boolean;
   mine?: string; // date, when the person logged this price themselves
+  checked?: string | null; // YYYY-MM-DD the price was last seen
+  per100?: number | null; // price per 100 g, when the pack weight is known
 }
 
 export interface PriceBoard {
@@ -18,7 +20,7 @@ export interface PriceBoard {
   cheapest: PriceRow | null;
 }
 
-interface CompareRow { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock: boolean }
+interface CompareRow { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock: boolean; checked?: string | null }
 const byId = compare as Record<string, CompareRow[]>;
 
 /** Asian grocers that stock most noodles but don't sell online. */
@@ -70,12 +72,14 @@ export function priceBoard(n: Noodle, logged: LoggedPrice[] = []): PriceBoard {
     // An in-stock price beats a sold-out one; then the lower price wins; a price you logged wins ties.
     if (!cur || (r.inStock && !cur.inStock) || (r.inStock === cur.inStock && r.perPack < cur.perPack)) best.set(r.store, r);
   };
-  const row = (store: string, price: number, count: number, url: string | null, deal: boolean, inStock = true, mine?: string): PriceRow => ({
+  const grams = n.net_weight_g && n.net_weight_g > 0 ? n.net_weight_g : null;
+  const row = (store: string, price: number, count: number, url: string | null, deal: boolean, inStock = true, mine?: string, checked?: string | null): PriceRow => ({
     store: storeName(store), perPack: price / count, label: count > 1 ? `${count} for ${money(price)}` : money(price), url, deal, inStock, mine,
+    checked: mine ?? checked ?? null, per100: grams ? (price / count / grams) * 100 : null,
   });
 
-  for (const c of byId[n.id] ?? []) if (c.price_aud > 0 && c.count > 0) add(row(c.store, c.price_aud, c.count, c.url, c.on_special, c.in_stock));
-  for (const sp of n.store_prices ?? []) if (sp.price_aud > 0 && sp.count > 0) add(row(sp.store, sp.price_aud, sp.count, sp.url ?? null, !!sp.on_special));
+  for (const c of byId[n.id] ?? []) if (c.price_aud > 0 && c.count > 0) add(row(c.store, c.price_aud, c.count, c.url, c.on_special, c.in_stock, undefined, c.checked));
+  for (const sp of n.store_prices ?? []) if (sp.price_aud > 0 && sp.count > 0) add(row(sp.store, sp.price_aud, sp.count, sp.url ?? null, !!sp.on_special, true, undefined, (sp as { checked?: string }).checked));
   const src = sourceStore(n.price_source);
   if (src && n.price_aud != null) add(row(src, n.price_aud, 1, n.price_source, false));
   if (src && n.multipack) add(row(src, n.multipack.price_aud, n.multipack.count, n.price_source, false));

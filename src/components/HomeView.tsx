@@ -8,12 +8,14 @@ import { storeName } from '../stores';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, ScoreBadge } from './ui';
 import { WeekVote, useVote } from './Social';
+import photosData from '../data/photos.json';
+const photoOf = photosData as Record<string, string>;
 
 interface Specials { updated: string; items: { id: string; store: string; price_aud: number; count: number; url?: string; note?: string }[] }
 
 
-export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
-  scored: ScoredNoodle[]; specials: Specials | null; onMood: (id: string) => void; onOpenRanked: (id: string) => void;
+export default function HomeView({ scored, specials, onMood, onOpenRanked, onScan, onSeeAll }: {
+  scored: ScoredNoodle[]; specials: Specials | null; onMood: (id: string) => void; onOpenRanked: (id: string) => void; onScan: () => void; onSeeAll: () => void;
 }) {
   const [open, setOpen] = useState<Pick | null>(null);
   const railRef = useAutoRoll<HTMLDivElement>(15, 2800);
@@ -35,6 +37,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
     return [...flyer, ...shop];
   }, [specials, byId]);
 
+  const top = useMemo(() => [...scored].filter((n) => !n.scores.incomplete).sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 5), [scored]);
   const vote = useVote();
   // Noodle of the week: last week's community vote winner; else best-scoring noodle on a flyer special; else the top-ranked noodle.
   const notw = useMemo(() => {
@@ -66,6 +69,31 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
           ))}
         </div>
       </section>
+
+      <section>
+        <div className="sec-head">
+          <h2 className="home-title">{t('Top picks')}</h2>
+          <button className="linkish sec-link" onClick={onSeeAll}>{t('See all')}</button>
+        </div>
+        <ol className="top-picks">
+          {top.map((n, i) => (
+            <li key={n.id}>
+              <button onClick={() => onOpenRanked(n.id)}>
+                <span className="tp-rank">{i + 1}</span>
+                <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="alt-thumb" />
+                <span className="tp-body"><small>{n.brand.replace(/\s*\(.*\)/, '')}</small><b>{n.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '')}</b>
+                  <em>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : ''}{n.scores.cheapestAt ? ` · ${n.scores.cheapestAt}` : ''}</em></span>
+                <ScoreBadge score={n.scores.overall} />
+              </button>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <button className="scan-cta" onClick={onScan}>
+        <span aria-hidden="true">📷</span>
+        <span><b>{t('Holding a packet?')}</b><small>{t('Scan the barcode to see its score and the cheapest shop.')}</small></span>
+      </button>
 
       <section>
         <h2 className="home-title">{t('What are you craving?')}</h2>

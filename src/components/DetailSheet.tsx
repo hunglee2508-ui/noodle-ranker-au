@@ -73,7 +73,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         <ActionBar p={pickFromRanked(n)} />
 
         <div className="kpis">
-          <div><ScoreBadge score={n.scores.overall} size="lg" /><span>Overall</span></div>
+          <div><ScoreBadge score={n.scores.overall} size="lg" /><span>{t('Overall')}</span></div>
           <div><b>{n.taste_rating != null ? `${n.taste_rating}/5` : '–'}</b><span>Taste</span></div>
           <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>Per pack</span></div>
           <div><b>{n.scores.health ?? '–'}</b><span>Health</span></div>
@@ -84,6 +84,18 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
             <div key={l} className="bk"><span>{l}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ width: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
           ))}
         </div>
+
+        {n.scores.incomplete && <p className="score-note">{t('Some data is missing for this one, so the gap counts as average (50). Treat the score as a rough guide.')}</p>}
+
+        <details className="how-scores">
+          <summary>{t('How scores work')}</summary>
+          <ul>
+            <li><b>{t('Taste')}</b>: {t('review score out of 5 (mostly The Ramen Rater), turned into 0-100.')}{n.rating_source && <> <a href={n.rating_source} target="_blank" rel="noreferrer">{t('Source')}</a></>}</li>
+            <li><b>{t('Value')}</b>: {t('price per 100 g at the cheapest shop we found, compared with every other noodle here. Cheapest = 100.')}</li>
+            <li><b>{t('Health')}</b>: {t('based on salt, saturated fat, sugar and energy per 100 g, with a small bonus for protein. Salt counts most.')}</li>
+            <li><b>{t('Overall')}</b>: {t('a weighted mix of the three. Change the weights with Balanced, Tastiest or Cheapest on the Noodles tab.')}</li>
+          </ul>
+        </details>
 
         <CommunityRating k={`r-${n.id}`} />
 
