@@ -1,4 +1,4 @@
-import { t } from '../i18n';
+import { t, rt } from '../i18n';
 import { useAutoRoll } from '../motion';
 import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
@@ -83,7 +83,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
               <small>{notw.brand}</small>
               <h3>{notw.name}</h3>
               <p>{notw.price != null ? `$${notw.price.toFixed(2)} a pack` : ''}{notw.store ? ` at ${notw.store}` : ''}</p>
-              <p className="notw-recipe">{t('Make it:')} <b>{notw.recipe.title}</b></p>
+              <p className="notw-recipe">{t('Make it:')} <b>{rt(notw.recipe.title)}</b></p>
             </div>
             {notw.score != null && <ScoreBadge score={notw.score} />}
           </button>

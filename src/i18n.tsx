@@ -1,3 +1,4 @@
+import { RECIPE_TR } from './recipes-i18n';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 
 export type Lang = 'en' | 'zh' | 'vi' | 'ko';
@@ -235,6 +236,11 @@ export function t(en: string, vars?: Record<string, string | number>): string {
   let s = DICTS[current][en] ?? (en === 'Cheapest_badge' ? 'Cheapest' : en);
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.replace(`{${k}}`, String(v));
   return s;
+}
+
+/** Translate recipe text (titles, ingredients, steps). */
+export function rt(en: string): string {
+  return current === 'en' ? en : RECIPE_TR[en]?.[current] ?? en;
 }
 
 const Ctx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({ lang: current, setLang: () => {} });
