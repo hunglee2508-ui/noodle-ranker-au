@@ -1161,3 +1161,25 @@ body:has(.compare-tray) .float-timer { bottom: calc(150px + env(safe-area-inset-
 .me > section { padding-bottom: 4px; }
 .me > section + section { border-top: 1.5px solid color-mix(in srgb, var(--ink) 12%, transparent); padding-top: 22px; }
 .view-intro { margin: 8px 16px 12px; }
+
+/* ===== v8 colour pass (10-user check) ===== */
+/* No-photo packets: calm cream packet with a brand-colour band, readable navy text */
+.thumb.packet, .thumb.packet[style] { background: #FFF6DE !important; background-image: linear-gradient(var(--pk) 0 0) !important; background-size: 100% 22% !important; background-repeat: no-repeat !important;
+  border: 1.5px solid rgba(27,26,85,.14); padding-top: 26%; }
+.thumb.packet > b, .thumb.packet > small { color: #1B1A55 !important; }
+.thumb.packet > small { opacity: .75; }
+html[data-dark] .thumb.packet { background-color: #2A2970 !important; border-color: #3A3990; }
+html[data-dark] .thumb.packet > b, html[data-dark] .thumb.packet > small { color: #F1EFFF !important; }
+
+/* Photos sit on a soft off-white well instead of stark white, especially in dark mode */
+.thumb:not(.packet) { background: #FBF8F2; }
+html[data-dark] .thumb:not(.packet) { background: #EDE9F7; }
+
+/* Deal tag readable on any photo */
+.dcard-tag { box-shadow: 0 0 0 2px #fff, 0 2px 6px rgba(0,0,0,.25); }
+
+/* Theme doodles behind the slim header stay subtle so the title reads cleanly */
+.hero.slim { background-blend-mode: soft-light; }
+html[data-theme] .hero.slim { background-size: 220px auto; }
+.thumb.packet > b { font-size: clamp(12px, 3vw, 20px); }
+.thumb.packet > small { font-weight: 800; }
