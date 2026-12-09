@@ -1,8 +1,10 @@
 import { t } from '../i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ScoredNoodle } from '../types';
+import { syncWatch } from '../push';
 import { useMe, resolvePick, badgesFor } from '../me';
-import { products } from '../picks';
+import { products, searchPicks, type Pick } from '../picks';
+import { resolveQueue, queued, setQueue, type QueuedScan } from '../scancache';
 import { Thumb, ScoreBadge } from './ui';
 import { reduceMotion } from '../motion';
 
@@ -50,6 +52,12 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
 export function DealAlerts({ specialIds, updated }: { specialIds: Set<string>; updated: string | null }) {
   const me = useMe();
   const ran = useRef(false);
+  const watchKey = me.alerts ? [...me.favs, ...me.list].join('|') : '';
+  useEffect(() => {
+    if (!watchKey) return;
+    const id = window.setTimeout(() => syncWatch(watchKey.split('|')), 2000);
+    return () => window.clearTimeout(id);
+  }, [watchKey]);
   useEffect(() => {
     if (!me.alerts || ran.current || !('Notification' in window) || Notification.permission !== 'granted') return;
     const week = updated ?? new Date().toISOString().slice(0, 10);
@@ -97,7 +105,7 @@ export function CompareTray({ scored, onOpenRanked }: { scored: ScoredNoodle[]; 
     ['Protein g', (k) => nOf(k)?.nutrition_per_pack.protein_g, 'high'],
     ['Fat g', (k) => nOf(k)?.nutrition_per_pack.fat_g, 'low'],
     ['Sodium mg', (k) => nOf(k)?.nutrition_per_pack.sodium_mg, 'low'],
-    ['Spice', (k) => { const n = nOf(k); return n ? (n.spice ? '🌶'.repeat(n.spice) : 'none') : null; }, null],
+    ['Spice', (k) => { const n = nOf(k); return n ? `${n.spice}/5` : null; }, null],
     ['Cheapest at', (k) => nOf(k)?.scores.cheapestAt ?? picks.find((p) => p.key === k)?.store, null],
   ];
   const fmt = (label: string, v: unknown) => (v == null || v === '' ? '–' : typeof v === 'number' ? (/Per/.test(label) ? money(v) : String(Math.round(v * 10) / 10)) : String(v));
@@ -144,5 +152,35 @@ export function CompareTray({ scored, onOpenRanked }: { scored: ScoredNoodle[]; 
         </div>
       )}
     </>
+  );
+}
+
+/* ---------- Scans made with no signal, looked up once back online ---------- */
+export function OfflineScans({ scored, onOpen }: { scored: ScoredNoodle[]; onOpen: (p: Pick) => void }) {
+  const [items, setItems] = useState<QueuedScan[]>([]);
+  useEffect(() => {
+    const run = () => resolveQueue().then((q) => setItems(q.filter((x) => x.name !== undefined)));
+    run();
+    window.addEventListener('online', run);
+    return () => window.removeEventListener('online', run);
+  }, []);
+  if (!items.length) return null;
+  const clear = () => { setQueue(queued().filter((x) => x.name === undefined)); setItems([]); };
+  return (
+    <div className="offline-scans" role="status">
+      <b>📶 {t('Back online. Your saved scans:')}</b>
+      <ul>
+        {items.map((s) => {
+          const p = s.name ? searchPicks(s.name, scored, 1)[0] : null;
+          return (
+            <li key={s.code}>
+              {p ? <button className="linkish" onClick={() => { onOpen(p); clear(); }}>{p.brand} {p.name}</button>
+                : <span>{s.name ?? t('Barcode {x} not found', { x: s.code })}</span>}
+            </li>
+          );
+        })}
+      </ul>
+      <button className="install-x" onClick={clear} aria-label="Close">×</button>
+    </div>
   );
 }

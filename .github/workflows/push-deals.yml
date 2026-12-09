@@ -1,0 +1,13 @@
+name: Send deal alerts
+on:
+  schedule:
+    - cron: '13 22 * * 6' # Sunday 9:13 am Sydney (summer), after the weekly specials are published
+  workflow_dispatch:
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake phones whose saved noodles are on special
+        run: |
+          curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/run \
+            -H "x-push-secret: ${{ secrets.PUSH_SECRET }}"

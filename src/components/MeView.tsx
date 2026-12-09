@@ -1,4 +1,6 @@
 import { AccountCard } from './Account';
+import { enablePush, disablePush } from '../push';
+import { FriendsSection, AdminPanel } from './Social';
 import { shareList } from './Community';
 import { t, LANGS, useLang } from '../i18n';
 import { useMemo, useState } from 'react';
@@ -66,6 +68,8 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       )}
 
       <AccountCard />
+      <AdminPanel />
+      <FriendsSection onOpenRanked={onOpenRanked} />
 
       <section>
         <h2 className="home-title">{t('Language')}</h2>
@@ -118,13 +122,13 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
       <section>
         <h2 className="home-title">{t('Deal alerts')}</h2>
-        <p className="small">Get a phone notification when a noodle you saved goes on special. Checked each time you open the app.</p>
+        <p className="small">{t('Get a phone notification when a noodle you saved or put on your list goes on special, even when the app is closed.')}</p>
         <button className={`chip sm ${me.alerts ? 'on' : ''}`} onClick={async () => {
-          if (me.alerts) { me.setAlerts(false); return; }
-          if (!('Notification' in window)) { alert('This browser can\'t show notifications. On iPhone, add the app to your Home Screen first.'); return; }
-          const ok = Notification.permission === 'granted' || (await Notification.requestPermission()) === 'granted';
-          me.setAlerts(ok);
-        }}>{me.alerts ? '🔔 Alerts on' : '🔕 Turn on deal alerts'}</button>
+          if (me.alerts) { me.setAlerts(false); disablePush(); return; }
+          const problem = await enablePush([...me.favs, ...me.list]);
+          if (problem) { alert(t(problem)); return; }
+          me.setAlerts(true);
+        }}>{me.alerts ? `🔔 ${t('Alerts on')}` : `🔕 ${t('Turn on deal alerts')}`}</button>
       </section>
 
       <section>

@@ -7,6 +7,7 @@ import { products, pickFromProduct, pickFromRanked, type Pick } from '../picks';
 import { storeName } from '../stores';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, ScoreBadge } from './ui';
+import { WeekVote, useVote } from './Social';
 
 interface Specials { updated: string; items: { id: string; store: string; price_aud: number; count: number; url?: string; note?: string }[] }
 
@@ -34,13 +35,16 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
     return [...flyer, ...shop];
   }, [specials, byId]);
 
-  // Noodle of the week: best-scoring noodle on a flyer special, else the top-ranked noodle.
+  const vote = useVote();
+  // Noodle of the week: last week's community vote winner; else best-scoring noodle on a flyer special; else the top-ranked noodle.
   const notw = useMemo(() => {
+    const won = vote.v?.winner ? byId.get(vote.v.winner.key.slice(2)) : null;
+    if (won) return { ...pickFromRanked(won), voted: vote.v!.winner!.votes };
     const onFlyer = (specials?.items ?? []).map((s) => byId.get(s.id)).filter((n): n is ScoredNoodle => !!n);
     const pool = onFlyer.length ? onFlyer : scored;
     const n = [...pool].sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0))[0];
-    return n ? pickFromRanked(n, onFlyer.includes(n)) : null;
-  }, [specials, byId, scored]);
+    return n ? { ...pickFromRanked(n, onFlyer.includes(n)), voted: 0 } : null;
+  }, [specials, byId, scored, vote.v?.winner]);
 
 
   return (
@@ -84,11 +88,14 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked }: {
               <h3>{notw.name}</h3>
               <p>{notw.price != null ? `$${notw.price.toFixed(2)} a pack` : ''}{notw.store ? ` at ${notw.store}` : ''}</p>
               <p className="notw-recipe">{t('Make it:')} <b>{rt(notw.recipe.title)}</b></p>
+              {notw.voted > 0 && <p className="notw-votes">🗳️ {t('Voted in by {n} people', { n: notw.voted })}</p>}
             </div>
             {notw.score != null && <ScoreBadge score={notw.score} />}
           </button>
         </section>
       )}
+
+      <WeekVote scored={scored} onOpenRanked={onOpenRanked} vote={vote} />
 
       {open && <RecipeSheet p={open} onClose={() => setOpen(null)} onOpenRanked={onOpenRanked} />}
     </div>

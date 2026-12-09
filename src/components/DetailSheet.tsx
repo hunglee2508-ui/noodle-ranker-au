@@ -4,7 +4,9 @@ import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
 import { ActionBar } from './Actions';
 import { pickFromRanked } from '../picks';
-import { Thumb, ScoreBadge } from './ui';
+import { Thumb, ScoreBadge, HeatMeter } from './ui';
+import { CookCard } from './Cook';
+import { BowlGallery } from './Social';
 import PriceCompare from './PriceCompare';
 import photos from '../data/photos.json';
 
@@ -58,8 +60,15 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         </div>
         <p className="meta">
           {n.origin} · {n.style ?? ''} {n.format} · {n.flavour ?? ''} · {n.net_weight_g ?? '?'} g
-          {n.spice > 0 && ` · ${'🌶'.repeat(n.spice)}`}
         </p>
+        <div className="diet-row">
+          <HeatMeter level={n.spice} />
+          {n.vegan && <span className="diet-tag">🥦 {t('Vegan')}</span>}
+          {!n.vegan && n.vegetarian && <span className="diet-tag">🌱 {t('Vegetarian')}</span>}
+          {n.halal && <span className="diet-tag">☪️ {t('Halal')}</span>}
+          {n.msg === false && <span className="diet-tag">🚫 {t('No added MSG')}</span>}
+          {n.gluten_free && <span className="diet-tag">🌾 {t('Gluten-free')}</span>}
+        </div>
 
         <ActionBar p={pickFromRanked(n)} />
 
@@ -79,6 +88,10 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         <CommunityRating k={`r-${n.id}`} />
 
         <PriceCompare n={n} />
+
+        <CookCard n={n} />
+
+        <BowlGallery k={`r-${n.id}`} />
 
         {altList.length > 0 && onOpen && (
           <section className="alts">

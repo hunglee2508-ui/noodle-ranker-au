@@ -48,3 +48,18 @@ export function ScoreBadge({ score, size = 'md' }: { score: number | null | unde
     </span>
   );
 }
+
+/* ---------- Heat meter: 0 none … 5 extreme ---------- */
+export const HEAT_LABELS = ['No heat', 'Mild', 'Medium', 'Hot', 'Very hot', 'Extreme'];
+
+export function HeatMeter({ level, compact = false }: { level: number; compact?: boolean }) {
+  const lv = Math.max(0, Math.min(5, level));
+  return (
+    <span className={`heat ${compact ? 'compact' : ''}`} role="img" aria-label={`Heat ${lv} of 5: ${HEAT_LABELS[lv]}`}>
+      <span className="heat-bars" aria-hidden="true">
+        {[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= lv ? `on h${lv}` : ''} />)}
+      </span>
+      {!compact && <b>{t(HEAT_LABELS[lv])}</b>}
+    </span>
+  );
+}

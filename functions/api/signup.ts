@@ -1,4 +1,4 @@
-import { type Env, json, bad, body, hashPassword, randomId, newSession, sessionCookie, limited, ip, sameOrigin } from './_lib';
+import { type Env, json, bad, body, hashPassword, randomId, newSession, sessionCookie, limited, ip, sameOrigin, isAdmin } from './_lib';
 
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!sameOrigin(request)) return bad('Bad origin', 403);
@@ -16,5 +16,5 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   await env.DB.prepare('INSERT INTO users (id, email, name, pw_hash, salt, created) VALUES (?, ?, ?, ?, ?, ?)')
     .bind(id, email, name, await hashPassword(password, salt), salt, Date.now()).run();
   const token = await newSession(env, id);
-  return json({ user: { id, email, name } }, 201, { 'set-cookie': sessionCookie(token) });
+  return json({ user: { id, email, name, admin: isAdmin(env, email) || undefined } }, 201, { 'set-cookie': sessionCookie(token) });
 };

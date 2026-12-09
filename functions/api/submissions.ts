@@ -4,8 +4,8 @@ import { type Env, json, bad, body, currentUser, limited, sameOrigin } from './_
 export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
   const code = new URL(request.url).searchParams.get('barcode');
   const q = code
-    ? env.DB.prepare('SELECT id, barcode, brand, name, store, price, count, photo, created FROM submissions WHERE barcode = ? ORDER BY created DESC LIMIT 5').bind(code.replace(/\D/g, ''))
-    : env.DB.prepare('SELECT id, barcode, brand, name, store, price, count, photo, created FROM submissions ORDER BY created DESC LIMIT 200');
+    ? env.DB.prepare('SELECT id, barcode, brand, name, store, price, count, photo, created FROM submissions WHERE barcode = ? AND hidden = 0 ORDER BY created DESC LIMIT 5').bind(code.replace(/\D/g, ''))
+    : env.DB.prepare('SELECT id, barcode, brand, name, store, price, count, photo, created FROM submissions WHERE hidden = 0 ORDER BY created DESC LIMIT 200');
   const { results } = await q.all();
   return json(results, 200, { 'cache-control': 'public, max-age=60' });
 };

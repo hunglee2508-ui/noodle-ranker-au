@@ -64,7 +64,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "5pk $5 is a recurring special (Oct 2025), full price higher. Nutrition per pack derived from AU per-100g x120g. Rater scores vary 2-4 across reviews.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base and flakes, cook 4.5 minutes stirring occasionally.",
+      "source": "https://groceries.morrisons.com/products/nongshim-shin-ramyun-noodle-soup-233909011"
+    }
   },
   {
     "id": "nongshim-shin-ramyun-black",
@@ -113,7 +124,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "4pk 520g, $6 is half-price special (was $12). Beef bone broth. Weight from 4x130g. Woolworths AU per-100g (1750kJ, 8.9P, 12.0F, 5.9sat, 68C, 4.1sug, 1500mg Na) x1.3 for 130g pack. Page's own serving size field looked wrong (503g) so per-100g used. Price from Woolworths search API.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, both soup sachets and flakes, cook about 4.5 minutes and serve.",
+      "source": "https://www.yami.com/us/en/p/nongshim-shin-ramen-black-130g/1021024931"
+    }
   },
   {
     "id": "nongshim-neoguri",
@@ -151,7 +173,18 @@
     "style": "soup",
     "flavour": "Seafood",
     "notes": "Woolworths page titled Neoguri Mild but nutrition is 120g pack. Rater 4.0 is Oceania/Europe export version. $5 5pk is a sale price.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add thick noodles, soup base, flakes and kelp, cook about 5 minutes.",
+      "source": "https://www.sayweee.com/en/product/Nongshim-Angry-Neoguri-Noodle-Soup-5p/2051908"
+    }
   },
   {
     "id": "nongshim-chapagetti",
@@ -199,7 +232,18 @@
     "style": "stir-fry",
     "flavour": "Black bean",
     "notes": "Bowl 114g nutrition derived from per-100g (page per-serve was wrong). Packet 5pk also sold; rating is for packet version.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Pour boiling water to the bowl line, cover 4 minutes, drain leaving a little water, stir in sauce powder and oil.",
+      "source": "https://www.yami.com/en/p/nongshim-chapagetti-family-pack-4packs/1021002351"
+    }
   },
   {
     "id": "nongshim-ansungtangmyun",
@@ -237,12 +281,23 @@
     "nutrition_source": "https://www.knuspr.de/en-DE/29665-",
     "taste_rating": 3.75,
     "rating_source": "https://www.theramenrater.com/2011/12/04/598-nong-shim-ansungtangmyun-hot-spicy-noodle-soup/",
-    "spice": 0,
+    "spice": 1,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
     "notes": "Ramen Rater re-review 3.75/5 (Korean-made, 2011). Not found at Woolworths. No AU price or nutrition found. knuspr.de (DE retailer) per 100g x1.25: 1779kJ, prot 8.2, fat 14, sat 7, carb 66, sugar 2.9, salt 4.7g (sodium = salt/2.5). Cross-checks with FairPrice SG per-serve fat 18 / sat 8.8 / carb 82 / sugar 3.6 / prot 10.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Add noodles and sachets to 550ml boiling water, cook 4.5 minutes, stir and serve.",
+      "source": "https://www.gurkerl.at/en-AT/40539-"
+    }
   },
   {
     "id": "nongshim-kimchi-ramyun",
@@ -280,7 +335,18 @@
     "style": "soup",
     "flavour": "Kimchi",
     "notes": "Energy not shown on AU page. Sodium very high (2270mg). 5pk $5 is sale price. Woolworths AU NIP: per-serve values given except energy; energy = 1750 kJ/100g x1.2. Woolworths NZ (5-pack) shows 2180 kJ/serve (1820/100g), so energy could be ~2100-2180.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base and kimchi flakes, simmer 4 to 5 minutes.",
+      "source": "https://fairprice.com.sg/product/13152998"
+    }
   },
   {
     "id": "nongshim-soon-veggie-ramyun",
@@ -323,12 +389,23 @@
     "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=167246",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2015/11/03/1824-nongshim-soon-veggie-noodle-soup/",
-    "spice": 1,
+    "spice": 2,
     "vegetarian": true,
     "style": "soup",
     "flavour": "Vegetable",
     "notes": "Vegan-registered (UK). AU nutrition page unreliable (listed 502g serve); not used. Ramen Rater 5.0/5 (2015, #1824 Soon Veggie cup; pack #1308 not checked) Non-AU data. Fitatu per-100g (430kcal, 9P, 14F, 6.8sat, 67C, 3sug) x1.12 for 112g; kJ derived from kcal x4.184. Sodium not found. Vegan per Woolworths NZ listing (100% vegan ingredients). Woolworths NZ 5-pack 560g (=5x112g) per 100g x1.12: 1810kJ, prot 9.0, fat 14.0, sat 6.8, carb 67, sugar 3.0, sodium 1640mg. 112g single confirmed by gurkerl.at/knuspr.de/asiamarket.ie.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": true,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles, soup base and vegetable flakes, cook about 4.5 minutes.",
+      "source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=167246"
+    }
   },
   {
     "id": "samyang-buldak-hot-chicken",
@@ -376,7 +453,18 @@
     "style": "stir-fry",
     "flavour": "Chicken",
     "notes": "Coles 5pk $7.50 from older deal. Nutrition from NZ Woolworths label (AU spudshed confirms 2343kJ). Rating is US version.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 600ml water 5 minutes, drain leaving 8 tablespoons, stir-fry with sauce 30 seconds, top with flakes.",
+      "source": "https://groceries.morrisons.com/products/113175712"
+    }
   },
   {
     "id": "samyang-buldak-2x-spicy",
@@ -418,12 +506,23 @@
     "nutrition_source": "https://baldivis.spudshed.com.au/lines/samyang-ramen-extra-hot-chicken-5x140g",
     "taste_rating": null,
     "rating_source": null,
-    "spice": 3,
+    "spice": 4,
     "vegetarian": false,
     "style": "stir-fry",
     "flavour": "Chicken",
     "notes": "Price from Umall (Asian grocer) listing; no AU nutrition found. Woolworths ran $5 5pk special earlier. AU retailer label, per 140g serve (1 pack). Spudshed listed $9.49 for 5x140g but not verified as a major-supermarket price, so omitted.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": null,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 600ml water 5 minutes, drain leaving about 8 tablespoons, stir in sauce briefly, add flakes.",
+      "source": "https://buldak.com/us/product/buldak-ramen-2x"
+    }
   },
   {
     "id": "samyang-buldak-carbonara",
@@ -469,7 +568,18 @@
     "style": "stir-fry",
     "flavour": "Cheese & creamy",
     "notes": "Bowl 105g, price Jun 2026. Rating is the cup version. Contains milk.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Remove sachets, pour boiling water to inner line, close 4 minutes, drain leaving 6 tablespoons, stir in sauce and cheese powder.",
+      "source": "https://business.albertsons.com/shop/product-details.970481689.html"
+    }
   },
   {
     "id": "samyang-buldak-cheese",
@@ -515,7 +625,18 @@
     "style": "stir-fry",
     "flavour": "Cheese & creamy",
     "notes": "Umall price; Woolworths ran $5 5pk special. No AU nutrition or direct rating found. Woolworths AU label per 140g serve (1 pack). 5-pack $12.50 via Woolworths search API.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 600ml water 5 minutes, drain leaving 8 tablespoons, stir in sauce and cheese powder.",
+      "source": "https://groceries.morrisons.com/products/samyang-buldak-spicy-ramen-carbonara-hot-chicken-flavour/115150893"
+    }
   },
   {
     "id": "samyang-ramen-original",
@@ -552,7 +673,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution. Ramen Rater 5.0/5 (2017, #2511 Samyang Ramen Classic Edition cup)",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil 500ml water, add noodles, soup base and flakes, cook about 4 minutes.",
+      "source": "https://www.woolworths.com.au/shop/productdetails/167342"
+    }
   },
   {
     "id": "ottogi-jin-ramen-mild",
@@ -600,7 +732,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Price range 4.95-5.79 at grocers; Coles/Woolworths price not confirmed. Rater scores 3.75-5.0 across 2025-26 reviews. Contains beef.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Put vegetable mix in 550ml water and boil, add soup powder and noodles, cook 4 more minutes.",
+      "source": "https://sayweee.com/vi/product/Jin-Ramen-Spicy-4PK/2071577"
+    }
   },
   {
     "id": "ottogi-jin-ramen-hot",
@@ -648,7 +791,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Coles and Woolworths both $7.00 (90-day avg $6.30).",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Put vegetable mix in 550ml water and boil, add soup powder and noodles, cook 4 more minutes.",
+      "source": "https://sayweee.com/vi/product/Jin-Ramen-Spicy-4PK/2071577"
+    }
   },
   {
     "id": "ottogi-yeul-ramen",
@@ -686,12 +840,23 @@
     "nutrition_source": "https://groceries.morrisons.com/products/ottogi-yeul-ramen-hot-noodles-634386011",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2024/08/05/4930-ottogi-yeul-ramen-south-korea/",
-    "spice": 3,
+    "spice": 4,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
     "notes": "Umall stocks it; price not captured. Weight from memory. Morrisons UK (5x120g) per 100g x1.2: 1754kJ, fat 12.5, sat 6.7, carb 67.5, sugar 4.2, prot 9.2, salt 3.7g (sodium = salt/2.5).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil 550ml water, add noodles and soup together, cook 4 minutes 30 seconds.",
+      "source": "https://www.sayweee.com/zht/product/Ottogi-Yeul-Ramen-Noodle-Soup-5p/2051936"
+    }
   },
   {
     "id": "ottogi-cheese-ramen",
@@ -732,12 +897,23 @@
     "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/6039142/otoki-instant-noodles-cheese-ramen-mild",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2016/01/07/1892-ottogi-cheese-ramen/",
-    "spice": 0,
+    "spice": 1,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Cheese & creamy",
     "notes": "4x111g $8.59 on Woolworths Everyday Market (third-party seller). Product page had no nutrition table. Ramen Rater 4.0/5 (2016). Woolworths NZ 'Otoki Cheese Ramen Mild 444g' (4x111g) per-serve (111g) values, read from search snippet (page fetch failed). Spicy variant differs.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Add vegetable mix to 500ml water and boil, add soup and noodles, cook 4 minutes, stir in cheese powder.",
+      "source": "https://www.sayweee.com/en/product/Cheese-Ramen-4PK-/2071582"
+    }
   },
   {
     "id": "paldo-bibim-men",
@@ -765,12 +941,23 @@
     "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-vegan-bibimmen-noodles-5-ct-22-95-oz-bag/409748",
     "taste_rating": 4.1,
     "rating_source": "https://www.theramenrater.com/2016/11/09/2234-paldo-bibim-men/",
-    "spice": 2,
-    "vegetarian": null,
+    "spice": 1,
+    "vegetarian": true,
     "style": "dry",
     "flavour": "Sweet & sour chilli",
     "notes": "Cold spicy-sweet noodles. 5x130g (SG listing). AU price not found. Rating avg of 4.5 (bowl) and 3.75 (pack re-review). US label per 130g pack (530kcal). kJ derived from kcal x4.184. UK label differs slightly (2405kJ, 23.7g fat per 130g). Not AU label.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": true,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 600ml water 3 minutes, drain, rinse in cold water, then mix with the sweet-spicy sauce.",
+      "source": "https://giantfoodstores.com/groceries/product/paldo-vegan-bibimmen-noodles-5-ct-22-95-oz-bag/409748"
+    }
   },
   {
     "id": "paldo-jjajangmen",
@@ -816,7 +1003,18 @@
     "style": "stir-fry",
     "flavour": "Black bean",
     "notes": "Umall 4x200g $8.29 (was $10.29). No nutrition or rating found. Ramen Rater 4.0/5 (2012 re-review, pack version) Only 580kcal per 200g container found (fatsecret, user-submitted); kJ derived. Woolworths marketplace sells 4x200g at $9.69 (Umall Australia) but page had no nutrition table. US label per serving 7.05oz (200g): 580 kcal (=2427 kJ, matches existing), fat 19, sat 5, sodium 1630, carb 88, sugar 8, protein 13.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 600ml water 5 minutes, drain leaving 2-3 tablespoons, add black bean sauce and mix.",
+      "source": "https://sameday.hmart.com/store/hmart/products/276422-paldo-jjajang-men-200-g"
+    }
   },
   {
     "id": "indomie-mi-goreng-original",
@@ -866,7 +1064,18 @@
     "style": "dry",
     "flavour": "Savoury & soy",
     "notes": "Supermarket 5pk often 2 for $7 at Coles; Asian grocer 40-box cheapest. Nutrition from NZ label, AU label may differ slightly.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Simmer noodles in 400ml boiling water 3 minutes, mix sachets in a bowl, drain noodles and toss with seasoning.",
+      "source": "https://www.ocado.com/products/indomie-mi-goreng-original-instant-noodles-multipack-651046011"
+    }
   },
   {
     "id": "indomie-mi-goreng-hot-spicy",
@@ -912,7 +1121,18 @@
     "style": "dry",
     "flavour": "Savoury & soy",
     "notes": "Weight 80g per FairPrice listing. Ramen Rater 4.0/5 (2009, #49 Mi Goreng Pedas Hot Fried Noodles). Verified 4.0; re-review exists but score not seen Woolworths AU table per serve (1 pack, ~170g prepared; 5x80g pack). Page's saturated fat value is inconsistent (higher than total fat) so sat fat left null; total fat 16.8g looks consistent with energy. Single-pack price is $1.00-ish at some stores but not verified.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Simmer noodles in 400ml boiling water 3 minutes, drain well and mix with all seasoning sachets.",
+      "source": "https://www.paknsave.co.nz/shop/product/5006409_ea_000"
+    }
   },
   {
     "id": "indomie-mi-goreng-bbq-chicken",
@@ -946,7 +1166,18 @@
     "style": "dry",
     "flavour": "Chicken",
     "notes": "Rating attribution from snippet; verify. Ramen Rater 5.0/5 (#723 BBQ Chicken pack, per his Indomie list). Replaces old unverified 4.0",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Simmer noodles in 400ml boiling water 3 minutes, drain and mix with the seasoning sachets.",
+      "source": "https://www.paknsave.co.nz/shop/product/5318299_ea_000pns"
+    }
   },
   {
     "id": "indomie-mi-goreng-rendang",
@@ -982,7 +1213,18 @@
     "style": "dry",
     "flavour": "Beef",
     "notes": "Weight 91g per Asian Pantry listing. Ramen Rater 5.0/5 (2012, #715 Indonesian import) Indonesian 91g pack, per package (1 serving): 420 kcal x4.184, fat 19, sat 9, prot 9, carb 54, sugar 9, sodium 1180mg. asianpantry.com.au lists same 91g product but no NIP.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Simmer noodles in 400ml boiling water 3 minutes, drain and mix with rendang seasoning, sauces and fried shallots.",
+      "source": "https://javanesetaste.com/indomie-instant-noodle-mi-goreng-rendang-91-gram-1-pcs"
+    }
   },
   {
     "id": "indomie-soto-mie",
@@ -1010,12 +1252,23 @@
     "nutrition_source": "https://mobile.fatsecret.com.au/calories-nutrition/indomie/soto-mie/1-serving",
     "taste_rating": 1.5,
     "rating_source": "https://www.theramenrater.com/2010/08/09/indomie-instant-noodles-soto-mie-flavour/",
-    "spice": 0,
+    "spice": 1,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Ramen Rater 1.5/5 (2010 review, formulation may have changed). No AU price or nutrition found; not in Woolworths Indomie search results. FatSecret AU entry 'Soto Mie (Indomie)' per 1 serving (70 g): 300 kcal, fat 10 g, carbs 46 g, protein 7 g. kJ converted from kcal (300 x 4.184). No sat fat, sugars or sodium listed. 70 g matches the Indonesian pack. FairPrice SG sells a 78 g Soto pack, so the AU pack may be 75-78 g. These values were not scaled to that weight. Corroborated by id.theasianparent.com, which gives 300 kcal per pack for Indomie Soto Mie. User-entered database values, not a label photo.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Cook noodles in 400ml boiling water 3 minutes, add seasonings and mix well.",
+      "source": "https://www.fairprice.com.sg/product/indomie-instant-noodles-soto-5-x-78g-13074179"
+    }
   },
   {
     "id": "mi-sedaap-mi-goreng",
@@ -1046,12 +1299,23 @@
     "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/486800",
     "taste_rating": 4.75,
     "rating_source": "https://www.theramenrater.com/2011/10/29/556-wings-food-mie-sedaap-mi-goreng-perisa-asli/",
-    "spice": 0,
+    "spice": 1,
     "vegetarian": null,
     "style": "dry",
     "flavour": "Savoury & soy",
     "notes": "Woolworths 5-pack $3.00. Nutrition per serve (180g prepared, 5 servings per 5-pack = 1 pack). Pack net weight not shown on page. Rating is for 2011 Indonesian 'Perisa Asli' review, extracted by summariser, verify.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 400ml water 3 minutes, drain, mix with seasoning, soy, chilli sauce and fried onion.",
+      "source": "https://fairprice.com.sg/product/mi-sedaap-fried-instant-noodles-original-5-x-91g-11931134"
+    }
   },
   {
     "id": "mama-tom-yum-shrimp-creamy",
@@ -1094,7 +1358,18 @@
     "style": "soup",
     "flavour": "Tom yum",
     "notes": "Nutrition is for regular (clear) Tom Yum, not Creamy. Coles/Woolworths sell regular Tom Yum 5pk 450g at $5.75. Ramen Rater 5.0/5 (2025, #5382 pack)",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and seasonings in a bowl, add 450ml boiling water, cover 3 minutes, stir and serve.",
+      "source": "https://www.tesco.com/shop/en-GB/products/301341061"
+    }
   },
   {
     "id": "mama-pork-flavour",
@@ -1148,7 +1423,18 @@
     "style": "soup",
     "flavour": "Pork",
     "notes": "Contains pork flavour. Ramen Rater 3.5/5 (2013 re-review, jumbo pack) Data is for the Woolworths 90g Jumbo pork pack (per serve = whole pack as prepared). 5x90g pack was on special $3.50 (was $5.75). If the app's pack is the smaller 55-60g size, scale down (US label 60g: 280kcal, 1330-1380mg Na).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": false,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put noodles and seasoning in a bowl, pour in boiling water, cover 3 minutes and serve.",
+      "source": "https://voila.ca/products/mama-instant-noodles-oriental-style-pork-60-g/557099EA"
+    }
   },
   {
     "id": "mykuali-penang-white-curry",
@@ -1176,12 +1462,23 @@
     "nutrition_source": "https://tuktukmart.co.uk/products/mykuali-penang-white-curry-noodle-110g-pack-of-4",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2016/04/02/1989-mykuali-penang-white-curry-noodle-authentic-taste/ (5.0, 2016; later top ten)",
-    "spice": 2,
+    "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Curry & laksa",
     "notes": "Contains milk (non-dairy creamer with caseinate). 4x110g packs. Tuk Tuk Mart UK per 100g x1.1: 1920kJ, fat 24.5, sat 17.1, carb 52.3, sugar 10.3, prot 10.5, salt 3.8g (sodium = salt/2.5).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 380,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil noodles in 380ml water 3 minutes, add curry paste, soup powder and creamer, stir and serve.",
+      "source": "https://www.theramenrater.com/2020/04/05/3472-mykuali-penang-white-curry-noodle-new-recipe-malaysia/"
+    }
   },
   {
     "id": "mykuali-penang-red-tom-yum-goong",
@@ -1209,12 +1506,23 @@
     "nutrition_source": "https://asiamarket.ie/mykuali-penang-red-tom-yum-goong-noodle-105gx4.html",
     "taste_rating": 2.5,
     "rating_source": "https://www.theramenrater.com/2021/06/14/mykuali-tyg-new-formulation/",
-    "spice": 0,
+    "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Tom yum",
     "notes": "Ramen Rater 2.5/5 for 2021 new formulation (older formulations rated higher in earlier reviews). Not stocked at Woolworths (search 0 results). No price or nutrition found. asiamarket.ie per 100g x1.05: 347 kcal, fat 13.4, carb 51.2, prot 8.3, 'Salt 1845mg' (unit suggests sodium; treated as sodium mg/100g). No sat fat/sugars. Retailer data looks loose.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil noodles in about 400ml water 3 minutes, add paste and seasoning sachets, stir and serve.",
+      "source": "https://asiamarket.ie/mykuali-penang-red-tom-yum-goong-noodle-105gx4.html"
+    }
   },
   {
     "id": "prima-taste-singapore-laksa-la-mian",
@@ -1260,7 +1568,18 @@
     "style": "soup",
     "flavour": "Curry & laksa",
     "notes": "Weight 185g (178g for Curry). Contains prawn and milk. Ramen Rater 5.0/5 (2014 re-review; wholegrain version also 5.0) Singapore FairPrice label per 185g pack (694kcal). US label lists 2 servings x 350kcal, consistent. Not AU label.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": true,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 7,
+      "method": "boil",
+      "steps": "Mix laksa paste and premix into 500ml water, bring to boil, add noodles and low-boil 7 minutes.",
+      "source": "https://omni.fairprice.com.sg/product/prima-taste-la-mian-laksa-4s-x-185g-13014957"
+    }
   },
   {
     "id": "nissin-demae-ramen-sesame-oil",
@@ -1303,7 +1622,18 @@
     "style": "soup",
     "flavour": "Savoury & soy",
     "notes": "AU Woolworths label. Contains sesame oil; vegetarian status unverified. Ramen Rater 4.5/5 (2016, #2086 pack; cup version #2189 is 4.0)",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Cook noodles in 500ml boiling water 3 minutes, melt soup base in bowl with the water, add noodles and sesame oil.",
+      "source": "https://www.sayweee.com/ko/product/Demae-Iccho-Ramen-Sesame-Oil-Flavour/2876840"
+    }
   },
   {
     "id": "nissin-cup-noodles-chicken",
@@ -1347,7 +1677,18 @@
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Nutrition NZ, AU label may differ; figures may be for prepared weight.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open lid halfway, fill with boiling water to the line, close for 3 minutes, stir and eat.",
+      "source": "https://sg.nissin.com/en_sg/brands/items/9612/"
+    }
   },
   {
     "id": "nissin-ufo-yakisoba",
@@ -1376,11 +1717,22 @@
     "taste_rating": 3.75,
     "rating_source": "https://theramenrater.com/2012/05/14/738-nissin-u-f-o-unidentified-flying-object-yakisoba",
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "stir-fry",
     "flavour": "Savoury & soy",
     "notes": "Japan import; one listing shows 123g at $9.49. Ramen Rater 3.75/5 (2012, #738 original UFO yakisoba) NikanKitchen (EU import label) per 100g x1.28: 1816kJ, fat 16.3, sat 7.8, carb 64.5, sugar 2, prot 7.3, salt 4.61g (sodium = salt/2.5). Matches Japanese label 556kcal / fat 20.9 / carb 82.6 / prot 9.4 / sodium 2.3g (e-fujiyakuhin.jp). Newer JP listing (greenbeans.com) shows salt 5.4g (~2160mg sodium).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": false,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Remove sachets, fill boiling water to line, close 3 minutes, drain through the lid spout, stir in sauce and toppings.",
+      "source": "https://int.japanesetaste.com/products/nissin-ufo-instant-yakisoba-noodles-128g-x-3p"
+    }
   },
   {
     "id": "myojo-ippei-chan-yakisoba",
@@ -1409,11 +1761,22 @@
     "taste_rating": 5,
     "rating_source": "https://theramenrater.com/2019/07/20/3231-myojo-ippeichan-yakisoba",
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "stir-fry",
     "flavour": "Savoury & soy",
     "notes": "Several flavours (130g Salt Sauce also $5.39). Ramen Rater 5.0/5 (2019, #3231) US export label (Myojo Ippei-chan Yakisoba, 4.77 oz / ~135 g, product of Japan), per container: 600 kcal, fat 27 g, sat fat 12 g, sodium 1910 mg, carbs 78 g, sugars 7 g, protein 11 g. The Albertsons/Acme listing (acmemarkets.com/shop/product-details.127050164.html) confirms 600 kcal, fat 27 g, sodium 1910 mg and protein 11 g. kJ = 600 x 4.184. Japanese domestic label (sundrug-online.com/en/products/4902881048651), 135 g: 602 kcal, protein 9.9 g, fat 26.8 g, carbs 80.2 g, salt 4.6 g (= 1840 mg sodium), no sat fat or sugars. No AU retailer page (Umall/AGO/Asian Pantry/KMall09) listed the original Ippei-chan yakisoba or a 127 g pack. Umall/AGO only carry the 166 g Ebi Shio variant. 127 g appears to be the Mentaiko variant (Yami), not the original. Recorded the 135 g pack.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": false,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 540,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Remove sachets, add boiling water to the inner line, wait 3 minutes, drain via spout, mix in sauce, spice and mustard mayo.",
+      "source": "https://int.japanesetaste.com/products/myojo-ippeichan-yakisoba-instant-fried-noodles-pack-of-3"
+    }
   },
   {
     "id": "nissin-raoh-tonkotsu",
@@ -1459,7 +1822,18 @@
     "style": "soup",
     "flavour": "Pork",
     "notes": "Non-fried noodle. Woolworths sells Nissin Tonkotsu Ramen 5pk (different product, 1840kJ/100g). Ramen Rater 5.0/5 (2015, #1864 Raoh Umami Tonkotsu)",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": false,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil noodles in 500ml water 4 minutes, pour the water onto soup base and oil in a bowl, add noodles.",
+      "source": "https://www.nissinfoods.com.hk/eng/products/nissin-raoh/Nissin Raoh Pack Tonkotsu Flavour Instant Noodle (Non Fried)"
+    }
   },
   {
     "id": "a-sha-original-dry-noodles",
@@ -1492,11 +1866,22 @@
     "taste_rating": null,
     "rating_source": "not found",
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": true,
     "style": "dry",
     "flavour": "Savoury & soy",
     "notes": "Air-dried, sold at Costco AU 12x95g. Woolworths sells A-Sha Hot Ones cup 72g at $3.50. Costco AU NIP, per-serve (95g) column; row labels missing on page, read in standard AU NIP order (energy, protein, fat, sat, carb, sugar, sodium). Sat-fat row inconsistent (2.7 serve vs 0.5/100g) so left null; US label says sat 0.4g.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": true,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 2,
+      "method": "boil_drain",
+      "steps": "Boil the thin Tainan noodles in plenty of water about 2 minutes, drain fully, toss with the sauce packet.",
+      "source": "https://ashadrynoodle.com/pages/help-faq"
+    }
   },
   {
     "id": "koka-tom-yum",
@@ -1529,7 +1914,18 @@
     "style": "soup",
     "flavour": "Tom yum",
     "notes": "Contains shrimp powder. AU availability unconfirmed. Ramen Rater 4.0/5 (2017, #2551 KOKA Signature Tom Yum)",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Cook noodles in 400ml boiling water 2 minutes, add seasoning, stir and serve.",
+      "source": "https://www.tesco.com/groceries/en-GB/products/261626494"
+    }
   },
   {
     "id": "maggi-2-minute-chicken",
@@ -1567,7 +1963,18 @@
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Price = IGA regular 5pk $5.00 / 5 (was on special $2.50 per 5pk; 12pk $10 at IGA). Nutrition is per serve as prepared (1 pack); sugars listed as <1g so left null. 72g from IGA 12x72g listing. Ramen Rater 3.25/5 (2017, #2396; Fiji-sourced pack, not AU)",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 375,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Break noodle cake into quarters, cook in 375ml boiling water 2 minutes, stir in flavour sachet.",
+      "source": "https://www.maggi.com.au/products/maggi-noodles/core"
+    }
   },
   {
     "id": "maggi-2-minute-beef",
@@ -1601,7 +2008,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Price and weight not found; IGA label snippet truncated before total fat and sugars. Per serve as prepared. Official MAGGI AU per serve (1 noodle cake, prepared). Sugars shown as '<1g' on maggi.com.au; IGA (igashop.com.au) lists 1g and 1370kJ. Net weight not stated on either page (NZ/older listings say 5x74g), so not filled.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 375,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Break noodle cake into quarters, cook in 375ml boiling water 2 minutes, stir in flavour sachet.",
+      "source": "https://igathirroul.myfoodlink.com/lines/591145f2e1272f2874054724"
+    }
   },
   {
     "id": "maggi-2-minute-curry",
@@ -1630,12 +2048,23 @@
     "nutrition_source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-kari-flavour/",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2017/03/22/2386-maggi-2-minute-noodles-curry-flavour/",
-    "spice": 0,
+    "spice": 1,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Curry & laksa",
     "notes": "Ramen Rater 4.0/5 is for the Fiji-made 2-Minute Curry (2017), not confirmed to be the AU version. Woolworths search for Maggi 2 Minute curry returned 0 results. Official AU panel, 'per serve as prepared' = 1 noodle pack (380 g prepared). AU curry 5-pack is now sold as 'Kari Hot & Spicy Malaysian Curry' 5x79g; the old 72 g curry pack was not found. Woolworths listing 6026163 shows 1410 kJ, carbs 47.1 g, sugars 3.8 g, sodium 1270 mg.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 375,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Break noodle cake into quarters, cook in 375ml boiling water 2 minutes, stir in curry flavour sachet.",
+      "source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-kari-flavour/"
+    }
   },
   {
     "id": "maggi-2-minute-oriental",
@@ -1670,7 +2099,18 @@
     "style": "soup",
     "flavour": "Savoury & soy",
     "notes": "Per serve as prepared (1 noodle cake + sachet); sugars <1g so null. Price and weight not found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 375,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Break noodle cake into quarters, cook in 375ml boiling water 2 minutes, stir in flavour sachet.",
+      "source": "https://www.maggi.com.au/comment/165"
+    }
   },
   {
     "id": "maggi-fusian-teriyaki-cup",
@@ -1704,7 +2144,18 @@
     "style": "soup",
     "flavour": "Savoury & soy",
     "notes": "Price is IGA shelf price; Woolworths stocks it (stock 053301) but price not shown. Sodium cut off in snippet. Per serve as prepared (360g). Official AU panel, serves 1 (360 g prepared). Sodium 1100 mg per serve (305 mg/100g). IGA/myfoodlink listing shows the same values. Now sold as 'MAGGI Teriyaki Soupy Noodles', same recipe.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Remove sachets, add boiling water to fill line, stand 3 minutes, stir in soy sauce and spice sachets.",
+      "source": "https://naracoorte.myfoodlink.com/lines/5d49a610f605cc04d409a7dd"
+    }
   },
   {
     "id": "fantastic-chicken-noodle-cup",
@@ -1734,11 +2185,22 @@
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": true,
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Per pack as prepared (380g serving, 1 per pack). Price not shown on fetched page; sibling Beef cup is $1.75 at Woolworths. NZ label says product of Thailand and vegan, not confirmed for AU.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": true,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fold lid back halfway, add seasoning and boiling water, close 2-3 minutes, stir and eat.",
+      "source": "https://www.paknsave.co.nz/shop/product/5009982_ea_000"
+    }
   },
   {
     "id": "fantastic-beef-noodle-cup",
@@ -1780,7 +2242,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Per pack as prepared (380g). Price from Woolworths via grocerize, 90-day avg also $1.75. Origin assumed same as chicken cup, unverified for beef.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fold lid back halfway, add seasoning and boiling water, close 2-3 minutes, stir and eat.",
+      "source": "https://www.woolworths.co.nz/shop/product-details/62747/fantastic-instant-noodles-beef-cup"
+    }
   },
   {
     "id": "suimin-chicken-noodle-cup",
@@ -1811,11 +2284,22 @@
     "taste_rating": 2.5,
     "rating_source": "https://theramenrater.com/2017/01/14/2296-suimin-noodles-chicken-flavour",
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Price $1.90 at Coles; IGA $2.39; Woolworths 2 for $4. Per pack as prepared (380g). Thailand origin from sibling Suimin cup labels, not this SKU. Ramen Rater 2.5/5 (2017, #2296 Suimin Noodles With Chicken Flavour cup)",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fold lid to dotted line, add sachets and boiling water to cover noodles, close 3 minutes, stir.",
+      "source": "https://baxters.myfoodlink.com/lines/sui-min-chicken-70gm"
+    }
   },
   {
     "id": "trident-thai-chicken-noodle-soup",
@@ -1857,7 +2341,18 @@
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Gluten-free Thai soup with noodles; price at both Coles and Woolworths $1.25 (sometimes $1.00 at Coles). Only energy found. Origin not confirmed. Spice level a guess. Woolworths 50g sachet $1.25 (stockcode 91920). Page had no nutrition values. Open Food Facts AU barcode 9310182300067, per serving 360 g prepared (1 x 50 g pack), packaging data. OFF stores sodium as 1310 'g'; it is clearly 1310 mg. Protein is missing. Other sources do not agree: Woolworths/Grocerize 805 kJ; caloriecounter.com.au 852 kJ, 4 g protein, 1.6 g fat, 42.8 g carbs; CalorieKing 732 kJ, 3.2 g protein, 1.2 g fat, 1280 mg sodium. There may be several recipe versions. FatSecret NZ 'Trident Chicken Flavour Thai Noodle Soup' per serve (360 g prepared, i.e. one 50 g pack): 828 kJ, protein 3.60 g, fat 3.20 g, carbs 38.20 g, sugar 1.40 g, sodium 1310 mg. Matches the caller's known values exactly; protein 3.6 g is the new field. This page has no sat fat row (null here only means 'not on this page'; keep the existing 1.4 g). Other databases show older formulations (CalorieKing AU: protein 3.2 g, 732 kJ; caloriecounter.com.au: protein 4 g, 852 kJ).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": true,
+    "cook": {
+      "water_ml": 310,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Simmer rice noodles and flavour sachet in about 310ml boiling water for 2-3 minutes, then serve.",
+      "source": "https://www.igashop.com.au/product/trident-instant-soup-thai-chicken-with-noodles-80987"
+    }
   },
   {
     "id": "coles-chicken-instant-noodles",
@@ -1893,7 +2388,18 @@
     "style": "soup",
     "flavour": "Chicken",
     "notes": "5x85g for $1.90 divided by 5. Coles also sells a 70g chicken cup at $1.00 (no added MSG). Nutrition not found. Open Food Facts, packaging data per serving of 460 g prepared (1 x 85 g pack): 378 kcal. Grocerize (Coles listing 3023476) also shows 378 Cal per serve. An older version on caloriecounter.com.au showed 394 kcal, 16.6 g fat, 1316 mg sodium.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 375,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Cook noodle cake in about 375ml boiling water 2 minutes, stir in flavour sachet.",
+      "source": "https://world.openfoodfacts.org/product/9310645215402/chicken-flavoured-instant-noodles-coles"
+    }
   },
   {
     "id": "woolworths-chicken-instant-noodles",
@@ -1935,7 +2441,18 @@
     "style": "soup",
     "flavour": "Chicken",
     "notes": "Only Woolworths-brand chicken noodle product found: 50g soup sachet, $0.55. Page gives per 250mL serve x 4 servings per pack; pack values = 4x serve. May not be the intended product (no Woolworths-brand 5-pack noodle block found). Panel found only per 250 g serving: 168 kJ, protein 1.5 g, fat 0.2 g, sat fat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg (per 100 mL: fat 0.1 g, sat 0.1 g). The page does not show servings per pack, so the per-pack fat could not be worked out. Typical 50 g soup mix makes 1 L (4 serves), which would give fat about 0.8 g and sat fat about 1.0 g, but this is not confirmed. No Woolworths Essentials chicken noodle CUP label found. The only Essentials match is 'Woolworths Essentials Soup Chicken Noodle 50g' (packet simmer soup, made in Australia), listed on woolworths.co.nz with serving size 250 g prepared. Per serving: energy 168 kJ, protein 1.5 g, fat 0.2 g, sat 0.25 g, carbs 8.0 g, sugars 0.5 g, sodium 725 mg. Per 100 g prepared: 67 kJ, 0.6 g, 0.1 g, 0.1 g, 3.2 g, 0.2 g, 290 mg. Servings per pack were not shown, so per-pack values were not computed. If the pack makes 4 x 250 mL (typical for 1 L soup mixes; not confirmed), per pack = 672 kJ, 6 g protein, 0.8 g fat, 1.0 g sat fat, 32 g carbs, 2 g sugars, 2900 mg sodium. The caller's existing values (620 kJ, protein 10, carbs 28.8, sugars 10, sodium 2680) do not match this panel and could not be verified anywhere. Product identity is uncertain.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 1000,
+      "minutes": 5,
+      "method": "boil",
+      "steps": "Stir soup mix into about 1 litre water, bring to boil, then simmer about 5 minutes stirring occasionally.",
+      "source": "https://www.woolworths.co.nz/shop/product-details/37613/woolworths-essentials-soup-chicken-noodle"
+    }
   },
   {
     "id": "nongshim-shin-cup",
@@ -1979,7 +2496,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Price is inferred: Woolworths half-price deal $1.25 implies regular ~$2.50; Umall online $2.39. Nutrition is NZ label per 68g pack (not AU). Ramen Rater 3.0/5 is a 2011 review. Vegetarian flag is a guess, unverified.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": false,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open lid halfway, add soup base, pour boiling water to inner line, close 3 minutes, stir.",
+      "source": "https://www.paknsave.co.nz/shop/product/5007113-EA-000"
+    }
   },
   {
     "id": "indomie-mi-goreng-cup",
@@ -2012,7 +2540,18 @@
     "style": "dry",
     "flavour": "Savoury & soy",
     "notes": "Price is for the Hot & Spicy 70g cup at Coles and Woolworths ($1.90); original 75g cup lowest found $1.49 at an independent. Ramen Rater reviewed it as #1856 but rating not retrieved. Spice level a guess. Ramen Rater 5.0/5 (#1856 Indomie Mi Goreng instant cup, per his Indomie list) Woolworths AU, 75g cup, serve ~160g prepared = 1 cup. Page showed sodium 70mg per serve (typo) vs 420mg/100g; 672mg derived from 420mg x1.6.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Remove sachets, pour boiling water over noodles, wait 3 minutes, drain, stir in all seasonings.",
+      "source": "https://www.paknsave.co.nz/shop/product/5016265_ea_000"
+    }
   },
   {
     "id": "mamee-monster-noodle-snack-chicken",
@@ -2045,7 +2584,18 @@
     "style": "snack",
     "flavour": "Chicken",
     "notes": "Dry crunchy snack, not cooked. Nutrition is Singapore label per 25g, not AU. Woolworths lists BBQ and chicken variants but no price retrieved. ProductReview AU has 30 reviews, many say recipe changed; no star score extracted. Ramen Rater 4.0/5 (2014, #1351, as a snack noodle)",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "none",
+      "steps": "No cooking: crush the noodles in the pack, add the seasoning sachet, shake and eat dry.",
+      "source": "https://www.daganghalal.com/Product/mamee_monster_chicken_noodle_snack_25g_37113"
+    }
   },
   {
     "id": "nissin-cup-noodles-seafood",
@@ -2078,7 +2628,18 @@
     "style": "soup",
     "flavour": "Seafood",
     "notes": "Woolworths marketplace listing 'Seafood Flavour Big Cup 104g' $7.80 (third-party, likely imported, price unreliable). Rating is the Singapore version (2024). Standard 74g/72g Spicy Seafood cup is $2.99 marketplace. No nutrition found. Seafood ingredient assumed from name. AU/NZ-labelled Nissin Cup Noodles Seafood 72 g (made in China), per serving 332 g prepared (1 cup). HK version is also 72 g (nissinfoods.com.hk): 312 kcal, 8.1 g protein, 13.0 g fat, 6.0 g sat, 40.7 g carbs, 2.6 g sugars, 1269 mg sodium. The 104 g size is the Japanese BIG cup; its panel was not found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open lid to dotted line, fill boiling water to indicated line, steep 3 minutes, stir and serve.",
+      "source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=172248"
+    }
   },
   {
     "id": "samyang-buldak-habanero-lime",
@@ -2109,12 +2670,23 @@
     "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6057431",
     "taste_rating": 3.75,
     "rating_source": "https://www.theramenrater.com/2023/03/04/4404-samyang-foods-habanero-lime-buldak-artificial-spicy-chicken-flavor-ramen-united-states/",
-    "spice": 2,
+    "spice": 3,
     "vegetarian": false,
     "style": "stir-fry",
     "flavour": "Chicken",
     "notes": "Woolworths 5x135g $12.50, AU label per 135g serve (protein equals fat on page, minor doubt). Ramen Rater 3.75/5 (US version, 2023).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil noodles in 600ml water 5 minutes, drain leaving a few spoons of water, stir in sauce and flakes.",
+      "source": "https://www.woolworths.com.au/shop/productdetails/6057431"
+    }
   },
   {
     "id": "master-kong-braised-beef",
@@ -2160,7 +2732,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Nutrition is the Woolworths AU label for the 106g KSF Braised Beef 5-pack (same product; Umall lists 104g/106g). Woolworths shelf price not shown on page. A second Umall listing (master-kong-braised-beef-noodles-104g-x-5-packs) was previously seen at $4.39 (asiangroceronline mirror showed $4.19 sale/$5.49 regular, out of stock) - not re-verified, so only the verified $5.69 listing is in store_prices. Rating is Ramen Rater #1504 (EAN 6900873058624); #629 also 4.25. Single bowl 110g is $1.69 at Umall (different format).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Cook noodles in about 500ml boiling water 3 minutes, remove from heat, add all seasoning packs and stir.",
+      "source": "https://tuktukmart.co.uk/products/copy-of-master-kong-instant-noodles-classic-braised-beef-flavour"
+    }
   },
   {
     "id": "master-kong-spicy-beef",
@@ -2205,7 +2788,18 @@
     "style": "soup",
     "flavour": "Spicy chilli",
     "notes": "Non-AU retailer data (asiamarket.ie, per 100g: 1997kJ, 8.5P, 23.8F, 57.9C, salt 5g) multiplied by 1.04 for 104g pack; sodium derived from salt x400. Sat fat and sugars not published. A single 127g Master Kong Spicy Beef pack is also $2.79 at Umall (master-kang-spicy-beef-instant-noodles-127g).",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Add noodles and all sachets to 500ml boiling water and cook 3 minutes, stir and serve.",
+      "source": "https://tuktukmart.co.uk/products/master-kong-instant-noodle-spicy-beef-flavour-康師傅香辣牛肉麵-99g-5-pcs-495g"
+    }
   },
   {
     "id": "master-kong-seafood",
@@ -2251,7 +2845,18 @@
     "style": "soup",
     "flavour": "Seafood",
     "notes": "Nutrition per 98g serve from Woolworths NZ label for the same stockcode (6040603) that Woolworths AU lists as KSF Seafood 5-pack (AU page nutrition not fetched). Umall price verified via search/suggest.json. Ramen Rater #1572 = 3.75; #1649 (Master Kong Seafood Flavour cooking noodles) = 4.25.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Cook noodles in about 500ml boiling water 3 minutes, add seasoning sachets, stir and serve.",
+      "source": "https://www.theramenrater.com/2016/11/06/2229-kang-shi-fu-artificial-beef-sauerkraut-flavour"
+    }
   },
   {
     "id": "master-kong-pickled-cabbage-beef",
@@ -2296,7 +2901,18 @@
     "style": "soup",
     "flavour": "Pickled & sour",
     "notes": "Umall sells only the 30-pack carton (6 x 5 packs of 117g), about $0.94/pack; no single 5-pack found. Nutrition not found. Rating is the US cup/bowl version (#5391, 4.0) and may differ slightly from the Chinese packet; Ramen Rater also reviewed the sauerkraut bowl (#3412). Spice level is a judgement call (mild chilli). Canadian export label for Master Kong Beef Flavour with Pickled Vegetable Soup Noodle (585 g = 5 x 117 g, barcode 06937962107116). Serving = 1/2 pack: 250 kcal, fat 11 g, sat 5 g, carbs 32 g, sugars 1 g, protein 5 g, sodium 1220 mg. These values were doubled for the whole pack. Canadian rounding applies. The Chinese 营养成分表 was not found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Cook noodles and vegetable sachet in 550ml boiling water 3 minutes, then add seasonings and pickled cabbage.",
+      "source": "https://www.yami.com/us/en/p/master-kong-pkl-cabbage-beef-ndl-flv-117g-5/3021114511"
+    }
   },
   {
     "id": "tang-daren-seafood-tonkotsu",
@@ -2341,7 +2957,18 @@
     "style": "soup",
     "flavour": "Seafood",
     "notes": "Umall shows $8.59 marked down from $9.89; page says out of stock with pre-order. Rating is for the sister variant Tang Master Pork Bone Japanese Rich Broth (#5658, 4.75), NOT the seafood tonkotsu itself - treat as indicative only. Nutrition not published on Umall and no label found. Other Umall Tang Daren items: Borscht bowl 136g $3.89, Volcano Spicy Tonkotsu cup 90g $2.39, Korean Spicy Beef bowl 136g $3.59. UK retailer transcription for Unif Tangdaren Seafood 統一湯達人海鮮拉麵 113 g, per 100g: 1669 kJ, protein 8.7 g, fat 16.9 g, sat 0 g (probably wrong, so left null), carbs 52.7 g, sugars 1.8 g, salt 1.927 g (sodium 771 mg). Values multiplied by 1.13. The source is the seafood ramen; it does not say 'tonkotsu'. Sodium looks low for this kind of product.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": false,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Cook noodles in about 500ml boiling water around 4 minutes, add soup base and oil sachets, stir.",
+      "source": "https://tuktukmart.co.uk/products/unif-tangdaren-instant-noodles-seafood-flavour-%E7%B5%B1%E4%B8%80%E6%B9%AF%E9%81%94%E4%BA%BA%E6%B5%B7%E9%AE%AE%E6%8B%89%E9%BA%B5-113g-5pcs-565g"
+    }
   },
   {
     "id": "jinmailang-lanzhou-beef",
@@ -2386,7 +3013,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Clearance $6.19 (was $8.59); Umall button shows out of stock / pre-order, availability unclear. No label nutrition or Ramen Rater review found for this exact product (only other Jinmailang SKUs). Spice is a judgement call (chilli oil sachet). Other Umall Jinmailang: Chongqing Xiao Mian 118g x5 $6.39, Shanxi Knife-Cut Braised Pork 110g x5 $7.59. Not found. Searched English and Chinese (今麦郎 拉面范 兰州牛肉面 营养成分表) and found only generic Lanzhou ramen data. Not found. Umall and Asian Grocer Online product pages (5 x 125 g) show no nutrition panel or barcode. Weee! lists a Jinmailang Lanzhou Ramen 125 g non-fried pack with no nutrition data. Chinese searches (营养成分表, JD) gave no label for 拉面范 兰州牛肉面. Open Food Facts search is blocked to the fetch tool. Other Jinmailang beef products exist but were not used, because they are different products.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil the non-fried noodles about 3-4 minutes, add beef soup and radish sachets, serve with chilli oil.",
+      "source": "https://www.yami.com/us/zh/p/lan-zhou-noodles-425g-5pcs/1021090731"
+    }
   },
   {
     "id": "baixiang-pork-bone-soup",
@@ -2428,7 +3066,18 @@
     "style": "soup",
     "flavour": "Pork",
     "notes": "UK retailer per-100g (1911.7kJ, 9.9P, 19.8F, 9.9 sat, 59.5C, 2.8 sugars, salt 5.3g) x1.08; sodium = salt x400 x1.08. A second UK source (tradewindsorientalshop) gives similar values (1879kJ, 19.5F). Umall handle is white-elephant-...; page name Baixiang Signature Pork Bone Soup. Other Umall Baixiang: Old Hen Soup 116g $2.89, Lamb Soup 103g x5 $5.49, Braised Beef 107g x5 $5.69, Spicy Beef cup 102g $2.39. No Ramen Rater review found.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": false,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Add sachets to the bowl, pour boiling water to the inner line, cover about 4 minutes, stir.",
+      "source": "https://tuktukmart.co.uk/products/bai-xiang-artificial-pork-bone-soup-noodle-bowl-108g"
+    }
   },
   {
     "id": "uni-president-braised-beef",
@@ -2473,7 +3122,18 @@
     "style": "soup",
     "flavour": "Beef",
     "notes": "Umall listing verified. No label for this exact SKU found; nearest data is Unif 100 Roasted Beef 103g (tuktukmart.co.uk: 1938kJ, 22.2g fat, 10.2g sat per 100g) which is a different product so not used. No matching Ramen Rater review. Other Umall Uni-President: Spicy Beef 97g x5 $5.29, Tomato King Beef 126g x5 $8.59. Not found. The umall listing (5 x 100 g, product of China; image code suggests barcode 6925303710118) has no panel text. The Open Food Facts page for 6925303710118 (统一红烧牛肉面 5x108g) has only an image, no values. The Taiwan 'Unif 100 紅燒牛肉麵 108g' panel is a different product and was not used. Read from the EU-export pack panel photo on Open Food Facts: per 100 g 2095 kJ, fat 24.0, sat 11.0, carbs 61.0, sugars 5.0, protein 10.0, salt 2.3 g (sodium = salt/2.5). Pack 108 g (5x108g).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Cook noodles in about 500ml boiling water 3 minutes, add soup base and sauce sachets, stir.",
+      "source": "https://world.openfoodfacts.org/product/6925303710118"
+    }
   },
   {
     "id": "wei-lih-zha-jiang-mian",
@@ -2518,7 +3178,18 @@
     "style": "dry",
     "flavour": "Black bean",
     "notes": "Umall clearance $6.09 for 5 packs, out of stock / pre-order. Nutrition from UK retailer per-100g (2080kJ, 9.3P, 28F, 13 sat, 50C, 1.2 sugars, salt 4g) x0.9 for 90g noodle block; sodium = salt x400 x0.9. Rating is the 2011 pack re-review (3.75); Ramen Rater gave the Wei Lih Jah Jan Men bowl (#1727) 5.0 and later called the pack an honorary mention in his Top Ten Taiwan 2025. Eaten as noodles with paste sachet plus a small soup. Vegetarian status unverified (UK listing unsure).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 350,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Simmer noodles in 350ml boiling water 3 minutes, drain (keep water for soup), mix noodles with paste sachet.",
+      "source": "https://tuktukmart.co.uk/products/wei-lih-jah-jan-mien-slightly-spicy-and-salty-flavour-instant-noodles-450g-5x90g"
+    }
   },
   {
     "id": "doll-fried-noodle-chilli-sauce",
@@ -2555,12 +3226,23 @@
     "nutrition_source": "https://www.doll.com.hk/en/products/detail/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle%20Chilli%20Sauce%20Flavour/39/",
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/2020/08/26/3593-doll-fried-noodle-chili-sauce-flavour-hong-kong",
-    "spice": 2,
+    "spice": 1,
     "vegetarian": null,
     "style": "stir-fry",
     "flavour": "Spicy chilli",
     "notes": "Swap-in: Doll Sesame Oil packet was not found on Umall search (Umall Doll range is stir-fried noodles and mini bowls). Reference for the original Doll Sesame Oil (100g, HK): 471kcal/1971kJ, 9.8P, 22.2F, 14.4 sat, 58C, 2.0 sugars, ~1833mg Na per pack (sayweee.com/en/product/Doll-Instant-Noodle-Sesame-Oil-Flv-5-Packs/2113780), Ramen Rater #3900 = 4.0 - add as a separate record only if AU stock is confirmed. No nutrition found for the chilli sauce fried noodle. Other Umall Doll: Soybean Paste Stir-Fried 104g $2.69, Black Pepper Beef Stir-Fried Noodles King 107g $2.19, Seafood Oyster Sauce 118g $2.19. Official Doll HK page, barcode 4892333101464, net weight 120 g, 1 serving per pack: 486 kcal (2033 kJ). The 112 g size given in our list was not found on the brand site. A 4-pack version is 105 g per pack.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "boil_drain",
+      "steps": "Boil noodles about 3 minutes, drain, then toss with seasoning sauce and chilli sauce.",
+      "source": "https://www.doll.com.hk/en/products/detail/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle/Doll%20Fried%20Noodle%20Chilli%20Sauce%20Flavour/39/"
+    }
   },
   {
     "id": "haidilao-sesame-paste-noodle-sheets",
@@ -2600,12 +3282,23 @@
     "nutrition_source": null,
     "taste_rating": null,
     "rating_source": null,
-    "spice": 1,
+    "spice": 2,
     "vegetarian": null,
     "style": "dry",
     "flavour": "Savoury & soy",
     "notes": "Pick is Haidilao (A-Kuan Taiwanese-style dry noodle not available in-stock: A-Kuan Mianyang rice noodles sold out, Fen Haozi sweet potato noodle 228g is $4.29). Umall listing seen only on a collection page (4 x 117g = 468g, $9.19); product URL not captured so price_source is the collection page - re-verify. A-Kuan/Haidilao are Sichuan/Chinese brands, not Taiwanese. No nutrition or Ramen Rater review found. Haidilao Sichuan Hot & Sour Glass Noodle Bowl 300g is $6.19 at Umall (suggest.json). Not found. The umall 117 g listing has no panel text, and searches in Chinese (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Search stopped early when the tool usage limit was hit. Not found. Umall page (Haidilao Chili Oil Noodle Sheets Sesame Paste 117g) confirms the 117 g pack but has no nutrition panel. A 127 g cup version (Umall/AGO/Weee!) also has no panel. Chinese searches (海底捞 麻酱红油面皮 营养成分表) returned nothing usable. Similar products (A Kuan, BaiJia sesame broad noodles) were not used.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 5,
+      "method": "boil_drain",
+      "steps": "Boil the wide noodle sheets about 5 minutes until soft, drain, mix with sesame paste and chilli oil sachets.",
+      "source": "https://www.umall.com.au/products/haidilao-chili-oil-noodle-sheets-sesame-paste-117g-dry-mix-non-fried-instant-wide-noodles"
+    }
   },
   {
     "id": "haohuanluo-luosifen-crayfish",
@@ -2642,11 +3335,22 @@
     "nutrition_source": "https://tuktukmart.co.uk/products/haohuanluo-liuzhou-snail-rice-noodles-crayfish-flavour-320g-1",
     "taste_rating": null,
     "rating_source": null,
-    "spice": 2,
+    "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Spicy chilli",
     "notes": "Umall clearance $4.99 (was $5.29); out of stock / pre-order. Page title says 300g, URL says 320g. Nutrition left null: two sources conflict (joybuy.co.uk 300g crayfish: 1084kJ, 19.3F, 30.4C, 5.5P, salt 1.06g per 100g; tokopoint 320g crayfish: 1400kJ, 16.9F, 39C, 6.8P, salt 4.9g per 100g) and it is unclear whether values are per 100g dry kit or prepared. No Ramen Rater review of Haohuanluo; other luosifen he scored: Liu Quan 3.25, Luosiking 3.75, Happysnail crayfish 0.0 (smell). Contains river snail extract, peanuts, soy, wheat-free rice noodles. Other Umall luosifen: Li Ziqi 335g $5.39, Luo Ba Wang 315g $4.49. UK retailer (crayfish-flavour URL, description says 300g). The table is labelled 'per 100g' but reads like a whole-pack panel: 850 kcal, fat 38, sat 9, carbs 109, sugars 4, protein 18, sodium 6300 mg, and macros add up to 850 kcal. Other retailers do not agree: Joybuy crayfish 300g per 100g is 1084 kJ, fat 19.3, sat 3.0, carbs 30.4, sugars 1.88, protein 5.53, salt 1.06 g. Tokopoint crayfish 320g per 100g is 1400 kJ, protein 6.8, fat 16.9, carbs 39, sugars 0.9.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 8,
+      "method": "boil",
+      "steps": "Boil rice noodles about 8 minutes, add soup base and toppings, bring back to boil, add chilli oil to taste.",
+      "source": "https://www.smzdm.com/p/179909622/"
+    }
   }
 ]

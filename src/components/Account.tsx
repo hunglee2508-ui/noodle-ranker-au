@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useMe } from '../me';
 import { t } from '../i18n';
+import { shareProfile } from './Social';
 
 /** Sign up / sign in form. Used in the Me tab and wherever an action needs an account. */
 export function AccountForm({ reason, onDone }: { reason?: string; onDone?: () => void }) {
@@ -23,6 +24,7 @@ export function AccountForm({ reason, onDone }: { reason?: string; onDone?: () =
   return (
     <form className="acct-form" onSubmit={submit}>
       {reason && <p className="small">{reason}</p>}
+      <GoogleButton onDone={onDone} />
       <div className="acct-tabs" role="tablist">
         <button type="button" role="tab" aria-selected={mode === 'signup'} className={mode === 'signup' ? 'on' : ''} onClick={() => setMode('signup')}>{t('Create account')}</button>
         <button type="button" role="tab" aria-selected={mode === 'signin'} className={mode === 'signin' ? 'on' : ''} onClick={() => setMode('signin')}>{t('Sign in')}</button>
@@ -39,10 +41,61 @@ export function AccountForm({ reason, onDone }: { reason?: string; onDone?: () =
   );
 }
 
+/* ---------- Continue with Google ---------- */
+declare global { interface Window { google?: { accounts: { id: { initialize: (o: object) => void; renderButton: (el: HTMLElement, o: object) => void } } } } }
+
+let gsi: Promise<string | null> | null = null;
+/** Loads Google's sign-in script once, if the server has a client id set up. */
+function loadGoogle(): Promise<string | null> {
+  gsi ??= fetch('/api/config').then((r) => (r.ok ? r.json() : {})).then((c: { googleClientId?: string | null }) => {
+    if (!c.googleClientId) return null;
+    return new Promise<string | null>((res) => {
+      const s = document.createElement('script');
+      s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
+      s.onload = () => res(c.googleClientId!); s.onerror = () => res(null);
+      document.head.appendChild(s);
+    });
+  }).catch(() => null);
+  return gsi;
+}
+
+export function GoogleButton({ onDone }: { onDone?: () => void }) {
+  const me = useMe();
+  const box = useRef<HTMLDivElement>(null);
+  const [ready, setReady] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  const meRef = useRef(me); meRef.current = me;
+  useEffect(() => {
+    let live = true;
+    loadGoogle().then((id) => {
+      if (!live || !id || !window.google || !box.current) return;
+      window.google.accounts.id.initialize({
+        client_id: id,
+        callback: async ({ credential }: { credential: string }) => {
+          const problem = await meRef.current.signInGoogle(credential);
+          if (problem) setErr(problem); else onDone?.();
+        },
+      });
+      const dark = document.documentElement.dataset.look === 'dark' || (document.documentElement.dataset.look !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+      window.google.accounts.id.renderButton(box.current, { theme: dark ? 'filled_black' : 'outline', size: 'large', shape: 'pill', text: 'continue_with', width: Math.min(360, box.current.clientWidth || 320) });
+      setReady(true);
+    });
+    return () => { live = false; };
+  }, []);
+  return (
+    <div className={`google-wrap ${ready ? 'on' : ''}`}>
+      <div ref={box} className="google-btn" />
+      {ready && <span className="or-line">{t('or with email')}</span>}
+      {err && <p className="pc-err small">{err}</p>}
+    </div>
+  );
+}
+
 /** Account panel at the top of the Me tab. */
 export function AccountCard() {
   const me = useMe();
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [hidden, setHidden] = useState(() => { try { return !!localStorage.getItem('noodle-hide-public'); } catch { return false; } });
   if (!me.user) {
     return (
       <section className="acct">
@@ -61,6 +114,12 @@ export function AccountCard() {
         <em className="acct-sync">{me.syncing ? t('Syncing…') : `✓ ${t('Synced')}`}</em>
       </div>
       <div className="chip-wrap">
+        <button className="chip sm" onClick={() => shareProfile(me.user!.id, me.user!.name)}>🔗 {t('My profile link')}</button>
+        <button className={`chip sm ${hidden ? 'on' : ''}`} onClick={async () => {
+          const next = !hidden; setHidden(next);
+          try { localStorage.setItem('noodle-hide-public', next ? '1' : ''); } catch { /* ignore */ }
+          await fetch('/api/me', { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ hidePublic: next }) }).catch(() => {});
+        }}>{hidden ? `🙈 ${t('Hidden from top tasters')}` : `👀 ${t('Hide me from top tasters')}`}</button>
         <button className="chip sm" onClick={() => me.signOut()}>{t('Sign out')}</button>
         {!confirmDelete
           ? <button className="chip sm" onClick={() => setConfirmDelete(true)}>{t('Delete account')}</button>

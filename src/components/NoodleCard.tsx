@@ -1,6 +1,6 @@
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
-import { Thumb, ScoreBadge } from './ui';
+import { Thumb, ScoreBadge, HeatMeter } from './ui';
 import { priceBoard } from '../prices';
 import { useMe } from '../me';
 import photos from '../data/photos.json';
@@ -36,9 +36,10 @@ export default function NoodleCard({
           <b>{money(low?.perPack ?? n.scores.unitPrice)}</b>
           {low && <span>{low.store}</span>}
           {storeCount > 1 && <span className="row-stores">{t('{n} stores', { n: storeCount })}</span>}
-          {n.spice > 0 && <span>{'🌶'.repeat(n.spice)}</span>}
+          {n.spice > 0 && <HeatMeter level={n.spice} compact />}
           {special && <span className="row-deal">{t('Deal')}</span>}
-          {n.vegetarian && <span>🌱</span>}
+          {n.vegan ? <span title="Vegan">🥦</span> : n.vegetarian && <span title="Vegetarian">🌱</span>}
+          {n.halal && <span title="Halal">☪️</span>}
         </div>
         {mine && mine !== low && (
           <div className="row-mine">★ {mine.store}: {money(mine.perPack)} <em>+{money(mine.perPack - (low?.perPack ?? 0))}</em></div>

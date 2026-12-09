@@ -1,5 +1,13 @@
 // Shared helpers for the Pages Functions API. D1 is bound as env.DB.
-export interface Env { DB: D1Database }
+export interface Env {
+  DB: D1Database;
+  ASSETS: Fetcher;
+  ADMIN_EMAILS?: string; // comma-separated; these accounts see the moderation tools
+  GOOGLE_CLIENT_ID?: string;
+  VAPID_PUBLIC?: string; // base64url uncompressed P-256 public key
+  VAPID_PRIVATE?: string; // base64url private scalar (d)
+  PUSH_SECRET?: string; // shared with the GitHub Action that triggers deal pushes
+}
 
 export const json = (data: unknown, status = 200, headers: Record<string, string> = {}) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
@@ -38,7 +46,10 @@ export async function newSession(env: Env, userId: string) {
   return token;
 }
 
-export interface User { id: string; email: string; name: string }
+export interface User { id: string; email: string; name: string; admin?: boolean }
+
+export const isAdmin = (env: Env, email: string) =>
+  (env.ADMIN_EMAILS ?? '').toLowerCase().split(',').map((x) => x.trim()).filter(Boolean).includes(email.toLowerCase());
 
 /** The signed-in user, or null. */
 export async function currentUser(request: Request, env: Env): Promise<User | null> {
@@ -47,7 +58,7 @@ export async function currentUser(request: Request, env: Env): Promise<User | nu
   const row = await env.DB.prepare('SELECT u.id, u.email, u.name, s.expires FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token = ?')
     .bind(m[1]).first<{ id: string; email: string; name: string; expires: number }>();
   if (!row || row.expires < Date.now()) return null;
-  return { id: row.id, email: row.email, name: row.name };
+  return { id: row.id, email: row.email, name: row.name, admin: isAdmin(env, row.email) || undefined };
 }
 
 /** Simple fixed-window rate limit stored in D1. Returns true when over the limit. */

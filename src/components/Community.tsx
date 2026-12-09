@@ -4,6 +4,7 @@ import { t } from '../i18n';
 import { LOG_STORES } from '../prices';
 import { AccountForm } from './Account';
 import { Thumb } from './ui';
+import { ReportButton } from './Social';
 
 /* ---------- Community star ratings ---------- */
 let ratingsCache: Promise<Record<string, [number, number]>> | null = null;
@@ -48,6 +49,7 @@ export function SubmissionCard({ s }: { s: Submission }) {
         <em>{per != null ? `$${per.toFixed(2)} ${t('a pack')}` : ''}{s.store ? ` · ${s.store}` : ''}</em>
         <i className="sub-tag">{t('Added by the community')}</i>
       </span>
+      <ReportButton kind="submission" id={s.id} />
     </div>
   );
 }
@@ -107,7 +109,7 @@ export async function shareList(keys: string[], name?: string) {
   const r = await fetch('/api/lists', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ keys, name }) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.error ?? 'Could not share.');
-  const url = `${location.origin}/?list=${j.id}`;
+  const url = `${location.origin}/l/${j.id}`;
   const text = `${t('My noodle shopping list')}: ${url}`;
   if (navigator.share) await navigator.share({ title: 'Noodle Ranker', text, url }).catch(() => {});
   else { await navigator.clipboard?.writeText(url); alert(t('Link copied')); }

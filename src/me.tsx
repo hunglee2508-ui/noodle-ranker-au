@@ -35,11 +35,12 @@ interface MeApi extends MeData {
   syncing: boolean;
   signUp: (email: string, password: string, name: string) => Promise<string | null>;
   signIn: (email: string, password: string) => Promise<string | null>;
+  signInGoogle: (credential: string) => Promise<string | null>;
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<void>;
 }
 
-export interface Account { id: string; email: string; name: string }
+export interface Account { id: string; email: string; name: string; admin?: boolean }
 
 /** Merge two copies of saved data: union of lists, keep the newer check-ins and prices. */
 function merge(a: MeData, b: MeData): MeData {
@@ -111,6 +112,11 @@ export function MeProvider({ children }: { children: ReactNode }) {
     signIn: async (email: string, password: string) => {
       const r = await api<{ user: Account }>('/api/login', { method: 'POST', body: JSON.stringify({ email, password }) });
       if (!r.ok) return r.data.error ?? 'Could not sign in.';
+      setUser(r.data.user); await pullMerge(); return null;
+    },
+    signInGoogle: async (credential: string) => {
+      const r = await api<{ user: Account }>('/api/google', { method: 'POST', body: JSON.stringify({ credential }) });
+      if (!r.ok) return r.data.error ?? 'Google sign-in failed.';
       setUser(r.data.user); await pullMerge(); return null;
     },
     signOut: async () => { await api('/api/logout', { method: 'POST' }); setUser(null); ready.current = false; },

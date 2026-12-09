@@ -1,7 +1,7 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v4';
+const CACHE = 'noodle-ranker-v5';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest'])));
@@ -25,6 +25,11 @@ self.addEventListener('fetch', (e) => {
   const fonts = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (!sameOrigin && !fonts) return;
 
+  // Community noodles and app settings: network first, last copy when there's no signal.
+  if (sameOrigin && (url.pathname === '/api/submissions' || url.pathname === '/api/config')) {
+    e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req).then((hit) => hit || new Response('[]', { headers: { 'content-type': 'application/json' } }))));
+    return;
+  }
   if (sameOrigin && (url.pathname.endsWith('version.json') || url.pathname.startsWith('/api/'))) return; // always from the network
   if (sameOrigin && url.pathname.endsWith('specials.json')) {
     e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req)));
@@ -40,4 +45,26 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((r) => put(req, r))));
+});
+
+// Deal alerts: the server wakes us with an empty push; ask it what to show.
+self.addEventListener('push', (e) => {
+  e.waitUntil((async () => {
+    let msg = { title: '🍜 Noodle Ranker', body: 'Your saved noodles have news.', url: '/' };
+    try {
+      const sub = await self.registration.pushManager.getSubscription();
+      const r = await fetch('/api/push/latest', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: sub && sub.endpoint }) });
+      if (r.ok) msg = await r.json();
+    } catch (_) { /* show the default */ }
+    await self.registration.showNotification(msg.title, { body: msg.body, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', tag: 'noodle-deals', data: { url: msg.url } });
+  })());
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || '/', self.location.origin).href;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+    for (const c of list) if ('focus' in c) { c.navigate(url); return c.focus(); }
+    return self.clients.openWindow(url);
+  }));
 });

@@ -1,0 +1,47 @@
+import { type Env, json, bad, body, currentUser, sameOrigin } from './_lib';
+
+const MONTH = 30 * 86400_000;
+
+/**
+ * GET              -> top tasters (last 30 days) + who I follow with their latest ratings
+ * GET ?user=<id>   -> one person's public profile (name + recent ratings)
+ */
+export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
+  const u = await currentUser(request, env);
+  const who = new URL(request.url).searchParams.get('user');
+  if (who) {
+    const p = await env.DB.prepare('SELECT id, name FROM users WHERE id = ? AND hide_public = 0').bind(who.slice(0, 40)).first<{ id: string; name: string }>();
+    if (!p) return bad('Not found.', 404);
+    const { results } = await env.DB.prepare('SELECT noodle_key AS k, rating, updated FROM checkins WHERE user_id = ? ORDER BY updated DESC LIMIT 30').bind(p.id).all();
+    const following = u ? !!(await env.DB.prepare('SELECT 1 FROM follows WHERE follower = ? AND followee = ?').bind(u.id, p.id).first()) : false;
+    const followers = await env.DB.prepare('SELECT COUNT(*) AS n FROM follows WHERE followee = ?').bind(p.id).first<number>('n');
+    return json({ id: p.id, name: p.name, ratings: results, following, followers, me: u?.id === p.id });
+  }
+  const top = await env.DB.prepare(`SELECT u.id, u.name, COUNT(*) AS n FROM checkins c JOIN users u ON u.id = c.user_id
+    WHERE c.updated > ? AND u.hide_public = 0 GROUP BY u.id ORDER BY n DESC LIMIT 10`).bind(Date.now() - MONTH).all();
+  let friends: unknown[] = [];
+  if (u) {
+    const { results } = await env.DB.prepare(`SELECT u.id, u.name, c.noodle_key AS k, c.rating, c.updated FROM follows f
+      JOIN users u ON u.id = f.followee LEFT JOIN checkins c ON c.user_id = u.id
+      WHERE f.follower = ? AND u.hide_public = 0 ORDER BY c.updated DESC LIMIT 40`).bind(u.id).all();
+    friends = results;
+  }
+  return json({ top: top.results, friends });
+};
+
+/** Follow or unfollow someone: { id, follow: true|false }. */
+export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+  if (!sameOrigin(request)) return bad('Bad origin', 403);
+  const u = await currentUser(request, env);
+  if (!u) return bad('Sign in to follow people.', 401);
+  const b = await body<{ id?: string; follow?: boolean }>(request);
+  const id = (b?.id ?? '').slice(0, 40);
+  if (!id || id === u.id) return bad('Bad request.');
+  if (b?.follow === false) await env.DB.prepare('DELETE FROM follows WHERE follower = ? AND followee = ?').bind(u.id, id).run();
+  else {
+    const exists = await env.DB.prepare('SELECT 1 FROM users WHERE id = ?').bind(id).first();
+    if (!exists) return bad('Not found.', 404);
+    await env.DB.prepare('INSERT OR IGNORE INTO follows (follower, followee, created) VALUES (?, ?, ?)').bind(u.id, id, Date.now()).run();
+  }
+  return json({ ok: true });
+};

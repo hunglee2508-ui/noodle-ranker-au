@@ -24,3 +24,15 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   });
 }
+
+// Send crashes to the server so they show on the admin screen. Max 5 per visit, no duplicates.
+if (location.protocol === 'https:') {
+  const sent = new Set<string>();
+  const report = (message: string, at: string) => {
+    if (sent.size >= 5 || sent.has(message) || /ResizeObserver|Script error/.test(message)) return;
+    sent.add(message);
+    fetch('/api/errors', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message, at: `${at} @ ${location.pathname} v${__BUILD__}` }), keepalive: true }).catch(() => {});
+  };
+  window.addEventListener('error', (e) => report(String(e.message), `${e.filename ?? ''}:${e.lineno ?? ''}`));
+  window.addEventListener('unhandledrejection', (e) => report(String((e.reason as Error)?.message ?? e.reason), 'promise'));
+}

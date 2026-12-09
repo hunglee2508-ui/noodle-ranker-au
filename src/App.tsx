@@ -4,13 +4,16 @@ import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
 import { fuzzyMatch, haystack, suggest } from './search';
-import { BadgeCelebration, DealAlerts, CompareTray } from './components/Extras';
+import { BadgeCelebration, DealAlerts, CompareTray, OfflineScans } from './components/Extras';
 import { SharedListSheet } from './components/Community';
+import { ProfileSheet, InstallGuide } from './components/Social';
 import Welcome from './components/Welcome';
+import { FloatingTimer } from './components/Cook';
 import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
 import NoodleCard from './components/NoodleCard';
+import { HEAT_LABELS } from './components/ui';
 import DetailSheet from './components/DetailSheet';
 const ScatterView = lazy(() => import('./components/ScatterView'));
 const ShopsView = lazy(() => import('./components/ShopsView'));
@@ -60,7 +63,15 @@ export default function App() {
   const [sub, setSub] = useState<Sub>('ranked');
   const [vibe, setVibe] = useState<string | null>(null);
   const appRef = useRef<HTMLDivElement>(null);
-  const [sharedList, setSharedList] = useState<string | null>(() => new URLSearchParams(location.search).get('list'));
+  // Deep links: /n/<noodle>, /l/<list>, /u/<person>, ?list=<id> (old links), ?specials=1 (deal alert)
+  const deep = useMemo(() => {
+    const m = location.pathname.match(/^\/(n|l|u)\/([\w-]+)/);
+    const q = new URLSearchParams(location.search);
+    return { noodle: m?.[1] === 'n' ? m[2] : null, list: m?.[1] === 'l' ? m[2] : q.get('list'), user: m?.[1] === 'u' ? m[2] : null, specials: q.get('specials') === '1' };
+  }, []);
+  const clearDeep = () => history.replaceState(null, '', '/');
+  const [sharedList, setSharedList] = useState<string | null>(deep.list);
+  const [profile, setProfile] = useState<string | null>(deep.user);
   useReveal(appRef);
   const [look, setLook] = useState<'auto' | 'light' | 'dark'>(() => {
     try { return (localStorage.getItem('noodle-look') as 'auto' | 'light' | 'dark') || 'auto'; } catch { return 'auto'; }
@@ -91,8 +102,9 @@ export default function App() {
   const [style, setStyle] = useState('All');
   const [country, setCountry] = useState('All');
   const [flavour, setFlavour] = useState('All');
-  const [maxSpice, setMaxSpice] = useState(3);
-  const [vegOnly, setVegOnly] = useState(false);
+  const [maxSpice, setMaxSpice] = useState(5);
+  const [diet, setDiet] = useState<string[]>([]);
+  const toggleDiet = (d: string) => setDiet((x) => (x.includes(d) ? x.filter((y) => y !== d) : [...x, d]));
   const [specialsOnly, setSpecialsOnly] = useState(false);
   const [filtersOpen, setFiltersOpen] = useState(false);
 
@@ -146,6 +158,11 @@ export default function App() {
   const specialIds = useMemo(() => new Set(specials?.items.map((s) => s.id) ?? []), [specials]);
   const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
   const openRanked = (id: string) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); };
+  useEffect(() => {
+    if (deep.noodle) openRanked(deep.noodle);
+    if (deep.specials) { setView('noodles'); setSub('ranked'); setSpecialsOnly(true); }
+    if (deep.noodle || deep.specials) clearDeep();
+  }, []);
 
   const storeOptions = useMemo(() => {
     const chains = ['Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian grocers'];
@@ -166,7 +183,13 @@ export default function App() {
       if (country !== 'All' && n.origin !== country) return false;
       if (flavour !== 'All' && n.flavour !== flavour) return false;
       if (n.spice > maxSpice) return false;
-      if (vegOnly && n.vegetarian !== true) return false;
+      for (const d of diet) {
+        if (d === 'veg' && n.vegetarian !== true && n.vegan !== true) return false;
+        if (d === 'vegan' && n.vegan !== true) return false;
+        if (d === 'halal' && n.halal !== true) return false;
+        if (d === 'nomsg' && n.msg !== false) return false;
+        if (d === 'gf' && n.gluten_free !== true) return false;
+      }
       if (specialsOnly && !specialIds.has(n.id)) return false;
       return true;
     });
@@ -181,9 +204,9 @@ export default function App() {
       }
     };
     return list.sort((a, b) => (key(b) ?? -Infinity) - (key(a) ?? -Infinity));
-  }, [scored, query, store, style, country, flavour, maxSpice, vegOnly, specialsOnly, specialIds, sort]);
+  }, [scored, query, store, style, country, flavour, maxSpice, diet, specialsOnly, specialIds, sort]);
 
-  const activeFilters = [store !== 'All', style !== 'All', flavour !== 'All', maxSpice < 3, vegOnly, sort !== 'overall', !!custom].filter(Boolean).length;
+  const activeFilters = [store !== 'All', style !== 'All', flavour !== 'All', maxSpice < 5, diet.length > 0, sort !== 'overall', !!custom].filter(Boolean).length;
   const pickCountry = (c: string) => { setCountry(c); setTheme(c === 'All' ? null : COUNTRY_THEME[c] ?? null); };
   const pickVibe = (id: string | null) => { setVibe(id); setCustom(null); setSort('overall'); };
 
@@ -306,7 +329,11 @@ export default function App() {
 
       <footer>Prices change with specials. Taste ratings mostly from The Ramen Rater. Tap a noodle for sources.</footer>
 
-      {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); history.replaceState(null, '', location.pathname); }} />}
+      {sharedList && <SharedListSheet id={sharedList} onClose={() => { setSharedList(null); clearDeep(); }} />}
+      {profile && <ProfileSheet id={profile} onOpenRanked={(id) => { setProfile(null); openRanked(id); }} onClose={() => { setProfile(null); clearDeep(); }} />}
+      <InstallGuide />
+      <FloatingTimer />
+      <OfflineScans scored={scored} onOpen={(p) => (p.rankedId ? openRanked(p.rankedId) : setScanPick(p))} />
       <Welcome />
       <CompareTray scored={scored} onOpenRanked={openRanked} />
       <BadgeCelebration scored={scored} />
@@ -337,13 +364,22 @@ export default function App() {
                 <button key={f} className={`chip sm ${flavour === f ? 'on' : ''}`} onClick={() => setFlavour(f)}>{f === 'All' ? 'Any' : f}</button>
               ))}
             </div>
-            <h4>Spice</h4>
-            <div className="chip-wrap">
-              {[[3, 'Any'], [2, 'Up to 🌶🌶'], [1, 'Up to 🌶'], [0, 'No spice']].map(([v, t]) => (
-                <button key={v} className={`chip sm ${maxSpice === v ? 'on' : ''}`} onClick={() => setMaxSpice(v as number)}>{t}</button>
+            <h4>{t('How hot can you handle?')}</h4>
+            <div className="heat-pick" role="radiogroup">
+              {HEAT_LABELS.map((l, v) => (
+                <button key={v} role="radio" aria-checked={maxSpice === v} className={`heat-step h${v} ${v <= maxSpice ? 'lit' : ''}`} onClick={() => setMaxSpice(v)}>
+                  <span>{v === 0 ? '🙂' : '🌶'.repeat(Math.min(v, 3))}{v > 3 ? '+' : ''}</span><small>{t(l)}</small>
+                </button>
               ))}
-              <button className={`chip sm ${vegOnly ? 'on' : ''}`} onClick={() => setVegOnly(!vegOnly)}>🌱 Vegetarian</button>
             </div>
+            <small className="acct-hint">{maxSpice === 5 ? t('Showing every heat level') : t('Up to {x}', { x: t(HEAT_LABELS[maxSpice]).toLowerCase() })}</small>
+            <h4>{t('Diet')}</h4>
+            <div className="chip-wrap">
+              {([['veg', '🌱 Vegetarian'], ['vegan', '🥦 Vegan'], ['halal', '☪️ Halal'], ['nomsg', '🚫 No added MSG'], ['gf', '🌾 Gluten-free']] as const).map(([k, l]) => (
+                <button key={k} className={`chip sm ${diet.includes(k) ? 'on' : ''}`} onClick={() => toggleDiet(k)}>{t(l)}</button>
+              ))}
+            </div>
+            <small className="acct-hint">{t('Only noodles we could confirm. Always check the pack if it matters for you.')}</small>
             <h4>Store</h4>
             <select className="sheet-select" value={store} onChange={(e) => setStore(e.target.value)}>
               <option value="All">Any store</option>
@@ -368,7 +404,7 @@ export default function App() {
               </label>
             ))}
             <div className="sheet-actions">
-              <button className="chip" onClick={() => { setStore('All'); setStyle('All'); setFlavour('All'); setMaxSpice(3); setVegOnly(false); setSort('overall'); setCustom(null); }}>Clear filters</button>
+              <button className="chip" onClick={() => { setStore('All'); setStyle('All'); setFlavour('All'); setMaxSpice(5); setDiet([]); setSort('overall'); setCustom(null); }}>Clear filters</button>
               <button className="fc-btn" onClick={() => setFiltersOpen(false)}>{t('Show {n} noodles', { n: shown.length })}</button>
             </div>
           </div>

@@ -49,6 +49,11 @@ export interface Noodle {
   style: Style | null;
   flavour: string | null;
   vegetarian: boolean | null;
+  vegan?: boolean | null;
+  halal?: boolean | null;
+  msg?: boolean | null; // true = contains added MSG (621)
+  gluten_free?: boolean | null;
+  cook?: { water_ml: number | null; minutes: number | null; method: 'boil' | 'boil_drain' | 'pour' | 'microwave' | 'none'; steps: string; source: string | null };
   notes: string;
   confidence: 'high' | 'medium' | 'low';
 }

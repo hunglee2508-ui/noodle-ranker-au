@@ -1,4 +1,5 @@
 import { AddNoodle, SubmissionCard, useSubmissions } from './Community';
+import { lookupBarcode, queueScan } from '../scancache';
 import { t } from '../i18n';
 import { useEffect, useRef, useState } from 'react';
 import type { ScoredNoodle } from '../types';
@@ -56,19 +57,20 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
     const v = video.current;
     (v?.srcObject as MediaStream | null)?.getTracks().forEach((t) => t.stop());
     setStatus(`Barcode ${code}. Looking it up…`);
-    // Our own community list first, then Open Food Facts.
-    fetch(`/api/submissions?barcode=${encodeURIComponent(code)}`).then((r) => (r.ok ? r.json() : [])).catch(() => [])
-      .then((subs: { brand: string; name: string }[]) => subs.length ? { product: { brands: subs[0].brand, product_name: subs[0].name } }
-        : fetch(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json?fields=product_name,brands`).then((r) => r.json()))
-      .then((j) => {
-        const name = `${j?.product?.brands ?? ''} ${j?.product?.product_name ?? ''}`.trim();
+    // Remembered on this phone first, then our community list, then Open Food Facts.
+    lookupBarcode(code)
+      .then((name) => {
         if (!name) { setStatus(`Barcode ${code} isn't in any noodle list yet. Add it below, or type the name.`); setResults([]); return; }
         setFound(name);
         const r = searchPicks(name, scored);
         setResults(r);
         setStatus(r.length ? `Scanned: ${name}` : `Scanned: ${name}. Not in Noodle Ranker yet.`);
       })
-      .catch(() => { setStatus('Lookup failed. Check your connection, or type the name.'); setResults([]); });
+      .catch(() => {
+        queueScan(code);
+        setStatus(t('No signal. Saved this barcode; the app will look it up when you are back online. You can type the name meanwhile.'));
+        setResults([]);
+      });
   }, [code, scored]);
 
   const typed = q.trim().length > 1 ? searchPicks(q, scored, 6) : null;

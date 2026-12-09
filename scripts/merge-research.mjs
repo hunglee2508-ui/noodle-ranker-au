@@ -72,7 +72,7 @@ for (const f of files) {
       nutrition_source: r.nutrition_source || null,
       taste_rating: num(r.taste_rating) != null ? Math.min(5, Math.max(0, r.taste_rating)) : null,
       rating_source: r.rating_source || null,
-      spice: Math.min(3, Math.max(0, Math.round(num(r.spice) ?? 0))),
+      spice: Math.min(5, Math.max(0, Math.round(num(r.spice) ?? 0))),
       vegetarian: typeof r.vegetarian === 'boolean' ? r.vegetarian : null,
       style: r.style ?? null,
       flavour: r.flavour ?? null,
@@ -94,6 +94,23 @@ for (const f of files) {
 // Every store with a listed price counts as a place to buy it.
 for (const n of byId.values()) {
   for (const sp of n.store_prices) if (!n.stores.includes(sp.store)) n.stores.push(sp.store);
+}
+
+// Heat (0-5), diet flags and pack cooking instructions, researched per noodle.
+const dietPath = join(root, 'research-extra/diet-cook.json');
+if (existsSync(dietPath)) {
+  const diet = JSON.parse(readFileSync(dietPath, 'utf8'));
+  for (const n of byId.values()) {
+    const d = diet[n.id];
+    if (!d) continue;
+    if (typeof d.heat === 'number') n.spice = Math.min(5, Math.max(0, Math.round(d.heat)));
+    if (n.vegetarian == null && typeof d.vegetarian === 'boolean') n.vegetarian = d.vegetarian;
+    n.vegan = typeof d.vegan === 'boolean' ? d.vegan : null;
+    n.halal = typeof d.halal === 'boolean' ? d.halal : null;
+    n.msg = typeof d.msg === 'boolean' ? d.msg : null;
+    n.gluten_free = typeof d.gluten_free === 'boolean' ? d.gluten_free : null;
+    n.cook = { water_ml: d.water_ml ?? null, minutes: d.cook_min ?? null, method: d.method ?? 'none', steps: d.steps ?? '', source: d.source ?? null };
+  }
 }
 
 // Drop stubs with no usable data at all.

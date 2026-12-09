@@ -2,6 +2,7 @@ import { t } from '../i18n';
 import { useState } from 'react';
 import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
+import { postBowl } from './Social';
 
 /* ---------- Share card: a story-sized image of one noodle ---------- */
 
@@ -86,10 +87,13 @@ async function shareNoodle(p: Pick) {
   }
   if (!blob) return;
   const file = new File([blob], `${p.brand}-${p.name}`.replace(/[^\w-]+/g, '-').slice(0, 60) + '.png', { type: 'image/png' });
-  const text = `${p.brand} ${p.name} - found on Noodle Ranker`;
+  // Ranked noodles get their own link, which shows a preview card in chat apps.
+  const url = p.key.startsWith('r-') ? `${location.origin}/n/${p.key.slice(2)}` : location.origin;
+  const text = `${p.brand} ${p.name} - found on Noodle Ranker ${url}`;
   if (navigator.canShare?.({ files: [file] })) {
     try { await navigator.share({ files: [file], text }); return; } catch { /* cancelled */ return; }
   }
+  if (navigator.share) { try { await navigator.share({ title: `${p.brand} ${p.name}`, text, url }); return; } catch { return; } }
   const a = document.createElement('a');
   a.href = URL.createObjectURL(file);
   a.download = file.name;
@@ -105,11 +109,13 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
   const [note, setNote] = useState('');
   const [photo, setPhoto] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [sharePhoto, setSharePhoto] = useState(true);
   // Beli-style: after checking in, place it in your own list by asking "which was better?"
   const others = me.ranks.filter((k) => k !== p.key);
   const [range, setRange] = useState<[number, number] | null>(null);
   const save = () => {
     me.checkin({ key: p.key, rating, note: note.trim(), photo, date: new Date().toISOString() });
+    if (photo && sharePhoto && me.user) postBowl(p.key, photo, note.trim().slice(0, 140));
     if (others.length) setRange([0, others.length]); else { me.placeRank(p.key, 0); onClose(); }
   };
   if (range) {
@@ -160,6 +166,9 @@ export function CheckinSheet({ p, onClose }: { p: Pick; onClose: () => void }) {
               try { setPhoto(await shrinkPhoto(f)); } finally { setBusy(false); }
             }} />
         </label>
+        {photo && me.user && (
+          <label className="check-row"><input type="checkbox" checked={sharePhoto} onChange={(e) => setSharePhoto(e.target.checked)} /> {t('Share my bowl photo with everyone')}</label>
+        )}
         <button className="fc-btn wide" disabled={!rating || busy} onClick={save}>
           {rating ? 'Check in' : 'Tap the stars to rate it'}
         </button>
