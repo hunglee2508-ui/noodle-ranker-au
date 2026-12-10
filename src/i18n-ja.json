@@ -812,5 +812,13 @@
  "That is a lot of noodles for one day. Try tomorrow.": "今日はたくさん送りました。また明日どうぞ。",
  "Pick a friend.": "友だちを選んでください。",
  "You can only send noodles to people you follow or who follow you.": "フォローしている人か、フォローしてくれている人にだけ送れます。",
- "Slow down.": "ちょっとペースを落として。"
+ "Slow down.": "ちょっとペースを落として。",
+ "(+{n} more)": "（ほか{n}件）",
+ "{n} is on special at {s}: {p} a pack, was {w}.": "{n}が{s}で特売中：1袋{p}（通常{w}）。",
+ "{n} is on special at {s}: {p} a pack.": "{n}が{s}で特売中：1袋{p}。",
+ "{n} dropped to {p} at {s} (was {w}).": "{n}が{s}で{p}に値下げ（前は{w}）。",
+ "{n} went up to {p} at {s} (was {w}).": "{n}が{s}で{p}に値上げ（前は{w}）。",
+ "Prices on your saved noodles": "保存した麺の価格",
+ "Save noodles with ♡ or add them to your list, and you will hear here when they go on special or change price.": "♡で保存するか買い物リストに入れると、特売や値段の変化をここでお知らせします。",
+ "Done. Your phone will buzz for deals on your saved noodles and when friends do something.": "完了。保存した麺の特売や友だちの動きをスマホに通知します。"
 }

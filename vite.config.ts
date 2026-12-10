@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import { readFileSync } from 'node:fs';
 
 const BUILD = String(Date.now());
 
@@ -19,6 +20,8 @@ export default defineConfig({
       enforce: 'pre',
     },
     { name: 'version-file', generateBundle() { this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ build: BUILD }) }); } },
+    // The weekly alert run on the server reads shelf price history to spot price drops.
+    { name: 'history-file', generateBundle() { this.emitFile({ type: 'asset', fileName: 'price-history.json', source: readFileSync('src/data/history.json', 'utf8') }); } },
   ],
   define: { __BUILD__: JSON.stringify(BUILD) },
   base: '/',

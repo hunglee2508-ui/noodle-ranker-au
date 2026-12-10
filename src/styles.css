@@ -1870,3 +1870,8 @@ html[data-theme='korean'] .mood.on, html[data-theme='japanese'] .mood.on, html[d
 html[data-dark] .bell, html[data-dark] .notif-toast, html[data-dark] .mates-empty { background: #1F1E57; color: #F1EFFF; border-color: #F1EFFF; box-shadow: none; }
 html[data-dark] .notif-list li.new, html[data-dark] .notif-push { background: #2A2970; color: #F1EFFF; }
 .notif-sheet h2, .send-sheet h2 { padding-right: 48px; font-size: 22px; }
+.notif-sheet h2 { margin-bottom: 16px; }
+.notif-sec { margin: 16px 0 8px; font-size: 13px; color: var(--muted); }
+.alert-ico { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; background: #FFF3C4; border: 2px solid #1B1A55; }
+.alert-ico.drop { background: #DDF2E3; }
+.alert-ico.rise { background: #FDEAE3; }

@@ -31,7 +31,8 @@ import { RecipeSheet } from './components/FlashCard';
 import { CartBar } from './components/Cart';
 import { Peek } from './components/Peek';
 import { HeaderNood } from './components/Mascot';
-import { Bell, NotifCenter } from './components/Notifs';
+import { Bell, NotifCenter, setPriceAlerts } from './components/Notifs';
+import { priceAlerts } from './priceAlerts';
 import { Tip } from './components/Tip';
 import { useMe } from './me';
 import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak, currentStreak, StreakChip } from './components/Streak';
@@ -177,6 +178,10 @@ export default function App() {
       .then((j) => { if (j && Array.isArray(j.items)) setSpecials(j); })
       .catch(() => {});
   useEffect(() => { loadSpecials(); }, []);
+  // Deals and price moves on saved or listed noodles go to the bell (and a banner the first time).
+  const meWatch = useMe();
+  const watchKey = [...meWatch.favs, ...meWatch.list].join('|');
+  useEffect(() => { setPriceAlerts(priceAlerts(specials, watchKey ? watchKey.split('|') : [])); }, [specials, watchKey]);
   const pull = usePullToRefresh(async () => {
     // Fresh deals, plus a new copy of the app if one was published.
     await Promise.all([loadSpecials(), navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {})]);

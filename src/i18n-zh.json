@@ -812,5 +812,13 @@
  "That is a lot of noodles for one day. Try tomorrow.": "今天推荐得太多啦，明天再来。",
  "Pick a friend.": "选一个朋友。",
  "You can only send noodles to people you follow or who follow you.": "只能推荐给你关注的人或关注你的人。",
- "Slow down.": "慢一点。"
+ "Slow down.": "慢一点。",
+ "(+{n} more)": "（还有 {n} 条）",
+ "{n} is on special at {s}: {p} a pack, was {w}.": "{n} 在 {s} 特价：每包 {p}，原价 {w}。",
+ "{n} is on special at {s}: {p} a pack.": "{n} 在 {s} 特价：每包 {p}。",
+ "{n} dropped to {p} at {s} (was {w}).": "{n} 在 {s} 降到 {p}（原价 {w}）。",
+ "{n} went up to {p} at {s} (was {w}).": "{n} 在 {s} 涨到 {p}（原价 {w}）。",
+ "Prices on your saved noodles": "你收藏的泡面价格",
+ "Save noodles with ♡ or add them to your list, and you will hear here when they go on special or change price.": "用 ♡ 收藏泡面或加入购物清单，特价或价格变动时会在这里提醒你。",
+ "Done. Your phone will buzz for deals on your saved noodles and when friends do something.": "好了。收藏的泡面有特价或好友有动静时，手机会提醒你。"
 }

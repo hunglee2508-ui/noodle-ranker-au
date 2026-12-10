@@ -812,5 +812,13 @@
  "That is a lot of noodles for one day. Try tomorrow.": "오늘은 너무 많이 보냈어요. 내일 다시 해 보세요.",
  "Pick a friend.": "친구를 골라요.",
  "You can only send noodles to people you follow or who follow you.": "내가 팔로우하거나 나를 팔로우하는 사람에게만 보낼 수 있어요.",
- "Slow down.": "조금 천천히요."
+ "Slow down.": "조금 천천히요.",
+ "(+{n} more)": "(+{n}개 더)",
+ "{n} is on special at {s}: {p} a pack, was {w}.": "{n} {s} 특가: 한 봉지 {p}, 원래 {w}.",
+ "{n} is on special at {s}: {p} a pack.": "{n} {s} 특가: 한 봉지 {p}.",
+ "{n} dropped to {p} at {s} (was {w}).": "{n} {s}에서 {p}로 내렸어요 (원래 {w}).",
+ "{n} went up to {p} at {s} (was {w}).": "{n} {s}에서 {p}로 올랐어요 (원래 {w}).",
+ "Prices on your saved noodles": "저장한 라면 가격",
+ "Save noodles with ♡ or add them to your list, and you will hear here when they go on special or change price.": "♡로 저장하거나 장보기 목록에 넣으면 특가나 가격 변동을 여기서 알려줘요.",
+ "Done. Your phone will buzz for deals on your saved noodles and when friends do something.": "완료. 저장한 라면 특가나 친구 소식이 있으면 폰으로 알려줄게요."
 }

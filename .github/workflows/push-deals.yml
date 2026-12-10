@@ -3,11 +3,12 @@ on:
   schedule:
     - cron: '13 0 * * 3' # Wednesday 11:13 am Sydney (summer), after the midweek specials are published
     - cron: '13 0 * * 6' # Saturday 11:13 am Sydney (summer), after the weekend specials are published
+    - cron: '17 23 * * 6' # Sunday 10:17 am Sydney (summer), after the weekly shelf prices are published
   workflow_dispatch:
 jobs:
   push:
     runs-on: ubuntu-latest
     steps:
-      - name: Wake phones whose saved noodles are on special
+      - name: Wake phones whose saved noodles are on special or dropped in price
         run: |
           curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/run

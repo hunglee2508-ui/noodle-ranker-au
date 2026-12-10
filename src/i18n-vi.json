@@ -812,5 +812,13 @@
  "That is a lot of noodles for one day. Try tomorrow.": "Hôm nay gửi nhiều mì quá rồi. Mai thử lại nhé.",
  "Pick a friend.": "Chọn một người bạn.",
  "You can only send noodles to people you follow or who follow you.": "Bạn chỉ gửi được cho người bạn theo dõi hoặc người theo dõi bạn.",
- "Slow down.": "Chậm lại chút nhé."
+ "Slow down.": "Chậm lại chút nhé.",
+ "(+{n} more)": "(+{n} nữa)",
+ "{n} is on special at {s}: {p} a pack, was {w}.": "{n} đang giảm giá ở {s}: {p} một gói, trước {w}.",
+ "{n} is on special at {s}: {p} a pack.": "{n} đang giảm giá ở {s}: {p} một gói.",
+ "{n} dropped to {p} at {s} (was {w}).": "{n} ở {s} giảm còn {p} (trước {w}).",
+ "{n} went up to {p} at {s} (was {w}).": "{n} ở {s} tăng lên {p} (trước {w}).",
+ "Prices on your saved noodles": "Giá mì bạn đã lưu",
+ "Save noodles with ♡ or add them to your list, and you will hear here when they go on special or change price.": "Lưu mì bằng ♡ hoặc thêm vào danh sách, khi giảm giá hay đổi giá bạn sẽ thấy ở đây.",
+ "Done. Your phone will buzz for deals on your saved noodles and when friends do something.": "Xong. Điện thoại sẽ báo khi mì đã lưu giảm giá và khi bạn bè có hoạt động."
 }

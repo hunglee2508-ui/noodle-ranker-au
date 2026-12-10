@@ -8,6 +8,7 @@ import { enablePush, pushSupported } from '../push';
 import { ProfileSheet } from './Social';
 import { FindFriends } from './FindFriends';
 import { AccountForm } from './Account';
+import type { PriceAlert } from '../priceAlerts';
 
 export interface Notif { id: number; kind: 'follow' | 'react' | 'rec'; actor: string; actor_name: string; k: string | null; extra: string | null; created: number; seen: number; following: number }
 export interface Person { id: string; name: string; handle: string | null; following: number; follows_me: number; active: number | null }
@@ -20,11 +21,43 @@ async function call<T>(path: string, init?: RequestInit): Promise<{ ok: boolean;
 }
 
 /* ---------- One shared store: the bell, the toast and the sheet all read it ---------- */
-type State = { items: Notif[]; unread: number; open: boolean; toast: Notif | null; loaded: boolean };
-let state: State = { items: [], unread: 0, open: false, toast: null, loaded: false };
+type Toast = { icon: string; text: string };
+type State = { items: Notif[]; unread: number; open: boolean; toast: Toast | null; loaded: boolean; alerts: PriceAlert[]; alertSeen: string[] };
+const SEEN_KEY = 'noodle-alerts-seen', TOASTED_KEY = 'noodle-alerts-toasted';
+const readList = (k: string): string[] => { try { return JSON.parse(localStorage.getItem(k) ?? '[]'); } catch { return []; } };
+const writeList = (k: string, v: string[]) => { try { localStorage.setItem(k, JSON.stringify(v.slice(-200))); } catch { /* private mode */ } };
+let state: State = { items: [], unread: 0, open: false, toast: null, loaded: false, alerts: [], alertSeen: readList(SEEN_KEY) };
 const subs = new Set<() => void>();
 const set = (p: Partial<State>) => { state = { ...state, ...p }; subs.forEach((f) => f()); };
 const useStore = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, () => state);
+const alertUnread = (st: State) => st.alerts.filter((a) => !st.alertSeen.includes(a.id)).length;
+const showToast = (tst: Toast) => {
+  haptic([12, 60, 12]); play('ding');
+  set({ toast: tst });
+  window.setTimeout(() => { if (state.toast === tst) set({ toast: null }); }, 5000);
+};
+
+/** Price news for saved noodles: App recomputes it when specials or saved noodles change. */
+export function setPriceAlerts(alerts: PriceAlert[]) {
+  const prevIds = new Set(state.alerts.map((a) => a.id));
+  set({ alerts });
+  const toasted = readList(TOASTED_KEY);
+  const fresh = alerts.filter((a) => !state.alertSeen.includes(a.id) && !toasted.includes(a.id) && !prevIds.has(a.id));
+  if (!fresh.length) return;
+  writeList(TOASTED_KEY, [...toasted, ...fresh.map((a) => a.id)]);
+  // Give the app a moment to settle before the banner drops in.
+  window.setTimeout(() => { if (!state.open) showToast(alertLine(fresh[0], fresh.length)); }, 1800);
+}
+
+function alertLine(a: PriceAlert, more = 1): Toast {
+  const l = labelFor(a.k);
+  const name = `${l.brand} ${l.name}`.trim();
+  const price = `$${a.now.toFixed(2)}`, was = a.was ? `$${a.was.toFixed(2)}` : '';
+  const extra = more > 1 ? ` ${t('(+{n} more)', { n: more - 1 })}` : '';
+  if (a.kind === 'deal') return { icon: '🏷️', text: (was ? t('{n} is on special at {s}: {p} a pack, was {w}.', { n: name, s: a.store, p: price, w: was }) : t('{n} is on special at {s}: {p} a pack.', { n: name, s: a.store, p: price })) + extra };
+  if (a.kind === 'drop') return { icon: '📉', text: t('{n} dropped to {p} at {s} (was {w}).', { n: name, p: price, s: a.store, w: was }) + extra };
+  return { icon: '📈', text: t('{n} went up to {p} at {s} (was {w}).', { n: name, p: price, s: a.store, w: was }) + extra };
+}
 
 export async function refreshNotifs() {
   const r = await call<{ items: Notif[]; unread: number }>('/api/notifs');
@@ -32,11 +65,7 @@ export async function refreshNotifs() {
   const before = new Set(state.items.map((n) => n.id));
   const fresh = r.data.items.filter((n) => !n.seen && !before.has(n.id));
   // Something new arrived while the app is open: buzz, ding and show a banner.
-  if (state.loaded && fresh.length && !state.open) {
-    haptic([12, 60, 12]); play('ding');
-    set({ toast: fresh[0] });
-    window.setTimeout(() => { if (state.toast?.id === fresh[0].id) set({ toast: null }); }, 5000);
-  }
+  if (state.loaded && fresh.length && !state.open) { const l = line(fresh[0]); showToast({ icon: l.icon, text: l.text }); }
   set({ items: r.data.items, unread: r.data.unread, loaded: true });
 }
 export const openNotifs = () => { set({ open: true, toast: null }); haptic(8); };
@@ -72,11 +101,11 @@ export function Bell({ className = '' }: { className?: string }) {
     document.addEventListener('visibilitychange', tick);
     return () => { window.clearInterval(id); document.removeEventListener('visibilitychange', tick); };
   }, [me.user?.id]);
-  if (!me.user) return null;
+  const n = s.unread + alertUnread(s);
   return (
-    <button className={`bell ${s.unread ? 'has' : ''} ${className}`} onClick={openNotifs} aria-label={s.unread ? t('{n} new from friends', { n: s.unread }) : t('Notifications')}>
+    <button className={`bell ${n ? 'has' : ''} ${className}`} onClick={openNotifs} aria-label={n ? t('{n} new', { n }) : t('Notifications')}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" /><path d="M10 20a2 2 0 0 0 4 0" /></svg>
-      {s.unread > 0 && <b>{s.unread > 9 ? '9+' : s.unread}</b>}
+      {n > 0 && <b>{n > 9 ? '9+' : n}</b>}
     </button>
   );
 }
@@ -95,7 +124,12 @@ export function NotifCenter({ onOpenRanked }: { onOpenRanked: (id: string) => vo
     if (!s.open || !s.unread) return;
     call('/api/notifs', { method: 'POST', body: '{}' }).then(() => set({ unread: 0 }));
   }, [s.open]);
-  const close = () => { set({ open: false, items: state.items.map((n) => ({ ...n, seen: 1 })) }); };
+  useEffect(() => {
+    if (!s.open) return;
+    const ids = [...new Set([...state.alertSeen, ...state.alerts.map((a) => a.id)])];
+    writeList(SEEN_KEY, ids);
+  }, [s.open]);
+  const close = () => { set({ open: false, items: state.items.map((n) => ({ ...n, seen: 1 })), alertSeen: [...new Set([...state.alertSeen, ...state.alerts.map((a) => a.id)])] }); };
   const followBack = async (n: Notif) => {
     haptic([10, 30, 10]); play('pop');
     set({ items: state.items.map((x) => (x.actor === n.actor ? { ...x, following: 1 } : x)) });
@@ -106,13 +140,14 @@ export function NotifCenter({ onOpenRanked }: { onOpenRanked: (id: string) => vo
     else setProfile(n.actor);
   };
   const turnOnPush = async () => {
+    // Phone alerts cover friends and deals on saved noodles.
     const err = await enablePush(me.favs ?? [], false);
-    if (err) setPushMsg(t(err)); else { setPushOn(true); setPushMsg(t('Done. Your phone will buzz when friends do something.')); }
+    if (err) setPushMsg(t(err)); else { setPushOn(true); setPushMsg(t('Done. Your phone will buzz for deals on your saved noodles and when friends do something.')); }
   };
   return createPortal(
     <>
       {s.toast && !s.open && (() => {
-        const l = line(s.toast);
+        const l = s.toast;
         return (
           <button className="notif-toast" onClick={openNotifs}>
             <span className="notif-ico" aria-hidden="true">{l.icon}</span>
@@ -124,12 +159,32 @@ export function NotifCenter({ onOpenRanked }: { onOpenRanked: (id: string) => vo
         <div className="sheet-backdrop" onClick={close}>
           <div className="sheet notif-sheet" role="dialog" aria-label={t('Notifications')} onClick={(e) => e.stopPropagation()}>
             <button className="close" onClick={close} aria-label={t('Close')}>×</button>
-            <h2>🔔 {t('From your noodle mates')}</h2>
+            <h2>🔔 {t('Notifications')}</h2>
             {!pushOn && pushSupported() && (
               <button className="notif-push" onClick={turnOnPush}>📲 {t('Get these on your phone too')}</button>
             )}
             {pushMsg && <p className="small">{pushMsg}</p>}
-            {s.items.length === 0 && <p className="small">{t('Nothing yet. When someone follows you, reacts to a rating or sends you a noodle, it shows up here.')}</p>}
+            {s.alerts.length > 0 && (
+              <>
+                <h4 className="notif-sec">🏷️ {t('Prices on your saved noodles')}</h4>
+                <ul className="notif-list">
+                  {s.alerts.map((a) => {
+                    const l = alertLine(a);
+                    return (
+                      <li key={a.id} className={s.alertSeen.includes(a.id) ? '' : 'new'}>
+                        <button className="notif-main" onClick={() => { close(); onOpenRanked(a.k.slice(2)); }}>
+                          <span className={`alert-ico ${a.kind}`} aria-hidden="true">{l.icon}</span>
+                          <span><span>{l.text}</span><small>{ago(a.created)}</small></span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            )}
+            {s.alerts.length === 0 && <p className="small">💡 {t('Save noodles with ♡ or add them to your list, and you will hear here when they go on special or change price.')}</p>}
+            {(s.items.length > 0 || me.user) && <h4 className="notif-sec">👋 {t('From your noodle mates')}</h4>}
+            {me.user && s.items.length === 0 && <p className="small">{t('Nothing yet. When someone follows you, reacts to a rating or sends you a noodle, it shows up here.')}</p>}
             <ul className="notif-list">
               {s.items.map((n) => {
                 const l = line(n);
