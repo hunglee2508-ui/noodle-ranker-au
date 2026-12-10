@@ -1713,3 +1713,4 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 /* Score badges keep their own text colour inside cards that restyle <small> */
 .sbadge:not(.ring) small, .sbadge:not(.ring) b { color: inherit !important; }
 .db-inner { padding-right: 72px; }
+.mini-tab { flex: 1; font-weight: 900; font-size: 15px; color: var(--hero-ink, #FFD23F); opacity: .9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

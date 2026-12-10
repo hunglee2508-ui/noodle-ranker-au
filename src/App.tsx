@@ -85,10 +85,10 @@ export default function App() {
   // Count today's visit; on the first open of the day show the streak (not over a shared link or the first-run welcome).
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 170);
+    const on = () => setScrolled(window.scrollY > (view === 'home' ? 170 : 80));
     window.addEventListener('scroll', on, { passive: true }); on();
     return () => window.removeEventListener('scroll', on);
-  }, []);
+  }, [view]);
   const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink ? r.s : null; });
   // Keep the streak in the account too, so it follows you to a new phone.
   const meForStreak = useMe();
@@ -298,11 +298,16 @@ export default function App() {
           </button>
         </header>
       ) : null}
-      {view === 'home' && (
-        // Once the big header scrolls away, a slim bar with the search slides in at the top.
+      {(
+        // Once the header scrolls away, a slim bar with the search slides in at the top (every tab).
         <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
           <button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button>
-          <button className="mini-search" tabIndex={scrolled ? 0 : -1} onClick={() => go('explore')} aria-label={t('Search')}>
+          {view !== 'home' && <span className="mini-tab">{t({ explore: 'Explore', noodles: 'Noodles', me: 'Me' }[view as 'explore' | 'noodles' | 'me'] ?? '')}</span>}
+          <button className="mini-search" tabIndex={scrolled ? 0 : -1} aria-label={t('Search')} onClick={() => {
+            // On tabs with their own search box, jump up to it; elsewhere open Explore's search.
+            const box = view === 'explore' || view === 'noodles' ? document.querySelector<HTMLInputElement>('main input[type="search"], main input.search, main .search input, main input') : null;
+            if (box) { window.scrollTo({ top: 0, behavior: 'smooth' }); window.setTimeout(() => box.focus(), 350); } else go('explore');
+          }}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
             <span>{t('Search')}</span>
           </button>
