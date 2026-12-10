@@ -760,13 +760,13 @@ html[data-theme] .deck-caption { color: #1B1A55; }
 .alt-body em { font-style: normal; font-size: 12px; color: var(--muted); }
 
 /* ================= Dark mode =================
-   Navy packet at night: ink turns light, card faces turn deep navy, photos keep a light tile. */
+   Soy sauce at night: ink turns cream, card faces turn deep warm brown, photos keep a light tile. */
 html[data-dark] {
-  --bg: #12113A; --ink: #F1EFFF; --muted: #A9A7D6; --card: #1F1E57; --soft: #2A2970; --line: #3A3990;
-  --on-bg: #F1EFFF; --red: #FF5A4F;
-  background: #12113A !important; color-scheme: dark;
+  --bg: #1A1411; --ink: #FBF3E4; --muted: #CDBBA6; --card: #2A201B; --soft: #3A2D24; --line: #4A392D;
+  --on-bg: #FBF3E4; --red: #FF5A4F;
+  background: #1A1411 !important; color-scheme: dark;
 }
-html[data-dark] body { background: #12113A; color: var(--ink); }
+html[data-dark] body { background: #1A1411; color: var(--ink); }
 html[data-dark] .row, html[data-dark] .dcard, html[data-dark] .crave, html[data-dark] .home .notw, html[data-dark] .fc,
 html[data-dark] .sheet, html[data-dark] .pc, html[data-dark] .chip, html[data-dark] .vibe, html[data-dark] .subtabs,
 html[data-dark] .search, html[data-dark] .hero-search, html[data-dark] .deck-caption, html[data-dark] .me-stats div, html[data-dark] .me-stats button,
@@ -774,36 +774,36 @@ html[data-dark] .me-row, html[data-dark] .plan, html[data-dark] .badge.got, html
 html[data-dark] .filters-btn, html[data-dark] .alts button, html[data-dark] .pc-go a, html[data-dark] .pc-go button,
 html[data-dark] .pc-form select, html[data-dark] .pc-form input, html[data-dark] .sheet-select, html[data-dark] .reel,
 html[data-dark] .theme-pill, html[data-dark] .fc-heart, html[data-dark] .x, html[data-dark] .sheet-actions, html[data-dark] .best, html[data-dark] .chart-wrap {
-  background: #1F1E57; color: var(--ink);
+  background: #2A201B; color: var(--ink);
 }
-html[data-dark] .row, html[data-dark] .dcard, html[data-dark] .crave, html[data-dark] .pc, html[data-dark] .fc { box-shadow: 3px 3px 0 #05041C; border-color: #3A3990; }
-html[data-dark] .chip.on, html[data-dark] .vibe.on, html[data-dark] .subtabs button.on, html[data-dark] .filters-btn.on { background: #FFD23F; color: #12113A; border-color: #FFD23F; }
+html[data-dark] .row, html[data-dark] .dcard, html[data-dark] .crave, html[data-dark] .pc, html[data-dark] .fc { box-shadow: 3px 3px 0 #0C0907; border-color: #4A392D; }
+html[data-dark] .chip.on, html[data-dark] .vibe.on, html[data-dark] .subtabs button.on, html[data-dark] .filters-btn.on { background: #FFD23F; color: #1A1411; border-color: #FFD23F; }
 html[data-dark] .subtabs button { background: transparent; color: var(--ink); }
 html[data-dark] .chip.deal { background: #FF5A4F; color: #fff; }
-html[data-dark] .fc-recipe, html[data-dark] .pc-row.low { background: #2A2970; }
+html[data-dark] .fc-recipe, html[data-dark] .pc-row.low { background: #3A2D24; }
 html[data-dark] .pc-row.low .pc-price b, html[data-dark] .pc-best, html[data-dark] .alt-body small, html[data-dark] .pc-low b { color: #5BD68F; }
-html[data-dark] .pc-bar, html[data-dark] .mini::before, html[data-dark] .row-stores { background: #2A2970; }
+html[data-dark] .pc-bar, html[data-dark] .mini::before, html[data-dark] .row-stores { background: #3A2D24; }
 html[data-dark] .row-thumb, html[data-dark] .dcard-img, html[data-dark] .home .notw-img, html[data-dark] .alt-thumb, html[data-dark] .detail-thumb, html[data-dark] .sheet-thumb { background: #F6F4EC; }
-html[data-dark] .search-row { background: #12113A; }
+html[data-dark] .search-row { background: #1A1411; }
 html[data-dark] .home-hero .hero-search { color: var(--muted); }
 html[data-dark] .hero-search svg { stroke: var(--ink); }
-html[data-dark] .bottom-nav { background: #0A0928; }
-html[data-dark] a { color: #9FC1FF; }
+html[data-dark] .bottom-nav { background: #120D0A; }
+html[data-dark] a { color: #FFD27A; }
 html[data-dark] .pc-link, html[data-dark] .pc-near li a, html[data-dark] .pc-chips a { color: var(--ink); }
-html[data-dark] table td, html[data-dark] table th { border-color: #3A3990; }
-html[data-dark] .kpis > div { background: #2A2970; }
+html[data-dark] table td, html[data-dark] table th { border-color: #4A392D; }
+html[data-dark] .kpis > div { background: #3A2D24; }
 html[data-dark] .fc-btn { color: #fff; }
-html[data-dark] .actions button.on { background: #FFD23F; color: #12113A; }
-html[data-dark] .pc-you { background: #FFD23F; color: #12113A; }
+html[data-dark] .actions button.on { background: #FFD23F; color: #1A1411; }
+html[data-dark] .pc-you { background: #FFD23F; color: #1A1411; }
 html[data-dark]:not([data-theme]) { --hero: #B81D16; --hero-ink: #FFD23F; }
 html[data-dark][data-theme] .hero { filter: brightness(.85); }
 /* Body type: Plus Jakarta Sans; Chinese falls back to the phone's own CJK font. */
 body, button, input, select, textarea { font-family: var(--body); }
 input::placeholder { letter-spacing: 0; }
 /* Dark mode: craving chips were white-on-white */
-html[data-dark] .mood { background: #1F1E57; color: var(--ink); border-color: #3A3990; }
-html[data-dark] .mood.on { background: #FFD23F; color: #12113A; border-color: #FFD23F; }
-html[data-dark] .vibe { border-color: #3A3990; }
+html[data-dark] .mood { background: #2A201B; color: var(--ink); border-color: #4A392D; }
+html[data-dark] .mood.on { background: #FFD23F; color: #1A1411; border-color: #FFD23F; }
+html[data-dark] .vibe { border-color: #4A392D; }
 
 /* ================= Shops map ================= */
 .shops { margin: 12px 16px 0; display: grid; gap: 10px; }
@@ -817,8 +817,8 @@ html[data-dark] .vibe { border-color: #3A3990; }
 .shop-main span { font-size: 12.5px; color: var(--muted); }
 .shop-main small { font-size: 12px; color: var(--muted); }
 .shop-list em { font-style: normal; font-weight: 800; font-size: 13px; color: #1E8E4E; }
-html[data-dark] .shop-list a { background: #1F1E57; color: var(--ink); }
-html[data-dark] .shops-map { border-color: #3A3990; }
+html[data-dark] .shop-list a { background: #2A201B; color: var(--ink); }
+html[data-dark] .shops-map { border-color: #4A392D; }
 .leaflet-popup-content a { color: #0B6E99; font-weight: 700; }
 /* Keep Leaflet's own controls clear of the app's card styles */
 .shops .leaflet-container a, .shops .leaflet-control-zoom a { display: block; border: 0; box-shadow: none; padding: 0; border-radius: 0; background: #fff; color: #1B1A55; min-height: 0; }
@@ -828,7 +828,7 @@ html[data-dark] .shops-map { border-color: #3A3990; }
 .shops .leaflet-control-attribution a { display: inline; background: none; color: #0B6E99; }
 .shops .leaflet-control-attribution svg { display: none !important; }
 .shops .leaflet-control-zoom a { color: #1B1A55 !important; background: #fff !important; }
-html[data-dark] .shop-main b { color: #F1EFFF; }
+html[data-dark] .shop-main b { color: #FBF3E4; }
 .loading { min-height: 50vh; }
 
 /* ================= Motion =================
@@ -857,7 +857,7 @@ html[data-dark] .shop-main b { color: #F1EFFF; }
 .thumb.skeleton img { opacity: 0; }
 .thumb.loaded img { opacity: 1; transition: opacity .3s ease; }
 @keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
-html[data-dark] .thumb.skeleton { background: linear-gradient(100deg, #2A2970 30%, #3A3990 50%, #2A2970 70%) !important; background-size: 300% 100% !important; }
+html[data-dark] .thumb.skeleton { background: linear-gradient(100deg, #3A2D24 30%, #4A392D 50%, #3A2D24 70%) !important; background-size: 300% 100% !important; }
 
 /* Switching tabs: new screen fades and slides in */
 .view-in { animation: view-in .32s cubic-bezier(.2,.8,.2,1); }
@@ -874,7 +874,7 @@ html[data-dark] .thumb.skeleton { background: linear-gradient(100deg, #2A2970 30
 .rank-vs small { font-size: 11px; font-weight: 800; color: var(--muted); }
 .rank-vs b { font-size: 15px; line-height: 1.2; }
 .rank-vs em { font-style: normal; font-size: 11px; color: var(--muted); }
-html[data-dark] .rank-vs button { background: #1F1E57; }
+html[data-dark] .rank-vs button { background: #2A201B; }
 
 /* Badge celebration */
 .celebrate { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; pointer-events: auto; overflow: hidden; background: rgba(27,26,85,.25); }
@@ -903,7 +903,7 @@ table.cmp th { font-size: 12px; color: var(--muted); font-weight: 800; text-alig
 table.cmp td { width: 38%; text-align: center; font-weight: 800; padding: 8px 4px; border-radius: 10px; }
 table.cmp td.win { background: #E9F6EE; color: #1E8E4E; }
 table.cmp tr + tr th, table.cmp tr + tr td { border-top: 1px dashed #DDDAEA; }
-html[data-dark] .cmp-head button { background: #1F1E57; }
+html[data-dark] .cmp-head button { background: #2A201B; }
 html[data-dark] table.cmp td.win { background: #1E4A35; color: #7BE3A6; }
 .update-banner { position: fixed; top: calc(10px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 70; display: flex; gap: 8px; align-items: center; padding: 10px 16px; border-radius: 99px; border: 2px solid #1B1A55; background: #FFD23F; color: #1B1A55; font: inherit; font-weight: 700; font-size: 14px; box-shadow: 3px 3px 0 #1B1A55; cursor: pointer; white-space: nowrap; animation: pop-in .35s ease; }
 .update-banner b { text-decoration: underline; }
@@ -914,7 +914,7 @@ html[data-dark] table.cmp td.win { background: #1E4A35; color: #7BE3A6; }
 .pc-hist figcaption { font-size: 12px; font-weight: 800; color: var(--muted); margin-bottom: 4px; }
 .pc-hist svg { width: 100%; height: 56px; background: #FBFAF6; border-radius: 10px; }
 .pc-hist-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); font-weight: 700; margin-top: 2px; }
-html[data-dark] .pc-hist svg { background: #2A2970; }
+html[data-dark] .pc-hist svg { background: #3A2D24; }
 
 /* Sheets: slide up with a little spring; photo settles in */
 .sheet-backdrop { animation: fade-in .2s ease; }
@@ -962,7 +962,7 @@ html[data-dark] .pc-hist svg { background: #2A2970; }
 .acct-who small { color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; }
 .acct-sync { font-style: normal; font-size: 12px; font-weight: 800; color: #1E8E4E; }
 .chip.danger { background: var(--red); color: #fff; }
-html[data-dark] .acct-form, html[data-dark] .acct-row, html[data-dark] .acct-form input, html[data-dark] .add-noodle input, html[data-dark] .add-noodle select { background: #1F1E57; color: var(--ink); }
+html[data-dark] .acct-form, html[data-dark] .acct-row, html[data-dark] .acct-form input, html[data-dark] .add-noodle input, html[data-dark] .add-noodle select { background: #2A201B; color: var(--ink); }
 
 /* Community */
 .community { display: inline-flex; gap: 6px; align-items: baseline; margin: 10px 0 0; padding: 6px 12px; border-radius: 99px; background: #FFF3C4; border: 2px solid var(--ink); font-size: 13px; font-weight: 700; color: #1B1A55; }
@@ -981,7 +981,7 @@ html[data-dark] .acct-form, html[data-dark] .acct-row, html[data-dark] .acct-for
 .shared-list { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 6px; }
 .shared-list li { padding: 8px 12px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; font-weight: 700; }
 .shared-list small { color: var(--muted); font-weight: 800; margin-right: 4px; }
-html[data-dark] .sub-card, html[data-dark] .add-noodle, html[data-dark] .shared-list li { background: #1F1E57; }
+html[data-dark] .sub-card, html[data-dark] .add-noodle, html[data-dark] .shared-list li { background: #2A201B; }
 
 /* Welcome */
 .welcome { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 20px; background: rgba(27,26,85,.55); animation: fade-in .25s ease; }
@@ -1029,7 +1029,7 @@ html[data-dark] .heat-step.lit { color: #1B1A55; } html[data-dark] .heat-step.li
 .cook-facts b { font-size: 17px; font-weight: 800; } .cook-facts small { font-size: 11px; color: #7a6a58; text-align: center; }
 .cook-steps { font-size: 14px; line-height: 1.5; margin: 10px 0; }
 .cook .acct-hint { display: block; margin-top: 6px; color: #7a6a58; }
-html[data-dark] .cook { background: #2A2970; color: var(--ink); } html[data-dark] .cook-facts span { background: #1F1E57; border-color: #3A3990; }
+html[data-dark] .cook { background: #3A2D24; color: var(--ink); } html[data-dark] .cook-facts span { background: #2A201B; border-color: #4A392D; }
 html[data-dark] .cook-facts small, html[data-dark] .cook .acct-hint { color: var(--muted); }
 .fc-btn.ghost { background: transparent; color: var(--ink); }
 
@@ -1128,7 +1128,7 @@ body:has(.sheet-backdrop) .install { display: none; }
 .how-scores summary { font-weight: 800; cursor: pointer; font-size: 14px; }
 .how-scores ul { margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.5; display: grid; gap: 4px; }
 .cook-tip { font-size: 13px; line-height: 1.5; background: #fff; border: 1.5px dashed #E8C76A; border-radius: 12px; padding: 8px 10px; margin: 0 0 10px; }
-html[data-dark] .cook-tip { background: #1F1E57; border-color: #5A58B0; }
+html[data-dark] .cook-tip { background: #2A201B; border-color: #8A7260; }
 .sec-link { font-weight: 800; font-size: 14px; }
 .top-picks { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
 .top-picks button { width: 100%; display: grid; grid-template-columns: 22px 48px minmax(0,1fr) auto; gap: 10px; align-items: center; text-align: left;
@@ -1168,12 +1168,12 @@ body:has(.compare-tray) .float-timer { bottom: calc(150px + env(safe-area-inset-
   border: 1.5px solid rgba(27,26,85,.14); padding-top: 26%; }
 .thumb.packet > b, .thumb.packet > small { color: #1B1A55 !important; }
 .thumb.packet > small { opacity: .75; }
-html[data-dark] .thumb.packet { background-color: #2A2970 !important; border-color: #3A3990; }
-html[data-dark] .thumb.packet > b, html[data-dark] .thumb.packet > small { color: #F1EFFF !important; }
+html[data-dark] .thumb.packet { background-color: #3A2D24 !important; border-color: #4A392D; }
+html[data-dark] .thumb.packet > b, html[data-dark] .thumb.packet > small { color: #FBF3E4 !important; }
 
 /* Photos sit on a soft off-white well instead of stark white, especially in dark mode */
 .thumb:not(.packet) { background: #FBF8F2; }
-html[data-dark] .thumb:not(.packet) { background: #EDE9F7; }
+html[data-dark] .thumb:not(.packet) { background: #F3E9DA; }
 
 /* Deal tag readable on any photo */
 .dcard-tag { box-shadow: 0 0 0 2px #fff, 0 2px 6px rgba(0,0,0,.25); }
@@ -1187,7 +1187,7 @@ html[data-theme] .hero.slim { background-size: 220px auto; }
 /* Country/mood themes: colour the header and accents only; the page itself stays
    cream (light) or navy (dark), so switching tabs never feels like a different app. */
 html[data-theme] { --bg: #FBF3E4 !important; --on-bg: #1B1A55 !important; background: #FBF3E4 !important; background-image: none !important; }
-html[data-theme][data-dark] { --bg: #12113A !important; --on-bg: #F1EFFF !important; background: #12113A !important; }
+html[data-theme][data-dark] { --bg: #1A1411 !important; --on-bg: #FBF3E4 !important; background: #1A1411 !important; }
 html[data-theme] body { background: transparent; }
 
 
@@ -1258,7 +1258,7 @@ html[data-dark] .roll-word { color: #FFD23F; }
 .deals-pop ul { list-style: none; margin: 12px 14px; padding: 0; display: grid; gap: 8px; }
 .deals-pop li button { width: 100%; display: grid; grid-template-columns: 52px minmax(0,1fr); gap: 10px; align-items: center; text-align: left; background: var(--bg); color: var(--ink);
   border: 2px solid var(--ink); border-radius: 14px; padding: 6px 10px; font: inherit; cursor: pointer; }
-html[data-dark] .deals-pop li button { background: #2A2970; }
+html[data-dark] .deals-pop li button { background: #3A2D24; }
 .deals-pop .fc-btn { margin: 4px 14px 0; width: calc(100% - 28px); }
 .deals-pop-x { position: absolute; top: 8px; right: 10px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(0,0,0,.25); color: #fff; font-size: 22px; cursor: pointer; }
 @keyframes pop-in { from { transform: scale(.7) translateY(30px); opacity: 0; } }
@@ -1479,7 +1479,7 @@ html[data-dark] .sheet .wtb li, html[data-dark] .sheet .cart-items li, html[data
 html[data-dark] .sheet .hl-card, html[data-dark] .sheet .face-card, html[data-dark] .sheet .notd-card, html[data-dark] .sheet .dle-clues li, html[data-dark] .sheet .facts-mini span, html[data-dark] .sheet .dle-result:not(.won) {
   background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.14);
 }
-html[data-dark] .sheet .dle-sugg { background: #2A2970; }
+html[data-dark] .sheet .dle-sugg { background: #3A2D24; }
 html[data-dark] .recap div, html[data-dark] .challenges li:not(.done), html[data-dark] .diary-list li > button:first-child { background: rgba(255,255,255,.07); }
 @media (prefers-reduced-motion: reduce) {
   .bottom-nav button.on svg { animation: none; }
@@ -1567,8 +1567,8 @@ html[data-tilt] .hero { background-position: calc(var(--tx) * -14px) calc(var(--
 html[data-dark] .cook-tip { background: rgba(255,210,63,.12); color: #FFE9A8; }
 .me-start { border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); background: linear-gradient(135deg, #FFF1B8, #FFD9C2); color: #1B1A55; }
 .me-start small { color: #5b4a3a !important; }
-html[data-dark] .me-start { background: linear-gradient(135deg, #2D2A7A, #4A2160); color: #fff; border-color: #FFD23F; box-shadow: 4px 4px 0 #FFD23F; }
-html[data-dark] .me-start small { color: #CFCBF5 !important; }
+html[data-dark] .me-start { background: linear-gradient(135deg, #3F3027, #5A2A1E); color: #fff; border-color: #FFD23F; box-shadow: 4px 4px 0 #FFD23F; }
+html[data-dark] .me-start small { color: #E2D3C0 !important; }
 .empty-state { border: 0; background: rgba(27,26,85,.06); border-radius: 22px; }
 html[data-dark] .empty-state { background: rgba(255,255,255,.05); }
 .badge { border-style: solid; }
@@ -1626,7 +1626,7 @@ html[data-dark] .cook-tip { border-left-color: #FFB000; }
 .sbadge.lg.ring.good { --ring: #6BBF3A; } .sbadge.lg.ring.ok { --ring: #F0A020; } .sbadge.lg.ring.meh, .sbadge.lg.ring.bad { --ring: #D7261E; }
 .sbadge.lg.ring b { font-size: 30px; line-height: 1; color: var(--ring); }
 .sbadge.lg.ring small { font-size: 11px; color: var(--ink); opacity: .8; }
-html[data-dark] .sbadge.lg.ring { background: radial-gradient(closest-side, #1F1E57 76%, transparent 77% 100%), conic-gradient(var(--ring) calc(var(--p) * 1%), rgba(255,255,255,.12) 0); }
+html[data-dark] .sbadge.lg.ring { background: radial-gradient(closest-side, #2A201B 76%, transparent 77% 100%), conic-gradient(var(--ring) calc(var(--p) * 1%), rgba(255,255,255,.12) 0); }
 .kpis div:has(.sbadge.ring) { display: grid; justify-items: center; }
 /* Heat: flames flicker on the hot ones */
 .heat-flame { display: inline-block; margin-left: 2px; animation: flicker .9s ease-in-out infinite alternate; transform-origin: 50% 90%; }
@@ -1697,8 +1697,8 @@ html[data-dark] .db-tabs button.on { background: #FFD23F; color: #1B1A55; }
 .fy-invite { width: 100%; display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; text-align: left; padding: 10px 14px; border: 2px solid var(--ink); border-radius: 20px; background: linear-gradient(120deg, #FFF1B8, #FFD9C2); color: #1B1A55; box-shadow: 4px 4px 0 var(--ink); font: inherit; cursor: pointer; }
 .fy-invite span { display: grid; gap: 2px; } .fy-invite b { font-size: 16px; } .fy-invite small { color: #5b4a3a; }
 .fy-invite i { font-style: normal; font-size: 28px; font-weight: 900; }
-html[data-dark] .fy-invite { background: linear-gradient(120deg, #2D2A7A, #4A2160); color: #fff; border-color: #FFD23F; box-shadow: 4px 4px 0 #FFD23F; }
-html[data-dark] .fy-invite small { color: #CFCBF5; }
+html[data-dark] .fy-invite { background: linear-gradient(120deg, #3F3027, #5A2A1E); color: #fff; border-color: #FFD23F; box-shadow: 4px 4px 0 #FFD23F; }
+html[data-dark] .fy-invite small { color: #E2D3C0; }
 .fy-rail { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 2px 8px; scrollbar-width: none; }
 .fy-card { position: relative; flex: 0 0 150px; scroll-snap-align: start; display: grid; gap: 2px; text-align: left; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 18px; padding: 8px; font: inherit; cursor: pointer; min-width: 0; }
 .fy-img { width: 100%; aspect-ratio: 1; border-radius: 12px; background: #fff; margin-bottom: 4px; }
@@ -1867,8 +1867,8 @@ html[data-theme='korean']:not([data-dark]) .mood.on, html[data-theme='japanese']
 .send-note { display: grid; gap: 6px; font-size: 13px; font-weight: 700; margin-bottom: 12px; }
 .send-note input { font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--ink); background: var(--bg); color: var(--ink); }
 .send-msg { text-align: center; font-weight: 800; }
-html[data-dark] .bell, html[data-dark] .notif-toast, html[data-dark] .mates-empty { background: #1F1E57; color: #F1EFFF; border-color: #F1EFFF; box-shadow: none; }
-html[data-dark] .notif-list li.new, html[data-dark] .notif-push { background: #2A2970; color: #F1EFFF; }
+html[data-dark] .bell, html[data-dark] .notif-toast, html[data-dark] .mates-empty { background: #2A201B; color: #FBF3E4; border-color: #FBF3E4; box-shadow: none; }
+html[data-dark] .notif-list li.new, html[data-dark] .notif-push { background: #3A2D24; color: #FBF3E4; }
 .notif-sheet h2, .send-sheet h2 { padding-right: 48px; font-size: 22px; }
 .notif-sheet h2 { margin-bottom: 16px; }
 .notif-sec { margin: 16px 0 8px; font-size: 13px; color: var(--muted); }
@@ -1877,26 +1877,29 @@ html[data-dark] .notif-list li.new, html[data-dark] .notif-push { background: #2
 .alert-ico.rise { background: #FDEAE3; }
 
 /* ================= Night look, calm version =================
-   Same idea as the cream day look: a quiet navy page, soft indigo outlines instead of
+   Same idea as the cream day look: a quiet soy-sauce brown page, soft brown outlines instead of
    bright white ones, and yellow kept for the things you tap or should notice. */
-html[data-dark] body :is(.row, .crave, .dcard, .pc, .fc, .hero-search, .search, .explore input, .today-card, .notw, .mates-empty, .face-card, .store-chip, .chip, .mood, .vibe, .tabs button) { border-color: #3A3990; }
-html[data-dark] body :is(.row, .crave, .dcard, .pc, .fc, .hero-search, .mates-empty, .today-card.hot) { box-shadow: 3px 3px 0 #05041C; }
-html[data-dark] body .today-card.hot { background: #24236A; color: #F1EFFF; border-color: #FFD23F; }
-html[data-dark] body .today-card.hot small { color: #CFCBF5; }
+html[data-dark] body :is(.row, .crave, .dcard, .pc, .fc, .hero-search, .search, .explore input, .today-card, .notw, .mates-empty, .face-card, .store-chip, .chip, .mood, .vibe, .tabs button) { border-color: #4A392D; }
+html[data-dark] body :is(.row, .crave, .dcard, .pc, .fc, .hero-search, .mates-empty, .today-card.hot) { box-shadow: 3px 3px 0 #0C0907; }
+html[data-dark] body .today-card.hot { background: #33271F; color: #FBF3E4; border-color: #FFD23F; }
+html[data-dark] body .today-card.hot small { color: #E2D3C0; }
 html[data-dark] body :is(.chip.on, .mood.on, .vibe.on, .tabs button.on) { background: #FFD23F; color: #1B1A55; border-color: #FFD23F; }
-html[data-dark] .bell { background: #24236A; border-color: #3A3990; }
+html[data-dark] .bell { background: #33271F; border-color: #4A392D; }
 html[data-dark] .bell.has { background: #FFD23F; color: #1B1A55; border-color: #FFD23F; }
-html[data-dark] .mate-face { border-color: #3A3990; box-shadow: none; }
-html[data-dark] .mate.add .mate-face { background: transparent; color: #F1EFFF; border-color: #6C6BB0; }
-html[data-dark] .alert-ico { border-color: #3A3990; background: #2A2970; }
-html[data-dark] .slim-logo, html[data-dark] .hero h1 { text-shadow: 2px 2px 0 #05041C; }
+html[data-dark] .mate-face { border-color: #4A392D; box-shadow: none; }
+html[data-dark] .mate.add .mate-face { background: transparent; color: #FBF3E4; border-color: #7A6553; }
+html[data-dark] .alert-ico { border-color: #4A392D; background: #3A2D24; }
+html[data-dark] .slim-logo, html[data-dark] .hero h1 { text-shadow: 2px 2px 0 #0C0907; }
 /* Slim header: keep the title on one line now that the bell sits there too. */
 .hero.slim .slim-logo, .mini-bar .slim-logo { white-space: nowrap; font-size: clamp(16px, 4.6vw, 22px); }
 .hero.slim .theme-pill { font-size: 12px; padding: 4px 4px 4px 10px; white-space: nowrap; }
 .hero.slim .slim-brand { min-width: 0; }
-html[data-dark] body :is(.top-picks button, .deck-caption, .fc-body, .fc-img, .fc-top, .rail-card, .deal-card, .notw-card) { border-color: #3A3990; }
-html[data-dark] body .deck-caption { background: #1F1E57; color: #F1EFFF; }
+html[data-dark] body :is(.top-picks button, .deck-caption, .fc-body, .fc-img, .fc-top, .rail-card, .deal-card, .notw-card) { border-color: #4A392D; }
+html[data-dark] body .deck-caption { background: #2A201B; color: #FBF3E4; }
 /* The scrolled mini bar is tight: the bell stays in the main header instead. */
 .mini-bar .bell { display: none; }
-html[data-dark] body :is(.search, .explore input) { box-shadow: 3px 3px 0 #05041C; }
-html[data-dark] body .install { border-color: #3A3990; box-shadow: 3px 3px 0 #05041C; }
+html[data-dark] body :is(.search, .explore input) { box-shadow: 3px 3px 0 #0C0907; }
+html[data-dark] body .install { border-color: #4A392D; box-shadow: 3px 3px 0 #0C0907; }
+html[data-dark] .bottom-nav button:not(.on):not(.scan) { color: #CDBBA6; }
+html[data-dark] .bottom-nav button.scan { box-shadow: 0 4px 0 #0C0907; }
+html[data-dark] .streak-chip, html[data-dark] .theme-pill { border-color: #0C0907; }

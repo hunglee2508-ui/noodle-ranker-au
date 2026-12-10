@@ -123,7 +123,7 @@ export default function App() {
       const h = new Date().getHours();
       const dark = look === 'dark' || (look === 'auto' && mq.matches) || (look === 'night' && (h >= 21 || h < 6));
       if (dark) document.documentElement.dataset.dark = ''; else delete document.documentElement.dataset.dark;
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#12113A' : '#D7261E');
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#1A1411' : '#D7261E');
     };
     apply();
     mq.addEventListener('change', apply);
