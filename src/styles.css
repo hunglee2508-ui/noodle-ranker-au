@@ -1461,7 +1461,7 @@ html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', s
 .chip:active, .fc-btn:active, .actions button:active, .today-card:active, .face-card:active, .store-chip:active, .ate-btn:active, .qty button:active, .tonight button:active, .notd-card:active, .cart-tick:active, .wtb-go:active, .coach button:active {
   transform: scale(.96);
 }
-.row:active, .fc:active, .pcard:active { transform: scale(.985); transition: transform .12s ease; }
+.row:active, .pcard:active { transform: scale(.985); transition: transform .12s ease; }
 .cart-bar:active { transform: translateX(-50%) scale(.97); }
 /* Bottom nav: a bar slides in over the active tab and its icon hops */
 .bottom-nav button { position: relative; transition: color .2s; }
@@ -1538,3 +1538,24 @@ html[data-dark] .people li { background: rgba(255,255,255,.07); }
 .qr-cam { position: relative; border-radius: 20px; overflow: hidden; background: #000; aspect-ratio: 1; margin: 10px 0; }
 .qr-cam video { width: 100%; height: 100%; object-fit: cover; }
 .qr-cam i { position: absolute; inset: 18%; border: 4px solid #FFD23F; border-radius: 22px; box-shadow: 0 0 0 999px rgba(0,0,0,.35); }
+
+/* ===== 3D tilt: things lean as you turn the phone ===== */
+html[data-tilt] { --tx: 0; --ty: 0; }
+html[data-tilt] .fc, html[data-tilt] .sheet .detail-thumb, html[data-tilt] .sheet .sheet-thumb, html[data-tilt] .qr-card, html[data-tilt] .streak-pop,
+html[data-tilt] .celebrate-card, html[data-tilt] .dle-photo, html[data-tilt] .notd-card, html[data-tilt] .sbadge.lg {
+  transform: perspective(700px) rotateX(calc(var(--ty) * -9deg)) rotateY(calc(var(--tx) * 9deg));
+  transform-style: preserve-3d; will-change: transform;
+}
+/* A shine that slides across as you tilt */
+html[data-tilt] .fc, html[data-tilt] .qr-card, html[data-tilt] .streak-pop, html[data-tilt] .sheet .detail-thumb { position: relative; }
+html[data-tilt] .fc::after, html[data-tilt] .qr-card::after, html[data-tilt] .streak-pop::after, html[data-tilt] .sheet .detail-thumb::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 3;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.38) 48%, transparent 62%);
+  background-size: 250% 100%; background-position: calc(50% - var(--tx) * 60%) 0; mix-blend-mode: soft-light;
+}
+/* Depth: the photo and score float a little above the card */
+html[data-tilt] .fc .fc-img { transform: translateZ(24px); }
+html[data-tilt] .fc .fc-score-wrap, html[data-tilt] .fc .fc-heart { transform: translateZ(40px); }
+/* Background header pattern drifts the other way for parallax */
+html[data-tilt] .hero { background-position: calc(var(--tx) * -14px) calc(var(--ty) * -10px); }
+@media (prefers-reduced-motion: reduce) { html[data-tilt] * { transform: none !important; } }

@@ -735,5 +735,8 @@
  "QR code": "QRコード",
  "Use 3 to 20 letters, numbers or _.": "英小文字・数字・_で3〜20文字。",
  "That username is taken.": "そのユーザー名は使われています。",
- "Too many searches. Try again in a minute.": "検索が多すぎます。1分後にもう一度。"
+ "Too many searches. Try again in a minute.": "検索が多すぎます。1分後にもう一度。",
+ "3D tilt on": "3Dチルト オン",
+ "Turn on 3D tilt": "3Dチルトをオンにする",
+ "Motion access was refused. Allow it in Settings › Safari › Motion & Orientation Access.": "モーションへのアクセスが拒否されました。設定 › Safari › モーションと画面の向きのアクセスで許可してください。"
 }

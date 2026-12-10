@@ -86,6 +86,9 @@ const zh: Dict = {
   'Search: kang shi fu, buldak, cheese': '搜索：康师傅、火鸡面、芝士', '{x} picks': '{x}推荐',
   Chinese: '中式', Korean: '韩式', Spicy: '辣', Cheesy: '芝士', Japanese: '日式', 'Thai & tom yum': '泰式冬阴功', 'Mi goreng': '印尼炒面', Soupy: '汤面', 'Under $1': '$1 以下',
   // Added: social, cook, push, filters
+    "3D tilt on": "3D 倾斜已开",
+    "Turn on 3D tilt": "开启 3D 倾斜",
+    "Motion access was refused. Allow it in Settings › Safari › Motion & Orientation Access.": "动作权限被拒绝。请在 设置 › Safari › 动作与方向访问 中打开。",
     "That QR isn't a Noodle Ranker profile. Try your friend's code from Me › Friends.": "这不是 Noodle Ranker 的个人二维码。请让朋友在「我的 › 好友」里打开他的二维码。",
     "Point at your friend's QR code": "对准朋友的二维码",
     "Camera not available. Ask your friend for their link or @username instead.": "无法使用相机。请朋友发链接或 @用户名给你。",
@@ -743,6 +746,9 @@ const vi: Dict = {
   'Search: kang shi fu, buldak, cheese': 'Tìm: kang shi fu, buldak, phô mai', '{x} picks': 'Gợi ý {x}',
   Chinese: 'Trung Quốc', Korean: 'Hàn Quốc', Spicy: 'Cay', Cheesy: 'Phô mai', Japanese: 'Nhật Bản', 'Thai & tom yum': 'Thái & tom yum', 'Mi goreng': 'Mì xào', Soupy: 'Có nước', 'Under $1': 'Dưới $1',
   // Added: social, cook, push, filters
+    "3D tilt on": "Nghiêng 3D đang bật",
+    "Turn on 3D tilt": "Bật nghiêng 3D",
+    "Motion access was refused. Allow it in Settings › Safari › Motion & Orientation Access.": "Quyền chuyển động bị từ chối. Bật trong Cài đặt › Safari › Truy cập chuyển động & hướng.",
     "That QR isn't a Noodle Ranker profile. Try your friend's code from Me › Friends.": "Mã QR này không phải hồ sơ Noodle Ranker. Bảo bạn mở mã ở Tôi › Bạn bè.",
     "Point at your friend's QR code": "Chĩa vào mã QR của bạn bè",
     "Camera not available. Ask your friend for their link or @username instead.": "Không dùng được camera. Hãy xin link hoặc @tên người dùng của bạn bè.",
@@ -1400,6 +1406,9 @@ const ko: Dict = {
   'Search: kang shi fu, buldak, cheese': '검색: 캉스푸, 불닭, 치즈', '{x} picks': '{x} 추천',
   Chinese: '중국', Korean: '한국', Spicy: '매운맛', Cheesy: '치즈', Japanese: '일본', 'Thai & tom yum': '태국 똠얌', 'Mi goreng': '미고렝', Soupy: '국물', 'Under $1': '$1 이하',
   // Added: social, cook, push, filters
+    "3D tilt on": "3D 기울기 켜짐",
+    "Turn on 3D tilt": "3D 기울기 켜기",
+    "Motion access was refused. Allow it in Settings › Safari › Motion & Orientation Access.": "동작 권한이 거부됐어요. 설정 › Safari › 동작 및 방향 접근에서 허용하세요.",
     "That QR isn't a Noodle Ranker profile. Try your friend's code from Me › Friends.": "Noodle Ranker 프로필 QR이 아니에요. 친구에게 마이페이지 › 친구에서 코드를 열어 달라고 하세요.",
     "Point at your friend's QR code": "친구의 QR 코드를 비추세요",
     "Camera not available. Ask your friend for their link or @username instead.": "카메라를 쓸 수 없어요. 친구에게 링크나 @아이디를 물어보세요.",

@@ -1,4 +1,16 @@
 import { resetTips } from './Tip';
+import { enableTilt, stopTilt, tiltPref, tiltNeedsPermission } from '../gestures';
+
+function TiltToggle() {
+  const [on, setOn] = useState(() => (tiltPref() ?? !tiltNeedsPermission()) && 'DeviceOrientationEvent' in window);
+  if (!('DeviceOrientationEvent' in window) || !matchMedia('(pointer: coarse)').matches) return null;
+  return (
+    <button className={`chip sm ${on ? 'on' : ''}`} style={{ marginTop: 10, marginRight: 6 }}
+      onClick={async () => { if (on) stopTilt(); else if (await enableTilt()) setOn(true); else alert(t('Motion access was refused. Allow it in Settings › Safari › Motion & Orientation Access.')); }}>
+      ✨ {on ? t('3D tilt on') : t('Turn on 3D tilt')}
+    </button>
+  );
+}
 import { AccountCard } from './Account';
 import { DiaryCard, Challenges, PantryCard } from './Habits';
 import { enablePush, disablePush } from '../push';
@@ -107,6 +119,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
             <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{label}</button>
           ))}
         </div>
+        <TiltToggle />
         <button className="chip sm" style={{ marginTop: 10 }} onClick={() => { resetTips(); try { localStorage.removeItem('noodle-welcome-seen'); } catch { /* */ } location.reload(); }}>💡 {t('Show the tips again')}</button>
       </section>
 

@@ -63,3 +63,73 @@ export function installSheetSwipe() {
   document.addEventListener('touchend', onEnd, { passive: true });
   document.addEventListener('touchcancel', onEnd, { passive: true });
 }
+
+/**
+ * 3D tilt: cards lean as you tilt the phone. Writes --tx / --ty (-1..1) on <html>; CSS does the rest.
+ * iPhones need a one-off permission (asked from a button in Me › Look); Android just works.
+ */
+const TILT_KEY = 'noodle-tilt';
+let tiltOn = false;
+
+// iPhones and iPads show a "Allow motion?" prompt, so tilt waits for the user to switch it on there.
+export const tiltNeedsPermission = () =>
+  /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+export function tiltPref(): boolean | null {
+  try { const v = localStorage.getItem(TILT_KEY); return v == null ? null : v === '1'; } catch { return null; }
+}
+
+export function startTilt() {
+  if (tiltOn || typeof window === 'undefined' || !('DeviceOrientationEvent' in window)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  tiltOn = true;
+  document.documentElement.dataset.tilt = '';
+  let base: { b: number; g: number } | null = null, tx = 0, ty = 0, gx = 0, gy = 0, raf = 0;
+  const clamp = (v: number) => Math.max(-1, Math.min(1, v));
+  window.addEventListener('deviceorientation', (e) => {
+    if (e.beta == null || e.gamma == null) return;
+    // Measure from how the phone was first held, and slowly follow if the user changes grip.
+    base ??= { b: e.beta, g: e.gamma };
+    base.b += (e.beta - base.b) * 0.01; base.g += (e.gamma - base.g) * 0.01;
+    gx = clamp((e.gamma - base.g) / 20); gy = clamp((e.beta - base.b) / 20);
+    if (!raf) raf = requestAnimationFrame(function step() {
+      tx += (gx - tx) * 0.18; ty += (gy - ty) * 0.18;
+      const s = document.documentElement.style;
+      s.setProperty('--tx', tx.toFixed(3)); s.setProperty('--ty', ty.toFixed(3));
+      raf = Math.abs(gx - tx) + Math.abs(gy - ty) > 0.002 ? requestAnimationFrame(step) : 0;
+    });
+  });
+}
+
+export function stopTilt() {
+  try { localStorage.setItem(TILT_KEY, '0'); } catch { /* */ }
+  location.reload();
+}
+
+/** Turn tilt on from a tap (iPhone asks for motion access here). Returns false if refused. */
+export async function enableTilt(): Promise<boolean> {
+  const D = DeviceOrientationEvent as unknown as { requestPermission?: () => Promise<string> };
+  if (D.requestPermission) {
+    const r = await D.requestPermission().catch(() => 'denied');
+    if (r !== 'granted') return false;
+  }
+  try { localStorage.setItem(TILT_KEY, '1'); } catch { /* */ }
+  startTilt();
+  return true;
+}
+
+/** On load: Android and others start straight away (unless switched off); iPhone only if already allowed. */
+export function autoTilt() {
+  const pref = tiltPref();
+  if (pref === false) return;
+  if (!tiltNeedsPermission()) {
+    // Newer Chrome has the permission call too but grants it without asking; it still wants a tap first.
+    const D = DeviceOrientationEvent as unknown as { requestPermission?: () => Promise<string> };
+    if (D.requestPermission) window.addEventListener('pointerdown', () => { D.requestPermission!().then((r) => r === 'granted' && startTilt()).catch(() => {}); }, { once: true });
+    else startTilt();
+  } else if (pref === true) {
+    // iOS keeps the permission for the session only after a tap, so ask again on the first tap.
+    const once = () => { enableTilt(); window.removeEventListener('pointerdown', once); };
+    window.addEventListener('pointerdown', once, { once: true });
+  }
+}
