@@ -9,6 +9,7 @@ import { storeName } from '../stores';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, ScoreBadge } from './ui';
 import { WeekVote, useVote } from './Social';
+import { FriendsStrip } from './Notifs';
 import { ShopByStore } from './Stores';
 import { TodayStrip } from './Daily';
 import { PriceDrop } from './PriceDrop';
@@ -62,6 +63,7 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
       <TodayStrip scored={scored} onOpenRanked={onOpenRanked} onOpenShops={onOpenShops} />
       <Tip id="tilt" icon="✨" after="today">{t('Tilt your phone: cards and the header move in 3D. Turn sounds and 3D on or off in Me › Look.')}</Tip>
       <ForYou scored={scored} onOpenRanked={onOpenRanked} />
+      <FriendsStrip onOpenRanked={onOpenRanked} />
       <Tip id="today" icon="📅" after="home">{t('The Today row changes every day: guess the noodle, vote in the face-off, keep your streak going. Swipe it sideways for more.')}</Tip>
 
       <section>

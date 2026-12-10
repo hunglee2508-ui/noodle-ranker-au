@@ -1,0 +1,263 @@
+import { useEffect, useState, useSyncExternalStore } from 'react';
+import { createPortal } from 'react-dom';
+import { haptic } from '../haptics';
+import { play } from '../sound';
+import { t } from '../i18n';
+import { useMe, labelFor } from '../me';
+import { enablePush, pushSupported } from '../push';
+import { ProfileSheet } from './Social';
+import { FindFriends } from './FindFriends';
+import { AccountForm } from './Account';
+
+export interface Notif { id: number; kind: 'follow' | 'react' | 'rec'; actor: string; actor_name: string; k: string | null; extra: string | null; created: number; seen: number; following: number }
+export interface Person { id: string; name: string; handle: string | null; following: number; follows_me: number; active: number | null }
+
+async function call<T>(path: string, init?: RequestInit): Promise<{ ok: boolean; data: T & { error?: string } }> {
+  try {
+    const r = await fetch(path, { credentials: 'same-origin', headers: { 'content-type': 'application/json' }, ...init });
+    return { ok: r.ok, data: await r.json() };
+  } catch { return { ok: false, data: { error: t('No connection. Try again.') } as T & { error?: string } }; }
+}
+
+/* ---------- One shared store: the bell, the toast and the sheet all read it ---------- */
+type State = { items: Notif[]; unread: number; open: boolean; toast: Notif | null; loaded: boolean };
+let state: State = { items: [], unread: 0, open: false, toast: null, loaded: false };
+const subs = new Set<() => void>();
+const set = (p: Partial<State>) => { state = { ...state, ...p }; subs.forEach((f) => f()); };
+const useStore = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, () => state);
+
+export async function refreshNotifs() {
+  const r = await call<{ items: Notif[]; unread: number }>('/api/notifs');
+  if (!r.ok) return;
+  const before = new Set(state.items.map((n) => n.id));
+  const fresh = r.data.items.filter((n) => !n.seen && !before.has(n.id));
+  // Something new arrived while the app is open: buzz, ding and show a banner.
+  if (state.loaded && fresh.length && !state.open) {
+    haptic([12, 60, 12]); play('ding');
+    set({ toast: fresh[0] });
+    window.setTimeout(() => { if (state.toast?.id === fresh[0].id) set({ toast: null }); }, 5000);
+  }
+  set({ items: r.data.items, unread: r.data.unread, loaded: true });
+}
+export const openNotifs = () => { set({ open: true, toast: null }); haptic(8); };
+
+function line(n: Notif) {
+  const who = n.actor_name;
+  const l = n.k ? labelFor(n.k) : null;
+  const title = l ? `${l.brand} ${l.name}`.trim() : '';
+  if (n.kind === 'follow') return n.extra === 'back' ? { icon: '🤝', text: t('{x} followed you back. You are noodle mates now.', { x: who }) } : { icon: '👋', text: t('{x} started following you.', { x: who }) };
+  if (n.kind === 'react') return { icon: n.extra ?? '🔥', text: t('{x} reacted {e} to your {n} rating.', { x: who, e: n.extra ?? '', n: title }) };
+  let note = '';
+  try { note = (JSON.parse(n.extra ?? '{}') as { note?: string }).note ?? ''; } catch { /* old row */ }
+  return { icon: '🍜', text: t('{x} sent you {n}.', { x: who, n: title }), note };
+}
+
+const ago = (ms: number) => {
+  const m = Math.round((Date.now() - ms) / 60000);
+  if (m < 1) return t('just now');
+  if (m < 60) return t('{n} min ago', { n: m });
+  const h = Math.round(m / 60);
+  return h < 24 ? t('{n} h ago', { n: h }) : t('{n} days ago', { n: Math.round(h / 24) });
+};
+
+/* ---------- Bell with a red count, for the header ---------- */
+export function Bell({ className = '' }: { className?: string }) {
+  const me = useMe();
+  const s = useStore();
+  useEffect(() => {
+    if (!me.user) { set({ items: [], unread: 0, loaded: false }); return; }
+    refreshNotifs();
+    const tick = () => document.visibilityState === 'visible' && refreshNotifs();
+    const id = window.setInterval(tick, 45_000);
+    document.addEventListener('visibilitychange', tick);
+    return () => { window.clearInterval(id); document.removeEventListener('visibilitychange', tick); };
+  }, [me.user?.id]);
+  if (!me.user) return null;
+  return (
+    <button className={`bell ${s.unread ? 'has' : ''} ${className}`} onClick={openNotifs} aria-label={s.unread ? t('{n} new from friends', { n: s.unread }) : t('Notifications')}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" /><path d="M10 20a2 2 0 0 0 4 0" /></svg>
+      {s.unread > 0 && <b>{s.unread > 9 ? '9+' : s.unread}</b>}
+    </button>
+  );
+}
+
+/* ---------- The sheet and the pop-in banner; mounted once in App ---------- */
+export function NotifCenter({ onOpenRanked }: { onOpenRanked: (id: string) => void }) {
+  const s = useStore();
+  const me = useMe();
+  const [profile, setProfile] = useState<string | null>(null);
+  const [pushMsg, setPushMsg] = useState<string | null>(null);
+  const [pushOn, setPushOn] = useState(() => pushSupported() && Notification.permission === 'granted');
+  useEffect(() => {
+    if (new URLSearchParams(location.search).get('notifs') === '1') { openNotifs(); history.replaceState(null, '', '/'); }
+  }, []);
+  useEffect(() => {
+    if (!s.open || !s.unread) return;
+    call('/api/notifs', { method: 'POST', body: '{}' }).then(() => set({ unread: 0 }));
+  }, [s.open]);
+  const close = () => { set({ open: false, items: state.items.map((n) => ({ ...n, seen: 1 })) }); };
+  const followBack = async (n: Notif) => {
+    haptic([10, 30, 10]); play('pop');
+    set({ items: state.items.map((x) => (x.actor === n.actor ? { ...x, following: 1 } : x)) });
+    await call('/api/social', { method: 'POST', body: JSON.stringify({ id: n.actor, follow: true }) });
+  };
+  const open = (n: Notif) => {
+    if (n.kind !== 'follow' && n.k?.startsWith('r-')) { close(); onOpenRanked(n.k.slice(2)); }
+    else setProfile(n.actor);
+  };
+  const turnOnPush = async () => {
+    const err = await enablePush(me.favs ?? [], false);
+    if (err) setPushMsg(t(err)); else { setPushOn(true); setPushMsg(t('Done. Your phone will buzz when friends do something.')); }
+  };
+  return createPortal(
+    <>
+      {s.toast && !s.open && (() => {
+        const l = line(s.toast);
+        return (
+          <button className="notif-toast" onClick={openNotifs}>
+            <span className="notif-ico" aria-hidden="true">{l.icon}</span>
+            <span>{l.text}</span>
+          </button>
+        );
+      })()}
+      {s.open && (
+        <div className="sheet-backdrop" onClick={close}>
+          <div className="sheet notif-sheet" role="dialog" aria-label={t('Notifications')} onClick={(e) => e.stopPropagation()}>
+            <button className="close" onClick={close} aria-label={t('Close')}>×</button>
+            <h2>🔔 {t('From your noodle mates')}</h2>
+            {!pushOn && pushSupported() && (
+              <button className="notif-push" onClick={turnOnPush}>📲 {t('Get these on your phone too')}</button>
+            )}
+            {pushMsg && <p className="small">{pushMsg}</p>}
+            {s.items.length === 0 && <p className="small">{t('Nothing yet. When someone follows you, reacts to a rating or sends you a noodle, it shows up here.')}</p>}
+            <ul className="notif-list">
+              {s.items.map((n) => {
+                const l = line(n);
+                return (
+                  <li key={n.id} className={n.seen ? '' : 'new'}>
+                    <button className="notif-main" onClick={() => open(n)}>
+                      <span className="acct-avatar sm" aria-hidden="true">{n.actor_name.slice(0, 1).toUpperCase()}<i>{l.icon}</i></span>
+                      <span><span>{l.text}</span>{l.note && <q>{l.note}</q>}<small>{ago(n.created)}</small></span>
+                    </button>
+                    {n.kind === 'follow' && !n.following && <button className="chip sm on" onClick={() => followBack(n)}>{t('Follow back')}</button>}
+                    {n.kind === 'follow' && !!n.following && <span className="mate-tag">✓ {t('Mates')}</span>}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+      )}
+      {profile && <ProfileSheet id={profile} onClose={() => setProfile(null)} onOpenRanked={(id) => { setProfile(null); close(); onOpenRanked(id); }} />}
+    </>,
+    document.body,
+  );
+}
+
+/* ---------- Home: your noodle mates, front and centre ---------- */
+export function FriendsStrip({ onOpenRanked }: { onOpenRanked: (id: string) => void }) {
+  const me = useMe();
+  const s = useStore();
+  const [people, setPeople] = useState<Person[] | null>(null);
+  const [profile, setProfile] = useState<string | null>(null);
+  const [adding, setAdding] = useState(false);
+  useEffect(() => {
+    if (!me.user) { setPeople(null); return; }
+    call<{ people?: Person[] }>('/api/social').then((r) => r.ok && setPeople(r.data.people ?? []));
+  }, [me.user?.id, s.unread]);
+  const mates = (people ?? []).filter((p) => p.following && p.follows_me).length;
+  const waiting = (people ?? []).filter((p) => p.follows_me && !p.following).length;
+  return (
+    <section className="mates">
+      <div className="sec-head">
+        <h2 className="home-title">{t('Noodle mates')}</h2>
+        {me.user && <span className="sec-count">{mates}</span>}
+        {me.user && s.unread > 0 && <button className="mates-new" onClick={openNotifs}>🔔 {t('{n} new', { n: s.unread })}</button>}
+      </div>
+      {!me.user ? (
+        <button className="mates-empty" onClick={() => setAdding(true)}>
+          <span className="mates-faces" aria-hidden="true">🧑‍🍳🍜👩‍🍳</span>
+          <span><b>{t('Rate noodles with your mates')}</b><small>{t('See what they rate, send them noodles to try, and get pinged when they follow you.')}</small></span>
+          <span className="go" aria-hidden="true">›</span>
+        </button>
+      ) : (
+        <div className="mates-row">
+          <button className="mate add" onClick={() => setAdding(true)}>
+            <span className="mate-face">+</span><small>{t('Add')}</small>
+          </button>
+          {(people ?? []).map((p) => (
+            <button key={p.id} className={`mate ${p.following && p.follows_me ? 'both' : ''}`} onClick={() => setProfile(p.id)}>
+              <span className="mate-face">{p.name.slice(0, 1).toUpperCase()}{p.following && p.follows_me ? <i>✓</i> : !p.following ? <i className="wait">!</i> : null}</span>
+              <small>{p.name.split(' ')[0]}</small>
+            </button>
+          ))}
+          {people && people.length === 0 && <p className="mates-hint">{t('No mates yet. Tap + to find them by name, @username or QR.')}</p>}
+        </div>
+      )}
+      {waiting > 0 && <p className="mates-hint">{waiting === 1 ? t('Someone follows you. Tap the face with ! to follow back.') : t('{n} people follow you. Tap a face with ! to follow back.', { n: waiting })}</p>}
+      {adding && (
+        <div className="sheet-backdrop" onClick={() => setAdding(false)}>
+          <div className="sheet" onClick={(e) => e.stopPropagation()}>
+            <button className="close" onClick={() => setAdding(false)} aria-label={t('Close')}>×</button>
+            <h2>👋 {t('Find your noodle mates')}</h2>
+            {me.user ? <FindFriends onOpen={(id) => { setAdding(false); setProfile(id); }} /> : <AccountForm reason={t('Sign in so your mates can find you.')} />}
+          </div>
+        </div>
+      )}
+      {profile && <ProfileSheet id={profile} onClose={() => { setProfile(null); call<{ people?: Person[] }>('/api/social').then((r) => r.ok && setPeople(r.data.people ?? [])); }} onOpenRanked={(id) => { setProfile(null); onOpenRanked(id); }} />}
+    </section>
+  );
+}
+
+/* ---------- Detail sheet: send this noodle to friends ---------- */
+export function SendToFriend({ k, title, onClose }: { k: string; title: string; onClose: () => void }) {
+  const me = useMe();
+  const [people, setPeople] = useState<Person[] | null>(null);
+  const [pick, setPick] = useState<string[]>([]);
+  const [note, setNote] = useState('');
+  const [msg, setMsg] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  useEffect(() => { if (me.user) call<{ people?: Person[] }>('/api/social').then((r) => setPeople(r.ok ? r.data.people ?? [] : [])); }, [me.user?.id]);
+  const send = async () => {
+    setBusy(true);
+    const r = await call<{ sent: number }>('/api/recommend', { method: 'POST', body: JSON.stringify({ to: pick, key: k, title, note }) });
+    setBusy(false);
+    if (r.ok) { haptic([10, 40, 10]); play('win'); setMsg(t('Sent to {n}!', { n: r.data.sent })); window.setTimeout(onClose, 1200); }
+    else setMsg(r.data.error ? t(r.data.error) : t('Could not send. Try again.'));
+  };
+  return createPortal(
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet send-sheet" role="dialog" aria-label={t('Send to a mate')} onClick={(e) => e.stopPropagation()}>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
+        <h2>📨 {t('Send to a mate')}</h2>
+        <p className="small">{title}</p>
+        {!me.user && <AccountForm reason={t('Sign in to send noodles to your mates.')} />}
+        {me.user && people === null && <p className="small">…</p>}
+        {me.user && people && people.length === 0 && <p className="small">{t('Follow some mates first, then you can send them noodles. Find them on Home › Noodle mates.')}</p>}
+        {me.user && people && people.length > 0 && (
+          <>
+            <div className="send-people">
+              {people.map((p) => {
+                const on = pick.includes(p.id);
+                return (
+                  <button key={p.id} className={`mate ${on ? 'picked' : ''}`} aria-pressed={on} onClick={() => { haptic(6); setPick((x) => (on ? x.filter((y) => y !== p.id) : [...x, p.id])); }}>
+                    <span className="mate-face">{p.name.slice(0, 1).toUpperCase()}{on && <i>✓</i>}</span>
+                    <small>{p.name.split(' ')[0]}</small>
+                  </button>
+                );
+              })}
+            </div>
+            <label className="send-note">{t('Add a note (optional)')}
+              <input value={note} maxLength={140} onChange={(e) => setNote(e.target.value)} placeholder={t('You have to try this one')} />
+            </label>
+            <button className="fc-btn wide" disabled={!pick.length || busy} onClick={send}>
+              {busy ? '…' : pick.length ? t('Send to {n}', { n: pick.length }) : t('Pick a mate')}
+            </button>
+          </>
+        )}
+        {msg && <p className="small send-msg">{msg}</p>}
+      </div>
+    </div>,
+    document.body,
+  );
+}

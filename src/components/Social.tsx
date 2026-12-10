@@ -187,7 +187,8 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
     const next = f.mine === emoji ? null : emoji;
     haptic(8);
     setData((d) => d && { ...d, friends: d.friends.map((x) => (x.id === f.id && x.k === f.k ? { ...x, mine: next, reacts: (x.reacts ?? '').replace(f.mine ?? '\u0000', '') + (next ?? '') } : x)) });
-    await call('/api/react', { method: 'POST', body: JSON.stringify({ owner: f.id, key: f.k, emoji: next }) });
+    const l = labelFor(f.k!);
+    await call('/api/react', { method: 'POST', body: JSON.stringify({ owner: f.id, key: f.k, emoji: next, title: `${l.brand} ${l.name}`.trim() }) });
   };
   const feed = (data?.friends ?? []).filter((f) => f.k);
   const following = [...new Map((data?.friends ?? []).map((f) => [f.id, f.name])).entries()];
@@ -253,7 +254,7 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
   );
 }
 
-interface Profile { id: string; name: string; handle?: string | null; ratings: { k: string; rating: number; updated: number }[]; following: boolean; followers: number; me: boolean }
+interface Profile { id: string; name: string; handle?: string | null; ratings: { k: string; rating: number; updated: number }[]; following: boolean; followsMe?: boolean; followers: number; me: boolean }
 
 export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClose: () => void; onOpenRanked: (id: string) => void }) {
   const me = useMe();
@@ -263,7 +264,7 @@ export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClos
   const follow = async (on: boolean) => {
     if (!me.user) { setNeedLogin(true); return; }
     const r = await call('/api/social', { method: 'POST', body: JSON.stringify({ id, follow: on }) });
-    if (r.ok && p && p !== 'missing') setP({ ...p, following: on, followers: p.followers + (on ? 1 : -1) });
+    if (r.ok && p && p !== 'missing') { setP({ ...p, following: on, followers: p.followers + (on ? 1 : -1) }); if (on) { haptic([10, 30, 10]); } }
   };
   return (
     <div className="sheet-backdrop" onClick={onClose}>
@@ -275,10 +276,10 @@ export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClos
           <>
             <div className="profile-head">
               <span className="acct-avatar lg" aria-hidden="true">{p.name.slice(0, 1).toUpperCase()}</span>
-              <div><h2>{p.name}</h2><small>{p.handle ? `@${p.handle} · ` : ''}{t('{n} rated', { n: p.ratings.length })} · {t('{n} followers', { n: p.followers })}</small></div>
+              <div><h2>{p.name}{p.followsMe && !p.me && <span className="follows-you">{t('Follows you')}</span>}</h2><small>{p.handle ? `@${p.handle} · ` : ''}{t('{n} rated', { n: p.ratings.length })} · {t('{n} followers', { n: p.followers })}</small></div>
             </div>
             {!p.me && (
-              <button className={`fc-btn wide ${p.following ? 'ghost' : ''}`} onClick={() => follow(!p.following)}>{p.following ? `✓ ${t('Following')}` : t('Follow')}</button>
+              <button className={`fc-btn wide ${p.following ? 'ghost' : ''}`} onClick={() => follow(!p.following)}>{p.following ? (p.followsMe ? `🤝 ${t('Mates')}` : `✓ ${t('Following')}`) : p.followsMe ? t('Follow back') : t('Follow')}</button>
             )}
             {needLogin && !me.user && <AccountForm reason={t('Sign in to follow people.')} />}
             <h4>{t('Their ratings')}</h4>

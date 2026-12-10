@@ -26,6 +26,8 @@ const TABLES = [
   `CREATE TABLE IF NOT EXISTS faceoff (day TEXT NOT NULL, voter TEXT NOT NULL, pick TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (day, voter))`,
   `CREATE TABLE IF NOT EXISTS reactions (owner TEXT NOT NULL, noodle_key TEXT NOT NULL, reactor TEXT NOT NULL, emoji TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (owner, noodle_key, reactor))`,
   `CREATE TABLE IF NOT EXISTS settings (k TEXT PRIMARY KEY, v TEXT NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS notifs (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id TEXT NOT NULL, kind TEXT NOT NULL, actor TEXT NOT NULL, noodle_key TEXT, extra TEXT, created INTEGER NOT NULL, seen INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE INDEX IF NOT EXISTS notifs_user ON notifs (user_id, created)`,
   `CREATE TABLE IF NOT EXISTS errors (id INTEGER PRIMARY KEY AUTOINCREMENT, message TEXT, where_ TEXT, agent TEXT, created INTEGER NOT NULL)`,
 ];
 const COLUMNS = [

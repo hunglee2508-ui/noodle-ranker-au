@@ -5,6 +5,7 @@ import { useState } from 'react';
 import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
 import { postBowl } from './Social';
+import { SendToFriend } from './Notifs';
 import qrcode from 'qrcode-generator';
 import { play } from '../sound';
 
@@ -220,8 +221,10 @@ export function ActionBar({ p }: { p: Pick }) {
   const [sharing, setSharing] = useState(false);
   const [burst, setBurst] = useState(false);
   const [ateFlash, setAteFlash] = useState(false);
+  const [sending, setSending] = useState(false);
   return (
     <div className="actions">
+      {sending && <SendToFriend k={p.key} title={`${p.brand} ${p.name}`.trim()} onClose={() => setSending(false)} />}
       <button className={`fav-btn ${me.isFav(p.key) ? 'on' : ''} ${burst ? 'burst' : ''}`} aria-pressed={me.isFav(p.key)}
         onClick={() => { if (!me.isFav(p.key)) { setBurst(true); play('pop'); haptic([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
         {burst && <span className="hearts" aria-hidden="true">{Array.from({ length: 8 }, (_, i) => <i key={i} style={{ ['--a' as string]: `${i * 45}deg` }}>♥</i>)}</span>}
@@ -234,6 +237,7 @@ export function ActionBar({ p }: { p: Pick }) {
       <button disabled={sharing} onClick={async () => { setSharing(true); try { await shareNoodle(p); } finally { setSharing(false); } }}>
         {sharing ? '…' : `↗ ${t('Share')}`}
       </button>
+      <button className="wide send-mate" onClick={() => { haptic(8); setSending(true); }}>📨 {t('Send to a mate')}</button>
       <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => { haptic(8); me.toggleCompare(p.key); }} aria-pressed={me.compare.includes(p.key)}>
         {me.compare.includes(p.key) ? `⚖️ ${t('In compare')}` : me.compare.length === 1 ? `⚖️ ${t('Compare with the other one')}` : `⚖️ ${t('Compare')}`}
       </button>

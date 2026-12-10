@@ -1,7 +1,7 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v7';
+const CACHE = 'noodle-ranker-v8';
 const IMG = 'noodle-img-v1'; // pack photos from shop websites, kept so they show instantly next time
 
 self.addEventListener('install', (e) => {
@@ -68,13 +68,13 @@ self.addEventListener('fetch', (e) => {
 // Deal alerts: the server wakes us with an empty push; ask it what to show.
 self.addEventListener('push', (e) => {
   e.waitUntil((async () => {
-    let msg = { title: '🍜 Noodle Ranker', body: 'Your saved noodles have news.', url: '/' };
+    let msg = { title: '🍜 Noodle Ranker', body: 'Your saved noodles have news.', url: '/', tag: '' };
     try {
       const sub = await self.registration.pushManager.getSubscription();
       const r = await fetch('/api/push/latest', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: sub && sub.endpoint }) });
       if (r.ok) msg = await r.json();
     } catch (_) { /* show the default */ }
-    await self.registration.showNotification(msg.title, { body: msg.body, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', tag: 'noodle-deals', data: { url: msg.url } });
+    await self.registration.showNotification(msg.title, { body: msg.body, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', tag: msg.tag || 'noodle-deals', renotify: !!msg.tag, data: { url: msg.url } });
   })());
 });
 

@@ -1,4 +1,5 @@
-import { type Env, json, bad, body, currentUser, sameOrigin } from './_lib';
+import { type Env, json, bad, body, currentUser, sameOrigin, limited } from './_lib';
+import { notify } from './_notify';
 
 const MONTH = 30 * 86400_000;
 
@@ -15,13 +16,23 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
     const { results } = await env.DB.prepare('SELECT noodle_key AS k, rating, updated FROM checkins WHERE user_id = ? ORDER BY updated DESC LIMIT 30').bind(p.id).all();
     const following = u ? !!(await env.DB.prepare('SELECT 1 FROM follows WHERE follower = ? AND followee = ?').bind(u.id, p.id).first()) : false;
     const followers = await env.DB.prepare('SELECT COUNT(*) AS n FROM follows WHERE followee = ?').bind(p.id).first<number>('n');
-    return json({ id: p.id, name: p.name, handle: p.handle, ratings: results, following, followers, me: u?.id === p.id });
+    const followsMe = u ? !!(await env.DB.prepare('SELECT 1 FROM follows WHERE follower = ? AND followee = ?').bind(p.id, u.id).first()) : false;
+    return json({ id: p.id, name: p.name, handle: p.handle, ratings: results, following, followsMe, followers, me: u?.id === p.id });
   }
   const top = await env.DB.prepare(`SELECT u.id, u.name, COUNT(*) AS n FROM checkins c JOIN users u ON u.id = c.user_id
     WHERE c.updated > ? AND u.hide_public = 0 GROUP BY u.id ORDER BY n DESC LIMIT 10`).bind(Date.now() - MONTH).all();
   let friends: unknown[] = [];
   let crew: unknown[] = [];
+  let people: unknown[] = [];
   if (u) {
+    // Everyone I follow or who follows me, with whether it goes both ways.
+    const pp = await env.DB.prepare(`SELECT u.id, u.name, u.handle,
+        EXISTS(SELECT 1 FROM follows a WHERE a.follower = ?1 AND a.followee = u.id) AS following,
+        EXISTS(SELECT 1 FROM follows b WHERE b.follower = u.id AND b.followee = ?1) AS follows_me,
+        (SELECT MAX(c.updated) FROM checkins c WHERE c.user_id = u.id) AS active
+      FROM users u WHERE u.id IN (SELECT followee FROM follows WHERE follower = ?1 UNION SELECT follower FROM follows WHERE followee = ?1)
+      ORDER BY following DESC, active DESC LIMIT 60`).bind(u.id).all();
+    people = pp.results;
     const { results } = await env.DB.prepare(`SELECT u.id, u.name, c.noodle_key AS k, c.rating, c.updated,
         (SELECT GROUP_CONCAT(r.emoji, '') FROM reactions r WHERE r.owner = u.id AND r.noodle_key = c.noodle_key) AS reacts,
         (SELECT r.emoji FROM reactions r WHERE r.owner = u.id AND r.noodle_key = c.noodle_key AND r.reactor = ?) AS mine
@@ -36,11 +47,11 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
       GROUP BY u.id ORDER BY n DESC LIMIT 20`).bind(monthStart, u.id, u.id).all();
     crew = c.results;
   }
-  return json({ top: top.results, friends, crew, me: u?.id ?? null });
+  return json({ top: top.results, friends, crew, people, me: u?.id ?? null });
 };
 
 /** Follow or unfollow someone: { id, follow: true|false }. */
-export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+export const onRequestPost: PagesFunction<Env> = async ({ request, env, waitUntil }) => {
   if (!sameOrigin(request)) return bad('Bad origin', 403);
   const u = await currentUser(request, env);
   if (!u) return bad('Sign in to follow people.', 401);
@@ -51,7 +62,17 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   else {
     const exists = await env.DB.prepare('SELECT 1 FROM users WHERE id = ?').bind(id).first();
     if (!exists) return bad('Not found.', 404);
-    await env.DB.prepare('INSERT OR IGNORE INTO follows (follower, followee, created) VALUES (?, ?, ?)').bind(u.id, id, Date.now()).run();
+    if (await limited(env, `follow:${u.id}`, 120, 86400)) return bad('Slow down.', 429);
+    const r = await env.DB.prepare('INSERT OR IGNORE INTO follows (follower, followee, created) VALUES (?, ?, ?)').bind(u.id, id, Date.now()).run();
+    if (r.meta.changes) {
+      const back = await env.DB.prepare('SELECT 1 FROM follows WHERE follower = ? AND followee = ?').bind(id, u.id).first();
+      await notify(env, waitUntil, id, 'follow', u.id, {
+        extra: back ? 'back' : null,
+        push: back
+          ? { title: '🤝 New noodle mate', body: `${u.name} followed you back. You're friends now.`, url: `/u/${u.id}` }
+          : { title: '👋 New follower', body: `${u.name} followed you on Noodle Ranker. Follow back?`, url: `/u/${u.id}` },
+      });
+    }
   }
   return json({ ok: true });
 };
