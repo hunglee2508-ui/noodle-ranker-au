@@ -83,6 +83,10 @@ const zh: Dict = {
   'Search: kang shi fu, buldak, cheese': '搜索：康师傅、火鸡面、芝士', '{x} picks': '{x}推荐',
   Chinese: '中式', Korean: '韩式', Spicy: '辣', Cheesy: '芝士', Japanese: '日式', 'Thai & tom yum': '泰式冬阴功', 'Mi goreng': '印尼炒面', Soupy: '汤面', 'Under $1': '$1 以下',
   // Added: social, cook, push, filters
+    "Could not find you just now. Try again, or pick your area below.": "暂时找不到你的位置。再试一次，或在下面选你的区域。",
+    "Location is blocked. On iPhone: Settings › Privacy & Security › Location Services › Safari Websites › While Using. Or pick your area below.": "定位被关了。iPhone：设置 › 隐私与安全性 › 定位服务 › Safari 网站 › 使用 App 期间。或在下面选你的区域。",
+    "Location is blocked. Tap the lock icon next to the web address, allow Location, then try again. Or pick your area below.": "定位被关了。点网址旁边的锁形图标，允许定位，再试一次。或在下面选你的区域。",
+    "Pick your area": "选你的区域",
     "Newest reel": "最新视频",
     "Copied. Paste it anywhere.": "已复制，随处粘贴。",
     "price unknown": "价格未知",
@@ -672,6 +676,10 @@ const vi: Dict = {
   'Search: kang shi fu, buldak, cheese': 'Tìm: kang shi fu, buldak, phô mai', '{x} picks': 'Gợi ý {x}',
   Chinese: 'Trung Quốc', Korean: 'Hàn Quốc', Spicy: 'Cay', Cheesy: 'Phô mai', Japanese: 'Nhật Bản', 'Thai & tom yum': 'Thái & tom yum', 'Mi goreng': 'Mì xào', Soupy: 'Có nước', 'Under $1': 'Dưới $1',
   // Added: social, cook, push, filters
+    "Could not find you just now. Try again, or pick your area below.": "Chưa tìm được vị trí của bạn. Thử lại, hoặc chọn khu vực bên dưới.",
+    "Location is blocked. On iPhone: Settings › Privacy & Security › Location Services › Safari Websites › While Using. Or pick your area below.": "Định vị bị chặn. Trên iPhone: Cài đặt › Quyền riêng tư & Bảo mật › Dịch vụ định vị › Trang web Safari › Khi dùng ứng dụng. Hoặc chọn khu vực bên dưới.",
+    "Location is blocked. Tap the lock icon next to the web address, allow Location, then try again. Or pick your area below.": "Định vị bị chặn. Bấm biểu tượng ổ khoá cạnh địa chỉ web, cho phép Vị trí, rồi thử lại. Hoặc chọn khu vực bên dưới.",
+    "Pick your area": "Chọn khu vực",
     "Newest reel": "Reel mới nhất",
     "Copied. Paste it anywhere.": "Đã sao chép. Dán ở đâu cũng được.",
     "price unknown": "chưa rõ giá",
@@ -1261,6 +1269,10 @@ const ko: Dict = {
   'Search: kang shi fu, buldak, cheese': '검색: 캉스푸, 불닭, 치즈', '{x} picks': '{x} 추천',
   Chinese: '중국', Korean: '한국', Spicy: '매운맛', Cheesy: '치즈', Japanese: '일본', 'Thai & tom yum': '태국 똠얌', 'Mi goreng': '미고렝', Soupy: '국물', 'Under $1': '$1 이하',
   // Added: social, cook, push, filters
+    "Could not find you just now. Try again, or pick your area below.": "지금은 위치를 못 찾았어요. 다시 해 보거나 아래에서 지역을 고르세요.",
+    "Location is blocked. On iPhone: Settings › Privacy & Security › Location Services › Safari Websites › While Using. Or pick your area below.": "위치가 막혀 있어요. iPhone: 설정 › 개인정보 보호 및 보안 › 위치 서비스 › Safari 웹 사이트 › 앱을 사용하는 동안. 또는 아래에서 지역을 고르세요.",
+    "Location is blocked. Tap the lock icon next to the web address, allow Location, then try again. Or pick your area below.": "위치가 막혀 있어요. 주소 옆 자물쇠 아이콘을 눌러 위치를 허용하고 다시 해 보세요. 또는 아래에서 지역을 고르세요.",
+    "Pick your area": "지역 고르기",
     "Newest reel": "최신 릴스",
     "Copied. Paste it anywhere.": "복사했어요. 어디든 붙여넣으세요.",
     "price unknown": "가격 정보 없음",

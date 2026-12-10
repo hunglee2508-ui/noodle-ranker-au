@@ -1,4 +1,5 @@
 import { t } from '../i18n';
+import { locErrorText, AreaPicker } from '../geo';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
@@ -90,7 +91,7 @@ export default function ShopsView() {
     if (!navigator.geolocation) { setErr(t('Location is not available on this device.')); return; }
     navigator.geolocation.getCurrentPosition(
       (p) => { setSpot({ lat: p.coords.latitude, lng: p.coords.longitude }); setErr(null); },
-      () => setErr(t('Location is off. Allow it in your browser to sort by distance.')),
+      (e) => setErr(locErrorText(e)),
       { timeout: 10000, maximumAge: 600000 },
     );
   };
@@ -109,7 +110,7 @@ export default function ShopsView() {
           ))}
         </div>
       </div>
-      {err && <p className="small pc-err">{err}</p>}
+      {err && <><p className="small pc-err">{err}</p><AreaPicker onPick={(p) => { setSpot(p); setErr(null); }} /></>}
       <p className="chart-hint">{t("{n} Sydney grocers for instant noodles. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.", { n: list.length })}</p>
       <ul className="shop-list">
         {list.map((s) => (

@@ -66,7 +66,7 @@ export function GoogleButton({ onDone }: { onDone?: () => void }) {
   const [err, setErr] = useState<string | null>(null);
   const meRef = useRef(me); meRef.current = me;
   useEffect(() => {
-    let live = true;
+    let live = true, cleanup = () => {};
     loadGoogle().then((id) => {
       if (!live || !id || !window.google || !box.current) return;
       window.google.accounts.id.initialize({
@@ -77,10 +77,20 @@ export function GoogleButton({ onDone }: { onDone?: () => void }) {
         },
       });
       const dark = document.documentElement.dataset.look === 'dark' || (document.documentElement.dataset.look !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-      window.google.accounts.id.renderButton(box.current, { theme: dark ? 'filled_black' : 'outline', size: 'large', shape: 'pill', text: 'continue_with', width: Math.max(200, Math.min(360, Math.floor(box.current.getBoundingClientRect().width) || 260)) });
+      // Draw the button only once the box has a real width (it can be 0 while a tab is hidden), and redraw if the width changes a lot.
+      let drawn = 0;
+      const draw = () => {
+        const el = box.current; if (!el || !live) return;
+        const w = Math.max(200, Math.min(360, el.offsetWidth));
+        if (!el.offsetWidth || Math.abs(w - drawn) < 24) return;
+        drawn = w; el.innerHTML = '';
+        window.google!.accounts.id.renderButton(el, { theme: dark ? 'filled_black' : 'outline', size: 'large', shape: 'pill', text: 'continue_with', width: w, locale: document.documentElement.lang || 'en' });
+      };
+      draw();
+      const ro = new ResizeObserver(draw); ro.observe(box.current); cleanup = () => ro.disconnect();
       setReady(true);
     });
-    return () => { live = false; };
+    return () => { live = false; cleanup(); };
   }, []);
   // Instagram, Facebook, TikTok etc. open links in their own browser, where Google blocks sign-in.
   const inApp = /Instagram|FBAN|FBAV|TikTok|musical_ly|Line\/|KAKAOTALK|Snapchat/i.test(navigator.userAgent);

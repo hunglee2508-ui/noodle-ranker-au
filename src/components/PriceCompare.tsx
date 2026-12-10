@@ -1,3 +1,4 @@
+import { locErrorText, AreaPicker } from '../geo';
 import { t } from '../i18n';
 import { useState } from 'react';
 import type { Noodle } from '../types';
@@ -67,7 +68,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
     setLocating(true); setLocErr(null);
     navigator.geolocation.getCurrentPosition(
       (p) => { lastSpot = { lat: p.coords.latitude, lng: p.coords.longitude }; setSpot(lastSpot); setLocating(false); },
-      () => { setLocErr(t('Location is off. Allow it in your browser to see nearby shops.')); setLocating(false); },
+      (e) => { setLocErr(locErrorText(e)); setLocating(false); },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
     );
   };
@@ -179,7 +180,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             )}
           </>
         )}
-        {locErr && <small className="pc-err">{locErr}</small>}
+        {locErr && <><small className="pc-err">{locErr}</small><AreaPicker onPick={(p) => { lastSpot = p; setSpot(p); setLocErr(null); }} /></>}
       </div>
 
       {board.instore.length > 0 && (
