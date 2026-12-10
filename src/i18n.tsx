@@ -1,14 +1,17 @@
 import { RECIPE_TR } from './recipes-i18n';
+import jaDict from './i18n-ja.json';
+import jaRecipes from './recipes-ja.json';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 
 import { localizeNoodles } from './localize';
 
-export type Lang = 'en' | 'zh' | 'vi' | 'ko';
+export type Lang = 'en' | 'zh' | 'vi' | 'ko' | 'ja';
 export const LANGS: { id: Lang; label: string }[] = [
   { id: 'en', label: 'English' },
   { id: 'zh', label: '中文' },
   { id: 'vi', label: 'Tiếng Việt' },
   { id: 'ko', label: '한국어' },
+  { id: 'ja', label: '日本語' },
 ];
 
 type Dict = Record<string, string>;
@@ -1879,12 +1882,14 @@ const ko: Dict = {
   "Online": "온라인",
   "Other": "기타",
 };
-const DICTS: Record<Lang, Dict> = { en: { Cheapest_badge: 'Cheapest' }, zh, vi, ko };
+const ja: Dict = jaDict as Dict;
+const JA_RECIPES = jaRecipes as Dict;
+const DICTS: Record<Lang, Dict> = { en: { Cheapest_badge: 'Cheapest' }, zh, vi, ko, ja };
 
 function pickDefault(): Lang {
   try { const s = localStorage.getItem('noodle-lang') as Lang | null; if (s && s in DICTS) return s; } catch { /* ignore */ }
   const n = (navigator.language || 'en').toLowerCase();
-  return n.startsWith('zh') ? 'zh' : n.startsWith('vi') ? 'vi' : n.startsWith('ko') ? 'ko' : 'en';
+  return n.startsWith('zh') ? 'zh' : n.startsWith('vi') ? 'vi' : n.startsWith('ko') ? 'ko' : n.startsWith('ja') ? 'ja' : 'en';
 }
 
 let current: Lang = typeof window !== 'undefined' ? pickDefault() : 'en';
@@ -1898,13 +1903,16 @@ export function t(en: string, vars?: Record<string, string | number>): string {
 
 /** Translate recipe text (titles, ingredients, steps). */
 export function rt(en: string): string {
-  return current === 'en' ? en : RECIPE_TR[en]?.[current] ?? en;
+  if (current === 'en') return en;
+  if (current === 'ja') return JA_RECIPES[en] ?? en;
+  return RECIPE_TR[en]?.[current] ?? en;
 }
 
 const LANG_FONTS: Partial<Record<Lang, string>> = {
   zh: 'family=ZCOOL+QingKe+HuangYou&family=Noto+Sans+SC:wght@400;700;900',
   ko: 'family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700;900',
   vi: 'family=Be+Vietnam+Pro:wght@400;600;700;800;900',
+  ja: 'family=Noto+Sans+JP:wght@400;700;900',
 };
 
 const Ctx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({ lang: current, setLang: () => {} });
