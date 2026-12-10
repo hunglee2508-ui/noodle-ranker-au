@@ -795,7 +795,7 @@ html[data-dark] .kpis > div { background: #2A2970; }
 html[data-dark] .fc-btn { color: #fff; }
 html[data-dark] .actions button.on { background: #FFD23F; color: #12113A; }
 html[data-dark] .pc-you { background: #FFD23F; color: #12113A; }
-html[data-dark] { --hero: #B81D16; --hero-ink: #FFD23F; }
+html[data-dark]:not([data-theme]) { --hero: #B81D16; --hero-ink: #FFD23F; }
 html[data-dark][data-theme] .hero { filter: brightness(.85); }
 /* Body type: Plus Jakarta Sans; Chinese falls back to the phone's own CJK font. */
 body, button, input, select, textarea { font-family: var(--body); }
@@ -1808,7 +1808,7 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 .rank.top { background: var(--yellow); }
 .fc-score { color: var(--yellow); }
 /* Mood chips with a dark accent get white text so the label stays readable. */
-html[data-theme='korean'] .mood.on, html[data-theme='japanese'] .mood.on, html[data-theme='soup'] .mood.on, html[data-theme='cheap'] .mood.on { color: #fff; }
+html[data-theme='korean']:not([data-dark]) .mood.on, html[data-theme='japanese']:not([data-dark]) .mood.on, html[data-theme='soup']:not([data-dark]) .mood.on, html[data-theme='cheap']:not([data-dark]) .mood.on { color: #fff; }
 
 /* ================= Friends: bell, pop-in, noodle mates, send to a mate ================= */
 .bell { position: relative; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 2px solid #1B1A55; background: #fff; color: #1B1A55; cursor: pointer; padding: 0; flex: 0 0 auto; box-shadow: 2px 2px 0 #1B1A55; }
@@ -1875,3 +1875,27 @@ html[data-dark] .notif-list li.new, html[data-dark] .notif-push { background: #2
 .alert-ico { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; background: #FFF3C4; border: 2px solid #1B1A55; }
 .alert-ico.drop { background: #DDF2E3; }
 .alert-ico.rise { background: #FDEAE3; }
+
+/* ================= Night look, calm version =================
+   Same idea as the cream day look: a quiet navy page, soft indigo outlines instead of
+   bright white ones, and yellow kept for the things you tap or should notice. */
+html[data-dark] body :is(.row, .crave, .dcard, .pc, .fc, .hero-search, .search, .explore input, .today-card, .notw, .mates-empty, .face-card, .store-chip, .chip, .mood, .vibe, .tabs button) { border-color: #3A3990; }
+html[data-dark] body :is(.row, .crave, .dcard, .pc, .fc, .hero-search, .mates-empty, .today-card.hot) { box-shadow: 3px 3px 0 #05041C; }
+html[data-dark] body .today-card.hot { background: #24236A; color: #F1EFFF; border-color: #FFD23F; }
+html[data-dark] body .today-card.hot small { color: #CFCBF5; }
+html[data-dark] body :is(.chip.on, .mood.on, .vibe.on, .tabs button.on) { background: #FFD23F; color: #1B1A55; border-color: #FFD23F; }
+html[data-dark] .bell { background: #24236A; border-color: #3A3990; }
+html[data-dark] .bell.has { background: #FFD23F; color: #1B1A55; border-color: #FFD23F; }
+html[data-dark] .mate-face { border-color: #3A3990; box-shadow: none; }
+html[data-dark] .mate.add .mate-face { background: transparent; color: #F1EFFF; border-color: #6C6BB0; }
+html[data-dark] .alert-ico { border-color: #3A3990; background: #2A2970; }
+html[data-dark] .slim-logo, html[data-dark] .hero h1 { text-shadow: 2px 2px 0 #05041C; }
+/* Slim header: keep the title on one line now that the bell sits there too. */
+.hero.slim .slim-logo, .mini-bar .slim-logo { white-space: nowrap; font-size: clamp(16px, 4.6vw, 22px); }
+.hero.slim .theme-pill { font-size: 12px; padding: 4px 4px 4px 10px; white-space: nowrap; }
+.hero.slim .slim-brand { min-width: 0; }
+html[data-dark] body :is(.top-picks button, .deck-caption, .fc-body, .fc-img, .fc-top, .rail-card, .deal-card, .notw-card) { border-color: #3A3990; }
+html[data-dark] body .deck-caption { background: #1F1E57; color: #F1EFFF; }
+/* The scrolled mini bar is tight: the bell stays in the main header instead. */
+.mini-bar .bell { display: none; }
+html[data-dark] body :is(.search, .explore input) { box-shadow: 3px 3px 0 #05041C; }
