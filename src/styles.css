@@ -1899,3 +1899,4 @@ html[data-dark] body .deck-caption { background: #1F1E57; color: #F1EFFF; }
 /* The scrolled mini bar is tight: the bell stays in the main header instead. */
 .mini-bar .bell { display: none; }
 html[data-dark] body :is(.search, .explore input) { box-shadow: 3px 3px 0 #05041C; }
+html[data-dark] body .install { border-color: #3A3990; box-shadow: 3px 3px 0 #05041C; }
