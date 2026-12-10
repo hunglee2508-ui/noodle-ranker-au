@@ -10,12 +10,12 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
   const u = await currentUser(request, env);
   const who = new URL(request.url).searchParams.get('user');
   if (who) {
-    const p = await env.DB.prepare('SELECT id, name FROM users WHERE id = ? AND hide_public = 0').bind(who.slice(0, 40)).first<{ id: string; name: string }>();
+    const p = await env.DB.prepare('SELECT id, name, handle FROM users WHERE id = ? AND hide_public = 0').bind(who.slice(0, 40)).first<{ id: string; name: string; handle: string | null }>();
     if (!p) return bad('Not found.', 404);
     const { results } = await env.DB.prepare('SELECT noodle_key AS k, rating, updated FROM checkins WHERE user_id = ? ORDER BY updated DESC LIMIT 30').bind(p.id).all();
     const following = u ? !!(await env.DB.prepare('SELECT 1 FROM follows WHERE follower = ? AND followee = ?').bind(u.id, p.id).first()) : false;
     const followers = await env.DB.prepare('SELECT COUNT(*) AS n FROM follows WHERE followee = ?').bind(p.id).first<number>('n');
-    return json({ id: p.id, name: p.name, ratings: results, following, followers, me: u?.id === p.id });
+    return json({ id: p.id, name: p.name, handle: p.handle, ratings: results, following, followers, me: u?.id === p.id });
   }
   const top = await env.DB.prepare(`SELECT u.id, u.name, COUNT(*) AS n FROM checkins c JOIN users u ON u.id = c.user_id
     WHERE c.updated > ? AND u.hide_public = 0 GROUP BY u.id ORDER BY n DESC LIMIT 10`).bind(Date.now() - MONTH).all();

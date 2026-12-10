@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { FindFriends } from './FindFriends';
 import { useMe, labelFor, shrinkPhoto } from '../me';
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
@@ -197,7 +198,8 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
           <button className="chip sm" onClick={() => shareProfile(me.user!.id, me.user!.name)}>🔗 {t('Invite friends to follow you')}</button>
           {following.map(([id, name]) => <button key={id} className="chip sm" onClick={() => setOpen(id)}>{name}</button>)}
         </div>
-      ) : <p className="small">{t('Sign in above, then send friends your link to see what each other rates.')}</p>}
+      ) : null}
+      {me.user ? <FindFriends onOpen={setOpen} /> : <p className="small">{t('Sign in above, then send friends your link to see what each other rates.')}</p>}
       {feed.length > 0 && (
         <ul className="friend-feed">
           {feed.slice(0, 8).map((f) => {
@@ -250,7 +252,7 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
   );
 }
 
-interface Profile { id: string; name: string; ratings: { k: string; rating: number; updated: number }[]; following: boolean; followers: number; me: boolean }
+interface Profile { id: string; name: string; handle?: string | null; ratings: { k: string; rating: number; updated: number }[]; following: boolean; followers: number; me: boolean }
 
 export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClose: () => void; onOpenRanked: (id: string) => void }) {
   const me = useMe();
@@ -272,7 +274,7 @@ export function ProfileSheet({ id, onClose, onOpenRanked }: { id: string; onClos
           <>
             <div className="profile-head">
               <span className="acct-avatar lg" aria-hidden="true">{p.name.slice(0, 1).toUpperCase()}</span>
-              <div><h2>{p.name}</h2><small>{t('{n} rated', { n: p.ratings.length })} · {t('{n} followers', { n: p.followers })}</small></div>
+              <div><h2>{p.name}</h2><small>{p.handle ? `@${p.handle} · ` : ''}{t('{n} rated', { n: p.ratings.length })} · {t('{n} followers', { n: p.followers })}</small></div>
             </div>
             {!p.me && (
               <button className={`fc-btn wide ${p.following ? 'ghost' : ''}`} onClick={() => follow(!p.following)}>{p.following ? `✓ ${t('Following')}` : t('Follow')}</button>

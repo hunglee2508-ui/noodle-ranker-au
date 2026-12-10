@@ -33,6 +33,7 @@ const COLUMNS = [
   `ALTER TABLE users ADD COLUMN google_sub TEXT`,
   `ALTER TABLE users ADD COLUMN hide_public INTEGER NOT NULL DEFAULT 0`,
   `ALTER TABLE push_subs ADD COLUMN nightly INTEGER NOT NULL DEFAULT 0`,
+  `ALTER TABLE users ADD COLUMN handle TEXT`,
 ];
 
 let done: Promise<void> | null = null;
@@ -41,6 +42,7 @@ export function ensureSchema(env: Env) {
     await env.DB.batch([...BASE, ...TABLES].map((s) => env.DB.prepare(s)));
     for (const s of COLUMNS) { try { await env.DB.prepare(s).run(); } catch { /* already there */ } }
     try { await env.DB.prepare('CREATE UNIQUE INDEX IF NOT EXISTS users_google ON users(google_sub)').run(); } catch { /* ignore */ }
+    try { await env.DB.prepare('CREATE UNIQUE INDEX IF NOT EXISTS users_handle ON users(handle)').run(); } catch { /* ignore */ }
   })().catch((e) => { done = null; throw e; });
   return done;
 }
