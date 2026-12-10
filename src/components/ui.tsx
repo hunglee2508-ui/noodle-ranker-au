@@ -1,4 +1,4 @@
-import { t } from '../i18n';
+import { t, useLang } from '../i18n';
 import { useEffect, useState } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
@@ -24,8 +24,10 @@ export function Thumb({ src, brand, name, className = '' }: { src: string | null
   const short = brand.replace(/\s*\(.*\)\s*/, '').trim();
   return (
     <div className={`thumb packet ${className}`} style={{ ['--pk' as string]: hueFor(short) }} aria-hidden="true">
+      {/* No photo: a little packet with the brand on it. The name is already printed next to it. */}
+      <span className="pk-bowl">🍜</span>
       <b>{short}</b>
-      {name && <small>{name.replace(/\s*\(.*\)\s*/, '')}</small>}
+      {name && <small className="pk-name">{name.replace(/\s*\(.*\)\s*/, '')}</small>}
     </div>
   );
 }
@@ -39,11 +41,29 @@ export function grade(score: number | null | undefined) {
   return { word: 'Meh', tone: 'meh' };
 }
 
-export function ScoreBadge({ score, size = 'md' }: { score: number | null | undefined; size?: 'sm' | 'md' | 'lg' }) {
+/** Counts from 0 up to `to` over ~0.7s (skipped for reduced motion). */
+export function useCountUp(to: number | null | undefined, run = true) {
+  const [v, setV] = useState(run && to != null ? 0 : to ?? null);
+  useEffect(() => {
+    if (to == null || !run || matchMedia('(prefers-reduced-motion: reduce)').matches) { setV(to ?? null); return; }
+    let raf = 0; const t0 = performance.now();
+    const step = (now: number) => {
+      const k = Math.min(1, (now - t0) / 700);
+      setV(Math.round(to * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [to, run]);
+  return v;
+}
+
+export function ScoreBadge({ score, size = 'md', animate = false }: { score: number | null | undefined; size?: 'sm' | 'md' | 'lg'; animate?: boolean }) {
   const g = grade(score);
+  const shown = useCountUp(score, animate);
   return (
     <span className={`sbadge ${g.tone} ${size}`} title={t('Score {n} out of 100', { n: score ?? '–' })}>
-      <b>{score ?? '–'}</b>
+      <b>{shown ?? '–'}</b>
       <small>{t(g.word)}</small>
     </span>
   );
@@ -65,9 +85,18 @@ export function HeatMeter({ level, compact = false }: { level: number; compact?:
 }
 
 /* ---------- Search hint that rolls through ideas, like the big delivery apps ---------- */
-const HINTS = ['Shin Ramyun', 'Buldak', 'Mi Goreng', 'cheesy ramen', 'tom yum', 'under $1', '짜장면', '红烧牛肉面', 'Mì Hảo Hảo', 'spicy'];
+// Things people might type, in each language (search understands all of them).
+const HINTS_BY_LANG: Record<string, string[]> = {
+  en: ['Shin Ramyun', 'Buldak', 'Mi Goreng', 'cheesy ramen', 'tom yum', 'under $1', 'spicy', 'vegan'],
+  zh: ['辛拉面', '火鸡面', '红烧牛肉面', '印尼捞面', '冬阴功', '芝士拉面', '一块钱以下', '螺蛳粉'],
+  vi: ['Mì Hảo Hảo', 'Shin Ramyun', 'Mì Buldak', 'Mì Goreng', 'tôm chua cay', 'mì phô mai', 'dưới $1', 'cay'],
+  ko: ['신라면', '불닭볶음면', '짜파게티', '미고랭', '똠얌', '치즈 라면', '$1 이하', '매운 라면'],
+  ja: ['辛ラーメン', 'ブルダック', 'カップヌードル', 'ミーゴレン', 'トムヤム', 'チーズラーメン', '$1以下', '激辛'],
+};
 
 export function RollingHint({ lead }: { lead: string }) {
+  const { lang } = useLang();
+  const HINTS = HINTS_BY_LANG[lang] ?? HINTS_BY_LANG.en;
   const [i, setI] = useState(0);
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -79,5 +108,16 @@ export function RollingHint({ lead }: { lead: string }) {
       <span>{lead}</span>
       <span className="roll-word-box"><span key={i} className="roll-word">{HINTS[i]}</span></span>
     </span>
+  );
+}
+
+/** A friendly empty state: a little drawing, one line, and what to do next. */
+export function EmptyState({ art, text, action, onAction }: { art: string; text: string; action?: string; onAction?: () => void }) {
+  return (
+    <div className="empty-state">
+      <span className="es-art" aria-hidden="true">{art}</span>
+      <p>{text}</p>
+      {action && onAction && <button className="chip sm" onClick={onAction}>{action}</button>}
+    </div>
   );
 }

@@ -15,7 +15,7 @@ const mapsUrl = (s: Shop) => `https://www.google.com/maps/search/?api=1&query=${
 function WhereToBuy({ p }: { p: Pick }) {
   const prod = p.key.startsWith('c-') ? products.find((x) => x.id === p.key.slice(2)) : null;
   if (!prod) return null;
-  const offers = [...prod.offers].sort((a, b) => a.price_aud / a.count - b.price_aud / b.count);
+  const offers = [...prod.offers].sort((a, b) => Number(!!a.multi_unknown) - Number(!!b.multi_unknown) || a.price_aud / a.count - b.price_aud / b.count);
   const kind = (prod.origin && KIND_BY_ORIGIN[prod.origin]) || null;
   const stockists = SHOPS.filter((s) => s.kind !== 'Online' && (s.kind === kind || s.kind === 'Pan-Asian')).sort((a, b) => Number(b.kind === kind) - Number(a.kind === kind)).slice(0, 4);
   return (
@@ -25,7 +25,9 @@ function WhereToBuy({ p }: { p: Pick }) {
         {offers.map((o, i) => (
           <li key={o.store + o.count}>
             <span><b>{o.store}</b>{o.count > 1 && <small>{t('{n} for {x}', { n: o.count, x: `$${o.price_aud.toFixed(2)}` })}</small>}{o.on_special && <i className="tag">{t('special')}</i>}{o.in_stock === false && <small className="oos">{t('Out of stock')}</small>}</span>
-            <b className={i === 0 ? 'cheap' : ''}>${(o.price_aud / o.count).toFixed(2)}<small> /{t('pack')}</small></b>
+            {o.multi_unknown
+              ? <b>${o.price_aud.toFixed(2)}<small> {t('multipack, size not listed')}</small></b>
+              : <b className={i === 0 ? 'cheap' : ''}>${(o.price_aud / o.count).toFixed(2)}<small> /{t('pack')}</small></b>}
             {o.url && <a className="wtb-go" href={o.url} target="_blank" rel="noreferrer" aria-label={t('Open {x}', { x: o.store })}>↗</a>}
           </li>
         ))}

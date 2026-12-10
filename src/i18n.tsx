@@ -86,6 +86,9 @@ const zh: Dict = {
   'Search: kang shi fu, buldak, cheese': '搜索：康师傅、火鸡面、芝士', '{x} picks': '{x}推荐',
   Chinese: '中式', Korean: '韩式', Spicy: '辣', Cheesy: '芝士', Japanese: '日式', 'Thai & tom yum': '泰式冬阴功', 'Mi goreng': '印尼炒面', Soupy: '汤面', 'Under $1': '$1 以下',
   // Added: social, cook, push, filters
+    "multipack": "多包装",
+    "multipack, size not listed": "多包装，未注明包数",
+    "Find noodles": "找泡面",
     "Daily streak": "每日连续",
     "day streak": "天连续",
     "days in a row": "天连续打卡",
@@ -722,6 +725,9 @@ const vi: Dict = {
   'Search: kang shi fu, buldak, cheese': 'Tìm: kang shi fu, buldak, phô mai', '{x} picks': 'Gợi ý {x}',
   Chinese: 'Trung Quốc', Korean: 'Hàn Quốc', Spicy: 'Cay', Cheesy: 'Phô mai', Japanese: 'Nhật Bản', 'Thai & tom yum': 'Thái & tom yum', 'Mi goreng': 'Mì xào', Soupy: 'Có nước', 'Under $1': 'Dưới $1',
   // Added: social, cook, push, filters
+    "multipack": "gói lốc",
+    "multipack, size not listed": "gói lốc, không ghi số gói",
+    "Find noodles": "Tìm mì",
     "Daily streak": "Chuỗi hằng ngày",
     "day streak": "ngày liên tiếp",
     "days in a row": "ngày liên tiếp",
@@ -1358,6 +1364,9 @@ const ko: Dict = {
   'Search: kang shi fu, buldak, cheese': '검색: 캉스푸, 불닭, 치즈', '{x} picks': '{x} 추천',
   Chinese: '중국', Korean: '한국', Spicy: '매운맛', Cheesy: '치즈', Japanese: '일본', 'Thai & tom yum': '태국 똠얌', 'Mi goreng': '미고렝', Soupy: '국물', 'Under $1': '$1 이하',
   // Added: social, cook, push, filters
+    "multipack": "묶음",
+    "multipack, size not listed": "묶음, 개수 표시 없음",
+    "Find noodles": "라면 찾기",
     "Daily streak": "매일 연속 기록",
     "day streak": "일 연속",
     "days in a row": "일 연속",

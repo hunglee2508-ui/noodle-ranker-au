@@ -238,6 +238,7 @@ export function ActionBar({ p }: { p: Pick }) {
       <div className="ate-row">
         <button className="ate-btn" onClick={() => { navigator.vibrate?.([8, 40, 8]); me.ate(p.key, p.price ?? null); setAteFlash(true); window.setTimeout(() => setAteFlash(false), 1600); }}>
           {ateFlash ? `🔥 ${t('Logged!')}` : `🍜 ${t('Ate one')}`}
+          {ateFlash && <span className="hearts flames" aria-hidden="true">{[0, 1, 2, 3, 4, 5].map((i) => <i key={i} style={{ ['--a' as string]: `${i * 60 - 150}deg` }}>🔥</i>)}</span>}
         </button>
         <span className="pantry" aria-label={t('Packs at home')}>
           <small>🏠 {t('In pantry')}</small>

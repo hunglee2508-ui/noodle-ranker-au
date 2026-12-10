@@ -10,7 +10,7 @@ import type { ScoredNoodle } from '../types';
 import { useMe, resolvePick, offersFor, badgesFor } from '../me';
 import type { Pick } from '../picks';
 import { RecipeSheet } from './FlashCard';
-import { Thumb } from './ui';
+import { Thumb, EmptyState } from './ui';
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 
@@ -26,7 +26,7 @@ function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (
 
 const MY_STORE_OPTIONS = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall', 'Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian Pantry'];
 
-export default function MeView({ scored, specialIds, onOpenRanked, look, setLook }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; look: 'auto' | 'light' | 'dark'; setLook: (l: 'auto' | 'light' | 'dark') => void }) {
+export default function MeView({ scored, specialIds, onOpenRanked, look, setLook, onBrowse }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; onBrowse?: () => void; look: 'auto' | 'light' | 'dark'; setLook: (l: 'auto' | 'light' | 'dark') => void }) {
   const { lang, setLang } = useLang();
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
@@ -160,7 +160,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
                 right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('special')}</i>}</>} />
             ))}
           </ul>
-        ) : <p className="small">{t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")}</p>}
+        ) : <EmptyState art="💛🍜" text={t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")} action={t('Find noodles')} onAction={onBrowse} />}
       </section>
 
       <section>
@@ -190,7 +190,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
               <button className="chip" onClick={me.clearList}>{t('Clear list')}</button>
             </div>
           </>
-        ) : <p className="small">{t('Tap "Add to list" on any noodle. The app works out the cheapest store for the lot.')}</p>}
+        ) : <EmptyState art="🛒" text={t('Tap "Add to list" on any noodle. The app works out the cheapest store for the lot.')} action={t('Find noodles')} onAction={onBrowse} />}
       </section>
 
       <section>
@@ -225,7 +225,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
               );
             })}
           </ul>
-        ) : <p className="small">{t('Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.')}</p>}
+        ) : <EmptyState art="⭐🥢" text={t('Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.')} />}
       </section>
 
       <p className="small">{t('Saved on this phone only.')}</p>

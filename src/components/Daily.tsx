@@ -72,9 +72,26 @@ function useDle(scored: ScoredNoodle[]) {
   return { day, answer, pool, st, stats, won, done, guess };
 }
 
+/** A burst of falling confetti over the whole screen, then gone. */
+export function Confetti() {
+  const colours = ['#D7261E', '#FFD23F', '#1B1A55', '#1E8E4E', '#E86A10', '#fff'];
+  return (
+    <div className="confetti-layer" aria-hidden="true">
+      {Array.from({ length: 40 }, (_, i) => (
+        <i key={i} style={{ left: `${(i * 37) % 100}%`, background: colours[i % colours.length], animationDuration: `${1.4 + ((i * 13) % 10) / 10}s`, animationDelay: `${(i % 8) * 0.04}s` }} />
+      ))}
+    </div>
+  );
+}
+
 function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
   const g = useDle(scored);
   const [q, setQ] = useState('');
+  const [party, setParty] = useState(false);
+  const guessAndCheer = (id: string) => {
+    g.guess(id);
+    if (id === g.answer?.id) { setParty(true); window.setTimeout(() => setParty(false), 2800); }
+  };
   const a = g.answer;
   if (!a) return <p className="small">{t('Loading…')}</p>;
   const byId = new Map(scored.map((n) => [n.id, n]));
@@ -96,7 +113,8 @@ function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRan
     <>
       <h2>🎯 Noodle-dle <small className="dle-num">#{dayNumber(g.day)}</small></h2>
       <p className="small">{t('Guess today\'s noodle in 6 tries. Each wrong guess unlocks a clue and un-blurs the pack.')}</p>
-      <div className="dle-photo"><img src={photoOf[a.id]} alt="" style={{ filter: `blur(${blur}px)` }} /></div>
+      {party && <Confetti />}
+      <div className={`dle-photo ${g.done ? 'reveal' : ''}`}><img src={photoOf[a.id]} alt="" style={{ filter: `blur(${blur}px)` }} /></div>
       <ul className="dle-clues">{clues.slice(0, shown).map((c) => <li key={c}>{c}</li>)}</ul>
       {g.st.guesses.length > 0 && (
         <ul className="dle-guesses">
@@ -118,7 +136,7 @@ function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRan
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('Type a noodle or brand…')} aria-label={t('Your guess')} />
           {sugg.length > 0 && (
             <ul className="dle-sugg">{sugg.map((n) => (
-              <li key={n.id}><button onClick={() => { g.guess(n.id); setQ(''); }}>{cleanBrand(n.brand)} <b>{clean(n.name)}</b></button></li>
+              <li key={n.id}><button onClick={() => { guessAndCheer(n.id); setQ(''); }}>{cleanBrand(n.brand)} <b>{clean(n.name)}</b></button></li>
             ))}</ul>
           )}
           <small className="acct-hint">{t('{n} of {m} guesses left', { n: MAX - g.st.guesses.length, m: MAX })}</small>

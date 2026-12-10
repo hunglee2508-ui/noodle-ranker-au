@@ -9,7 +9,7 @@ import type { LoggedPrice } from './prices';
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
 /** One noodle eaten (diary), with the price per pack paid if known. */
 export interface Ate { key: string; at: string; price?: number | null }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean; qty: Record<string, number>; got: string[] }
+interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean; qty: Record<string, number>; got: string[]; streak?: { last: string | null; count: number; best: number; days: string[] } | null }
 const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [], diary: [], pantry: {}, nightly: false, qty: {}, got: [] };
 const KEY = 'noodle-ranker-me-v1';
 
@@ -25,6 +25,7 @@ interface MeApi extends MeData {
   clearList: () => void;
   setQty: (k: string, n: number) => void;
   toggleGot: (k: string) => void;
+  setStreak: (s: MeData['streak']) => void;
   checkin: (c: Checkin) => void;
   removeCheckin: (k: string, date: string) => void;
   logPrice: (p: LoggedPrice) => void;
@@ -67,6 +68,7 @@ function merge(a: MeData, b: MeData): MeData {
     pantry: { ...(a.pantry ?? {}), ...(b.pantry ?? {}) },
     qty: { ...(a.qty ?? {}), ...(b.qty ?? {}) },
     got: [],
+    streak: !a.streak?.last ? b.streak : !b.streak?.last ? a.streak : (a.streak.last > b.streak.last || (a.streak.last === b.streak.last && a.streak.count >= b.streak.count) ? a.streak : b.streak),
     compare: a.compare,
   };
 }
@@ -147,6 +149,7 @@ export function MeProvider({ children }: { children: ReactNode }) {
       if (n <= 0) { const { [k]: _gone, ...rest } = d.qty ?? {}; void _gone; return { ...d, list: d.list.filter((x) => x !== k), qty: rest, got: (d.got ?? []).filter((x) => x !== k) }; }
       return { ...d, list: d.list.includes(k) ? d.list : [...d.list, k], qty: { ...(d.qty ?? {}), [k]: Math.min(99, n) } };
     }),
+    setStreak: (st) => setData((d) => ({ ...d, streak: st })),
     toggleGot: (k) => setData((d) => ({ ...d, got: (d.got ?? []).includes(k) ? (d.got ?? []).filter((x) => x !== k) : [...(d.got ?? []), k] })),
     checkin: (c) => {
       setData((d) => ({ ...d, tried: [c, ...d.tried] }));
@@ -201,7 +204,7 @@ export function resolvePick(key: string, scored: ScoredNoodle[]): Pick | null {
 export function offersFor(key: string, scored: ScoredNoodle[]): { store: string; perPack: number }[] {
   const best = new Map<string, number>();
   const add = (store: string, per: number) => { if (per > 0 && (!best.has(store) || per < best.get(store)!)) best.set(store, per); };
-  const fromProduct = (p: Product) => p.offers.filter((o) => o.in_stock !== false).forEach((o) => add(o.store, o.price_aud / o.count));
+  const fromProduct = (p: Product) => p.offers.filter((o) => o.in_stock !== false && !o.multi_unknown).forEach((o) => add(o.store, o.price_aud / o.count));
   if (key.startsWith('r-')) {
     const id = key.slice(2);
     const n = scored.find((x) => x.id === id);

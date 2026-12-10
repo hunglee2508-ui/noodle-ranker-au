@@ -4,7 +4,7 @@ import { useMe, labelFor } from '../me';
 import { priceBoard } from '../prices';
 import { weekId } from '../week';
 import type { ScoredNoodle } from '../types';
-import { Thumb } from './ui';
+import { Thumb, EmptyState } from './ui';
 import photosData from '../data/photos.json';
 
 const photoOf = photosData as Record<string, string>;
@@ -39,7 +39,7 @@ export function DiaryCard({ scored, onOpenRanked }: { scored: ScoredNoodle[]; on
     return (
       <section className="diary">
         <h2 className="home-title">🔥 {t('Noodle diary')}</h2>
-        <p className="small">{t('Tap "Ate one" on any noodle to log it. Keep a weekly streak and see what you spent.')}</p>
+        <EmptyState art="📔🔥" text={t('Tap "Ate one" on any noodle to log it. Keep a weekly streak and see what you spent.')} />
       </section>
     );
   }

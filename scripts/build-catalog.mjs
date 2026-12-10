@@ -93,6 +93,12 @@ for (const f of files) {
   }
 }
 
+// Some shops list a multipack as one item without saying how many are in it ($10.99 for "one" packet).
+// Flag those so per-pack prices and "cheapest" ignore them; the listing still shows with its total price.
+for (const p of byKey.values()) for (const o of p.offers) {
+  if (o.count === 1 && p.format === 'packet' && o.price_aud > 4.5) o.multi_unknown = true; else delete o.multi_unknown;
+}
+
 const out = [...byKey.values()].sort((a, b) => a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name));
 writeFileSync(join(root, 'src/data/catalog.json'), JSON.stringify(out, null, 1) + '\n');
 

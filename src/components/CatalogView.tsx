@@ -8,7 +8,7 @@ import CardDeck from './CardDeck';
 import FlashCard, { RecipeSheet } from './FlashCard';
 import { pickFromProduct, type Pick } from '../picks';
 
-export interface Offer { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock?: boolean }
+export interface Offer { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock?: boolean; multi_unknown?: boolean }
 export interface Product {
   id: string; brand: string; name: string; flavour: string | null; origin: string | null;
   format: string; net_weight_g: number | null; image: string | null; offers: Offer[]; ranked_id: string | null;
@@ -33,10 +33,11 @@ const ALSO_KNOWN: Record<string, string> = {
 const perPack = (o: Offer) => o.price_aud / o.count;
 const inStock = (o: Offer) => o.in_stock !== false;
 // Asian Pantry titles often don't say the pack size, so a price there may be for a multipack.
-const packLabel = (o: Offer) => (o.count > 1 || o.store !== 'Asian Pantry' ? t('/pack') : t('listing'));
+const packLabel = (o: Offer) => (o.multi_unknown ? t('multipack') : o.count > 1 || o.store !== 'Asian Pantry' ? t('/pack') : t('listing'));
 /** Cheapest per pack, preferring listings that are in stock. */
 const best = (p: Product) => {
-  const pool = p.offers.some(inStock) ? p.offers.filter(inStock) : p.offers;
+  const known = p.offers.some((o) => !o.multi_unknown) ? p.offers.filter((o) => !o.multi_unknown) : p.offers;
+  const pool = known.some(inStock) ? known.filter(inStock) : known;
   return pool.reduce((a, b) => (perPack(b) < perPack(a) ? b : a));
 };
 

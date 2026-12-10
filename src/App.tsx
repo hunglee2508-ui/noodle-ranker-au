@@ -27,7 +27,8 @@ const ScanSheet = lazy(() => import('./components/ScanSheet'));
 import ReelsFeed from './components/ReelsFeed';
 import { RecipeSheet } from './components/FlashCard';
 import { CartBar } from './components/Cart';
-import { StreakPopup, recordOpen } from './components/Streak';
+import { useMe } from './me';
+import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak } from './components/Streak';
 import { products, type Pick } from './picks';
 import { storeName } from './stores';
 import { MOODS } from './moods';
@@ -78,6 +79,15 @@ export default function App() {
   const welcomeSeen = (() => { try { return !!localStorage.getItem('noodle-welcome-seen'); } catch { return true; } })();
   // Count today's visit; on the first open of the day show the streak (not over a shared link or the first-run welcome).
   const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink ? r.s : null; });
+  // Keep the streak in the account too, so it follows you to a new phone.
+  const meForStreak = useMe();
+  useEffect(() => {
+    const b = betterStreak(readStreak(), meForStreak.streak);
+    if (!b) return;
+    writeStreak(b);
+    if (JSON.stringify(b) !== JSON.stringify(meForStreak.streak)) meForStreak.setStreak(b);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [meForStreak.streak, meForStreak.user?.id]);
   const [sharedList, setSharedList] = useState<string | null>(deep.list);
   const [profile, setProfile] = useState<string | null>(deep.user);
   useReveal(appRef);
@@ -293,7 +303,7 @@ export default function App() {
           </>
         )}
 
-        {view === 'me' && <MeView scored={scored} specialIds={specialIds} onOpenRanked={openRanked} look={look} setLook={setLook} />}
+        {view === 'me' && <MeView scored={scored} specialIds={specialIds} onOpenRanked={openRanked} look={look} setLook={setLook} onBrowse={() => go('explore')} />}
 
         {view === 'noodles' && (
           <>

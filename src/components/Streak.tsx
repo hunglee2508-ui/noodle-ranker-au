@@ -3,16 +3,26 @@ import { t } from '../i18n';
 import { dayId } from '../daily';
 
 const KEY = 'noodle-open-streak-v1';
-interface Streak { last: string | null; count: number; best: number; days: string[] }
+export interface Streak { last: string | null; count: number; best: number; days: string[] }
 
-const read = (): Streak => { try { return { last: null, count: 0, best: 0, days: [], ...JSON.parse(localStorage.getItem(KEY) ?? '{}') }; } catch { return { last: null, count: 0, best: 0, days: [] }; } };
+export const readStreak = (): Streak => { try { return { last: null, count: 0, best: 0, days: [], ...JSON.parse(localStorage.getItem(KEY) ?? '{}') }; } catch { return { last: null, count: 0, best: 0, days: [] }; } };
+
+export const writeStreak = (s: Streak) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* private mode */ } };
+
+/** Of two copies (this phone, the account), keep the most recent; on the same day, the longer run. */
+export function betterStreak(a: Streak | null | undefined, b: Streak | null | undefined): Streak | null {
+  if (!a?.last) return b?.last ? b : null;
+  if (!b?.last) return a;
+  const win = a.last > b.last || (a.last === b.last && a.count >= b.count) ? a : b;
+  return { ...win, best: Math.max(a.best, b.best, win.count), days: [...new Set([...a.days, ...b.days])].sort().slice(-14) };
+}
 
 /**
  * Record today's visit once. Returns the streak and whether this is the first open today
  * (so the popup shows once a day, not on every reload).
  */
 export function recordOpen(): { s: Streak; firstToday: boolean } {
-  const s = read();
+  const s = readStreak();
   const today = dayId();
   if (s.last === today) return { s, firstToday: false };
   const yesterday = dayId(Date.now() - 86400_000);

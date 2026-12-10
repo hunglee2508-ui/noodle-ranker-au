@@ -74,7 +74,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         <ActionBar p={pickFromRanked(n)} />
 
         <div className="kpis">
-          <div><ScoreBadge score={n.scores.overall} size="lg" /><span>{t('Overall')}</span></div>
+          <div><ScoreBadge score={n.scores.overall} size="lg" animate /><span>{t('Overall')}</span></div>
           <div><b className={n.taste_rating == null ? 'kpi-none' : ''}>{n.taste_rating != null ? `${n.taste_rating}/5` : t('No review yet')}</b><span>{n.taste_from_community ? t('Taste · {n} people', { n: n.taste_from_community }) : t('Taste')}</span></div>
           <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>{t('Per pack')}</span></div>
           <div><b>{n.scores.health ?? '–'}</b><span>{t('Health')}</span></div>
@@ -82,7 +82,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         <div className="breakdown">
           {([['Taste', n.scores.taste], ['Value', n.scores.value], ['Health', n.scores.health]] as const).map(([l, v]) => (
-            <div key={l} className="bk"><span>{t(l)}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ width: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
+            <div key={l} className="bk"><span>{t(l)}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ ['--w' as string]: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
           ))}
         </div>
 

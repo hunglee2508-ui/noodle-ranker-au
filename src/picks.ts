@@ -26,7 +26,8 @@ export interface Pick {
 }
 
 const perPack = (p: Product) => {
-  const pool = p.offers.some((o) => o.in_stock !== false) ? p.offers.filter((o) => o.in_stock !== false) : p.offers;
+  const known = p.offers.some((o) => !o.multi_unknown) ? p.offers.filter((o) => !o.multi_unknown) : p.offers;
+  const pool = known.some((o) => o.in_stock !== false) ? known.filter((o) => o.in_stock !== false) : known;
   return pool.reduce((a, b) => (b.price_aud / b.count < a.price_aud / a.count ? b : a));
 };
 
@@ -56,7 +57,8 @@ export function pickFromProduct(p: Product): Pick {
     brand: r?.brand ?? p.brand,
     name: r?.name ?? p.name,
     image: p.image,
-    price: o.price_aud / o.count,
+    // A multipack with no stated size has no honest per-pack price.
+    price: o.multi_unknown ? null : o.price_aud / o.count,
     store: o.store,
     score: null,
     taste: null,

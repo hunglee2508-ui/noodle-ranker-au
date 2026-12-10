@@ -7,6 +7,9 @@ import { LangProvider, useLang } from './i18n';
 /** Remount the app when the language changes so every label updates. */
 function Root() { const { lang } = useLang(); return <App key={lang} />; }
 import './styles.css';
+import { installSheetSwipe } from './gestures';
+
+installSheetSwipe();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
