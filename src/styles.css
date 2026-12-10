@@ -1185,7 +1185,7 @@ html[data-theme] .hero.slim { background-size: 220px auto; }
 .thumb.packet > small { font-weight: 800; }
 
 /* Country/mood themes: colour the header and accents only; the page itself stays
-   yellow (light) or navy (dark), so switching tabs never feels like a different app. */
+   cream (light) or navy (dark), so switching tabs never feels like a different app. */
 html[data-theme] { --bg: #FBF3E4 !important; --on-bg: #1B1A55 !important; background: #FBF3E4 !important; background-image: none !important; }
 html[data-theme][data-dark] { --bg: #12113A !important; --on-bg: #F1EFFF !important; background: #12113A !important; }
 html[data-theme] body { background: transparent; }
