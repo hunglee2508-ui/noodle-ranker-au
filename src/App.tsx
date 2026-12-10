@@ -1,4 +1,5 @@
 import { t } from './i18n';
+import { haptic } from './haptics';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { useReveal, usePullToRefresh } from './motion';
@@ -163,7 +164,7 @@ export default function App() {
 
   // Tapping the tab you're already on glides back to the top, like Instagram.
   const go = (v: View, s?: Sub) => {
-    navigator.vibrate?.(8);
+    haptic(8);
     if (v === view && (!s || s === sub)) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
     setView(v); if (s) setSub(s); window.scrollTo({ top: 0 });
   };

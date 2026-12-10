@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { haptic } from '../haptics';
 import qrcode from 'qrcode-generator';
 import { t } from '../i18n';
 import { useMe } from '../me';
@@ -47,7 +48,7 @@ function ScanQrSheet({ onClose, onFound }: { onClose: () => void; onFound: (id: 
     let controls: { stop: () => void } | null = null;
     const got = (text: string) => {
       const id = profileFrom(text);
-      if (id) { stop = true; controls?.stop(); navigator.vibrate?.([10, 40, 10]); found.current(id); }
+      if (id) { stop = true; controls?.stop(); haptic([10, 40, 10]); found.current(id); }
       else setStatus(t("That QR isn't a Noodle Ranker profile. Try your friend's code from Me › Friends."));
     };
     (async () => {
@@ -135,12 +136,12 @@ export function FindFriends({ onOpen }: { onOpen: (id: string) => void }) {
   const save = async () => {
     setMsg(null);
     const r = await call<{ handle: string }>('/api/people', { method: 'POST', body: JSON.stringify({ handle: draft }) });
-    if (r.ok) { setHandle(r.data.handle); setEditing(false); navigator.vibrate?.(8); } else setMsg(r.data.error ? t(r.data.error) : t('Could not save. Try again.'));
+    if (r.ok) { setHandle(r.data.handle); setEditing(false); haptic(8); } else setMsg(r.data.error ? t(r.data.error) : t('Could not save. Try again.'));
   };
   const follow = async (p: Person) => {
     const on = !p.following;
     setPeople((list) => list && list.map((x) => (x.id === p.id ? { ...x, following: on ? 1 : null } : x)));
-    navigator.vibrate?.(8);
+    haptic(8);
     await call('/api/social', { method: 'POST', body: JSON.stringify({ id: p.id, follow: on }) });
   };
 

@@ -1,4 +1,5 @@
 import { Tip } from './Tip';
+import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
 import { useState } from 'react';
 import type { Pick } from '../picks';
@@ -222,22 +223,22 @@ export function ActionBar({ p }: { p: Pick }) {
   return (
     <div className="actions">
       <button className={`fav-btn ${me.isFav(p.key) ? 'on' : ''} ${burst ? 'burst' : ''}`} aria-pressed={me.isFav(p.key)}
-        onClick={() => { if (!me.isFav(p.key)) { setBurst(true); play('pop'); navigator.vibrate?.([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
+        onClick={() => { if (!me.isFav(p.key)) { setBurst(true); play('pop'); haptic([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
         {burst && <span className="hearts" aria-hidden="true">{Array.from({ length: 8 }, (_, i) => <i key={i} style={{ ['--a' as string]: `${i * 45}deg` }}>♥</i>)}</span>}
         {me.isFav(p.key) ? `♥ ${t('Saved')}` : `♡ ${t('Save')}`}
       </button>
-      <button onClick={() => { navigator.vibrate?.(8); setChecking(true); }}>{triedCount ? `✓ ${t('Tried it')} ×${triedCount}` : `✓ ${t('Tried it')}`}</button>
+      <button onClick={() => { haptic(8); setChecking(true); }}>{triedCount ? `✓ ${t('Tried it')} ×${triedCount}` : `✓ ${t('Tried it')}`}</button>
       <button className={me.inList(p.key) ? 'on' : ''} onClick={() => me.toggleList(p.key)} aria-pressed={me.inList(p.key)}>
         {me.inList(p.key) ? `🛒 ${t('On list')}` : `🛒 ${t('Add to list')}`}
       </button>
       <button disabled={sharing} onClick={async () => { setSharing(true); try { await shareNoodle(p); } finally { setSharing(false); } }}>
         {sharing ? '…' : `↗ ${t('Share')}`}
       </button>
-      <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => { navigator.vibrate?.(8); me.toggleCompare(p.key); }} aria-pressed={me.compare.includes(p.key)}>
+      <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => { haptic(8); me.toggleCompare(p.key); }} aria-pressed={me.compare.includes(p.key)}>
         {me.compare.includes(p.key) ? `⚖️ ${t('In compare')}` : me.compare.length === 1 ? `⚖️ ${t('Compare with the other one')}` : `⚖️ ${t('Compare')}`}
       </button>
       <div className="ate-row">
-        <button className="ate-btn" onClick={() => { navigator.vibrate?.([8, 40, 8]); me.ate(p.key, p.price ?? null); play('slurp'); setAteFlash(true); window.setTimeout(() => setAteFlash(false), 1600); }}>
+        <button className="ate-btn" onClick={() => { haptic([8, 40, 8]); me.ate(p.key, p.price ?? null); play('slurp'); setAteFlash(true); window.setTimeout(() => setAteFlash(false), 1600); }}>
           {ateFlash ? `🔥 ${t('Logged!')}` : `🍜 ${t('Ate one')}`}
           {ateFlash && <span className="hearts flames" aria-hidden="true">{[0, 1, 2, 3, 4, 5].map((i) => <i key={i} style={{ ['--a' as string]: `${i * 60 - 150}deg` }}>🔥</i>)}</span>}
         </button>

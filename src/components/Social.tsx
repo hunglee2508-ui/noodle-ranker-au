@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { haptic } from '../haptics';
 import { FindFriends } from './FindFriends';
 import { useMe, labelFor, shrinkPhoto } from '../me';
 import { t } from '../i18n';
@@ -147,7 +148,7 @@ export function WeekVote({ scored, onOpenRanked, vote }: { scored: ScoredNoodle[
             <div key={n.id} className={`vote-opt ${vote.v?.mine === k ? 'mine' : ''}`}>
               <button className="vote-pick" onClick={async () => {
                 if (!me.user) { setNeedLogin(true); return; }
-                navigator.vibrate?.(10); await vote.vote(k);
+                haptic(10); await vote.vote(k);
               }}>
                 <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="vote-img" />
                 <span className="vote-name"><small>{n.brand.replace(/\s*\(.*\)/, '')}</small>{n.name.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '')}</span>
@@ -184,7 +185,7 @@ export function FriendsSection({ onOpenRanked }: { onOpenRanked: (id: string) =>
   useEffect(() => { call<{ top: Taster[]; friends: FriendRow[]; crew?: CrewRow[]; me?: string | null }>('/api/social').then((r) => r.ok && setData(r.data)); }, [me.user?.id]);
   const react = async (f: FriendRow, emoji: string) => {
     const next = f.mine === emoji ? null : emoji;
-    navigator.vibrate?.(8);
+    haptic(8);
     setData((d) => d && { ...d, friends: d.friends.map((x) => (x.id === f.id && x.k === f.k ? { ...x, mine: next, reacts: (x.reacts ?? '').replace(f.mine ?? '\u0000', '') + (next ?? '') } : x)) });
     await call('/api/react', { method: 'POST', body: JSON.stringify({ owner: f.id, key: f.k, emoji: next }) });
   };

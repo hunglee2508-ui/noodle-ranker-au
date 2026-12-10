@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
 import { useMe } from '../me';
 import { dayId, dayNumber, dailyPick } from '../daily';
@@ -68,7 +69,7 @@ function useDle(scored: ScoredNoodle[]) {
       const streak = nowWon ? (stats.last === yesterday ? stats.streak + 1 : 1) : 0;
       const s2 = { played: stats.played + 1, won: stats.won + (nowWon ? 1 : 0), streak, best: Math.max(stats.best, streak), last: nowWon ? day : stats.last };
       setStats(s2); write(DLE_STATS, s2);
-      navigator.vibrate?.(nowWon ? [20, 60, 20, 60, 40] : 30);
+      haptic(nowWon ? [20, 60, 20, 60, 40] : 30);
     }
   };
   return { day, answer, pool, st, stats, won, done, guess };
@@ -176,7 +177,7 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
   const [f, setF] = useState<Face | null>(null);
   useEffect(() => { fetch(`/api/faceoff?device=${deviceId()}`, { credentials: 'same-origin' }).then((r) => r.json()).then(setF).catch(() => {}); }, []);
   const vote = async (id: string) => {
-    navigator.vibrate?.(12); play('pop');
+    haptic(12); play('pop');
     const r = await fetch('/api/faceoff', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key: `r-${id}`, device: deviceId() }) }).then((x) => x.json()).catch(() => null);
     if (r?.counts) setF((s) => ({ ...(s ?? { day, winners: [] }), counts: r.counts, mine: r.mine }));
   };
@@ -233,7 +234,7 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
     const right = Math.abs(a - b) < 0.005 || (higher ? b > a : b < a);
     setReveal(right);
     play(right ? 'ding' : 'nope');
-    navigator.vibrate?.(right ? 10 : [30, 40, 30]);
+    haptic(right ? 10 : [30, 40, 30]);
     window.setTimeout(() => {
       if (right) {
         const s = score + 1; setScore(s);

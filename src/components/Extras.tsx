@@ -1,4 +1,5 @@
 import { t } from '../i18n';
+import { haptic } from '../haptics';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { syncWatch } from '../push';
@@ -27,7 +28,7 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
     if (!fresh) return;
     try { localStorage.setItem(SEEN, JSON.stringify(ids)); } catch { /* ignore */ }
     setShow({ emoji: fresh.emoji, name: fresh.name });
-    navigator.vibrate?.(60);
+    haptic(60);
     const timer = window.setTimeout(() => setShow(null), 3200);
     return () => window.clearTimeout(timer);
   }, [got]);

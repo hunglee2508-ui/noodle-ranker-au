@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { haptic } from '../haptics';
 import { t } from '../i18n';
 import { useMe, resolvePick } from '../me';
 import { play } from '../sound';
@@ -21,7 +22,7 @@ export function Peek({ scored, onOpenRanked, onOpenPick }: { scored: ScoredNoodl
   if (!p) return null;
   const n = p.rankedId ? scored.find((x) => x.id === p.rankedId) : null;
   const close = () => setKey(null);
-  const did = (msg: string) => { setFlash(msg); navigator.vibrate?.(10); window.setTimeout(() => { setFlash(null); close(); }, 650); };
+  const did = (msg: string) => { setFlash(msg); haptic(10); window.setTimeout(() => { setFlash(null); close(); }, 650); };
   return (
     <div className="peek-back" onClick={close}>
       <div className="peek" role="dialog" aria-label={p.name} onClick={(e) => e.stopPropagation()}>

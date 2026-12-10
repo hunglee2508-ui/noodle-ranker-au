@@ -1,4 +1,5 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import { haptic } from '../haptics';
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 
@@ -29,7 +30,7 @@ function stopTimer() {
 
 /** Beep, buzz and (if allowed) a notification: noodles are ready. */
 function ding(label: string) {
-  navigator.vibrate?.([200, 100, 200, 100, 400]);
+  haptic([200, 100, 200, 100, 400]);
   try {
     const ctx = new AudioContext();
     [0, 0.25, 0.5].forEach((at) => {
@@ -107,7 +108,7 @@ export function CookCard({ n }: { n: ScoredNoodle }) {
       {c.minutes != null && (
         mine
           ? <button className="fc-btn wide ghost" onClick={stopTimer}>{t('Stop timer')}</button>
-          : <button className="fc-btn wide" onClick={() => { navigator.vibrate?.(10); startTimer(label, Math.round(c.minutes! * 60)); }}>⏱ {t('Start {m} min timer', { m: c.minutes })}</button>
+          : <button className="fc-btn wide" onClick={() => { haptic(10); startTimer(label, Math.round(c.minutes! * 60)); }}>⏱ {t('Start {m} min timer', { m: c.minutes })}</button>
       )}
       {c.water_ml != null && <small className="acct-hint">{t('Pack instructions. Water amounts can differ a little between countries.')}</small>}
     </section>

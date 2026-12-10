@@ -1,3 +1,4 @@
+import { haptic } from './haptics';
 /**
  * Swipe down to close any bottom sheet, like iOS.
  * Works for every `.sheet` inside a `.sheet-backdrop`: dragging down from the top of the sheet
@@ -50,7 +51,7 @@ export function installSheetSwipe() {
     if (dy > Math.min(160, s.offsetHeight * 0.28) || fast) {
       s.style.transition = 'transform .2s ease-in';
       s.style.transform = `translateY(${s.offsetHeight}px)`;
-      navigator.vibrate?.(6);
+      haptic(6);
       window.setTimeout(() => back.dispatchEvent(new MouseEvent('click', { bubbles: true })), 170);
     } else {
       back.style.backgroundColor = '';
@@ -148,7 +149,7 @@ export function installPeek() {
     sx = e.clientX; sy = e.clientY;
     timer = window.setTimeout(() => {
       fired = true;
-      navigator.vibrate?.(15);
+      haptic(15);
       el.classList.add('peeking'); window.setTimeout(() => el.classList.remove('peeking'), 300);
       window.dispatchEvent(new CustomEvent('noodle-peek', { detail: el.dataset.peek }));
     }, 430);
@@ -156,6 +157,6 @@ export function installPeek() {
   document.addEventListener('pointermove', (e) => { if (timer && Math.hypot(e.clientX - sx, e.clientY - sy) > 10) cancel(); }, { passive: true });
   document.addEventListener('pointerup', cancel, { passive: true });
   document.addEventListener('pointercancel', cancel, { passive: true });
-  document.addEventListener('click', (e) => { if (fired) { e.stopPropagation(); e.preventDefault(); fired = false; } }, true);
+  document.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest?.('[data-haptic], #haptic-switch')) return; if (fired) { e.stopPropagation(); e.preventDefault(); fired = false; } }, true);
   document.addEventListener('contextmenu', (e) => { if ((e.target as HTMLElement).closest('[data-peek]')) e.preventDefault(); });
 }

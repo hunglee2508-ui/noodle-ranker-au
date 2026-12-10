@@ -1,4 +1,5 @@
 import { t } from '../i18n';
+import { haptic } from '../haptics';
 import { dayId } from '../daily';
 import { Mascot } from './Mascot';
 import { play } from '../sound';
@@ -59,7 +60,7 @@ export function StreakChip({ className = '' }: { className?: string }) {
   const s = currentStreak();
   return (
     <button className={`streak-chip ${s.count >= 3 ? 'hot' : ''} ${className}`} aria-label={t('{n}-day streak', { n: s.count })}
-      onClick={() => { navigator.vibrate?.(8); window.dispatchEvent(new Event('noodle-show-streak')); }}>
+      onClick={() => { haptic(8); window.dispatchEvent(new Event('noodle-show-streak')); }}>
       <span className="sc-flame" aria-hidden="true">🔥</span><b>{s.count}</b>
     </button>
   );

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { haptic } from '../haptics';
 import { t } from '../i18n';
 import { useMe } from '../me';
 import { play } from '../sound';
@@ -18,7 +19,7 @@ export function TastePicker({ onDone, compact = false }: { onDone: () => void; c
   const me = useMe();
   const [countries, setCountries] = useState<string[]>(me.taste?.countries ?? []);
   const [spice, setSpice] = useState(me.taste?.spice ?? 2);
-  const toggle = (c: string) => { play('tick'); navigator.vibrate?.(6); setCountries((x) => (x.includes(c) ? x.filter((y) => y !== c) : [...x, c])); };
+  const toggle = (c: string) => { play('tick'); haptic(6); setCountries((x) => (x.includes(c) ? x.filter((y) => y !== c) : [...x, c])); };
   return (
     <div className={`taste ${compact ? 'compact' : ''}`}>
       <p className="taste-q">{t('Which noodles do you love?')} <small>{t('Pick any')}</small></p>
@@ -29,7 +30,7 @@ export function TastePicker({ onDone, compact = false }: { onDone: () => void; c
       </div>
       <p className="taste-q">{t('How spicy?')} <b className="taste-heat">{'🌶️'.repeat(Math.max(1, spice))} {t(HEAT_LABELS[spice])}</b></p>
       <input className="taste-range" type="range" min={0} max={5} step={1} value={spice} aria-label={t('How spicy?')}
-        onChange={(e) => { setSpice(Number(e.target.value)); play('tick'); navigator.vibrate?.(4); }} />
+        onChange={(e) => { setSpice(Number(e.target.value)); play('tick'); haptic(4); }} />
       <button className="fc-btn" onClick={() => { me.setTaste({ countries, spice }); play('ding'); onDone(); }}>{t('Show my picks')}</button>
     </div>
   );

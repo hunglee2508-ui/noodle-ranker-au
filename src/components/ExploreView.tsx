@@ -7,8 +7,6 @@ import { recommend, products, pickFromProduct, pickFromRanked, type Pick } from 
 import CardDeck from './CardDeck';
 import FlashCard, { RecipeSheet } from './FlashCard';
 import ReelsFeed from './ReelsFeed';
-import { useMe } from '../me';
-import { play } from '../sound';
 
 // Words in a search that map to a reels tag.
 const SEARCH_TAGS: [RegExp, string][] = [
@@ -30,7 +28,6 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
 }) {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<Pick | null>(null);
-  const me = useMe();
   // Ranked noodles open straight into the full page (scores, prices, nutrition, recipe).
   const openPick = (p: Pick) => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p));
   const mood = moodById(moodId);
@@ -70,12 +67,8 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
         <span>{q ? t('Swipe for more') : t(mood.blurb)}</span>
       </div>
       {picks.length ? (<>
-        <Tip id="deck2" icon="👆">{t('Swipe right to save a noodle (YUM), left to skip it (NAH). Tap a card for prices and the recipe. Press and hold any noodle for a quick look.')}</Tip>
+        <Tip id="deck3" icon="👆">{t('Drag the cards to roll through them. Tap one for prices and the recipe, ♡ to save it. Press and hold any noodle for a quick look.')}</Tip>
         <CardDeck items={picks} keyOf={(p) => p.key} label={t('Recommendations')}
-          stamps={[`${t('YUM')} 😋`, `${t('NAH')} 🙅`]}
-          onSwipe={(dir, p) => {
-            if (dir === 'right' && !me.isFav(p.key)) { me.toggleFav(p.key); play('pop'); } else play('tick');
-          }}
           render={(p) => <FlashCard p={p} onOpen={openPick} />} />
       </>) : <p className="empty">{t('Nothing found. Try another word.')}</p>}
 

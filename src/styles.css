@@ -1782,3 +1782,16 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 .stc-bar { height: 8px; border-radius: 99px; background: rgba(255,255,255,.3); overflow: hidden; }
 .stc-bar i { display: block; height: 100%; background: #FFD23F; border-radius: 99px; transition: width .6s ease; }
 .stc-best { opacity: .9; font-weight: 700; }
+
+/* ===== Alignment: one 16px gutter on Home; only the sideways rails run edge to edge ===== */
+.home > section > *:not(.rail):not(.today-rail):not(.fy-rail):not(.store-rail):not(.notw):not(.home-title):not(.coach) { margin-left: 16px; margin-right: 16px; }
+.home > section > .fy-invite, .home > section > .sec-head { width: auto; }
+.home .sec-head .home-title { margin: 0; }
+.home .today-rail, .home .fy-rail, .home .store-rail { padding-left: 16px; padding-right: 16px; scroll-padding: 0 16px; }
+.home > .scan-cta, .home > .vote-cta, .home > button { width: auto; margin-left: 16px; margin-right: 16px; }
+.home .today .home-title { margin-bottom: 10px; }
+/* Rolling drum for the flash cards */
+.deck.drum { perspective: 1100px; transform-style: preserve-3d; touch-action: pan-y; cursor: grab; }
+.deck.drum:active { cursor: grabbing; }
+.deck.drum .deck-card { transition: none; transform-origin: 50% 50%; backface-visibility: hidden; }
+.deck.drum .deck-card:not(.front) { pointer-events: none; }

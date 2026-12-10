@@ -1,47 +1,58 @@
 import { t } from '../i18n';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { haptic } from '../haptics';
+import { play } from '../sound';
 
 const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
 /**
- * A stack of flash cards. The front card slides off to the right and the next one rolls in,
- * on its own every few seconds while on screen. Swipe or use the arrows to flip yourself;
- * touching it pauses the auto-roll for a while.
+ * Flash cards on a rolling drum. Drag sideways and the cards roll round with your finger,
+ * clicking (haptic tick) as each one passes the front; let go and it glides to the nearest card,
+ * further if you flicked. Rolls on its own every few seconds while on screen; touching pauses it.
  */
 export default function CardDeck<T>({
-  items, render, keyOf, interval = 3400, label, onSwipe, stamps,
+  items, render, keyOf, interval = 3400, label,
 }: {
   items: T[];
-  /** Called when the front card is swiped away (not on arrow taps or auto-roll). */
-  onSwipe?: (dir: 'right' | 'left', item: T) => void;
-  /** Words stamped on the card while dragging: [right, left]. */
-  stamps?: [string, string];
   render: (item: T, i: number) => ReactNode;
   keyOf: (item: T) => string;
   interval?: number;
   label?: string;
+  /** Kept for callers; the drum has no swipe-to-decide. */
+  onSwipe?: (dir: 'right' | 'left', item: T) => void;
+  stamps?: [string, string];
 }) {
-  const [i, setI] = useState(0);
-  const [leaving, setLeaving] = useState<null | 'right' | 'left'>(null);
-  const [drag, setDrag] = useState(0);
-  const moved = useRef(false);
+  const n = items.length;
+  const [pos, setPos] = useState(0); // continuous position; the front card is round(pos)
+  const posRef = useRef(0);
   const box = useRef<HTMLDivElement>(null);
   const visible = useRef(false);
   const pausedUntil = useRef(0);
-  const start = useRef<number | null>(null);
-  const n = items.length;
+  const drag = useRef<{ x: number; p: number; t: number; lastX: number; lastT: number; v: number } | null>(null);
+  const moved = useRef(false);
+  const anim = useRef(0);
+  const lastTick = useRef(0);
 
-  useEffect(() => { setI(0); pausedUntil.current = 0; }, [items]);
+  const set = (p: number) => {
+    posRef.current = p;
+    const r = Math.round(p);
+    if (r !== lastTick.current) { lastTick.current = r; haptic(6); play('tick'); }
+    setPos(p);
+  };
 
-  const go = (dir: 'right' | 'left') => {
-    if (n < 2 || leaving) return;
-    if (reduceMotion) { setI((x) => (x + (dir === 'right' ? 1 : n - 1)) % n); return; }
-    setLeaving(dir);
-    window.setTimeout(() => {
-      setI((x) => (x + (dir === 'right' ? 1 : n - 1)) % n);
-      setLeaving(null);
-      setDrag(0);
-    }, 380);
+  useEffect(() => { cancelAnimationFrame(anim.current); posRef.current = 0; lastTick.current = 0; setPos(0); pausedUntil.current = 0; }, [items]);
+
+  /** Glide to a card position with an ease-out. */
+  const glideTo = (target: number, ms = 420) => {
+    cancelAnimationFrame(anim.current);
+    if (reduceMotion) { set(target); return; }
+    const from = posRef.current, t0 = performance.now();
+    const step = (now: number) => {
+      const k = Math.min(1, (now - t0) / ms);
+      set(from + (target - from) * (1 - Math.pow(1 - k, 3)));
+      if (k < 1) anim.current = requestAnimationFrame(step);
+    };
+    anim.current = requestAnimationFrame(step);
   };
   const pause = () => { pausedUntil.current = Date.now() + 8000; };
 
@@ -52,7 +63,7 @@ export default function CardDeck<T>({
     io.observe(el);
     if (reduceMotion || n < 2) return () => io.disconnect();
     const timer = window.setInterval(() => {
-      if (visible.current && !document.hidden && Date.now() > pausedUntil.current && start.current == null) go('right');
+      if (visible.current && !document.hidden && Date.now() > pausedUntil.current && !drag.current) glideTo(Math.round(posRef.current) + 1, 600);
     }, interval);
     return () => { io.disconnect(); window.clearInterval(timer); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -60,24 +71,54 @@ export default function CardDeck<T>({
 
   if (!n) return null;
 
-  const onDown = (e: React.PointerEvent) => { start.current = e.clientX; moved.current = false; pause(); };
-  const onMove = (e: React.PointerEvent) => { if (start.current != null) { const dx = e.clientX - start.current; if (Math.abs(dx) > 8) moved.current = true; setDrag(dx); } };
-  // A swipe shouldn't also count as a tap on the card.
-  const onClickCapture = (e: React.MouseEvent) => { if (moved.current) { e.stopPropagation(); e.preventDefault(); moved.current = false; } };
-  const onUp = () => {
-    if (start.current == null) return;
-    start.current = null;
-    if (drag > 70) { onSwipe?.('right', items[i]); go('right'); }
-    else if (drag < -70) { onSwipe?.('left', items[i]); go('left'); }
-    else setDrag(0);
+  const width = () => box.current?.offsetWidth ?? 320;
+  const onDown = (e: React.PointerEvent) => {
+    cancelAnimationFrame(anim.current);
+    drag.current = { x: e.clientX, p: posRef.current, t: performance.now(), lastX: e.clientX, lastT: performance.now(), v: 0 };
+    moved.current = false; pause();
   };
+  const onMove = (e: React.PointerEvent) => {
+    const d = drag.current; if (!d) return;
+    const dx = e.clientX - d.x;
+    if (Math.abs(dx) > 8) moved.current = true;
+    const now = performance.now();
+    d.v = (e.clientX - d.lastX) / Math.max(1, now - d.lastT); d.lastX = e.clientX; d.lastT = now;
+    set(d.p - dx / (width() * 0.62));
+  };
+  const onUp = () => {
+    const d = drag.current; if (!d) return;
+    drag.current = null;
+    // A flick carries on a few cards; a slow drag settles on the nearest one.
+    const carry = Math.max(-4, Math.min(4, -d.v * 2.2));
+    glideTo(Math.round(posRef.current + carry), Math.abs(carry) > 1 ? 700 : 380);
+  };
+  // A drag shouldn't also count as a tap on the card.
+  const onClickCapture = (e: React.MouseEvent) => { if (moved.current) { e.stopPropagation(); e.preventDefault(); moved.current = false; } };
 
-  const stack = [0, 1, 2].filter((k) => k < n).map((k) => items[(i + k) % n]);
+  const front = Math.round(pos);
+  const idx = ((front % n) + n) % n;
+  const span = Math.min(2, Math.floor((n - 1) / 2));
+  const cards = [];
+  for (let k = -span; k <= span; k++) {
+    const slot = front + k;
+    const o = slot - pos; // -1..1 around the front
+    const item = items[((slot % n) + n) % n];
+    const a = Math.abs(o);
+    cards.push({
+      key: `${keyOf(item)}:${slot}`, item, slot, front: k === 0,
+      style: {
+        transform: `translateX(${o * 80}%) translateZ(${-a * 160}px) rotateY(${-o * 30}deg) scale(${1 - Math.min(a, 1.5) * 0.14})`,
+        opacity: a > 1.6 ? 0 : Math.max(0, 1 - a * 0.6),
+        zIndex: 20 - Math.round(a * 10),
+        filter: a > 0.4 ? `brightness(${1 - Math.min(0.25, a * 0.15)})` : undefined,
+      } as React.CSSProperties,
+    });
+  }
 
   return (
     <div className="deck-wrap" aria-roledescription="carousel" aria-label={label}>
       <div
-        className="deck"
+        className="deck drum"
         ref={box}
         onPointerDown={onDown} onClickCapture={onClickCapture}
         onPointerMove={onMove}
@@ -85,39 +126,17 @@ export default function CardDeck<T>({
         onPointerCancel={onUp}
         onPointerLeave={onUp}
       >
-        {stack.slice().reverse().map((item, revIdx) => {
-          const depth = stack.length - 1 - revIdx; // 0 = front
-          const isFront = depth === 0;
-          let transform = `translate(${depth * 10}px, ${depth * 10}px) scale(${1 - depth * 0.05}) rotate(${depth * 1.5}deg)`;
-          let opacity = 1 - depth * 0.18;
-          if (isFront && leaving) {
-            transform = `translateX(${leaving === 'right' ? 115 : -115}%) rotate(${leaving === 'right' ? 14 : -14}deg)`;
-            opacity = 0;
-          } else if (isFront && drag) {
-            transform = `translateX(${drag}px) rotate(${drag / 25}deg)`;
-          } else if (leaving && depth === 1) {
-            transform = 'translate(0,0) scale(1) rotate(0deg)';
-            opacity = 1;
-          }
-          return (
-            <div
-              key={keyOf(item) + ':' + depth}
-              className={`deck-card ${isFront ? 'front' : ''}`}
-              style={{ transform, opacity, zIndex: 10 - depth, transition: drag && isFront ? 'none' : undefined }}
-              aria-hidden={!isFront}
-            >
-              {render(item, (i + depth) % n)}
-              {isFront && stamps && drag > 12 && <span className="stamp yum" style={{ opacity: Math.min(1, drag / 90) }}>{stamps[0]}</span>}
-              {isFront && stamps && drag < -12 && <span className="stamp nah" style={{ opacity: Math.min(1, -drag / 90) }}>{stamps[1]}</span>}
-            </div>
-          );
-        })}
+        {cards.map((c) => (
+          <div key={c.key} className={`deck-card ${c.front ? 'front' : ''}`} style={c.style} aria-hidden={!c.front}>
+            {render(c.item, ((c.slot % n) + n) % n)}
+          </div>
+        ))}
       </div>
       {n > 1 && (
         <div className="deck-nav">
-          <button aria-label={t('Previous')} onClick={() => { pause(); go('left'); }}>‹</button>
-          <span>{i + 1} / {n}</span>
-          <button aria-label={t('Next')} onClick={() => { pause(); go('right'); }}>›</button>
+          <button aria-label={t('Previous')} onClick={() => { pause(); glideTo(Math.round(posRef.current) - 1); }}>‹</button>
+          <span>{idx + 1} / {n}</span>
+          <button aria-label={t('Next')} onClick={() => { pause(); glideTo(Math.round(posRef.current) + 1); }}>›</button>
         </div>
       )}
     </div>

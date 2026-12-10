@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { haptic } from '../haptics';
 import { createPortal } from 'react-dom';
 /** Nood, the little noodle bowl. Moods: happy, sleepy, spicy, confused, party. Pure SVG + CSS, all soft round shapes. */
 export type Mood = 'happy' | 'sleepy' | 'spicy' | 'confused' | 'party';
@@ -75,7 +76,7 @@ export function HeaderNood({ say, size = 56, className = '' }: { say: (en: strin
   const mood: Mood = line ? 'party' : h >= 23 || h < 6 ? 'sleepy' : 'happy';
   return (
     <button className={`hero-nood ${className}`} key={hop} aria-label="Nood"
-      onClick={() => { navigator.vibrate?.(8); setHop((x) => x + 1); setLine(LINES[Math.floor(Math.random() * LINES.length)]); window.setTimeout(() => setLine(null), 2600); }}>
+      onClick={() => { haptic(8); setHop((x) => x + 1); setLine(LINES[Math.floor(Math.random() * LINES.length)]); window.setTimeout(() => setLine(null), 2600); }}>
       {/* Small Nood sits inside a clipped header, so his speech bubble is drawn at the page level. */}
       {line && (className.includes('small')
         ? createPortal(<span className="nood-bubble floating">{say(line)}</span>, document.body)
