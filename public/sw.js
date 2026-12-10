@@ -1,7 +1,7 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v9';
+const CACHE = 'noodle-ranker-v10';
 const IMG = 'noodle-img-v1'; // pack photos from shop websites, kept so they show instantly next time
 
 self.addEventListener('install', (e) => {
@@ -17,6 +17,14 @@ self.addEventListener('activate', (e) => {
 });
 
 const put = (req, res) => { if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return res; };
+
+const offline = () => new Response(
+  '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>Noodle Ranker</title>' +
+  '<body style="font-family:system-ui;background:#FBF3E4;color:#1B1A55;display:grid;place-items:center;height:90vh;text-align:center">' +
+  '<div><div style="font-size:56px">🍜</div><h2>Could not load Noodle Ranker</h2><p>Check your connection, then try again.</p>' +
+  '<button onclick="location.reload()" style="font:inherit;font-weight:700;padding:12px 20px;border-radius:12px;border:2px solid #1B1A55;background:#FFD23F">Try again</button></div>',
+  { headers: { 'content-type': 'text/html; charset=utf-8' } },
+);
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
@@ -58,11 +66,14 @@ self.addEventListener('fetch', (e) => {
   if (req.mode === 'navigate') {
     // Network first so a new version shows on the next open; the cached app if offline or slow (2.5 s).
     e.respondWith((async () => {
-      const cached = await caches.match('/index.html');
+      const cached = await caches.match('/index.html').catch(() => undefined);
       const fresh = fetch(req).then((r) => { if (r.ok) put('/index.html', r.clone()); return r; });
-      if (!cached) return fresh;
+      // Never answer with a failure: some in-app browsers (Instagram, Facebook) reject odd
+      // requests, so fall back to the cached app, then a plain network load, then an offline page.
+      const safe = fresh.catch(() => cached || fetch(url.origin + '/', { cache: 'reload' }).catch(() => offline()));
+      if (!cached) return safe;
       const timeout = new Promise((res) => setTimeout(() => res(cached), 2500));
-      return Promise.race([fresh.catch(() => cached), timeout]);
+      return Promise.race([safe, timeout]);
     })());
     return;
   }

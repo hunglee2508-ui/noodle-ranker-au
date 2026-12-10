@@ -1936,3 +1936,9 @@ html[data-dark] .nav-dot { border-color: #120D0A; }
 .fc > .hx { z-index: 1; border-radius: inherit; }
 html[data-ioshx] .fc button { z-index: 2; }
 html[data-ioshx] .fc .fc-btn { position: relative; }
+
+/* Smoothness: off-screen rows skip layout and paint until they scroll near. */
+.list > li, .brandrow { content-visibility: auto; contain-intrinsic-size: auto 96px; }
+.brandrow { contain-intrinsic-size: auto 260px; }
+button, a, [role='button'] { touch-action: manipulation; }
+html { -webkit-tap-highlight-color: transparent; }

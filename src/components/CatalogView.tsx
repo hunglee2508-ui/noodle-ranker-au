@@ -1,3 +1,4 @@
+import { Progressive } from './Progressive';
 import { SubmissionCard, useSubmissions } from './Community';
 import { t } from '../i18n';
 import { fuzzyMatch, haystack } from '../search';
@@ -131,12 +132,12 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
         </section>
       )}
 
-      {groups.map(([b, ps]) => (
+      <Progressive items={groups} first={4} step={4}>{([b, ps]) => (
         <section key={b} className="brandrow">
           <h3>{b === 'More brands' ? t('More brands') : b} <small>{ps.length}</small></h3>
           <Carousel items={ps} onPick={(p) => openPick(pickFromProduct(p))} />
         </section>
-      ))}
+      )}</Progressive>
       {!groups.length && <p className="empty">{t('Nothing matches. Try another word.')}</p>}
 
       {recipe && <RecipeSheet p={recipe} onClose={() => setRecipe(null)} onOpenRanked={onOpenRanked} />}

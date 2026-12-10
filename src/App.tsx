@@ -1,6 +1,7 @@
 import { t } from './i18n';
 import { haptic } from './haptics';
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, startTransition, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { Progressive } from './components/Progressive';
 import { flushSync } from 'react-dom';
 import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
@@ -167,10 +168,15 @@ export default function App() {
   }, [view, mood, theme, vibe]);
 
   // Tapping the tab you're already on glides back to the top, like Instagram.
+  // The tab bar lights up at once; the new tab renders in the background so the tap never stalls.
+  const [navView, setNavView] = useState<View>(view);
+  useEffect(() => { setNavView(view); }, [view]);
   const go = (v: View, s?: Sub) => {
     haptic(8);
     if (v === view && (!s || s === sub)) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
-    setView(v); if (s) setSub(s); window.scrollTo({ top: 0 });
+    setNavView(v);
+    startTransition(() => { setView(v); if (s) setSub(s); });
+    window.scrollTo({ top: 0 });
   };
 
   const [specials, setSpecials] = useState<Specials | null>(null);
@@ -406,9 +412,9 @@ export default function App() {
                 <p className="list-meta">{t('{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${t(country)}` : ''}</p>
                 <Tip id="peek" icon="👆">{t('Press and hold any noodle for a quick look: save it, add it to your list or log it without opening the page.')}</Tip>
                 <ol className="list">
-                  {shown.map((n, i) => (
+                  <Progressive items={shown}>{(n, i) => (
                     <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => openRanked(n.id)} />
-                  ))}
+                  )}</Progressive>
                   {shown.length === 0 && (() => {
                     const vocab = [...new Set(baseNoodles.flatMap((n) => [n.brand.replace(/\s*\(.*\)/, ''), ...n.name.split(/\s+/)]).filter((w) => w.length > 3))];
                     const hint = query.trim() ? suggest(query, vocab) : null;
@@ -455,11 +461,11 @@ export default function App() {
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
 
       <nav className="bottom-nav" aria-label={t('Main')}>
-        <button className={view === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>{t('Home')}</button>
-        <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{t('Explore')}</button>
+        <button className={navView === 'home' ? 'on' : ''} onClick={() => go('home')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 10v9.5h13V10" /></svg>{t('Home')}</button>
+        <button className={navView === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{t('Explore')}</button>
         <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label={t('Scan a noodle barcode')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>{t('Scan')}</button>
-        <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>{t('Noodles')}</button>
-        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')} aria-label={unread ? `${t('Me')}, ${t('{n} new', { n: unread })}` : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>{t('Me')}{unread > 0 && <i className="nav-dot" aria-hidden="true">{unread > 9 ? '9+' : unread}</i>}</button>
+        <button className={navView === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>{t('Noodles')}</button>
+        <button className={navView === 'me' ? 'on' : ''} onClick={() => go('me')} aria-label={unread ? `${t('Me')}, ${t('{n} new', { n: unread })}` : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>{t('Me')}{unread > 0 && <i className="nav-dot" aria-hidden="true">{unread > 9 ? '9+' : unread}</i>}</button>
       </nav>
 
       {filtersOpen && (
