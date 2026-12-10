@@ -8,10 +8,12 @@ import { LangProvider, useLang, loadLang, startLang } from './i18n';
 function Root() { const { lang } = useLang(); return <App key={lang} />; }
 import './styles.css';
 import { installSheetSwipe, autoTilt, installPeek } from './gestures';
+import { startIosHaptics } from './iosHaptics';
 
 installSheetSwipe();
 installPeek();
 autoTilt();
+startIosHaptics();
 
 loadLang(startLang()).finally(() => createRoot(document.getElementById('root')!).render(
   <StrictMode>
