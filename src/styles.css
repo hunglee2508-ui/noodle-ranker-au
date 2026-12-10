@@ -1757,3 +1757,28 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 .mini-bar .hero-nood.small .nood-bubble { top: 38px; }
 .nood-bubble { top: 62px; }
 .nood-bubble.floating { position: fixed; left: 14px; right: auto; top: calc(env(safe-area-inset-top) + 58px); z-index: 60; border-radius: 4px 16px 16px 16px; }
+/* Streak chip in every header */
+.hero-corner { position: absolute !important; right: 10px; top: 10px; z-index: 3 !important; display: flex; align-items: center; gap: 4px; }
+.hero-corner .hero-nood { position: relative !important; top: auto; right: auto; }
+.hero-corner .nood-bubble { top: 60px; right: 0; }
+.streak-chip { display: inline-flex; align-items: center; gap: 2px; border: 2px solid #1B1A55; background: #fff; color: #1B1A55; border-radius: 99px; padding: 4px 10px 4px 6px; font: inherit; font-weight: 900; font-size: 16px; box-shadow: 2px 2px 0 #1B1A55; cursor: pointer; line-height: 1; }
+.streak-chip.sm { font-size: 13px; padding: 3px 8px 3px 4px; margin-left: 6px; }
+.streak-chip.hot { background: #FFD23F; }
+.streak-chip .sc-flame { font-size: 1.15em; }
+.streak-chip.hot .sc-flame { animation: flicker .9s ease-in-out infinite alternate; display: inline-block; }
+.streak-chip:active { transform: scale(.92); }
+.hero.home-hero .hero-inner { padding-right: 120px; }
+/* Me: big streak card */
+.streak-card { display: grid; gap: 10px; padding: 14px 16px; border-radius: 22px; background: linear-gradient(135deg, #FF8A3D, #D7261E); color: #fff; border: 2px solid #1B1A55; box-shadow: 4px 4px 0 #1B1A55; cursor: pointer; }
+.stc-top { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; }
+.stc-flame { font-size: 44px; animation: flicker 1s ease-in-out infinite alternate; display: inline-block; }
+.stc-top b { font-family: var(--display); font-weight: 400; font-size: 44px; line-height: 1; display: block; }
+.stc-top small { font-weight: 800; font-size: 14px; opacity: .95; }
+.streak-card .streak-week i { background: rgba(255,255,255,.22); }
+.streak-card .streak-week li.on i { background: #fff; border-color: #1B1A55; }
+.streak-card .streak-week li.today i { box-shadow: 0 0 0 3px #FFD23F; }
+.streak-card .streak-week small { color: #fff; }
+.stc-goal { display: grid; gap: 5px; font-weight: 800; font-size: 13px; }
+.stc-bar { height: 8px; border-radius: 99px; background: rgba(255,255,255,.3); overflow: hidden; }
+.stc-bar i { display: block; height: 100%; background: #FFD23F; border-radius: 99px; transition: width .6s ease; }
+.stc-best { opacity: .9; font-weight: 700; }

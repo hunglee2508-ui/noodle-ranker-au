@@ -768,5 +768,8 @@
  "Thai": "泰国",
  "Vietnamese": "越南",
  "Online": "网店",
- "Other": "其他"
+ "Other": "其他",
+ "{n}-day streak": "连续 {n} 天",
+ "{n} more days to a {m}-day streak": "再坚持 {n} 天就到 {m} 天连续",
+ "Open the app once a day to keep it going.": "每天打开一次就能保持连续。"
 }

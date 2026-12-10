@@ -35,6 +35,7 @@ import type { Pick } from '../picks';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, EmptyState } from './ui';
 import { Mascot } from './Mascot';
+import { StreakCard } from './Streak';
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 
@@ -86,6 +87,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
   return (
     <div className="me">
+      <StreakCard />
       {unique === 0 && me.favs.length === 0 ? (
         <section className="me-start">
           <Mascot mood="happy" size={72} />

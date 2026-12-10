@@ -32,7 +32,7 @@ import { Peek } from './components/Peek';
 import { HeaderNood } from './components/Mascot';
 import { Tip } from './components/Tip';
 import { useMe } from './me';
-import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak } from './components/Streak';
+import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak, currentStreak, StreakChip } from './components/Streak';
 import { products, type Pick } from './picks';
 import { storeName } from './stores';
 import { MOODS } from './moods';
@@ -91,6 +91,12 @@ export default function App() {
     return () => window.removeEventListener('scroll', on);
   }, [view]);
   const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink ? r.s : null; });
+  // Tapping a 🔥 chip anywhere shows the streak card again.
+  useEffect(() => {
+    const h = () => setStreakPop(currentStreak());
+    window.addEventListener('noodle-show-streak', h);
+    return () => window.removeEventListener('noodle-show-streak', h);
+  }, []);
   // Keep the streak in the account too, so it follows you to a new phone.
   const meForStreak = useMe();
   useEffect(() => {
@@ -289,7 +295,7 @@ export default function App() {
     <div className="app" ref={appRef}>
       {view === 'home' ? (
         <header className="hero home-hero">
-          <HeaderNood say={t} />
+          <div className="hero-corner"><StreakChip /><HeaderNood say={t} /></div>
           <div className="hero-inner">
             <h1>Noodle Ranker</h1>
             <p className="sub">{t('{n} ranked · {x} on Sydney shelves', { n: baseNoodles.length, x: products.length })}</p>
@@ -303,7 +309,7 @@ export default function App() {
       {(
         // Once the header scrolls away, a slim bar with the search slides in at the top (every tab).
         <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
-          <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button></span>
+          <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button><StreakChip className="sm" /></span>
           {view !== 'home' && <span className="mini-tab">{t({ explore: 'Explore', noodles: 'Noodles', me: 'Me' }[view as 'explore' | 'noodles' | 'me'] ?? '')}</span>}
           <button className="mini-search" tabIndex={scrolled ? 0 : -1} aria-label={t('Search')} onClick={() => {
             // On tabs with their own search box, jump up to it; elsewhere open Explore's search.
@@ -317,7 +323,7 @@ export default function App() {
       )}
       {view !== 'home' && (
         <header className="hero slim">
-          <span className="slim-brand"><HeaderNood say={t} size={38} className="small" /><button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button></span>
+          <span className="slim-brand"><HeaderNood say={t} size={38} className="small" /><button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button><StreakChip className="sm" /></span>
           {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (
             <span className="theme-pill">
               {themeName(view === 'explore' ? mood : theme!)}

@@ -768,5 +768,8 @@
  "Spicy or safe?": "辛い？それとも辛くない？",
  "I smell a deal…": "セールの匂いがする…",
  "One more pack?": "もう一袋いく？",
- "Add an egg. Trust me.": "卵を入れて。信じて。"
+ "Add an egg. Trust me.": "卵を入れて。信じて。",
+ "{n}-day streak": "{n}日連続",
+ "{n} more days to a {m}-day streak": "あと{n}日で{m}日連続",
+ "Open the app once a day to keep it going.": "1日1回アプリを開くと続きます。"
 }

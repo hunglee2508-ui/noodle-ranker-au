@@ -768,5 +768,8 @@
  "Thai": "태국",
  "Vietnamese": "베트남",
  "Online": "온라인",
- "Other": "기타"
+ "Other": "기타",
+ "{n}-day streak": "{n}일 연속",
+ "{n} more days to a {m}-day streak": "{m}일 연속까지 {n}일 남았어요",
+ "Open the app once a day to keep it going.": "하루 한 번 앱을 열면 이어져요."
 }

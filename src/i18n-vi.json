@@ -768,5 +768,8 @@
  "Thai": "Thái",
  "Vietnamese": "Việt",
  "Online": "Online",
- "Other": "Khác"
+ "Other": "Khác",
+ "{n}-day streak": "Chuỗi {n} ngày",
+ "{n} more days to a {m}-day streak": "Thêm {n} ngày nữa là đạt chuỗi {m} ngày",
+ "Open the app once a day to keep it going.": "Mở app mỗi ngày một lần để giữ chuỗi."
 }
