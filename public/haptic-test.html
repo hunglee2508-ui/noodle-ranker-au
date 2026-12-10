@@ -17,9 +17,14 @@
 </head>
 <body>
 <h1>Haptic test</h1>
-<p>Tap each one and note which buzz. Then tell Claude the letters that buzzed.</p>
+<p>Round 2: tap F to I and note which buzz. The counter shows whether the tap also reached the app.</p>
 
 <label class="real">A. A real switch: tap it directly <input type="checkbox" switch id="realsw" /></label>
+<label class="real" id="f" style="position:relative">F. Button with an invisible switch inside <input type="checkbox" switch style="position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0" /></label>
+<label class="real" id="g">G. Button with a hidden switch (display none) <input type="checkbox" switch style="display:none" /></label>
+<div class="real" id="h" style="position:relative">H. Box with a see-through switch on top <input type="checkbox" switch style="position:absolute;inset:0;width:100%;height:100%;opacity:0.01;margin:0;-webkit-appearance:none;appearance:none" /></div>
+<div class="real" id="i" style="position:relative">I. Box with a see-through native switch on top <input type="checkbox" switch style="position:absolute;inset:0;width:100%;height:100%;opacity:0.01;margin:0" /></div>
+<p>Taps reached the app: <b id="count">0</b></p>
 <button id="b">B. Hidden switch inside a label (what the app uses now)</button>
 <button id="c">C. Hidden switch, label points at it by id</button>
 <button id="d">D. Switch kept on the page, nearly invisible</button>
@@ -29,6 +34,8 @@
 <div id="log"></div>
 
 <script>
+  let n = 0;
+  for (const id of ['f', 'g', 'h', 'i']) document.getElementById(id).addEventListener('click', (e) => { if (e.target.tagName === 'INPUT' || id === 'h' || id === 'i') { document.getElementById('count').textContent = ++n; } });
   const log = (m) => { document.getElementById('log').textContent = m; };
   document.getElementById('ua').textContent = navigator.userAgent + (navigator.standalone ? ' · home screen app' : ' · browser');
 
