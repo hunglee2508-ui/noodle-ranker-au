@@ -1184,9 +1184,9 @@ html[data-theme] .hero.slim { background-size: 220px auto; }
 .thumb.packet > b { font-size: clamp(12px, 3vw, 20px); }
 .thumb.packet > small { font-weight: 800; }
 
-/* Country/mood themes: colour the header and accents only; the page itself stays the usual
+/* Country/mood themes: colour the header and accents only; the page itself stays
    yellow (light) or navy (dark), so switching tabs never feels like a different app. */
-html[data-theme] { --bg: #FFD23F !important; --on-bg: #1B1A55 !important; background: #FFD23F !important; background-image: none !important; }
+html[data-theme] { --bg: #FBF3E4 !important; --on-bg: #1B1A55 !important; background: #FBF3E4 !important; background-image: none !important; }
 html[data-theme][data-dark] { --bg: #12113A !important; --on-bg: #F1EFFF !important; background: #12113A !important; }
 html[data-theme] body { background: transparent; }
 
@@ -1795,3 +1795,17 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 .deck.drum:active { cursor: grabbing; }
 .deck.drum .deck-card { transition: none; transform-origin: 50% 50%; backface-visibility: hidden; }
 .deck.drum .deck-card:not(.front) { pointer-events: none; }
+
+/* ================= Palette B: cream page, yellow as accent only =================
+   The page is warm cream so white cards, navy ink and chilli red read cleanly.
+   Packet yellow is kept for things you tap or should notice (selected tabs and chips,
+   scores, header title). Mood themes still tint the page and paint the header band. */
+:root { --bg: #FBF3E4; --yellow: #FFD23F; --hero-ink: var(--yellow); }
+.squiggle, .hero .squiggle { color: var(--yellow); }
+.squiggle path { stroke: var(--yellow); }
+.tabs button.on { background: var(--accent, var(--yellow)); }
+.chip.on, .chip.sm.on, .sachet:nth-child(3n), .face-vs { color: var(--yellow); }
+.rank.top { background: var(--yellow); }
+.fc-score { color: var(--yellow); }
+/* Mood chips with a dark accent get white text so the label stays readable. */
+html[data-theme='korean'] .mood.on, html[data-theme='japanese'] .mood.on, html[data-theme='soup'] .mood.on, html[data-theme='cheap'] .mood.on { color: #fff; }
