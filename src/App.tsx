@@ -78,6 +78,12 @@ export default function App() {
   const arrivedByLink = !!(deep.noodle || deep.list || deep.user);
   const welcomeSeen = (() => { try { return !!localStorage.getItem('noodle-welcome-seen'); } catch { return true; } })();
   // Count today's visit; on the first open of the day show the streak (not over a shared link or the first-run welcome).
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > 170);
+    window.addEventListener('scroll', on, { passive: true }); on();
+    return () => window.removeEventListener('scroll', on);
+  }, []);
   const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink ? r.s : null; });
   // Keep the streak in the account too, so it follows you to a new phone.
   const meForStreak = useMe();
@@ -274,7 +280,18 @@ export default function App() {
             <RollingHint lead={t('Search')} />
           </button>
         </header>
-      ) : (
+      ) : null}
+      {view === 'home' && (
+        // Once the big header scrolls away, a slim bar with the search slides in at the top.
+        <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
+          <button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button>
+          <button className="mini-search" tabIndex={scrolled ? 0 : -1} onClick={() => go('explore')} aria-label={t('Search')}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <span>{t('Search')}</span>
+          </button>
+        </div>
+      )}
+      {view !== 'home' && (
         <header className="hero slim">
           <button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button>
           {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (

@@ -1503,3 +1503,11 @@ html[data-dark] .recap div, html[data-dark] .challenges li:not(.done), html[data
 .empty-state p { margin: 0; color: var(--muted); font-size: 14px; max-width: 32ch; }
 @keyframes es-bob { 50% { transform: translateY(-5px) rotate(-3deg); } }
 @media (prefers-reduced-motion: reduce) { .empty-state .es-art { animation: none; } }
+/* Home: slim bar with search slides down once the big header has scrolled away */
+.mini-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 19; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: calc(8px + env(safe-area-inset-top)) 16px 10px; background: var(--hero, #D7261E); box-shadow: 0 4px 14px rgba(0,0,0,.18); transform: translateY(-110%); transition: transform .28s cubic-bezier(.2,.9,.3,1); }
+.mini-bar.on { transform: none; }
+.mini-bar .slim-logo { font-size: 20px; }
+.mini-search { display: flex; align-items: center; gap: 6px; background: #fff; color: #1B1A55; border: 2px solid #1B1A55; border-radius: 99px; padding: 7px 14px; font: inherit; font-weight: 800; font-size: 14px; box-shadow: 2px 2px 0 #1B1A55; cursor: pointer; }
+.mini-search svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.mini-search:active { transform: scale(.95); }
+@media (prefers-reduced-motion: reduce) { .mini-bar { transition: none; } }
