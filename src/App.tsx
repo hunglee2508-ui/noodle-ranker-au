@@ -323,7 +323,7 @@ export default function App() {
           <div className="hero-corner"><StreakChip /><Bell /><HeaderNood say={t} /></div>
           <div className="hero-inner">
             <h1>Noodle Ranker</h1>
-            <p className="sub">{t('{n} ranked · {x} on Sydney shelves', { n: baseNoodles.length, x: products.length })}</p>
+            <p className="sub">{t('{n} ranked · {x} on Aussie shelves', { n: baseNoodles.length, x: products.length })}</p>
           </div>
           <button className="hero-search" onClick={() => go('explore')}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>

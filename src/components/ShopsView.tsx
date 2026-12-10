@@ -7,16 +7,17 @@ import 'leaflet/dist/leaflet.css';
 import shops from '../data/shops.json';
 import hoursData from '../data/shop-hours.json';
 import type { Shop } from '../types';
+import { CITIES, cityByName, nearestCity, setCity, useCity } from '../city';
 
 const mapsUrl = (s: Shop) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name === 'KMALL09' ? 'KMall09' : s.name} ${s.area}`)}`;
 const HOURS = hoursData as Record<string, { hours: Record<string, string> }>;
 const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
-/** Opening state in Sydney time: open (with closing time), closed (with next opening), or unknown. */
+/** Opening state in the shop's own time zone: open (with closing time), closed (with next opening), or unknown. */
 export function openState(s: Shop, now = new Date()): { open: boolean; label: string } | null {
   const h = HOURS[`${s.name}|${s.area}`]?.hours;
   if (!h) return null;
-  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(now).map((p) => [p.type, p.value]));
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-AU', { timeZone: cityByName(s.city).tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(now).map((p) => [p.type, p.value]));
   const d = DAYS.indexOf(String(parts.weekday).toLowerCase().slice(0, 3));
   const mins = Number(parts.hour) * 60 + Number(parts.minute);
   const span = (day: number) => { const v = h[DAYS[(day + 7) % 7]]; if (!v || v === 'closed') return null; const [a, b] = v.split('-').map((x) => { const [hh, mm] = x.split(':').map(Number); return hh * 60 + mm; }); return { a, b: b <= a ? b + 1440 : b, raw: v.split('-') }; };
@@ -38,9 +39,14 @@ const KIND_COLOUR: Record<string, string> = {
   'Pan-Asian': '#D7261E', Korean: '#0047A0', Japanese: '#7B2CBF', Thai: '#E86A10', Vietnamese: '#1E7F4F', Chinese: '#B5179E', Online: '#8A89A8',
 };
 
-/** Sydney Asian grocers on a map, nearest first once you share your location. */
+/** Asian grocers in your city on a map, nearest first once you share your location. */
 export default function ShopsView() {
-  const all = shops as Shop[];
+  const cityName = useCity();
+  const city = cityByName(cityName);
+  const everywhere = shops as Shop[];
+  // Cities that actually have shops, in the CITIES order; online shops count for their city only.
+  const cities = useMemo(() => CITIES.filter((c) => everywhere.some((s) => (s.city ?? 'Sydney') === c.name)), [everywhere]);
+  const all = useMemo(() => everywhere.filter((s) => (s.city ?? 'Sydney') === city.name), [everywhere, city.name]);
   const kinds = useMemo(() => [...new Set(all.map((s) => s.kind))], [all]);
   const [kind, setKind] = useState<string>('All');
   const [openOnly, setOpenOnly] = useState(false);
@@ -58,7 +64,7 @@ export default function ShopsView() {
 
   useEffect(() => {
     if (!mapEl.current || mapRef.current) return;
-    const m = L.map(mapEl.current, { zoomControl: false, attributionControl: true }).setView([-33.87, 151.1], 10);
+    const m = L.map(mapEl.current, { zoomControl: false, attributionControl: true }).setView([city.lat, city.lng], city.zoom);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18, attribution: '© OpenStreetMap contributors',
     }).addTo(m);
@@ -86,12 +92,19 @@ export default function ShopsView() {
       const near = list.slice(0, 3).filter((s) => s.lat != null).map((s) => [s.lat!, s.lng!] as L.LatLngTuple);
       m.fitBounds(L.latLngBounds([[spot.lat, spot.lng], ...near]).pad(0.25));
     } else if (pts.length) m.fitBounds(L.latLngBounds(pts).pad(0.1));
-  }, [list, spot]);
+    else m.setView([city.lat, city.lng], city.zoom);
+  }, [list, spot, city]);
 
   const locate = () => {
     if (!navigator.geolocation) { setErr(t('Location is not available on this device.')); return; }
     navigator.geolocation.getCurrentPosition(
-      (p) => { setSpot({ lat: p.coords.latitude, lng: p.coords.longitude }); setErr(null); },
+      (p) => {
+        const here = { lat: p.coords.latitude, lng: p.coords.longitude };
+        // Sharing your location also switches to the nearest city we cover.
+        const near = nearestCity(here);
+        if (near.name !== city.name && cities.some((c) => c.name === near.name)) setCity(near.name);
+        setSpot(here); setErr(null);
+      },
       (e) => setErr(locErrorText(e)),
       { timeout: 10000, maximumAge: 600000 },
     );
@@ -99,7 +112,14 @@ export default function ShopsView() {
 
   return (
     <div className="shops">
-      <div className="shops-map" ref={mapEl} aria-label={t('Map of Sydney Asian grocers')} />
+      <div className="city-row chipscroll" role="radiogroup" aria-label={t('City')}>
+        {cities.map((c) => (
+          <button key={c.name} role="radio" aria-checked={c.name === city.name} className={`chip sm ${c.name === city.name ? 'on' : ''}`} onClick={() => { setCity(c.name); setSpot(null); setKind('All'); }}>
+            {t(c.name)}
+          </button>
+        ))}
+      </div>
+      <div className="shops-map" ref={mapEl} aria-label={t('Map of Asian grocers in {x}', { x: t(city.name) })} />
       <div className="shops-bar">
         <button className={`chip sm ${spot ? 'on' : ''}`} onClick={locate}>📍 {spot ? t('Sorted by distance') : t('Nearest to me')}</button>
         <div className="chipscroll">
@@ -113,7 +133,7 @@ export default function ShopsView() {
       </div>
       <Tip id="shops" icon="📍">{t('Tap Nearest to me to sort by distance, or Open now only to hide shops that are closed. Tap a shop for directions.')}</Tip>
       {err && <><p className="small pc-err">{err}</p><AreaPicker onPick={(p) => { setSpot(p); setErr(null); }} /></>}
-      <p className="chart-hint">{t("{n} Sydney grocers for instant noodles. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.", { n: list.length })}</p>
+      <p className="chart-hint">{t("{n} grocers for instant noodles in {x}. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.", { n: list.length, x: t(city.name) })}</p>
       <ul className="shop-list">
         {list.map((s) => (
           <li key={s.name + s.area}>

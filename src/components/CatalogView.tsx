@@ -106,7 +106,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
   return (
     <div className="catalog">
       <p className="chart-hint">
-        {t('{n} instant noodles found at Sydney grocers and online shops. Rows roll on their own; swipe to browse, tap for prices.', { n: products.length })}
+        {t('{n} instant noodles found at Aussie grocers and online shops. Rows roll on their own; swipe to browse, tap for prices.', { n: products.length })}
       </p>
       <input className="search" placeholder={t('Search all noodles: brand, flavour…')} value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="chipscroll brandchips">

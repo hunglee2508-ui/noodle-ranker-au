@@ -27,6 +27,9 @@ export interface Shop {
   note: string;
   lat?: number; // approximate, suburb-level
   lng?: number;
+  city?: string; // Sydney, Melbourne, ... (missing means Sydney)
+  state?: string;
+  url?: string;
 }
 
 export interface Noodle {
