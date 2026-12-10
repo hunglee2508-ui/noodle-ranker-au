@@ -153,7 +153,6 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           </tbody>
         </table>
 
-        {n.notes && <p className="notes">{n.notes}</p>}
 
         <h4>{t('Sources')}</h4>
         <ul className="sources">

@@ -1218,9 +1218,9 @@ html[data-theme] body { background: transparent; }
    Dela Gothic One only has Latin and Japanese letters, so Chinese, Korean and Vietnamese
    headings used to fall back to mismatched system fonts. Each language now gets a chunky
    heading font of its own plus a matching body font. The Noodle Ranker logo stays in Dela. */
-:root { --display: 'Dela Gothic One', system-ui, sans-serif; --body: 'Plus Jakarta Sans', system-ui, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
-html:lang(zh) { --display: 'ZCOOL QingKe HuangYou', 'Noto Sans SC', 'PingFang SC', sans-serif; --body: 'Plus Jakarta Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
-html:lang(ko) { --display: 'Black Han Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; --body: 'Plus Jakarta Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+:root { --display: 'Dela Gothic One', system-ui, sans-serif; --body: 'Bricolage Grotesque', system-ui, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
+html:lang(zh) { --display: 'ZCOOL QingKe HuangYou', 'Noto Sans SC', 'PingFang SC', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+html:lang(ko) { --display: 'Black Han Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
 html:lang(vi) { --display: 'Be Vietnam Pro', system-ui, sans-serif; --body: 'Be Vietnam Pro', system-ui, sans-serif; }
 html:lang(vi) .home-title, html:lang(vi) h2, html:lang(vi) h3 { font-weight: 900; letter-spacing: -0.01em; }
 html:lang(zh) .home-title, html:lang(ko) .home-title { letter-spacing: 0.02em; }
@@ -1425,7 +1425,7 @@ body:has(.cart-bar) .float-timer { bottom: calc(150px + env(safe-area-inset-bott
 @keyframes coach-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .home > .coach, .explore > .coach { width: auto; margin: 0 16px; }
 /* Japanese: Dela Gothic One already has kana and kanji, so headings keep the logo face. */
-html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', sans-serif; --body: 'Plus Jakarta Sans', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
 /* ===== Daily open streak popup ===== */
 .streak-back { position: fixed; inset: 0; z-index: 90; background: rgba(15, 12, 50, .55); display: grid; place-items: center; padding: 20px; animation: fade-in .2s ease; }
@@ -1559,3 +1559,35 @@ html[data-tilt] .fc .fc-score-wrap, html[data-tilt] .fc .fc-heart { transform: t
 /* Background header pattern drifts the other way for parallax */
 html[data-tilt] .hero { background-position: calc(var(--tx) * -14px) calc(var(--ty) * -10px); }
 @media (prefers-reduced-motion: reduce) { html[data-tilt] * { transform: none !important; } }
+
+/* ===== v13: no more "draft" dashed boxes ===== */
+.pc-log { border: 2px solid var(--ink); background: #FFD23F; color: #1B1A55; font-weight: 800; box-shadow: 3px 3px 0 var(--ink); }
+.pc-log:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.cook-tip { border: 0; border-left: 5px solid #FFB000; background: #FFF3C4; color: #3A2A00; border-radius: 4px 12px 12px 4px; }
+html[data-dark] .cook-tip { background: rgba(255,210,63,.12); color: #FFE9A8; }
+.me-start { border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); background: linear-gradient(135deg, #FFF1B8, #FFD9C2); color: #1B1A55; }
+.me-start small { color: #5b4a3a !important; }
+html[data-dark] .me-start { background: linear-gradient(135deg, #2D2A7A, #4A2160); color: #fff; border-color: #FFD23F; box-shadow: 4px 4px 0 #FFD23F; }
+html[data-dark] .me-start small { color: #CFCBF5 !important; }
+.empty-state { border: 0; background: rgba(27,26,85,.06); border-radius: 22px; }
+html[data-dark] .empty-state { background: rgba(255,255,255,.05); }
+.badge { border-style: solid; }
+.photo-pick, .sub-card, .admin { border-style: solid; }
+.partial { border-style: solid; }
+.pc-row + .pc-row, table.cmp tr + tr th, table.cmp tr + tr td { border-top-style: solid; }
+
+/* ===== Header: noodle-swirl texture that shifts with the phone, and a title that tilts ===== */
+html:not([data-theme]) .hero::before {
+  content: ''; position: absolute; inset: -40px; z-index: 0; pointer-events: none; opacity: .22;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='90' viewBox='0 0 140 90'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M-5 20c12-12 24 12 36 0s24 12 36 0 24 12 36 0 24 12 36 0'/%3E%3Cpath d='M-5 65c12-12 24 12 36 0s24 12 36 0 24 12 36 0 24 12 36 0' stroke-opacity='.6'/%3E%3C/g%3E%3Ccircle cx='70' cy='42' r='3' fill='%23fff' fill-opacity='.7'/%3E%3C/svg%3E");
+  background-size: 140px 90px;
+  transform: translate(calc(var(--tx, 0) * -26px), calc(var(--ty, 0) * -18px));
+}
+.hero > * { position: relative; z-index: 1; }
+html[data-tilt] .hero h1, html[data-tilt] .slim-logo {
+  display: inline-block;
+  transform: perspective(500px) rotateX(calc(var(--ty) * -14deg)) rotateY(calc(var(--tx) * 16deg)) translateZ(0);
+  text-shadow: calc(4px - var(--tx) * 2.5px) calc(4px - var(--ty) * 2.5px) 0 var(--ink);
+}
+html[data-tilt] .slim-logo { text-shadow: calc(2px - var(--tx) * 1.5px) calc(2px - var(--ty) * 1.5px) 0 #1B1A55; }
+html[data-dark] .cook-tip { border-left-color: #FFB000; }
