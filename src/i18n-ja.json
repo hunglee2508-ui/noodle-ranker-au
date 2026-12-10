@@ -700,5 +700,19 @@
  "Thai": "タイ",
  "Vietnamese": "ベトナム",
  "Online": "オンライン",
- "Other": "その他"
+ "Other": "その他",
+ "Daily streak": "毎日の連続記録",
+ "day streak": "日連続",
+ "days in a row": "日連続",
+ "This week": "今週",
+ "Best: {n} days": "最高：{n}日",
+ "Play today's Noodle-dle": "今日のNoodle-dleをプレイ",
+ "Later": "あとで",
+ "Three days running. You're hooked.": "3日連続。ハマってますね。",
+ "A full week! Noodle legend.": "丸1週間！麺のレジェンド。",
+ "Two weeks straight. Respect.": "2週間連続。すごい。",
+ "A whole month of noodles. Absolute unit.": "1か月ずっと麺。最強です。",
+ "Fresh start. Come back tomorrow to keep it going.": "再スタート。明日も開いて続けよう。",
+ "Day one! Open the app tomorrow to start a streak.": "1日目！明日も開くと連続記録スタート。",
+ "Come back tomorrow to keep the fire going.": "明日も来て炎を絶やさないで。"
 }

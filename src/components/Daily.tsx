@@ -360,6 +360,12 @@ type Which = 'dle' | 'face' | 'hl' | 'notd' | 'tonight';
 
 export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void; onOpenShops: () => void }) {
   const [open, setOpen] = useState<Which | null>(null);
+  // The daily streak popup can ask to open a game straight away.
+  useEffect(() => {
+    const h = (e: Event) => setOpen((e as CustomEvent<Which>).detail);
+    window.addEventListener('noodle-open-daily', h);
+    return () => window.removeEventListener('noodle-open-daily', h);
+  }, []);
   const day = dayId();
   const dle = read<DleState>(DLE, { day: '', guesses: [] });
   const dleStats = read<DleStats>(DLE_STATS, { played: 0, won: 0, streak: 0, best: 0, last: null });
