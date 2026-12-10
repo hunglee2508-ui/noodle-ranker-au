@@ -2,7 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
 import { MeProvider } from './me';
-import { LangProvider, useLang } from './i18n';
+import { LangProvider, useLang, loadLang, startLang } from './i18n';
 
 /** Remount the app when the language changes so every label updates. */
 function Root() { const { lang } = useLang(); return <App key={lang} />; }
@@ -13,7 +13,7 @@ installSheetSwipe();
 installPeek();
 autoTilt();
 
-createRoot(document.getElementById('root')!).render(
+loadLang(startLang()).finally(() => createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <LangProvider>
       <MeProvider>
@@ -21,7 +21,7 @@ createRoot(document.getElementById('root')!).render(
       </MeProvider>
     </LangProvider>
   </StrictMode>,
-);
+));
 
 // Fade out the opening animation once the app has drawn, but show it for at least ~1s.
 {

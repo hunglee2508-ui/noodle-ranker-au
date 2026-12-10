@@ -1,7 +1,8 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v6';
+const CACHE = 'noodle-ranker-v7';
+const IMG = 'noodle-img-v1'; // pack photos from shop websites, kept so they show instantly next time
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/index.html', '/manifest.webmanifest'])));
@@ -10,7 +11,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))),
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== IMG).map((k) => caches.delete(k)))),
   );
   self.clients.claim();
 });
@@ -23,6 +24,18 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   const sameOrigin = url.origin === self.location.origin;
   const fonts = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
+  // Pack photos (from any shop's site): cache first. Opaque responses are fine for <img>.
+  if (req.destination === 'image' && !sameOrigin) {
+    e.respondWith(caches.open(IMG).then((c) => c.match(req).then((hit) => hit || fetch(req).then((r) => {
+      if (r && (r.ok || r.type === 'opaque')) {
+        c.put(req, r.clone());
+        // Keep the photo cache to a sensible size.
+        c.keys().then((ks) => { if (ks.length > 600) ks.slice(0, ks.length - 600).forEach((k) => c.delete(k)); });
+      }
+      return r;
+    }))));
+    return;
+  }
   if (!sameOrigin && !fonts) return;
 
   // Community noodles and app settings: network first, last copy when there's no signal.

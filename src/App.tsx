@@ -303,7 +303,7 @@ export default function App() {
       {(
         // Once the header scrolls away, a slim bar with the search slides in at the top (every tab).
         <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
-          <button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button>
+          <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button></span>
           {view !== 'home' && <span className="mini-tab">{t({ explore: 'Explore', noodles: 'Noodles', me: 'Me' }[view as 'explore' | 'noodles' | 'me'] ?? '')}</span>}
           <button className="mini-search" tabIndex={scrolled ? 0 : -1} aria-label={t('Search')} onClick={() => {
             // On tabs with their own search box, jump up to it; elsewhere open Explore's search.
@@ -317,7 +317,7 @@ export default function App() {
       )}
       {view !== 'home' && (
         <header className="hero slim">
-          <button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button>
+          <span className="slim-brand"><HeaderNood say={t} size={38} className="small" /><button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button></span>
           {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (
             <span className="theme-pill">
               {themeName(view === 'explore' ? mood : theme!)}

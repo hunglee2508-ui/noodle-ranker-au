@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { createPortal } from 'react-dom';
 /** Nood, the little noodle bowl. Moods: happy, sleepy, spicy, confused, party. Pure SVG + CSS, all soft round shapes. */
 export type Mood = 'happy' | 'sleepy' | 'spicy' | 'confused' | 'party';
 
@@ -67,16 +68,19 @@ export function Mascot({ mood = 'happy', size = 84, className = '' }: { mood?: M
 const LINES = ['Hungry?', 'Slurp time!', "Today's Noodle-dle is a tricky one", 'Spicy or safe?', 'I smell a deal…', 'One more pack?', 'Add an egg. Trust me.'];
 
 /** Nood sitting in the header: sleepy late at night, otherwise happy. Tap him to chat. */
-export function HeaderNood({ say }: { say: (en: string) => string }) {
+export function HeaderNood({ say, size = 56, className = '' }: { say: (en: string) => string; size?: number; className?: string }) {
   const h = new Date().getHours();
   const [line, setLine] = useState<string | null>(null);
   const [hop, setHop] = useState(0);
   const mood: Mood = line ? 'party' : h >= 23 || h < 6 ? 'sleepy' : 'happy';
   return (
-    <button className="hero-nood" key={hop} aria-label="Nood"
+    <button className={`hero-nood ${className}`} key={hop} aria-label="Nood"
       onClick={() => { navigator.vibrate?.(8); setHop((x) => x + 1); setLine(LINES[Math.floor(Math.random() * LINES.length)]); window.setTimeout(() => setLine(null), 2600); }}>
-      {line && <span className="nood-bubble">{say(line)}</span>}
-      <Mascot mood={mood} size={78} />
+      {/* Small Nood sits inside a clipped header, so his speech bubble is drawn at the page level. */}
+      {line && (className.includes('small')
+        ? createPortal(<span className="nood-bubble floating">{say(line)}</span>, document.body)
+        : <span className="nood-bubble">{say(line)}</span>)}
+      <Mascot mood={mood} size={size} />
     </button>
   );
 }

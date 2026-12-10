@@ -1747,3 +1747,13 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 .streak-mascot { position: absolute; right: 10px; top: 10px; }
 @media (prefers-reduced-motion: reduce) { .hero-nood { animation: none; } }
 .nood-bubble { right: 4px; top: 82px; border-radius: 16px 4px 16px 16px; }
+/* Nood: smaller in the Home header, and a little one beside the name on every other tab */
+.hero.home-hero .hero-inner { padding-right: 64px; }
+.hero-nood { top: 10px; right: 12px; }
+.slim-brand { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.hero-nood.small { position: relative !important; top: auto; right: auto; flex: 0 0 auto; }
+.hero-nood.small .mascot { filter: drop-shadow(0 2px 0 rgba(27,26,85,.35)); }
+.hero-nood.small .nood-bubble { right: auto; left: 0; top: 42px; border-radius: 4px 16px 16px 16px; z-index: 30; }
+.mini-bar .hero-nood.small .nood-bubble { top: 38px; }
+.nood-bubble { top: 62px; }
+.nood-bubble.floating { position: fixed; left: 14px; right: auto; top: calc(env(safe-area-inset-top) + 58px); z-index: 60; border-radius: 4px 16px 16px 16px; }
