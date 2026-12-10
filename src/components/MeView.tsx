@@ -34,6 +34,7 @@ import { useMe, resolvePick, offersFor, badgesFor } from '../me';
 import type { Pick } from '../picks';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, EmptyState } from './ui';
+import { Mascot } from './Mascot';
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 
@@ -87,7 +88,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
     <div className="me">
       {unique === 0 && me.favs.length === 0 ? (
         <section className="me-start">
-          <span aria-hidden="true">🍜</span>
+          <Mascot mood="happy" size={72} />
           <div><b>{t('Start here')}</b><small>{t("Scan a packet, save a noodle or tick one you've tried. Your stats and badges show up here.")}</small></div>
         </section>
       ) : (

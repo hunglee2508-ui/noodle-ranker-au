@@ -29,6 +29,7 @@ import ReelsFeed from './components/ReelsFeed';
 import { RecipeSheet } from './components/FlashCard';
 import { CartBar } from './components/Cart';
 import { Peek } from './components/Peek';
+import { HeaderNood } from './components/Mascot';
 import { Tip } from './components/Tip';
 import { useMe } from './me';
 import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak } from './components/Streak';
@@ -288,6 +289,7 @@ export default function App() {
     <div className="app" ref={appRef}>
       {view === 'home' ? (
         <header className="hero home-hero">
+          <HeaderNood say={t} />
           <div className="hero-inner">
             <h1>Noodle Ranker</h1>
             <p className="sub">{t('{n} ranked · {x} on Sydney shelves', { n: baseNoodles.length, x: products.length })}</p>

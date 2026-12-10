@@ -1714,3 +1714,36 @@ html[data-dark] .fy-invite small { color: #CFCBF5; }
 .sbadge:not(.ring) small, .sbadge:not(.ring) b { color: inherit !important; }
 .db-inner { padding-right: 72px; }
 .mini-tab { flex: 1; font-weight: 900; font-size: 15px; color: var(--hero-ink, #FFD23F); opacity: .9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Nood v2: round and soft */
+.mascot .m-bowl { fill: #FFF8EC; stroke: #1B1A55; stroke-width: 4; stroke-linejoin: round; }
+.mascot .m-rim { fill: #FFFFFF; stroke: #1B1A55; stroke-width: 4; }
+.mascot .m-foot { fill: #1B1A55; opacity: .18; }
+.mascot .m-band { fill: none; stroke: #FF6B5E; stroke-width: 5; stroke-linecap: round; }
+.mascot .m-noodle { fill: none; stroke: #FFC93C; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.mascot .m-noodle.b { stroke: #F5B000; stroke-width: 4; }
+.mascot .m-sticks rect { fill: #B8794A; stroke: #1B1A55; stroke-width: 2.5; }
+.mascot .m-pupil { fill: #1B1A55; }
+.mascot .m-shine { fill: #fff; }
+.mascot .m-line { fill: none; stroke: #1B1A55; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.mascot .m-line.thin { stroke-width: 2.5; }
+.mascot .m-mouth { fill: #1B1A55; }
+.mascot .m-tongue { fill: #FF6B8A; stroke: none; }
+.mascot.m-party .m-mouth { fill: #C2185B; }
+.mascot .m-blush { fill: #FF9AAE; opacity: .75; }
+.mascot .m-face path:not(.m-line):not(.m-tongue), .mascot .m-face circle:not(.m-shine) { stroke: none; }
+.mascot .m-steam path { stroke: #B9B8DD; stroke-width: 3; }
+.mascot .m-z text { font: 900 18px var(--display); fill: #8A89B8; } .mascot .m-z .small { font-size: 12px; }
+.mascot .m-fire path { fill: #FF7A1A; animation: flicker .6s ease-in-out infinite alternate; transform-origin: 56px 20px; }
+.mascot .m-confetti circle:nth-child(1) { fill: #FF6B5E; } .mascot .m-confetti circle:nth-child(2) { fill: #3CC47C; } .mascot .m-confetti circle:nth-child(3) { fill: #FFC93C; } .mascot .m-confetti circle:nth-child(4) { fill: #6C8CFF; }
+.mascot .m-eye { animation: m-blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes m-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+/* Nood in the Home header */
+.hero.home-hero { position: relative; }
+.hero-nood { position: absolute !important; right: 10px; top: 8px; z-index: 3 !important; background: none; border: 0; padding: 0; cursor: pointer; animation: nood-hop .5s cubic-bezier(.3,1.8,.5,1); }
+.hero-nood .mascot { filter: drop-shadow(0 4px 0 rgba(27,26,85,.35)); }
+@keyframes nood-hop { 0% { transform: translateY(0); } 40% { transform: translateY(-10px) rotate(-6deg); } 100% { transform: none; } }
+.nood-bubble { position: absolute; right: 70px; top: 6px; white-space: nowrap; background: #fff; color: #1B1A55; font-weight: 800; font-size: 13px; padding: 7px 12px; border-radius: 16px 16px 4px 16px; border: 2px solid #1B1A55; box-shadow: 2px 2px 0 #1B1A55; animation: pop-in .3s cubic-bezier(.3,1.8,.5,1); max-width: 60vw; white-space: normal; text-align: right; }
+.me-start .mascot { flex: 0 0 auto; }
+.streak-mascot { position: absolute; right: 10px; top: 10px; }
+@media (prefers-reduced-motion: reduce) { .hero-nood { animation: none; } }
+.nood-bubble { right: 4px; top: 82px; border-radius: 16px 4px 16px 16px; }

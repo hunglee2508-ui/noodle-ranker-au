@@ -59,7 +59,7 @@ export function StreakPopup({ s, onClose, onPlay }: { s: Streak; onClose: () => 
     <div className={`streak-back ${leaving ? 'out' : ''}`} onClick={() => close()}>
       <div className="streak-pop" role="dialog" aria-label={t('Daily streak')} onClick={(e) => e.stopPropagation()}>
         <div className="streak-flame" aria-hidden="true">🔥</div>
-        {s.count >= 3 && <Mascot mood="party" size={60} className="streak-mascot" />}
+        <Mascot mood={s.count >= 3 ? 'party' : 'happy'} size={64} className="streak-mascot" />
         <b className="streak-num">{s.count}</b>
         <span className="streak-word">{s.count === 1 ? t('day streak') : t('days in a row')}</span>
         <p>{t(msg)}</p>
