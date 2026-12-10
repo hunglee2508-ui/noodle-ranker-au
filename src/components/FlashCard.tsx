@@ -51,8 +51,8 @@ function WhereToBuy({ p }: { p: Pick }) {
 export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) => void }) {
   const me = useMe();
   return (
-    <div className="fc">
-      <div className="fc-img" onClick={(e) => { e.stopPropagation(); onOpen(p); }}>
+    <div className="fc" role="button" tabIndex={0} onClick={() => onOpen(p)} onKeyDown={(e) => { if (e.key === 'Enter') onOpen(p); }}>
+      <div className="fc-img">
         <Thumb src={p.image} brand={p.brand} name={p.name} className="fc-thumb" />
         {p.special && <i className="tag">{t('special')}</i>}
         {p.score != null && <span className="fc-score-wrap"><ScoreBadge score={p.score} size="sm" /></span>}
