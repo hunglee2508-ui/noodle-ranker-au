@@ -20,6 +20,7 @@ export default function CardDeck<T>({
   const [i, setI] = useState(0);
   const [leaving, setLeaving] = useState<null | 'right' | 'left'>(null);
   const [drag, setDrag] = useState(0);
+  const moved = useRef(false);
   const box = useRef<HTMLDivElement>(null);
   const visible = useRef(false);
   const pausedUntil = useRef(0);
@@ -55,8 +56,10 @@ export default function CardDeck<T>({
 
   if (!n) return null;
 
-  const onDown = (e: React.PointerEvent) => { start.current = e.clientX; pause(); };
-  const onMove = (e: React.PointerEvent) => { if (start.current != null) setDrag(e.clientX - start.current); };
+  const onDown = (e: React.PointerEvent) => { start.current = e.clientX; moved.current = false; pause(); };
+  const onMove = (e: React.PointerEvent) => { if (start.current != null) { const dx = e.clientX - start.current; if (Math.abs(dx) > 8) moved.current = true; setDrag(dx); } };
+  // A swipe shouldn't also count as a tap on the card.
+  const onClickCapture = (e: React.MouseEvent) => { if (moved.current) { e.stopPropagation(); e.preventDefault(); moved.current = false; } };
   const onUp = () => {
     if (start.current == null) return;
     start.current = null;
@@ -72,7 +75,7 @@ export default function CardDeck<T>({
       <div
         className="deck"
         ref={box}
-        onPointerDown={onDown}
+        onPointerDown={onDown} onClickCapture={onClickCapture}
         onPointerMove={onMove}
         onPointerUp={onUp}
         onPointerCancel={onUp}

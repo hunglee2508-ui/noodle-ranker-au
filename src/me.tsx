@@ -9,8 +9,8 @@ import type { LoggedPrice } from './prices';
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
 /** One noodle eaten (diary), with the price per pack paid if known. */
 export interface Ate { key: string; at: string; price?: number | null }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean }
-const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [], diary: [], pantry: {}, nightly: false };
+interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean; qty: Record<string, number>; got: string[] }
+const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [], diary: [], pantry: {}, nightly: false, qty: {}, got: [] };
 const KEY = 'noodle-ranker-me-v1';
 
 function load(): MeData {
@@ -23,6 +23,8 @@ interface MeApi extends MeData {
   inList: (k: string) => boolean;
   toggleList: (k: string) => void;
   clearList: () => void;
+  setQty: (k: string, n: number) => void;
+  toggleGot: (k: string) => void;
   checkin: (c: Checkin) => void;
   removeCheckin: (k: string, date: string) => void;
   logPrice: (p: LoggedPrice) => void;
@@ -63,6 +65,8 @@ function merge(a: MeData, b: MeData): MeData {
     alerted: u(a.alerted, b.alerted, (x) => x).slice(-200),
     diary: u(a.diary ?? [], b.diary ?? [], (x) => `${x.key}@${x.at}`).sort((x, y) => y.at.localeCompare(x.at)).slice(0, 1000),
     pantry: { ...(a.pantry ?? {}), ...(b.pantry ?? {}) },
+    qty: { ...(a.qty ?? {}), ...(b.qty ?? {}) },
+    got: [],
     compare: a.compare,
   };
 }
@@ -138,7 +142,12 @@ export function MeProvider({ children }: { children: ReactNode }) {
     toggleFav: (k) => setData((d) => ({ ...d, favs: d.favs.includes(k) ? d.favs.filter((x) => x !== k) : [k, ...d.favs] })),
     inList: (k) => data.list.includes(k),
     toggleList: (k) => setData((d) => ({ ...d, list: d.list.includes(k) ? d.list.filter((x) => x !== k) : [...d.list, k] })),
-    clearList: () => setData((d) => ({ ...d, list: [] })),
+    clearList: () => setData((d) => ({ ...d, list: [], qty: {}, got: [] })),
+    setQty: (k, n) => setData((d) => {
+      if (n <= 0) { const { [k]: _gone, ...rest } = d.qty ?? {}; void _gone; return { ...d, list: d.list.filter((x) => x !== k), qty: rest, got: (d.got ?? []).filter((x) => x !== k) }; }
+      return { ...d, list: d.list.includes(k) ? d.list : [...d.list, k], qty: { ...(d.qty ?? {}), [k]: Math.min(99, n) } };
+    }),
+    toggleGot: (k) => setData((d) => ({ ...d, got: (d.got ?? []).includes(k) ? (d.got ?? []).filter((x) => x !== k) : [...(d.got ?? []), k] })),
     checkin: (c) => {
       setData((d) => ({ ...d, tried: [c, ...d.tried] }));
       if (user) api('/api/ratings', { method: 'POST', body: JSON.stringify({ key: c.key, rating: c.rating }) });

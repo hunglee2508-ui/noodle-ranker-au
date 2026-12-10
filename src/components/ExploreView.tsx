@@ -27,6 +27,8 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
 }) {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<Pick | null>(null);
+  // Ranked noodles open straight into the full page (scores, prices, nutrition, recipe).
+  const openPick = (p: Pick) => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p));
   const mood = moodById(moodId);
 
   const picks = useMemo(() => {
@@ -65,7 +67,7 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
       </div>
       {picks.length ? (
         <CardDeck items={picks} keyOf={(p) => p.key} label={t('Recommendations')}
-          render={(p) => <FlashCard p={p} onOpen={setOpen} />} />
+          render={(p) => <FlashCard p={p} onOpen={openPick} />} />
       ) : <p className="empty">{t('Nothing found. Try another word.')}</p>}
 
       <ReelsFeed tags={[...reelTags, ...extraTags]} title={t('Latest reels & posts')} />

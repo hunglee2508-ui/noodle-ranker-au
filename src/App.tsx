@@ -26,6 +26,7 @@ const MeView = lazy(() => import('./components/MeView'));
 const ScanSheet = lazy(() => import('./components/ScanSheet'));
 import ReelsFeed from './components/ReelsFeed';
 import { RecipeSheet } from './components/FlashCard';
+import { CartBar } from './components/Cart';
 import { products, type Pick } from './picks';
 import { storeName } from './stores';
 import { MOODS } from './moods';
@@ -363,6 +364,7 @@ export default function App() {
       <OfflineScans scored={scored} onOpen={(p) => (p.rankedId ? openRanked(p.rankedId) : setScanPick(p))} />
       {!arrivedByLink && <Welcome />}
       <CompareTray scored={scored} onOpenRanked={openRanked} />
+      <CartBar scored={scored} onOpenRanked={openRanked} />
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
 

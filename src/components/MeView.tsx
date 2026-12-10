@@ -29,6 +29,8 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
   const { lang, setLang } = useLang();
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
+  // Ranked noodles open straight into the full page (scores, prices, nutrition, recipe).
+  const openPick = (p: Pick) => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p));
 
   const favs = useMemo(() => me.favs.map((k) => resolvePick(k, scored)).filter((p): p is Pick => !!p), [me.favs, scored]);
   const onSpecial = favs.filter((p) => p.special || (p.rankedId && specialIds.has(p.rankedId)));
@@ -123,7 +125,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
               const n = me.ranks.length;
               const score = n === 1 ? 10 : 10 - (i / (n - 1)) * 6;
               return (
-                <Row key={k} p={p} onOpen={setOpen}
+                <Row key={k} p={p} onOpen={openPick}
                   right={<span className="my-score"><b>{score.toFixed(1)}</b><small>#{i + 1}</small></span>} />
               );
             })}
@@ -152,7 +154,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         {favs.length ? (
           <ul className="me-list">
             {favs.map((p) => (
-              <Row key={p.key} p={p} onOpen={setOpen}
+              <Row key={p.key} p={p} onOpen={openPick}
                 right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('special')}</i>}</>} />
             ))}
           </ul>
@@ -165,7 +167,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
           <>
             <ul className="me-list">
               {plan.items.map((it) => (
-                <Row key={it.key} p={it.pick!} onOpen={setOpen}
+                <Row key={it.key} p={it.pick!} onOpen={openPick}
                   right={<button className="x" aria-label={t('Remove')} onClick={(e) => { e.stopPropagation(); me.toggleList(it.key); }}>×</button>} />
               ))}
             </ul>
@@ -212,7 +214,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
                   {c.photo && <img src={c.photo} alt="" />}
                   <div>
                     <small>{new Date(c.date).toLocaleDateString(lang === 'en' ? 'en-AU' : lang, { day: 'numeric', month: 'short' })}</small>
-                    <b onClick={() => setOpen(p)}>{p.brand} {p.name}</b>
+                    <b onClick={() => openPick(p)}>{p.brand} {p.name}</b>
                     <span className="stars-static" aria-label={t('{n} stars', { n: c.rating })}>{'★'.repeat(c.rating)}{'☆'.repeat(5 - c.rating)}</span>
                     {c.note && <p>{c.note}</p>}
                   </div>

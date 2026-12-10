@@ -7,7 +7,6 @@ import catalog from '../data/catalog.json';
 import CardDeck from './CardDeck';
 import FlashCard, { RecipeSheet } from './FlashCard';
 import { pickFromProduct, type Pick } from '../picks';
-import { ActionBar } from './Actions';
 
 export interface Offer { store: string; price_aud: number; count: number; url: string | null; on_special: boolean; in_stock?: boolean }
 export interface Product {
@@ -72,9 +71,10 @@ function Carousel({ items, onPick }: { items: Product[]; onPick: (p: Product) =>
 export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: string) => void }) {
   const [q, setQ] = useState('');
   const [brand, setBrand] = useState('All');
-  const [picked, setPicked] = useState<Product | null>(null);
   const community = useSubmissions();
   const [recipe, setRecipe] = useState<Pick | null>(null);
+  // Ranked noodles open straight into the full page (scores, prices, nutrition, recipe).
+  const openPick = (p: Pick) => (p.rankedId ? onOpenRanked(p.rankedId) : setRecipe(p));
 
   const brands = useMemo(() => {
     const m = new Map<string, number>();
@@ -119,7 +119,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
           items={groups.flatMap(([, ps]) => ps).filter((p) => p.image).slice(0, 30).map(pickFromProduct)}
           keyOf={(p) => p.key}
           label={t('Search results')}
-          render={(p) => <FlashCard p={p} onOpen={setRecipe} />}
+          render={(p) => <FlashCard p={p} onOpen={openPick} />}
         />
       )}
 
@@ -133,45 +133,12 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
       {groups.map(([b, ps]) => (
         <section key={b} className="brandrow">
           <h3>{b === 'More brands' ? t('More brands') : b} <small>{ps.length}</small></h3>
-          <Carousel items={ps} onPick={setPicked} />
+          <Carousel items={ps} onPick={(p) => openPick(pickFromProduct(p))} />
         </section>
       ))}
       {!groups.length && <p className="empty">{t('Nothing matches. Try another word.')}</p>}
 
       {recipe && <RecipeSheet p={recipe} onClose={() => setRecipe(null)} onOpenRanked={onOpenRanked} />}
-      {picked && (
-        <div className="sheet-backdrop" onClick={() => setPicked(null)}>
-          <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            <button className="close" onClick={() => setPicked(null)} aria-label={t('Close')}>×</button>
-            {picked.image && <img className="sheetimg" src={picked.image} alt="" referrerPolicy="no-referrer" />}
-            <span className="brand">{picked.brand}</span>
-            <h2>{picked.name}</h2>
-            <p className="meta">
-              {[picked.flavour, picked.origin, picked.format, picked.net_weight_g ? `${picked.net_weight_g} g` : null].filter(Boolean).join(' · ')}
-            </p>
-            <ActionBar p={pickFromProduct(picked)} />
-            <h4>{t('Prices')}</h4>
-            <table className="prices">
-              <thead><tr><th style={{ textAlign: 'left' }}>{t('Store')}</th><th>{t('Listing')}</th><th>{t('Per pack')}</th></tr></thead>
-              <tbody>
-                {[...picked.offers].sort((a, b) => perPack(a) - perPack(b)).map((o) => (
-                  <tr key={o.store + o.count + o.price_aud}>
-                    <td>{o.url ? <a href={o.url} target="_blank" rel="noreferrer">{o.store}</a> : o.store}{o.on_special && ' 🏷'}{!inStock(o) && <small className="soldout"> {t('sold out')}</small>}</td>
-                    <td>{o.count > 1 ? t('{n} for {x}', { n: o.count, x: `$${o.price_aud.toFixed(2)}` }) : `$${o.price_aud.toFixed(2)}`}</td>
-                    <td>${perPack(o).toFixed(2)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            {picked.ranked_id && (
-              <button className="chip on" style={{ marginTop: 16 }} onClick={() => { const id = picked.ranked_id!; setPicked(null); onOpenRanked(id); }}>
-                {t('See ranking, taste & nutrition')}
-              </button>
-            )}
-            <p className="small">{t('Photos and prices from the store listings. Prices change, check the store.')}</p>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

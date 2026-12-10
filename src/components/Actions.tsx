@@ -239,11 +239,12 @@ export function ActionBar({ p }: { p: Pick }) {
           {ateFlash ? `🔥 ${t('Logged!')}` : `🍜 ${t('Ate one')}`}
         </button>
         <span className="pantry" aria-label={t('Packs at home')}>
-          <small>{t('At home')}</small>
+          <small>🏠 {t('In pantry')}</small>
           <button onClick={() => me.setPantry(p.key, (me.pantry?.[p.key] ?? 0) - 1)} aria-label={t('One less')}>−</button>
           <b>{me.pantry?.[p.key] ?? 0}</b>
           <button onClick={() => me.setPantry(p.key, (me.pantry?.[p.key] ?? 0) + 1)} aria-label={t('One more')}>+</button>
         </span>
+        <small className="ate-hint">{t('"Ate one" adds it to your noodle diary. Pantry counts packs you have at home, and we ping you when they go on special.')}</small>
       </div>
       {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
     </div>
