@@ -3,21 +3,25 @@
  * Android: the Vibration API. iPhone (iOS 18+): Safari has no vibration API, but toggling a native
  * switch control gives a light Taptic tap, so we keep a hidden one and flip it.
  */
-let label: HTMLLabelElement | null = null;
 let last = 0;
 
+/**
+ * iOS only gives the switch tap when the toggle happens during a real touch, so the first tap
+ * must run straight away (not in a timer). A fresh hidden switch each time, inside its label,
+ * matches what Safari expects.
+ */
 function iosTap() {
-  if (!label) {
-    const input = document.createElement('input');
-    input.type = 'checkbox'; input.setAttribute('switch', ''); input.id = 'haptic-switch';
-    input.setAttribute('aria-hidden', 'true'); input.tabIndex = -1;
-    input.style.cssText = 'position:fixed;opacity:0;pointer-events:none;width:1px;height:1px;left:-10px;top:-10px';
-    label = document.createElement('label');
-    label.htmlFor = 'haptic-switch'; label.dataset.haptic = '';
-    label.style.cssText = 'position:fixed;opacity:0;pointer-events:none;width:1px;height:1px;left:-10px;top:-10px';
-    document.body.append(input, label);
-  }
+  const label = document.createElement('label');
+  label.setAttribute('aria-hidden', 'true');
+  label.dataset.haptic = '';
+  label.style.display = 'none';
+  const input = document.createElement('input');
+  input.type = 'checkbox';
+  input.setAttribute('switch', '');
+  label.appendChild(input);
+  document.head.appendChild(label);
   label.click();
+  label.remove();
 }
 
 export function haptic(pattern: number | number[] = 10) {
@@ -28,6 +32,7 @@ export function haptic(pattern: number | number[] = 10) {
     if (now - last < 45) return;
     last = now;
     const taps = Array.isArray(pattern) ? Math.ceil(pattern.length / 2) : 1;
-    for (let i = 0; i < taps; i++) window.setTimeout(iosTap, i * 90);
+    iosTap();
+    for (let i = 1; i < taps; i++) window.setTimeout(iosTap, i * 90);
   } catch { /* no haptics here */ }
 }
