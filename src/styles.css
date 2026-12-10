@@ -439,7 +439,7 @@ textarea.search { margin-top: 12px; resize: vertical; font-size: 16px; }
 .me { margin: 0 16px 90px; display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); }
 .me > * { min-width: 0; }
 .me-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.me-stats div { background: #fff; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); border-radius: 16px; padding: 12px 8px; text-align: center; display: grid; }
+.me-stats div, .me-stats button { background: #fff; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); border-radius: 16px; padding: 12px 8px; text-align: center; display: grid; }
 .me-stats b { font-family: var(--display); font-size: 30px; font-weight: 400; color: var(--red); }
 .me-stats span { font-size: 12px; font-weight: 700; }
 .alert { background: var(--red); color: #fff; font-weight: 700; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); border-radius: 16px; padding: 12px 14px; }
@@ -769,7 +769,7 @@ html[data-dark] {
 html[data-dark] body { background: #12113A; color: var(--ink); }
 html[data-dark] .row, html[data-dark] .dcard, html[data-dark] .crave, html[data-dark] .home .notw, html[data-dark] .fc,
 html[data-dark] .sheet, html[data-dark] .pc, html[data-dark] .chip, html[data-dark] .vibe, html[data-dark] .subtabs,
-html[data-dark] .search, html[data-dark] .hero-search, html[data-dark] .deck-caption, html[data-dark] .me-stats div,
+html[data-dark] .search, html[data-dark] .hero-search, html[data-dark] .deck-caption, html[data-dark] .me-stats div, html[data-dark] .me-stats button,
 html[data-dark] .me-row, html[data-dark] .plan, html[data-dark] .badge.got, html[data-dark] .diary li, html[data-dark] .actions button,
 html[data-dark] .filters-btn, html[data-dark] .alts button, html[data-dark] .pc-go a, html[data-dark] .pc-go button,
 html[data-dark] .pc-form select, html[data-dark] .pc-form input, html[data-dark] .sheet-select, html[data-dark] .reel,
@@ -1511,3 +1511,9 @@ html[data-dark] .recap div, html[data-dark] .challenges li:not(.done), html[data
 .mini-search svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
 .mini-search:active { transform: scale(.95); }
 @media (prefers-reduced-motion: reduce) { .mini-bar { transition: none; } }
+.me-stats button { font: inherit; color: inherit; cursor: pointer; text-align: center; transition: transform .12s ease; }
+.me-stats button:active { transform: scale(.96); }
+.alert-picks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.alert-picks button { border: 2px solid currentColor; background: rgba(255,255,255,.2); color: inherit; font: inherit; font-weight: 800; border-radius: 99px; padding: 6px 12px; cursor: pointer; }
+.alert-picks button:active { transform: scale(.96); }
+[id^="me-"] { scroll-margin-top: 80px; }

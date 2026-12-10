@@ -31,6 +31,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
   // Ranked noodles open straight into the full page (scores, prices, nutrition, recipe).
+  const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   const openPick = (p: Pick) => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p));
 
   const favs = useMemo(() => me.favs.map((k) => resolvePick(k, scored)).filter((p): p is Pick => !!p), [me.favs, scored]);
@@ -68,14 +69,19 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         </section>
       ) : (
         <section className="me-stats">
-          <div><b>{unique}</b><span>{t('noodles tried')}</span></div>
-          <div><b>{badges.filter((b) => b.got).length}</b><span>{t('badges')}</span></div>
-          <div><b>{me.favs.length}</b><span>{t('saved')}</span></div>
+          <button onClick={() => jump('me-tried')}><b>{unique}</b><span>{t('noodles tried')}</span></button>
+          <button onClick={() => jump('me-badges')}><b>{badges.filter((b) => b.got).length}</b><span>{t('badges')}</span></button>
+          <button onClick={() => jump('me-saved')}><b>{me.favs.length}</b><span>{t('saved')}</span></button>
         </section>
       )}
 
       {onSpecial.length > 0 && (
-        <div className="alert">🔔 {t(onSpecial.length === 1 ? '{n} of your saved noodles is on special: {x}' : '{n} of your saved noodles are on special: {x}', { n: onSpecial.length, x: onSpecial.map((p) => p.name).join(', ') })}</div>
+        <div className="alert">
+          🔔 {t(onSpecial.length === 1 ? '{n} of your saved noodles is on special: {x}' : '{n} of your saved noodles are on special: {x}', { n: onSpecial.length, x: '' }).replace(/[:：]\s*$/, '')}
+          <div className="alert-picks">
+            {onSpecial.map((p) => <button key={p.key} onClick={() => openPick(p)}>{p.name} ›</button>)}
+          </div>
+        </div>
       )}
 
       <DiaryCard scored={scored} onOpenRanked={onOpenRanked} />
@@ -152,7 +158,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">{t('Saved')}</h2>
+        <h2 className="home-title" id="me-saved">{t('Saved')}</h2>
         {favs.length ? (
           <ul className="me-list">
             {favs.map((p) => (
@@ -194,7 +200,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">{t('Badges')}</h2>
+        <h2 className="home-title" id="me-badges">{t('Badges')}</h2>
         <div className="badges">
           {badges.map((b) => (
             <div key={b.id} className={`badge ${b.got ? 'got' : ''}`} title={t(b.how)}>
@@ -205,7 +211,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title">{t('Noodle diary')}</h2>
+        <h2 className="home-title" id="me-tried">{t('Noodle diary')}</h2>
         {me.tried.length ? (
           <ul className="diary">
             {me.tried.map((c) => {
