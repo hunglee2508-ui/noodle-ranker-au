@@ -1,7 +1,7 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v8';
+const CACHE = 'noodle-ranker-v9';
 const IMG = 'noodle-img-v1'; // pack photos from shop websites, kept so they show instantly next time
 
 self.addEventListener('install', (e) => {
@@ -53,13 +53,17 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(fetch(req).catch(() => caches.match('/index.html')));
     return;
   }
+  // Other pages (like /haptic-test.html) load straight from the network.
+  if (req.mode === 'navigate' && /\.[a-z0-9]+$/i.test(url.pathname) && url.pathname !== '/index.html') return;
   if (req.mode === 'navigate') {
-    e.respondWith(
-      caches.match('/index.html').then((cached) => {
-        const fresh = fetch(req).then((r) => { put('/index.html', r.clone()); return r; }).catch(() => cached);
-        return cached || fresh;
-      }),
-    );
+    // Network first so a new version shows on the next open; the cached app if offline or slow (2.5 s).
+    e.respondWith((async () => {
+      const cached = await caches.match('/index.html');
+      const fresh = fetch(req).then((r) => { if (r.ok) put('/index.html', r.clone()); return r; });
+      if (!cached) return fresh;
+      const timeout = new Promise((res) => setTimeout(() => res(cached), 2500));
+      return Promise.race([fresh.catch(() => cached), timeout]);
+    })());
     return;
   }
   e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((r) => put(req, r))));
