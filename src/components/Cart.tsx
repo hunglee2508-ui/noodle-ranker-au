@@ -1,3 +1,4 @@
+import { Tip } from './Tip';
 import { useMemo, useState } from 'react';
 import { t } from '../i18n';
 import { useMe, resolvePick, offersFor } from '../me';
@@ -63,6 +64,7 @@ export function CartSheet({ scored, onClose, onOpenRanked }: { scored: ScoredNoo
       <div className="sheet cart-sheet" role="dialog" aria-label={t('Shopping list')} onClick={(e) => e.stopPropagation()}>
         <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
         <h2>🛒 {t('Shopping list')}</h2>
+        <Tip id="cart" icon="🛒">{t('Each noodle sits under the shop where it\'s cheapest. Use − and + for how many, and tap the circle to tick it off while you shop.')}</Tip>
         <p className="small">{b.items.length ? t('{n} packs · {x} at the cheapest shops. Tick things off as you shop.', { n: b.packs, x: money(b.total) }) : t('Your list is empty.')}</p>
         {b.groups.map(([store, items]) => (
           <div key={store} className="cart-group">

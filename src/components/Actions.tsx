@@ -1,3 +1,4 @@
+import { Tip } from './Tip';
 import { t, rt } from '../i18n';
 import { useState } from 'react';
 import type { Pick } from '../picks';
@@ -244,7 +245,7 @@ export function ActionBar({ p }: { p: Pick }) {
           <b>{me.pantry?.[p.key] ?? 0}</b>
           <button onClick={() => me.setPantry(p.key, (me.pantry?.[p.key] ?? 0) + 1)} aria-label={t('One more')}>+</button>
         </span>
-        <small className="ate-hint">{t('"Ate one" adds it to your noodle diary. Pantry counts packs you have at home, and we ping you when they go on special.')}</small>
+        <span className="ate-hint"><Tip id="actions" icon="🍜">{t('Save: get told when it\'s on special. Add to list: builds your shopping basket. Ate one: logs it to your diary and streak. In pantry: packs you have at home, we ping you when they\'re cheap.')}</Tip></span>
       </div>
       {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
     </div>

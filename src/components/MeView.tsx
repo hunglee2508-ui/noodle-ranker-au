@@ -1,3 +1,4 @@
+import { resetTips } from './Tip';
 import { AccountCard } from './Account';
 import { DiaryCard, Challenges, PantryCard } from './Habits';
 import { enablePush, disablePush } from '../push';
@@ -100,6 +101,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
             <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{label}</button>
           ))}
         </div>
+        <button className="chip sm" style={{ marginTop: 10 }} onClick={() => { resetTips(); try { localStorage.removeItem('noodle-welcome-seen'); } catch { /* */ } location.reload(); }}>💡 {t('Show the tips again')}</button>
       </section>
 
       <section>

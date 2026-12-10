@@ -1,3 +1,4 @@
+import { Tip } from './Tip';
 import { t, rt } from '../i18n';
 import { useAutoRoll } from '../motion';
 import { useMemo, useState } from 'react';
@@ -54,7 +55,9 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
 
   return (
     <div className="home">
+      <Tip id="home" icon="👋">{t('New here? Tap any noodle to see its score, cheapest shop and a quick recipe. In the shop, hit Scan and point at the barcode.')}</Tip>
       <TodayStrip scored={scored} onOpenRanked={onOpenRanked} onOpenShops={onOpenShops} />
+      <Tip id="today" icon="📅" after="home">{t('The Today row changes every day: guess the noodle, vote in the face-off, keep your streak going. Swipe it sideways for more.')}</Tip>
 
       <section>
         <div className="sec-head">

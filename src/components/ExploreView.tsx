@@ -1,3 +1,4 @@
+import { Tip } from './Tip';
 import { t } from '../i18n';
 import { useMemo, useState, type ReactNode } from 'react';
 import type { ScoredNoodle } from '../types';
@@ -65,10 +66,11 @@ export default function ExploreView({ scored, mood: moodId, setMood, extraTags =
         <b>{q ? t('{n} picks for “{x}”', { n: picks.length, x: q }) : t('{x} picks', { x: t(mood.label) })}</b>
         <span>{q ? t('Swipe for more') : t(mood.blurb)}</span>
       </div>
-      {picks.length ? (
+      {picks.length ? (<>
+        <Tip id="deck" icon="👆">{t('Swipe the cards left or right. Tap one for prices and the recipe, ♡ to save it and get told when it goes on special.')}</Tip>
         <CardDeck items={picks} keyOf={(p) => p.key} label={t('Recommendations')}
           render={(p) => <FlashCard p={p} onOpen={openPick} />} />
-      ) : <p className="empty">{t('Nothing found. Try another word.')}</p>}
+      </>) : <p className="empty">{t('Nothing found. Try another word.')}</p>}
 
       <ReelsFeed tags={[...reelTags, ...extraTags]} title={t('Latest reels & posts')} />
 

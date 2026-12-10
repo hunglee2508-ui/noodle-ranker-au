@@ -1416,3 +1416,11 @@ body:has(.cart-bar) .float-timer { bottom: calc(150px + env(safe-area-inset-bott
 .cart-foot b { font-size: 22px; }
 .ate-row { flex-wrap: wrap; }
 .ate-row .ate-hint { flex: 1 1 100%; order: 3; }
+.coach { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; background: #FFF1B8; color: #23180f; border: 2px solid #1B1A55; border-radius: 16px; padding: 10px 12px; margin: 0 0 14px; box-shadow: 3px 3px 0 #1B1A55; animation: pop-in .35s ease; }
+.coach p { margin: 0; font-size: 13.5px; line-height: 1.4; font-weight: 600; }
+.coach-icon { font-size: 22px; }
+.coach button { border: 0; background: #1B1A55; color: #FFD23F; font: inherit; font-weight: 800; font-size: 13px; border-radius: 99px; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+.ate-hint .coach { margin: 4px 0 0; }
+.coach { width: 100%; box-sizing: border-box; justify-self: stretch; animation: coach-in .35s ease; }
+@keyframes coach-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.home > .coach, .explore > .coach { width: auto; margin: 0 16px; }
