@@ -26,9 +26,9 @@ export default function NoodleCard({
   const storeCount = board.rows.length + board.instore.length;
 
   return (
-    <li className="row" onClick={onOpen} tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter') onOpen(); }}>
+    <li className="row" data-peek={`r-${n.id}`} onClick={onOpen} tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter') onOpen(); }}>
       <span className={`row-rank ${rank <= 3 ? 'top' : ''}`}>{rank}</span>
-      <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="row-thumb" />
+      <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="row-thumb" vt={n.id} />
       <div className="row-body">
         <small className="row-brand">{n.brand.replace(/\s*\(.*\)\s*/, '')}</small>
         <h3 className="row-name">{n.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)\s*/, '')}</h3>

@@ -9,7 +9,7 @@ import type { LoggedPrice } from './prices';
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
 /** One noodle eaten (diary), with the price per pack paid if known. */
 export interface Ate { key: string; at: string; price?: number | null }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean; qty: Record<string, number>; got: string[]; streak?: { last: string | null; count: number; best: number; days: string[] } | null }
+interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean; qty: Record<string, number>; got: string[]; taste?: { countries: string[]; spice: number } | null; streak?: { last: string | null; count: number; best: number; days: string[] } | null }
 const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [], diary: [], pantry: {}, nightly: false, qty: {}, got: [] };
 const KEY = 'noodle-ranker-me-v1';
 
@@ -26,6 +26,7 @@ interface MeApi extends MeData {
   setQty: (k: string, n: number) => void;
   toggleGot: (k: string) => void;
   setStreak: (s: MeData['streak']) => void;
+  setTaste: (x: MeData['taste']) => void;
   checkin: (c: Checkin) => void;
   removeCheckin: (k: string, date: string) => void;
   logPrice: (p: LoggedPrice) => void;
@@ -68,6 +69,7 @@ function merge(a: MeData, b: MeData): MeData {
     pantry: { ...(a.pantry ?? {}), ...(b.pantry ?? {}) },
     qty: { ...(a.qty ?? {}), ...(b.qty ?? {}) },
     got: [],
+    taste: b.taste ?? a.taste ?? null,
     streak: !a.streak?.last ? b.streak : !b.streak?.last ? a.streak : (a.streak.last > b.streak.last || (a.streak.last === b.streak.last && a.streak.count >= b.streak.count) ? a.streak : b.streak),
     compare: a.compare,
   };
@@ -150,6 +152,7 @@ export function MeProvider({ children }: { children: ReactNode }) {
       return { ...d, list: d.list.includes(k) ? d.list : [...d.list, k], qty: { ...(d.qty ?? {}), [k]: Math.min(99, n) } };
     }),
     setStreak: (st) => setData((d) => ({ ...d, streak: st })),
+    setTaste: (x) => setData((d) => ({ ...d, taste: x })),
     toggleGot: (k) => setData((d) => ({ ...d, got: (d.got ?? []).includes(k) ? (d.got ?? []).filter((x) => x !== k) : [...(d.got ?? []), k] })),
     checkin: (c) => {
       setData((d) => ({ ...d, tried: [c, ...d.tried] }));

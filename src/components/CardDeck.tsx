@@ -9,9 +9,13 @@ const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(pref
  * touching it pauses the auto-roll for a while.
  */
 export default function CardDeck<T>({
-  items, render, keyOf, interval = 3400, label,
+  items, render, keyOf, interval = 3400, label, onSwipe, stamps,
 }: {
   items: T[];
+  /** Called when the front card is swiped away (not on arrow taps or auto-roll). */
+  onSwipe?: (dir: 'right' | 'left', item: T) => void;
+  /** Words stamped on the card while dragging: [right, left]. */
+  stamps?: [string, string];
   render: (item: T, i: number) => ReactNode;
   keyOf: (item: T) => string;
   interval?: number;
@@ -63,8 +67,8 @@ export default function CardDeck<T>({
   const onUp = () => {
     if (start.current == null) return;
     start.current = null;
-    if (drag > 70) go('right');
-    else if (drag < -70) go('left');
+    if (drag > 70) { onSwipe?.('right', items[i]); go('right'); }
+    else if (drag < -70) { onSwipe?.('left', items[i]); go('left'); }
     else setDrag(0);
   };
 
@@ -103,6 +107,8 @@ export default function CardDeck<T>({
               aria-hidden={!isFront}
             >
               {render(item, (i + depth) % n)}
+              {isFront && stamps && drag > 12 && <span className="stamp yum" style={{ opacity: Math.min(1, drag / 90) }}>{stamps[0]}</span>}
+              {isFront && stamps && drag < -12 && <span className="stamp nah" style={{ opacity: Math.min(1, -drag / 90) }}>{stamps[1]}</span>}
             </div>
           );
         })}

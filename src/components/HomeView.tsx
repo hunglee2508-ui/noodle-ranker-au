@@ -11,6 +11,8 @@ import { Thumb, ScoreBadge } from './ui';
 import { WeekVote, useVote } from './Social';
 import { ShopByStore } from './Stores';
 import { TodayStrip } from './Daily';
+import { PriceDrop } from './PriceDrop';
+import { ForYou } from './ForYou';
 import photosData from '../data/photos.json';
 const photoOf = photosData as Record<string, string>;
 
@@ -30,7 +32,8 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
       const n = byId.get(s.id);
       if (!n) return [];
       const p = pickFromRanked(n, true, `${s.count > 1 ? `${t('{n} for', { n: s.count })} ` : ''}$${s.price_aud.toFixed(2)} ${t('at {x}', { x: storeName(s.store) })}${s.note ? ` (${s.note})` : ''}`);
-      return [{ ...p, price: s.price_aud / s.count, store: storeName(s.store) }];
+      const wasTotal = Number((s.note ?? '').match(/was \$([\d.]+)/i)?.[1] ?? NaN);
+      return [{ ...p, price: s.price_aud / s.count, store: storeName(s.store), was: Number.isFinite(wasTotal) ? wasTotal / s.count : null }];
     });
     const shop = products
       .filter((p) => p.image && p.offers.some((o) => o.on_special && o.in_stock !== false))
@@ -57,6 +60,8 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
     <div className="home">
       <Tip id="home" icon="👋">{t('New here? Tap any noodle to see its score, cheapest shop and a quick recipe. In the shop, hit Scan and point at the barcode.')}</Tip>
       <TodayStrip scored={scored} onOpenRanked={onOpenRanked} onOpenShops={onOpenShops} />
+      <Tip id="tilt" icon="✨" after="today">{t('Tilt your phone: cards and the header move in 3D. Turn sounds and 3D on or off in Me › Look.')}</Tip>
+      <ForYou scored={scored} onOpenRanked={onOpenRanked} />
       <Tip id="today" icon="📅" after="home">{t('The Today row changes every day: guess the noodle, vote in the face-off, keep your streak going. Swipe it sideways for more.')}</Tip>
 
       <section>
@@ -66,12 +71,12 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
         </div>
         <div className="rail" role="list" ref={railRef}>
           {deals.map((p) => (
-            <button key={p.key} role="listitem" className="dcard" onClick={() => setOpen(p)}>
-              <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" />
+            <button key={p.key} role="listitem" className="dcard" data-peek={p.key} onClick={() => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p))}>
+              <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" vt={p.rankedId ?? undefined} />
               {p.special && <i className="dcard-tag">{t('Deal')}</i>}
               <small>{p.brand.replace(/\s*\(.*\)\s*/, '')}</small>
               <b className="dcard-name">{p.name}</b>
-              <span className="dcard-price">{p.price != null ? `$${p.price.toFixed(2)}` : '–'}<em>{p.store ?? ''}</em></span>
+              <span className="dcard-price">{p.price != null ? <PriceDrop now={p.price} was={p.was} /> : '–'}<em>{p.store ?? ''}</em></span>
             </button>
           ))}
         </div>

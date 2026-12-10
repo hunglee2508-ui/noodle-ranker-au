@@ -6,6 +6,8 @@ import { priceBoard } from '../prices';
 import { recipeFor } from '../recipes';
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge, HEAT_LABELS } from './ui';
+import { Mascot } from './Mascot';
+import { play } from '../sound';
 import { enablePush, disablePush } from '../push';
 import photosData from '../data/photos.json';
 import feed from '../data/feed.json';
@@ -90,7 +92,7 @@ function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRan
   const [party, setParty] = useState(false);
   const guessAndCheer = (id: string) => {
     g.guess(id);
-    if (id === g.answer?.id) { setParty(true); window.setTimeout(() => setParty(false), 2800); }
+    if (id === g.answer?.id) { play('win'); setParty(true); window.setTimeout(() => setParty(false), 2800); } else play('nope');
   };
   const a = g.answer;
   if (!a) return <p className="small">{t('Loading…')}</p>;
@@ -143,6 +145,7 @@ function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRan
         </div>
       ) : (
         <div className={`dle-result ${g.won ? 'won' : ''}`}>
+          <Mascot mood={g.won ? 'party' : 'confused'} size={76} />
           <b>{g.won ? `🎉 ${t('Got it in {n}!', { n: g.st.guesses.length })}` : `😵 ${t('It was {x}', { x: `${cleanBrand(a.brand)} ${clean(a.name)}` })}`}</b>
           <small>{t('Streak {n} · Best {m} · Won {w} of {p}', { n: g.stats.streak, m: g.stats.best, w: g.stats.won, p: g.stats.played })}</small>
           <div className="chip-wrap">
@@ -173,7 +176,7 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
   const [f, setF] = useState<Face | null>(null);
   useEffect(() => { fetch(`/api/faceoff?device=${deviceId()}`, { credentials: 'same-origin' }).then((r) => r.json()).then(setF).catch(() => {}); }, []);
   const vote = async (id: string) => {
-    navigator.vibrate?.(12);
+    navigator.vibrate?.(12); play('pop');
     const r = await fetch('/api/faceoff', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key: `r-${id}`, device: deviceId() }) }).then((x) => x.json()).catch(() => null);
     if (r?.counts) setF((s) => ({ ...(s ?? { day, winners: [] }), counts: r.counts, mine: r.mine }));
   };
@@ -229,6 +232,7 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
     const a = cur.scores.unitPrice!, b = next.scores.unitPrice!;
     const right = Math.abs(a - b) < 0.005 || (higher ? b > a : b < a);
     setReveal(right);
+    play(right ? 'ding' : 'nope');
     navigator.vibrate?.(right ? 10 : [30, 40, 30]);
     window.setTimeout(() => {
       if (right) {

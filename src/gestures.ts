@@ -133,3 +133,29 @@ export function autoTilt() {
     window.addEventListener('pointerdown', once, { once: true });
   }
 }
+
+/**
+ * Press and hold anything with data-peek="<noodle key>" to get a quick-look card.
+ * Fires a 'noodle-peek' event; the tap that follows the hold is swallowed so it doesn't also open the page.
+ */
+export function installPeek() {
+  let timer = 0, sx = 0, sy = 0, fired = false;
+  const cancel = () => { window.clearTimeout(timer); timer = 0; };
+  document.addEventListener('pointerdown', (e) => {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-peek]');
+    fired = false;
+    if (!el || e.button !== 0) return;
+    sx = e.clientX; sy = e.clientY;
+    timer = window.setTimeout(() => {
+      fired = true;
+      navigator.vibrate?.(15);
+      el.classList.add('peeking'); window.setTimeout(() => el.classList.remove('peeking'), 300);
+      window.dispatchEvent(new CustomEvent('noodle-peek', { detail: el.dataset.peek }));
+    }, 430);
+  }, { passive: true });
+  document.addEventListener('pointermove', (e) => { if (timer && Math.hypot(e.clientX - sx, e.clientY - sy) > 10) cancel(); }, { passive: true });
+  document.addEventListener('pointerup', cancel, { passive: true });
+  document.addEventListener('pointercancel', cancel, { passive: true });
+  document.addEventListener('click', (e) => { if (fired) { e.stopPropagation(); e.preventDefault(); fired = false; } }, true);
+  document.addEventListener('contextmenu', (e) => { if ((e.target as HTMLElement).closest('[data-peek]')) e.preventDefault(); });
+}

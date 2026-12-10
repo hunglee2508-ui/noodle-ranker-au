@@ -1,3 +1,5 @@
+import { useEffect, useRef, useState } from 'react';
+import { useMe } from '../me';
 import { CommunityRating } from './Community';
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
@@ -6,6 +8,8 @@ import { ActionBar } from './Actions';
 import { pickFromRanked } from '../picks';
 import { Thumb, ScoreBadge, HeatMeter } from './ui';
 import { CookCard } from './Cook';
+import { Mascot } from './Mascot';
+import { Tip } from './Tip';
 import { BowlGallery } from './Social';
 import PriceCompare from './PriceCompare';
 import photos from '../data/photos.json';
@@ -46,11 +50,46 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
   const altList = [...alt.better.map((x) => ({ x, why: 'Scores higher' })), ...(alt.cheaper ? [{ x: alt.cheaper, why: 'Cheaper, as good' }] : [])];
   const sodium = n.nutrition_per_pack.sodium_mg;
   const sodiumPct = sodium != null ? Math.round((sodium / SODIUM_TARGET) * 100) : null;
+  const me = useMe();
+  const sheetRef = useRef<HTMLDivElement>(null);
+  const [compact, setCompact] = useState(false);
+  const [tab, setTab] = useState('d-top');
+  // Reset when another noodle opens in the same sheet.
+  useEffect(() => { sheetRef.current?.scrollTo({ top: 0 }); setCompact(false); }, [n.id]);
+  const onScroll = () => {
+    const el = sheetRef.current; if (!el) return;
+    setCompact(el.scrollTop > 220);
+    // Highlight the section you're reading.
+    const ids = ['d-prices', 'd-cook', 'd-nutri', 'd-alts'];
+    let cur = 'd-top';
+    for (const id of ids) { const s = el.querySelector<HTMLElement>(`#${id}`); if (s && s.offsetTop - el.scrollTop < 140) cur = id; }
+    setTab(cur);
+  };
+  const jump = (id: string) => {
+    const el = sheetRef.current, s = el?.querySelector<HTMLElement>(`#${id}`);
+    if (el && s) el.scrollTo({ top: s.offsetTop - 110, behavior: 'smooth' });
+  };
+  const key = `r-${n.id}`;
 
   return (
     <div className="sheet-backdrop" onClick={onClose}>
-      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+      <div className="sheet detail-sheet" ref={sheetRef} onScroll={onScroll} onClick={(e) => e.stopPropagation()}>
         <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
+        <div className={`detail-bar ${compact ? 'on' : ''}`} aria-hidden={!compact}>
+          <div className="db-inner">
+            <div className="db-row">
+              <Thumb src={photoOf[n.id]} brand={n.brand} className="db-thumb" />
+              <b>{n.name}</b>
+              <ScoreBadge score={n.scores.overall} size="sm" />
+              <button className={`db-fav ${me.isFav(key) ? 'on' : ''}`} tabIndex={compact ? 0 : -1} onClick={() => me.toggleFav(key)} aria-label={me.isFav(key) ? t('Remove from saved') : t('Save')}>{me.isFav(key) ? '♥' : '♡'}</button>
+            </div>
+            <nav className="db-tabs">
+              {([['d-prices', 'Prices'], ['d-cook', 'Cook'], ['d-nutri', 'Nutrition'], ['d-alts', 'Similar']] as const).map(([id, label]) => (
+                <button key={id} tabIndex={compact ? 0 : -1} className={tab === id ? 'on' : ''} onClick={() => jump(id)}>{t(label)}</button>
+              ))}
+            </nav>
+          </div>
+        </div>
         <div className="detail-top">
           <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="detail-thumb" />
           <div>
@@ -64,6 +103,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         </p>
         <div className="diet-row">
           <HeatMeter level={n.spice} />
+          {n.spice >= 4 && <Mascot mood="spicy" size={40} className="heat-mascot" />}
           {n.vegan && <span className="diet-tag">🥦 {t('Vegan')}</span>}
           {!n.vegan && n.vegetarian && <span className="diet-tag">🌱 {t('Vegetarian')}</span>}
           {n.halal && <span className="diet-tag">☪️ {t('Halal')}</span>}
@@ -72,6 +112,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         </div>
 
         <ActionBar p={pickFromRanked(n)} />
+        <Tip id="detail" icon="👇" after="actions">{t('Scroll down and a bar sticks to the top with tabs for prices, cooking and nutrition. Swipe down from the top to close.')}</Tip>
 
         <div className="kpis">
           <div><ScoreBadge score={n.scores.overall} size="lg" animate /><span>{t('Overall')}</span></div>
@@ -100,14 +141,14 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         <CommunityRating k={`r-${n.id}`} />
 
-        <PriceCompare n={n} />
+        <div id="d-prices"><PriceCompare n={n} /></div>
 
-        <CookCard n={n} />
+        <div id="d-cook"><CookCard n={n} /></div>
 
         <BowlGallery k={`r-${n.id}`} />
 
         {altList.length > 0 && onOpen && (
-          <section className="alts">
+          <section className="alts" id="d-alts">
             <h4>{(n.scores.overall ?? 0) < 62 ? t('Try instead') : t('Similar, but better')}</h4>
             <ul>
               {altList.map(({ x, why }) => (
@@ -139,7 +180,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           </div>
         )}
 
-        <h4>{t('Nutrition')}</h4>
+        <h4 id="d-nutri">{t('Nutrition')}</h4>
         <table>
           <thead><tr><th /><th>{t('Per pack')}</th><th>{t('Per 100 g')}</th></tr></thead>
           <tbody>

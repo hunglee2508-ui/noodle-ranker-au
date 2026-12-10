@@ -5,6 +5,7 @@ import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
 import { postBowl } from './Social';
 import qrcode from 'qrcode-generator';
+import { play } from '../sound';
 
 /* ---------- Share card: a story-sized image of one noodle ---------- */
 
@@ -221,7 +222,7 @@ export function ActionBar({ p }: { p: Pick }) {
   return (
     <div className="actions">
       <button className={`fav-btn ${me.isFav(p.key) ? 'on' : ''} ${burst ? 'burst' : ''}`} aria-pressed={me.isFav(p.key)}
-        onClick={() => { if (!me.isFav(p.key)) { setBurst(true); navigator.vibrate?.([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
+        onClick={() => { if (!me.isFav(p.key)) { setBurst(true); play('pop'); navigator.vibrate?.([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
         {burst && <span className="hearts" aria-hidden="true">{Array.from({ length: 8 }, (_, i) => <i key={i} style={{ ['--a' as string]: `${i * 45}deg` }}>♥</i>)}</span>}
         {me.isFav(p.key) ? `♥ ${t('Saved')}` : `♡ ${t('Save')}`}
       </button>
@@ -236,7 +237,7 @@ export function ActionBar({ p }: { p: Pick }) {
         {me.compare.includes(p.key) ? `⚖️ ${t('In compare')}` : me.compare.length === 1 ? `⚖️ ${t('Compare with the other one')}` : `⚖️ ${t('Compare')}`}
       </button>
       <div className="ate-row">
-        <button className="ate-btn" onClick={() => { navigator.vibrate?.([8, 40, 8]); me.ate(p.key, p.price ?? null); setAteFlash(true); window.setTimeout(() => setAteFlash(false), 1600); }}>
+        <button className="ate-btn" onClick={() => { navigator.vibrate?.([8, 40, 8]); me.ate(p.key, p.price ?? null); play('slurp'); setAteFlash(true); window.setTimeout(() => setAteFlash(false), 1600); }}>
           {ateFlash ? `🔥 ${t('Logged!')}` : `🍜 ${t('Ate one')}`}
           {ateFlash && <span className="hearts flames" aria-hidden="true">{[0, 1, 2, 3, 4, 5].map((i) => <i key={i} style={{ ['--a' as string]: `${i * 60 - 150}deg` }}>🔥</i>)}</span>}
         </button>

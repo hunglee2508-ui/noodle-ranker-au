@@ -23,6 +23,8 @@ export interface Pick {
   special: boolean;
   note: string | null;
   recipe: Recipe;
+  /** Usual per-pack price, when we know what a deal was down from. */
+  was?: number | null;
 }
 
 const perPack = (p: Product) => {

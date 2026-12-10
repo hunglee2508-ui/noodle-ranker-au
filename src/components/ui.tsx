@@ -1,4 +1,5 @@
 import { t, useLang } from '../i18n';
+import { Mascot, type Mood } from './Mascot';
 import { useEffect, useState } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
@@ -10,12 +11,12 @@ function hueFor(s: string) {
 }
 
 /** Product photo, or a mini packet with the brand on it when there is no photo. */
-export function Thumb({ src, brand, name, className = '' }: { src: string | null | undefined; brand: string; name?: string; className?: string }) {
+export function Thumb({ src, brand, name, className = '', vt }: { src: string | null | undefined; brand: string; name?: string; className?: string; vt?: string }) {
   const [broken, setBroken] = useState(false);
   const [loaded, setLoaded] = useState(false);
   if (src && !broken) {
     return (
-      <div className={`thumb ${className} ${loaded ? 'loaded' : 'skeleton'}`}>
+      <div className={`thumb ${className} ${loaded ? 'loaded' : 'skeleton'}`} data-vt={vt}>
         <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" draggable={false}
           onLoad={() => setLoaded(true)} onError={() => setBroken(true)} />
       </div>
@@ -23,7 +24,7 @@ export function Thumb({ src, brand, name, className = '' }: { src: string | null
   }
   const short = brand.replace(/\s*\(.*\)\s*/, '').trim();
   return (
-    <div className={`thumb packet ${className}`} style={{ ['--pk' as string]: hueFor(short) }} aria-hidden="true">
+    <div className={`thumb packet ${className}`} style={{ ['--pk' as string]: hueFor(short) }} aria-hidden="true" data-vt={vt}>
       {/* No photo: a little packet with the brand on it. The name is already printed next to it. */}
       <span className="pk-bowl">🍜</span>
       <b>{short}</b>
@@ -62,7 +63,8 @@ export function ScoreBadge({ score, size = 'md', animate = false }: { score: num
   const g = grade(score);
   const shown = useCountUp(score, animate);
   return (
-    <span className={`sbadge ${g.tone} ${size}`} title={t('Score {n} out of 100', { n: score ?? '–' })}>
+    <span className={`sbadge ${g.tone} ${size} ${size === 'lg' && score != null ? 'ring' : ''}`} title={t('Score {n} out of 100', { n: score ?? '–' })}
+      style={size === 'lg' && score != null ? ({ ['--p' as string]: shown ?? 0 }) : undefined}>
       <b>{shown ?? '–'}</b>
       <small>{t(g.word)}</small>
     </span>
@@ -79,6 +81,7 @@ export function HeatMeter({ level, compact = false }: { level: number; compact?:
       <span className="heat-bars" aria-hidden="true">
         {[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= lv ? `on h${lv}` : ''} />)}
       </span>
+      {lv >= 4 && <span className="heat-flame" aria-hidden="true">🔥</span>}
       {!compact && <b>{t(HEAT_LABELS[lv])}</b>}
     </span>
   );
@@ -112,10 +115,10 @@ export function RollingHint({ lead }: { lead: string }) {
 }
 
 /** A friendly empty state: a little drawing, one line, and what to do next. */
-export function EmptyState({ art, text, action, onAction }: { art: string; text: string; action?: string; onAction?: () => void }) {
+export function EmptyState({ art, text, action, onAction, mood }: { art?: string; text: string; action?: string; onAction?: () => void; mood?: Mood }) {
   return (
     <div className="empty-state">
-      <span className="es-art" aria-hidden="true">{art}</span>
+      {mood ? <Mascot mood={mood} size={88} /> : <span className="es-art" aria-hidden="true">{art}</span>}
       <p>{text}</p>
       {action && onAction && <button className="chip sm" onClick={onAction}>{action}</button>}
     </div>

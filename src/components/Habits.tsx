@@ -39,7 +39,7 @@ export function DiaryCard({ scored, onOpenRanked }: { scored: ScoredNoodle[]; on
     return (
       <section className="diary">
         <h2 className="home-title">🔥 {t('Noodle diary')}</h2>
-        <EmptyState art="📔🔥" text={t('Tap "Ate one" on any noodle to log it. Keep a weekly streak and see what you spent.')} />
+        <EmptyState mood="sleepy" text={t('Tap "Ate one" on any noodle to log it. Keep a weekly streak and see what you spent.')} />
       </section>
     );
   }

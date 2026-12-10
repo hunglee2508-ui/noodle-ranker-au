@@ -1,6 +1,8 @@
-import { useState } from 'react';
 import { t } from '../i18n';
 import { dayId } from '../daily';
+import { Mascot } from './Mascot';
+import { play } from '../sound';
+import { useEffect, useState } from 'react';
 
 const KEY = 'noodle-open-streak-v1';
 export interface Streak { last: string | null; count: number; best: number; days: string[] }
@@ -42,6 +44,7 @@ const MILESTONES: Record<number, string> = {
 /** Daily "you're on a streak" popup, shown on the first open of each day. */
 export function StreakPopup({ s, onClose, onPlay }: { s: Streak; onClose: () => void; onPlay: () => void }) {
   const [leaving, setLeaving] = useState(false);
+  useEffect(() => { play('ding'); }, []);
   const close = (then?: () => void) => { setLeaving(true); window.setTimeout(() => { onClose(); then?.(); }, 180); };
   // This week, Monday to Sunday, in Sydney time.
   const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Australia/Sydney' }));
@@ -56,6 +59,7 @@ export function StreakPopup({ s, onClose, onPlay }: { s: Streak; onClose: () => 
     <div className={`streak-back ${leaving ? 'out' : ''}`} onClick={() => close()}>
       <div className="streak-pop" role="dialog" aria-label={t('Daily streak')} onClick={(e) => e.stopPropagation()}>
         <div className="streak-flame" aria-hidden="true">🔥</div>
+        {s.count >= 3 && <Mascot mood="party" size={60} className="streak-mascot" />}
         <b className="streak-num">{s.count}</b>
         <span className="streak-word">{s.count === 1 ? t('day streak') : t('days in a row')}</span>
         <p>{t(msg)}</p>

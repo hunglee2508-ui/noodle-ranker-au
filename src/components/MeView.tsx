@@ -1,5 +1,16 @@
 import { resetTips } from './Tip';
+import { soundsOn, setSounds } from '../sound';
+import type { Look } from '../App';
 import { enableTilt, stopTilt, tiltPref, tiltNeedsPermission } from '../gestures';
+
+function SoundToggle() {
+  const [on, setOn] = useState(soundsOn);
+  return (
+    <button className={`chip sm ${on ? 'on' : ''}`} style={{ marginTop: 10, marginRight: 6 }} onClick={() => { setSounds(!on); setOn(!on); }}>
+      {on ? `🔊 ${t('Sounds on')}` : `🔈 ${t('Turn on sounds')}`}
+    </button>
+  );
+}
 
 function TiltToggle() {
   const [on, setOn] = useState(() => (tiltPref() ?? !tiltNeedsPermission()) && 'DeviceOrientationEvent' in window);
@@ -38,7 +49,7 @@ function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (
 
 const MY_STORE_OPTIONS = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall', 'Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian Pantry'];
 
-export default function MeView({ scored, specialIds, onOpenRanked, look, setLook, onBrowse }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; onBrowse?: () => void; look: 'auto' | 'light' | 'dark'; setLook: (l: 'auto' | 'light' | 'dark') => void }) {
+export default function MeView({ scored, specialIds, onOpenRanked, look, setLook, onBrowse }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; onBrowse?: () => void; look: Look; setLook: (l: Look) => void }) {
   const { lang, setLang } = useLang();
   const me = useMe();
   const [open, setOpen] = useState<Pick | null>(null);
@@ -115,11 +126,12 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       <section>
         <h2 className="home-title">{t('Look')}</h2>
         <div className="chip-wrap" role="radiogroup" aria-label={t('Light or dark')}>
-          {([['auto', `📱 ${t('Match phone')}`], ['light', `☀️ ${t('Light')}`], ['dark', `🌙 ${t('Dark')}`]] as const).map(([v, label]) => (
+          {([['auto', `📱 ${t('Match phone')}`], ['night', `🌆 ${t('Dark after 9pm')}`], ['light', `☀️ ${t('Light')}`], ['dark', `🌙 ${t('Dark')}`]] as const).map(([v, label]) => (
             <button key={v} role="radio" aria-checked={look === v} className={`chip sm ${look === v ? 'on' : ''}`} onClick={() => setLook(v)}>{label}</button>
           ))}
         </div>
         <TiltToggle />
+        <SoundToggle />
         <button className="chip sm" style={{ marginTop: 10 }} onClick={() => { resetTips(); try { localStorage.removeItem('noodle-welcome-seen'); } catch { /* */ } location.reload(); }}>💡 {t('Show the tips again')}</button>
       </section>
 
@@ -179,7 +191,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
                 right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('special')}</i>}</>} />
             ))}
           </ul>
-        ) : <EmptyState art="💛🍜" text={t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")} action={t('Find noodles')} onAction={onBrowse} />}
+        ) : <EmptyState mood="happy" text={t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")} action={t('Find noodles')} onAction={onBrowse} />}
       </section>
 
       <section>
@@ -244,7 +256,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
               );
             })}
           </ul>
-        ) : <EmptyState art="⭐🥢" text={t('Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.')} />}
+        ) : <EmptyState mood="confused" text={t('Ate a noodle? Open it and tap "Tried it" to rate it and add a photo.')} />}
       </section>
 
       <p className="small">{t('Saved on this phone only.')}</p>

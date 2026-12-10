@@ -1,5 +1,6 @@
 import { t } from './i18n';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
@@ -27,6 +28,8 @@ const ScanSheet = lazy(() => import('./components/ScanSheet'));
 import ReelsFeed from './components/ReelsFeed';
 import { RecipeSheet } from './components/FlashCard';
 import { CartBar } from './components/Cart';
+import { Peek } from './components/Peek';
+import { Tip } from './components/Tip';
 import { useMe } from './me';
 import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak } from './components/Streak';
 import { products, type Pick } from './picks';
@@ -45,6 +48,8 @@ interface Specials {
 type SortKey = 'overall' | 'taste' | 'value' | 'health' | 'price' | 'sodium';
 type View = 'home' | 'explore' | 'noodles' | 'me';
 type Sub = 'ranked' | 'all' | 'best' | 'chart' | 'shops';
+
+export type Look = 'auto' | 'light' | 'dark' | 'night';
 
 /** Ranking presets. Each one also has a look ("vibe") that layers over the country theme. */
 export const VIBES: { id: string | null; label: string; emoji: string; weights: Weights; tags: string[] }[] = [
@@ -97,20 +102,23 @@ export default function App() {
   const [sharedList, setSharedList] = useState<string | null>(deep.list);
   const [profile, setProfile] = useState<string | null>(deep.user);
   useReveal(appRef);
-  const [look, setLook] = useState<'auto' | 'light' | 'dark'>(() => {
-    try { return (localStorage.getItem('noodle-look') as 'auto' | 'light' | 'dark') || 'auto'; } catch { return 'auto'; }
+  const [look, setLook] = useState<Look>(() => {
+    try { return (localStorage.getItem('noodle-look') as Look) || 'auto'; } catch { return 'auto'; }
   });
   useEffect(() => {
     try { localStorage.setItem('noodle-look', look); } catch { /* private mode */ }
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     const apply = () => {
-      const dark = look === 'dark' || (look === 'auto' && mq.matches);
+      // 'night': dark from 9pm to 6am, light in the day, whatever the phone says.
+      const h = new Date().getHours();
+      const dark = look === 'dark' || (look === 'auto' && mq.matches) || (look === 'night' && (h >= 21 || h < 6));
       if (dark) document.documentElement.dataset.dark = ''; else delete document.documentElement.dataset.dark;
       document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#12113A' : '#D7261E');
     };
     apply();
     mq.addEventListener('change', apply);
-    return () => mq.removeEventListener('change', apply);
+    const timer = window.setInterval(apply, 5 * 60_000);
+    return () => { mq.removeEventListener('change', apply); window.clearInterval(timer); };
   }, [look]);
   const weights = VIBES.find((v) => v.id === vibe)?.weights ?? VIBES[0].weights;
   const [custom, setCustom] = useState<Weights | null>(null);
@@ -196,7 +204,16 @@ export default function App() {
   }, [specials, withCommunity]);
   const specialIds = useMemo(() => new Set(specials?.items.map((s) => s.id) ?? []), [specials]);
   const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
-  const openRanked = (id: string) => { const n = scored.find((x) => x.id === id); if (n) setSelected(n); };
+  const openRanked = (id: string) => {
+    const n = scored.find((x) => x.id === id);
+    if (!n) return;
+    // Photo flies from where you tapped into the noodle page (browsers with View Transitions).
+    const src = document.querySelector<HTMLElement>(`[data-vt="${CSS.escape(id)}"]`);
+    const vt = (document as unknown as { startViewTransition?: (cb: () => void) => unknown }).startViewTransition;
+    if (!vt || !src || matchMedia('(prefers-reduced-motion: reduce)').matches) { setSelected(n); return; }
+    src.style.viewTransitionName = 'np';
+    vt.call(document, () => { flushSync(() => setSelected(n)); src.style.viewTransitionName = ''; });
+  };
   useEffect(() => {
     if (deep.noodle) openRanked(deep.noodle);
     if (deep.specials) { setView('noodles'); setSub('ranked'); setSpecialsOnly(true); }
@@ -355,9 +372,10 @@ export default function App() {
             {sub === 'ranked' && (
               <>
                 <p className="list-meta">{t('{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${t(country)}` : ''}</p>
+                <Tip id="peek" icon="👆">{t('Press and hold any noodle for a quick look: save it, add it to your list or log it without opening the page.')}</Tip>
                 <ol className="list">
                   {shown.map((n, i) => (
-                    <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => setSelected(n)} />
+                    <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => openRanked(n.id)} />
                   ))}
                   {shown.length === 0 && (() => {
                     const vocab = [...new Set(baseNoodles.flatMap((n) => [n.brand.replace(/\s*\(.*\)/, ''), ...n.name.split(/\s+/)]).filter((w) => w.length > 3))];
@@ -399,6 +417,7 @@ export default function App() {
       {!arrivedByLink && <Welcome />}
       <CompareTray scored={scored} onOpenRanked={openRanked} />
       <CartBar scored={scored} onOpenRanked={openRanked} />
+      <Peek scored={scored} onOpenRanked={openRanked} onOpenPick={setScanPick} />
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />
 
