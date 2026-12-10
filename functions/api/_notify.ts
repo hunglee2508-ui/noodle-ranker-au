@@ -1,5 +1,6 @@
 import type { Env } from './_lib';
-import { poke, pushKeys } from './push/_vapid';
+import { pushKeys } from './push/_vapid';
+import { deliver, parsePrefs } from './push/_deliver';
 
 export type NotifKind = 'follow' | 'react' | 'rec';
 
@@ -21,12 +22,9 @@ export async function notify(env: Env, waitUntil: (p: Promise<unknown>) => void,
 }
 
 async function pushTo(env: Env, userId: string, msg: Record<string, string>) {
-  const { results } = await env.DB.prepare('SELECT endpoint FROM push_subs WHERE user_id = ?').bind(userId).all<{ endpoint: string }>();
-  if (!results.length) return;
+  const { results } = await env.DB.prepare('SELECT endpoint, prefs FROM push_subs WHERE user_id = ?').bind(userId).all<{ endpoint: string; prefs: string | null }>();
+  const subs = results.filter((s) => parsePrefs(s.prefs).friends);
+  if (!subs.length) return;
   const { pub, priv } = await pushKeys(env);
-  for (const s of results) {
-    await env.DB.prepare('UPDATE push_subs SET msg = ? WHERE endpoint = ?').bind(JSON.stringify(msg), s.endpoint).run();
-    const status = await poke(s.endpoint, pub, priv).catch(() => 0);
-    if (status === 404 || status === 410) await env.DB.prepare('DELETE FROM push_subs WHERE endpoint = ?').bind(s.endpoint).run();
-  }
+  for (const s of subs) await deliver(env, s.endpoint, parsePrefs(s.prefs), msg, pub, priv);
 }

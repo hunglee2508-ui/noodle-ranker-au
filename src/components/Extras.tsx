@@ -3,6 +3,7 @@ import { haptic } from '../haptics';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { syncWatch } from '../push';
+import { claimPop } from '../popslot';
 import { useMe, resolvePick, badgesFor } from '../me';
 import { products, searchPicks, type Pick } from '../picks';
 import { priceBoard } from '../prices';
@@ -61,8 +62,11 @@ export function DealAlerts({ specialIds, updated }: { specialIds: Set<string>; u
   useEffect(() => {
     if (!watchKey) return;
     const [keys] = watchKey.split('#');
-    const id = window.setTimeout(() => syncWatch(me.alerts ? keys.split('|').filter(Boolean) : [], me.nightly), 2000);
-    return () => window.clearTimeout(id);
+    const sync = () => syncWatch(me.alerts ? keys.split('|').filter(Boolean) : [], me.nightly);
+    const id = window.setTimeout(sync, 2000);
+    // Notification settings or price targets changed: tell the server straight away.
+    window.addEventListener('noodle-push-sync', sync);
+    return () => { window.clearTimeout(id); window.removeEventListener('noodle-push-sync', sync); };
   }, [watchKey]);
   useEffect(() => {
     if (!me.alerts || ran.current || !('Notification' in window) || Notification.permission !== 'granted') return;
@@ -216,7 +220,7 @@ export function DealsPopup({ specials, scored, onOpenRanked, onSeeAll }: {
     all.sort((a, b) => Number(b.saved) - Number(a.saved) || (b.n.scores.overall ?? 0) - (a.n.scores.overall ?? 0));
     return { picks: all.slice(0, 3), count: all.length };
   }, [specials, scored, me.favs, me.list, me.prices]);
-  if (closed || !specials || lastSeen === specials.updated || picks.length === 0) return null;
+  if (closed || !specials || lastSeen === specials.updated || picks.length === 0 || !claimPop('deals')) return null;
   const close = () => { setClosed(true); try { localStorage.setItem(seenKey, specials.updated); } catch { /* ignore */ } };
   return (
     <div className="sheet-backdrop deals-pop-back" onClick={close}>

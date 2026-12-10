@@ -31,7 +31,9 @@ import { RecipeSheet } from './components/FlashCard';
 import { CartBar } from './components/Cart';
 import { Peek } from './components/Peek';
 import { HeaderNood } from './components/Mascot';
-import { Bell, NotifCenter, setPriceAlerts } from './components/Notifs';
+import { Bell, NotifCenter, setPriceAlerts, refreshNotifs, useUnread } from './components/Notifs';
+import { usePrefs, useTargets } from './notifPrefs';
+import { claimPop } from './popslot';
 import { priceAlerts } from './priceAlerts';
 import { Tip } from './components/Tip';
 import { useMe } from './me';
@@ -93,7 +95,7 @@ export default function App() {
     window.addEventListener('scroll', on, { passive: true }); on();
     return () => window.removeEventListener('scroll', on);
   }, [view]);
-  const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink ? r.s : null; });
+  const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink && claimPop('streak') ? r.s : null; });
   // Tapping a 🔥 chip anywhere shows the streak card again.
   useEffect(() => {
     const h = () => setStreakPop(currentStreak());
@@ -180,11 +182,13 @@ export default function App() {
   useEffect(() => { loadSpecials(); }, []);
   // Deals and price moves on saved or listed noodles go to the bell (and a banner the first time).
   const meWatch = useMe();
+  const prefs = usePrefs();
+  const targets = useTargets();
+  const unread = useUnread();
   const watchKey = [...meWatch.favs, ...meWatch.list].join('|');
-  useEffect(() => { setPriceAlerts(priceAlerts(specials, watchKey ? watchKey.split('|') : [])); }, [specials, watchKey]);
   const pull = usePullToRefresh(async () => {
     // Fresh deals, plus a new copy of the app if one was published.
-    await Promise.all([loadSpecials(), navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {})]);
+    await Promise.all([loadSpecials(), refreshNotifs(), navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {})]);
   });
 
   // Community data: star ratings fill a missing taste score once 5+ people have rated it,
@@ -218,6 +222,14 @@ export default function App() {
   }, [specials, withCommunity]);
   const specialIds = useMemo(() => new Set(specials?.items.map((s) => s.id) ?? []), [specials]);
   const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
+  // Deals, price moves and price targets on saved or listed noodles go to the bell (and a banner the first time).
+  useEffect(() => {
+    const byId = new Map(scored.map((n) => [n.id, n]));
+    setPriceAlerts(priceAlerts(specials, watchKey ? watchKey.split('|') : [], {
+      deals: prefs.deals, rises: prefs.rises, targets,
+      cheapest: (id) => { const n = byId.get(id); return n?.scores.unitPrice != null ? { price: n.scores.unitPrice, store: n.scores.cheapestAt ?? '' } : null; },
+    }));
+  }, [specials, watchKey, scored, prefs.deals, prefs.rises, targets]);
   const openRanked = (id: string) => {
     const n = scored.find((x) => x.id === id);
     if (!n) return;
@@ -447,7 +459,7 @@ export default function App() {
         <button className={view === 'explore' ? 'on' : ''} onClick={() => go('explore')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{t('Explore')}</button>
         <button className="scan" onClick={() => { setScanKey((k) => k + 1); setScanning(true); }} aria-label={t('Scan a noodle barcode')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><path d="M7 9v6M10 9v6M13 9v6M16.5 9v6" /></svg>{t('Scan')}</button>
         <button className={view === 'noodles' ? 'on' : ''} onClick={() => go('noodles')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z" /><path d="M8 11V4M11 11V3M14 11V5" /><path d="M9 20h6" /></svg>{t('Noodles')}</button>
-        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>{t('Me')}</button>
+        <button className={view === 'me' ? 'on' : ''} onClick={() => go('me')} aria-label={unread ? `${t('Me')}, ${t('{n} new', { n: unread })}` : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></svg>{t('Me')}{unread > 0 && <i className="nav-dot" aria-hidden="true">{unread > 9 ? '9+' : unread}</i>}</button>
       </nav>
 
       {filtersOpen && (

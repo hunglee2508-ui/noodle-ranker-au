@@ -1,6 +1,7 @@
 // Deal alerts that arrive even when the app is closed (Web Push).
 // The server only wakes the phone; the service worker then asks what to show.
 import { labelFor } from './me';
+import { getPrefs, getTargets } from './notifPrefs';
 
 const fromB64u = (s: string) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/').padEnd(Math.ceil(s.length / 4) * 4, '=')), (c) => c.charCodeAt(0));
 
@@ -26,7 +27,10 @@ export async function enablePush(keys: string[], nightly = false): Promise<strin
 
 async function saveWatch(sub: PushSubscription, keys: string[], nightly: boolean) {
   const j = sub.toJSON();
-  await fetch('/api/push/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: j.endpoint, keys: j.keys, watch: watchList(keys), nightly }) }).catch(() => {});
+  await fetch('/api/push/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+    endpoint: j.endpoint, keys: j.keys, watch: watchList(keys), nightly, prefs: getPrefs(),
+    targets: Object.entries(getTargets()).map(([k, max]) => ({ k, t: watchList([k])[0].t, max })),
+  }) }).catch(() => {});
 }
 
 /** Keep the server's watch list in step with saved noodles. */

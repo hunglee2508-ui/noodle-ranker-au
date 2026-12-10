@@ -1,3 +1,4 @@
+import { NotifSettings } from './Notifs';
 import { resetTips } from './Tip';
 import { soundsOn, setSounds } from '../sound';
 import type { Look } from '../App';
@@ -183,6 +184,11 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
           }
           me.setAlerts(true);
         }}>{me.alerts ? `🔔 ${t('Alerts on')}` : `🔕 ${t('Turn on deal alerts')}`}</button>
+      </section>
+
+      <section>
+        <h2 className="home-title">{t('Notification settings')}</h2>
+        <NotifSettings />
       </section>
 
       <section>

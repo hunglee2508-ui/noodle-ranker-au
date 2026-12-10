@@ -36,6 +36,9 @@ const COLUMNS = [
   `ALTER TABLE users ADD COLUMN hide_public INTEGER NOT NULL DEFAULT 0`,
   `ALTER TABLE push_subs ADD COLUMN nightly INTEGER NOT NULL DEFAULT 0`,
   `ALTER TABLE users ADD COLUMN handle TEXT`,
+  `ALTER TABLE push_subs ADD COLUMN prefs TEXT`,
+  `ALTER TABLE push_subs ADD COLUMN targets TEXT NOT NULL DEFAULT '[]'`,
+  `ALTER TABLE push_subs ADD COLUMN pending INTEGER NOT NULL DEFAULT 0`,
 ];
 
 let done: Promise<void> | null = null;

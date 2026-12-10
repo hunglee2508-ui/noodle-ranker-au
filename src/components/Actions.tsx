@@ -6,6 +6,8 @@ import type { Pick } from '../picks';
 import { labelFor, useMe, shrinkPhoto } from '../me';
 import { postBowl } from './Social';
 import { SendToFriend } from './Notifs';
+import { useTargets, setTarget } from '../notifPrefs';
+import { createPortal } from 'react-dom';
 import qrcode from 'qrcode-generator';
 import { play } from '../sound';
 
@@ -222,8 +224,12 @@ export function ActionBar({ p }: { p: Pick }) {
   const [burst, setBurst] = useState(false);
   const [ateFlash, setAteFlash] = useState(false);
   const [sending, setSending] = useState(false);
+  const [targeting, setTargeting] = useState(false);
+  const targets = useTargets();
+  const target = targets[p.key];
   return (
     <div className="actions">
+      {targeting && <TargetSheet k={p.key} title={`${p.brand} ${p.name}`.trim()} now={p.price ?? null} current={target ?? null} onClose={() => setTargeting(false)} />}
       {sending && <SendToFriend k={p.key} title={`${p.brand} ${p.name}`.trim()} onClose={() => setSending(false)} />}
       <button className={`fav-btn ${me.isFav(p.key) ? 'on' : ''} ${burst ? 'burst' : ''}`} aria-pressed={me.isFav(p.key)}
         onClick={() => { if (!me.isFav(p.key)) { setBurst(true); play('pop'); haptic([10, 30, 10]); window.setTimeout(() => setBurst(false), 700); } me.toggleFav(p.key); }}>
@@ -238,6 +244,9 @@ export function ActionBar({ p }: { p: Pick }) {
         {sharing ? '…' : `↗ ${t('Share')}`}
       </button>
       <button className="wide send-mate" onClick={() => { haptic(8); setSending(true); }}>📨 {t('Send to a mate')}</button>
+      <button className={`wide target-btn ${target ? 'on' : ''}`} onClick={() => { haptic(8); setTargeting(true); }}>
+        🎯 {target ? t('Alert at ${p} or less', { p: target.toFixed(2) }) : t('Price alert')}
+      </button>
       <button className={`wide ${me.compare.includes(p.key) ? 'on' : ''}`} onClick={() => { haptic(8); me.toggleCompare(p.key); }} aria-pressed={me.compare.includes(p.key)}>
         {me.compare.includes(p.key) ? `⚖️ ${t('In compare')}` : me.compare.length === 1 ? `⚖️ ${t('Compare with the other one')}` : `⚖️ ${t('Compare')}`}
       </button>
@@ -256,5 +265,35 @@ export function ActionBar({ p }: { p: Pick }) {
       </div>
       {checking && <CheckinSheet p={p} onClose={() => setChecking(false)} />}
     </div>
+  );
+}
+
+/* ---------- Price target: tell me when it's at or under $X a pack ---------- */
+function TargetSheet({ k, title, now, current, onClose }: { k: string; title: string; now: number | null; current: number | null; onClose: () => void }) {
+  const suggest = current ?? (now ? Math.max(0.1, Math.floor(now * 0.85 * 20) / 20) : 1);
+  const [val, setVal] = useState(suggest.toFixed(2));
+  const num = Number(val);
+  const ok = num > 0 && num < 100;
+  return createPortal(
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet target-sheet" role="dialog" aria-label={t('Price alert')} onClick={(e) => e.stopPropagation()}>
+        <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
+        <h2>🎯 {t('Price alert')}</h2>
+        <p className="small">{title}{now != null ? ` · ${t('cheapest now {p} a pack', { p: `$${now.toFixed(2)}` })}` : ''}</p>
+        <label className="target-in">{t('Tell me when it is this much or less a pack')}
+          <span><b>$</b><input inputMode="decimal" value={val} onChange={(e) => setVal(e.target.value.replace(/[^\d.]/g, ''))} /></span>
+        </label>
+        <div className="target-quick">
+          {now != null && [0.9, 0.8, 0.7].map((f) => {
+            const v = Math.max(0.1, Math.floor(now * f * 20) / 20);
+            return <button key={f} className="chip sm" onClick={() => setVal(v.toFixed(2))}>${v.toFixed(2)}</button>;
+          })}
+        </div>
+        <button className="fc-btn wide" disabled={!ok} onClick={() => { setTarget(k, num); haptic([10, 40, 10]); play('ding'); onClose(); }}>{t('Save price alert')}</button>
+        {current != null && <button className="linkish target-off" onClick={() => { setTarget(k, null); haptic(8); onClose(); }}>{t('Remove price alert')}</button>}
+        <p className="small">{t('You will see it in the bell, and on your phone if phone alerts are on.')}</p>
+      </div>
+    </div>,
+    document.body,
   );
 }

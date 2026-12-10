@@ -1903,3 +1903,30 @@ html[data-dark] body .install { border-color: #4A392D; box-shadow: 3px 3px 0 #0C
 html[data-dark] .bottom-nav button:not(.on):not(.scan) { color: #CDBBA6; }
 html[data-dark] .bottom-nav button.scan { box-shadow: 0 4px 0 #0C0907; }
 html[data-dark] .streak-chip, html[data-dark] .theme-pill { border-color: #0C0907; }
+
+/* ================= Notification settings, price alerts, Me badge ================= */
+.notif-settings { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.notif-settings label { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: 10px; background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; cursor: pointer; }
+.ns-ico { font-size: 22px; text-align: center; }
+.ns-text { display: grid; gap: 2px; }
+.ns-text b { font-size: 15px; }
+.ns-text small { font-size: 12px; color: var(--muted); line-height: 1.35; }
+.ns-switch { appearance: none; -webkit-appearance: none; width: 48px; height: 28px; border-radius: 99px; background: #CFC8BB; position: relative; cursor: pointer; transition: background .2s; margin: 0; flex: 0 0 auto; }
+.ns-switch::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
+.ns-switch:checked { background: #1E7F4F; }
+.ns-switch:checked::after { transform: translateX(20px); }
+.notif-settings-wrap { margin-top: 18px; border-top: 2px dashed var(--line); padding-top: 12px; }
+.notif-settings-wrap summary { cursor: pointer; font-weight: 800; list-style: none; }
+.notif-settings-wrap summary::-webkit-details-marker { display: none; }
+.actions .target-btn.on { background: #1E7F4F; color: #fff; border-color: #1E7F4F; }
+.target-in { display: grid; gap: 8px; font-weight: 700; font-size: 14px; margin: 12px 0 8px; }
+.target-in span { display: flex; align-items: center; gap: 6px; font-size: 28px; }
+.target-in input { width: 140px; font: inherit; font-size: 28px; font-weight: 800; padding: 6px 10px; border-radius: 12px; border: 2px solid var(--ink); background: var(--bg); color: var(--ink); }
+.target-quick { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.target-off { display: block; margin: 10px auto 0; }
+.alert-ico.target { background: #DDF2E3; }
+.bottom-nav button { position: relative; }
+.nav-dot { position: absolute; top: 2px; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 4px; box-sizing: border-box; border-radius: 99px; background: #D7261E; color: #fff; font-style: normal; font-size: 10px; font-weight: 900; line-height: 14px; border: 2px solid #1B1A55; text-align: center; }
+html[data-dark] .ns-switch { background: #4A392D; }
+html[data-dark] .ns-switch:checked { background: #1E7F4F; }
+html[data-dark] .nav-dot { border-color: #120D0A; }

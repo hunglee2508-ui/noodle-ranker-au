@@ -9,6 +9,8 @@ import { ProfileSheet } from './Social';
 import { FindFriends } from './FindFriends';
 import { AccountForm } from './Account';
 import type { PriceAlert } from '../priceAlerts';
+import { usePrefs, setPref, getPrefs as getPrefsSafe, type NotifPrefs } from '../notifPrefs';
+import { claimPop } from '../popslot';
 
 export interface Notif { id: number; kind: 'follow' | 'react' | 'rec'; actor: string; actor_name: string; k: string | null; extra: string | null; created: number; seen: number; following: number }
 export interface Person { id: string; name: string; handle: string | null; following: number; follows_me: number; active: number | null }
@@ -46,7 +48,8 @@ export function setPriceAlerts(alerts: PriceAlert[]) {
   if (!fresh.length) return;
   writeList(TOASTED_KEY, [...toasted, ...fresh.map((a) => a.id)]);
   // Give the app a moment to settle before the banner drops in.
-  window.setTimeout(() => { if (!state.open) showToast(alertLine(fresh[0], fresh.length)); }, 1800);
+  // One pop-up per open: if something else already took the slot, the bell count is enough.
+  window.setTimeout(() => { if (!state.open && claimPop('alerts')) showToast(alertLine(fresh[0], fresh.length)); }, 1800);
 }
 
 function alertLine(a: PriceAlert, more = 1): Toast {
@@ -55,6 +58,7 @@ function alertLine(a: PriceAlert, more = 1): Toast {
   const price = `$${a.now.toFixed(2)}`, was = a.was ? `$${a.was.toFixed(2)}` : '';
   const extra = more > 1 ? ` ${t('(+{n} more)', { n: more - 1 })}` : '';
   if (a.kind === 'deal') return { icon: '🏷️', text: (was ? t('{n} is on special at {s}: {p} a pack, was {w}.', { n: name, s: a.store, p: price, w: was }) : t('{n} is on special at {s}: {p} a pack.', { n: name, s: a.store, p: price })) + extra };
+  if (a.kind === 'target') return { icon: '🎯', text: t('{n} hit your price: {p} at {s} (you wanted {w} or less).', { n: name, p: price, s: a.store, w: was }) + extra };
   if (a.kind === 'drop') return { icon: '📉', text: t('{n} dropped to {p} at {s} (was {w}).', { n: name, p: price, s: a.store, w: was }) + extra };
   return { icon: '📈', text: t('{n} went up to {p} at {s} (was {w}).', { n: name, p: price, s: a.store, w: was }) + extra };
 }
@@ -65,7 +69,7 @@ export async function refreshNotifs() {
   const before = new Set(state.items.map((n) => n.id));
   const fresh = r.data.items.filter((n) => !n.seen && !before.has(n.id));
   // Something new arrived while the app is open: buzz, ding and show a banner.
-  if (state.loaded && fresh.length && !state.open) { const l = line(fresh[0]); showToast({ icon: l.icon, text: l.text }); }
+  if (state.loaded && fresh.length && !state.open && getPrefsSafe().friends) { const l = line(fresh[0]); showToast({ icon: l.icon, text: l.text }); }
   set({ items: r.data.items, unread: r.data.unread, loaded: true });
 }
 export const openNotifs = () => { set({ open: true, toast: null }); haptic(8); };
@@ -141,8 +145,9 @@ export function NotifCenter({ onOpenRanked }: { onOpenRanked: (id: string) => vo
   };
   const turnOnPush = async () => {
     // Phone alerts cover friends and deals on saved noodles.
-    const err = await enablePush(me.favs ?? [], false);
-    if (err) setPushMsg(t(err)); else { setPushOn(true); setPushMsg(t('Done. Your phone will buzz for deals on your saved noodles and when friends do something.')); }
+    const err = await enablePush([...(me.favs ?? []), ...(me.list ?? [])], me.nightly);
+    if (err && /iPhone|iPad|iPod/.test(navigator.userAgent) && !(window as unknown as { PushManager?: unknown }).PushManager) { window.dispatchEvent(new Event('noodle-install-help')); return; }
+    if (err) setPushMsg(t(err)); else { me.setAlerts(true); setPushOn(true); setPushMsg(t('Done. Your phone will buzz for deals on your saved noodles and when friends do something.')); }
   };
   return createPortal(
     <>
@@ -200,6 +205,10 @@ export function NotifCenter({ onOpenRanked }: { onOpenRanked: (id: string) => vo
                 );
               })}
             </ul>
+            <details className="notif-settings-wrap">
+              <summary>⚙️ {t('Notification settings')}</summary>
+              <NotifSettings />
+            </details>
           </div>
         </div>
       )}
@@ -316,3 +325,32 @@ export function SendToFriend({ k, title, onClose }: { k: string; title: string; 
     document.body,
   );
 }
+
+/* ---------- Settings: what pings you, and when ---------- */
+const ROWS: { k: keyof NotifPrefs; icon: string; label: string; hint: string }[] = [
+  { k: 'friends', icon: '👋', label: 'Friends', hint: 'Follows, reactions and noodles mates send you' },
+  { k: 'deals', icon: '🏷️', label: 'Deals and price drops', hint: 'Saved and listed noodles going on special or getting cheaper' },
+  { k: 'rises', icon: '📈', label: 'Price rises', hint: 'When a saved noodle gets dearer at a shop' },
+  { k: 'digest', icon: '🗞️', label: 'Sunday roundup', hint: 'One alert on Sunday morning with your deals for the week' },
+  { k: 'quiet', icon: '🌙', label: 'Quiet hours', hint: 'No phone alerts 10 pm to 8 am; they wait for the morning' },
+];
+
+export function NotifSettings() {
+  const p = usePrefs();
+  return (
+    <ul className="notif-settings">
+      {ROWS.map((r) => (
+        <li key={r.k}>
+          <label>
+            <span className="ns-ico" aria-hidden="true">{r.icon}</span>
+            <span className="ns-text"><b>{t(r.label)}</b><small>{t(r.hint)}</small></span>
+            <input type="checkbox" role="switch" className="ns-switch" checked={p[r.k]} onChange={(e) => { haptic(8); setPref(r.k, e.target.checked); }} />
+          </label>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Unread count for badges outside the header (the Me tab). */
+export function useUnread() { const s = useStore(); return s.unread + alertUnread(s); }

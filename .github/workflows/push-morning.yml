@@ -1,0 +1,12 @@
+name: Morning alerts
+on:
+  schedule:
+    - cron: '4 21 * * *' # 8:04 am Sydney (summer): send alerts held by quiet hours; Sundays also send the weekly roundup
+  workflow_dispatch:
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake phones with alerts held overnight, and send the Sunday roundup
+        run: |
+          curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/morning

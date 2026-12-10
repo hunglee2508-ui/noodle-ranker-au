@@ -6,6 +6,7 @@ import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 import { weekId, weekOptions } from '../week';
 import { AccountForm } from './Account';
+import { claimPop } from '../popslot';
 import { Thumb, ScoreBadge } from './ui';
 import photos from '../data/photos.json';
 
@@ -324,7 +325,7 @@ export function InstallGuide({ fromLink = false }: { fromLink?: boolean }) {
     let visits = 0;
     try { visits = Number(localStorage.getItem('noodle-visits') ?? 0) + 1; localStorage.setItem('noodle-visits', String(visits)); } catch { /* ignore */ }
     // Someone opened a shared link: offer the app after they've had a look. Otherwise from the 2nd visit, once a fortnight.
-    const t0 = window.setTimeout(() => { if (fromLink || (visits >= 2 && Date.now() - seen() > 14 * 86400_000)) setShow(true); }, fromLink ? 4000 : 6000);
+    const t0 = window.setTimeout(() => { if ((fromLink || (visits >= 2 && Date.now() - seen() > 14 * 86400_000)) && claimPop('install')) setShow(true); }, fromLink ? 4000 : 6000);
     return () => { window.removeEventListener('beforeinstallprompt', onBip); window.removeEventListener('noodle-install-help', onHelp); window.clearTimeout(t0); };
   }, []);
   if (standalone || !show || (!ios && !bip)) return null;
