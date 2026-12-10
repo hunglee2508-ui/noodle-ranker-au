@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Haptic test</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 20px; background: #FBF3E4; color: #1B1A55; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  p { margin: 0 0 14px; font-size: 14px; line-height: 1.4; }
+  button, .real { display: block; width: 100%; box-sizing: border-box; margin: 0 0 12px; padding: 16px; font: inherit; font-weight: 700; font-size: 17px; border-radius: 14px; border: 2px solid #1B1A55; background: #fff; color: #1B1A55; text-align: left; }
+  .real { display: flex; align-items: center; justify-content: space-between; }
+  .real input { transform: scale(1.4); }
+  code { font-size: 12px; word-break: break-all; }
+  #log { font-size: 13px; background: #fff; border-radius: 10px; padding: 10px; min-height: 40px; }
+</style>
+</head>
+<body>
+<h1>Haptic test</h1>
+<p>Tap each one and note which buzz. Then tell Claude the letters that buzzed.</p>
+
+<label class="real">A. A real switch: tap it directly <input type="checkbox" switch id="realsw" /></label>
+<button id="b">B. Hidden switch inside a label (what the app uses now)</button>
+<button id="c">C. Hidden switch, label points at it by id</button>
+<button id="d">D. Switch kept on the page, nearly invisible</button>
+<button id="e">E. Vibration API (Android)</button>
+
+<p>Phone: <code id="ua"></code></p>
+<div id="log"></div>
+
+<script>
+  const log = (m) => { document.getElementById('log').textContent = m; };
+  document.getElementById('ua').textContent = navigator.userAgent + (navigator.standalone ? ' · home screen app' : ' · browser');
+
+  document.getElementById('b').addEventListener('click', () => {
+    const label = document.createElement('label'); label.style.display = 'none';
+    const input = document.createElement('input'); input.type = 'checkbox'; input.setAttribute('switch', '');
+    label.appendChild(input); document.head.appendChild(label); label.click(); label.remove();
+    log('B fired');
+  });
+
+  document.getElementById('c').addEventListener('click', () => {
+    const input = document.createElement('input'); input.type = 'checkbox'; input.setAttribute('switch', ''); input.id = 'hc';
+    input.style.cssText = 'position:fixed;opacity:0;pointer-events:none;left:-99px';
+    const label = document.createElement('label'); label.htmlFor = 'hc'; label.style.cssText = 'position:fixed;opacity:0;pointer-events:none;left:-99px';
+    document.body.append(input, label); label.click(); input.remove(); label.remove();
+    log('C fired');
+  });
+
+  const keep = document.createElement('label');
+  keep.style.cssText = 'position:fixed;bottom:0;right:0;width:2px;height:2px;opacity:0.01;overflow:hidden';
+  const keepIn = document.createElement('input'); keepIn.type = 'checkbox'; keepIn.setAttribute('switch', '');
+  keep.appendChild(keepIn); document.body.appendChild(keep);
+  document.getElementById('d').addEventListener('click', () => { keep.click(); log('D fired'); });
+
+  document.getElementById('e').addEventListener('click', () => {
+    log(typeof navigator.vibrate === 'function' ? ('E: vibrate returned ' + navigator.vibrate(30)) : 'E: no vibration API on this phone');
+  });
+</script>
+</body>
+</html>
