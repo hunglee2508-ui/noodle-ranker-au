@@ -1,6 +1,16 @@
 {
  "nongshim-shin-ramyun": [
   {
+   "store": "ARC Asian Grocer",
+   "price_aud": 7.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nong-shim-shin-ramyun-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shin Ramyun",
+   "checked": "2026-12-10"
+  },
+  {
    "store": "KMall09",
    "price_aud": 5.6,
    "count": 5,
@@ -43,6 +53,16 @@
  ],
  "nongshim-shin-ramyun-black": [
   {
+   "store": "ARC Asian Grocer",
+   "price_aud": 11.95,
+   "count": 4,
+   "url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-black-4-pack",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shin Ramyun Black",
+   "checked": "2026-12-10"
+  },
+  {
    "store": "Coles",
    "price_aud": 12,
    "count": 4,
@@ -63,6 +83,18 @@
    "checked": "2026-12-08"
   }
  ],
+ "nongshim-neoguri": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 10.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-ramyun-seafood-spicy-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Neoguri Seafood & Spicy",
+   "checked": "2026-12-10"
+  }
+ ],
  "nongshim-ansungtangmyun": [
   {
    "store": "Umall",
@@ -77,6 +109,16 @@
  ],
  "nongshim-kimchi-ramyun": [
   {
+   "store": "ARC Asian Grocer",
+   "price_aud": 10.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nongshim-kimchi-ramuyn-instant-noodles-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Kimchi Ramyun",
+   "checked": "2026-12-10"
+  },
+  {
    "store": "Coles",
    "price_aud": 8,
    "count": 5,
@@ -88,6 +130,16 @@
   }
  ],
  "nongshim-soon-veggie-ramyun": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 9.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nongshim-soon-veggie-ramyun-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Soon Veggie Ramyun",
+   "checked": "2026-12-10"
+  },
   {
    "store": "KMall09",
    "price_aud": 6.2,
@@ -151,6 +203,16 @@
    "in_stock": true,
    "listing": "Buldak Cheese Hot Chicken Ramen 5 pack",
    "checked": "2026-12-08"
+  },
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 12.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/samyang-hot-chicken-flavour-ramen-cheese-flavour-5x140g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Hot Chicken Cheese",
+   "checked": "2026-12-10"
   }
  ],
  "ottogi-yeul-ramen": [
@@ -166,6 +228,16 @@
   }
  ],
  "ottogi-cheese-ramen": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 8.95,
+   "count": 4,
+   "url": "https://www.arcasiangrocer.com.au/products/ottogi-cheese-ramen-bodul-bodul-ramyun-4-packs",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Cheese Ramen",
+   "checked": "2026-12-10"
+  },
   {
    "store": "Coles",
    "price_aud": 6.5,
@@ -185,6 +257,18 @@
    "in_stock": true,
    "listing": "Cheese Ramen",
    "checked": "2026-12-08"
+  }
+ ],
+ "indomie-mi-goreng-original": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 3.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/indomie-mi-goreng-noodles-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Mi Goreng Original",
+   "checked": "2026-12-10"
   }
  ],
  "indomie-mi-goreng-hot-spicy": [
@@ -230,6 +314,16 @@
   }
  ],
  "mama-tom-yum-shrimp-creamy": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 1.5,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/mama-creamy-tom-yum-noodles-90g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shrimp Creamy Tom Yum",
+   "checked": "2026-12-10"
+  },
   {
    "store": "Umall",
    "price_aud": 1.49,
@@ -285,7 +379,29 @@
    "checked": "2026-12-08"
   }
  ],
+ "nissin-demae-ramen-sesame-oil": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 7.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-sesame-oil-flavour-instant-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Demae Sesame Oil",
+   "checked": "2026-12-10"
+  }
+ ],
  "nissin-cup-noodles-chicken": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 3.95,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-chicken-flavour-cup-noodles-73g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Chicken Cup Noodles",
+   "checked": "2026-12-10"
+  },
   {
    "store": "Coles",
    "price_aud": 2.8,
@@ -295,6 +411,18 @@
    "in_stock": true,
    "listing": "Chicken Noodle Cup",
    "checked": "2026-12-08"
+  }
+ ],
+ "nissin-raoh-tonkotsu": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 9.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-raoh-tonkotsu-flavour-instant-noodles-5-packs-best-before-06-01-2027-copy",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Raoh Tonkotsu",
+   "checked": "2026-12-10"
   }
  ],
  "maggi-2-minute-chicken": [
@@ -443,6 +571,18 @@
    "checked": "2026-12-08"
   }
  ],
+ "indomie-mi-goreng-satay": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 4.5,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/indomie-migoreng-satay-flavour-instant-noodles-5-packs",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Mi Goreng Satay",
+   "checked": "2026-12-10"
+  }
+ ],
  "nongshim-tempura-udon-cup": [
   {
    "store": "KMall09",
@@ -581,6 +721,16 @@
    "in_stock": true,
    "listing": "Cup Noodles Laksa",
    "checked": "2026-12-08"
+  },
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 3.95,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-laksa-flavour-cup-noodles-73g-best-before-17-01-2027",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Laksa Cup Noodles",
+   "checked": "2026-12-10"
   },
   {
    "store": "Coles",
@@ -857,6 +1007,26 @@
    "in_stock": true,
    "listing": "Buldak Cream Carbonara Hot Chicken Ramen 5 pack",
    "checked": "2026-12-08"
+  },
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 11.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-carbonara-5-pack",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Hot Chicken Ramen Carbonara",
+   "checked": "2026-12-10"
+  },
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 12.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-cream-carbonara-5-pack",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Hot Chicken Ramen Cream Carbonara",
+   "checked": "2026-12-10"
   }
  ],
  "nongshim-zha-wang": [
@@ -885,6 +1055,16 @@
  ],
  "ottogi-kimchi-ramen": [
   {
+   "store": "ARC Asian Grocer",
+   "price_aud": 6.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/ottogi-kimchi-ramen-5-120g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Kimchi Ramen",
+   "checked": "2026-12-10"
+  },
+  {
    "store": "Coles",
    "price_aud": 7,
    "count": 5,
@@ -907,6 +1087,16 @@
  ],
  "ottogi-jin-jjambbong": [
   {
+   "store": "ARC Asian Grocer",
+   "price_aud": 10.95,
+   "count": 4,
+   "url": "https://www.arcasiangrocer.com.au/products/ottogi-jin-jjambbbong-spicy-seafood-4-130g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Jin Jjambbong Spicy Seafood",
+   "checked": "2026-12-10"
+  },
+  {
    "store": "Coles",
    "price_aud": 12,
    "count": 4,
@@ -927,6 +1117,26 @@
    "in_stock": true,
    "listing": "Noodles Shrimp Tom Yum",
    "checked": "2026-12-08"
+  },
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 1.5,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/mama-shrimp-tom-yum-noodles-90g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shrimp Tom Yum",
+   "checked": "2026-12-10"
+  },
+  {
+   "store": "Lek's Asian Market",
+   "price_aud": 0.99,
+   "count": 1,
+   "url": "https://leksasianmarket.com.au/mama-shrimp-tomyum-95g/",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shrimp Tom Yum",
+   "checked": "2026-12-10"
   },
   {
    "store": "Umall",
@@ -963,6 +1173,16 @@
  ],
  "wai-wai-tom-yum-shrimp": [
   {
+   "store": "ARC Asian Grocer",
+   "price_aud": 0.95,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/wai-wai-tomyum-shrimp-flavour-instant-noodles-60g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Tom Yum Shrimp",
+   "checked": "2026-12-10"
+  },
+  {
    "store": "Umall",
    "price_aud": 0.79,
    "count": 1,
@@ -971,9 +1191,41 @@
    "in_stock": true,
    "listing": "Tom Yum Shrimp",
    "checked": "2026-12-08"
+  },
+  {
+   "store": "Lek's Asian Market",
+   "price_aud": 0.75,
+   "count": 1,
+   "url": "https://leksasianmarket.com.au/wai-wai-tom-yum-shrimp-noodle-60g/",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Tom Yum Shrimp Noodle",
+   "checked": "2026-12-10"
+  }
+ ],
+ "wai-wai-oriental": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 0.95,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/wai-wai-oriental-style-instant-noodles-60g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Oriental Style",
+   "checked": "2026-12-10"
   }
  ],
  "nissin-demae-black-garlic-tonkotsu": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 8.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-black-garlic-oil-tonkotsu-flavour-instant-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Demae Black Garlic Oil Tonkotsu",
+   "checked": "2026-12-10"
+  },
   {
    "store": "Umall",
    "price_aud": 7.49,
@@ -983,6 +1235,18 @@
    "in_stock": true,
    "listing": "Demae Ramen Black Garlic Oil Tonkotsu",
    "checked": "2026-12-08"
+  }
+ ],
+ "nissin-demae-five-spice-beef": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 7.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-ramen-five-spice-beef-flavour-noodles-100g-5",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Demae Five Spice Beef",
+   "checked": "2026-12-10"
   }
  ],
  "sapporo-ichiban-shio": [

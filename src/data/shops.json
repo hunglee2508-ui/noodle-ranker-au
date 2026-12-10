@@ -1579,5 +1579,27 @@
   "city": "Adelaide",
   "state": "SA",
   "url": "https://www.whitepages.com.au/hong-phat-grocery-11526095B"
+ },
+ {
+  "name": "ARC Asian Grocer",
+  "area": "Preston Market, Preston",
+  "kind": "Pan-Asian",
+  "note": "Huge noodle range; also ships Australia-wide",
+  "lat": -37.8144,
+  "lng": 144.9826,
+  "city": "Melbourne",
+  "state": "VIC",
+  "url": "https://www.arcasiangrocer.com.au"
+ },
+ {
+  "name": "Lek's Asian Market",
+  "area": "Redcliffe",
+  "kind": "Thai",
+  "note": "Thai and Asian grocer; delivers around Brisbane",
+  "lat": -27.2144,
+  "lng": 153.1064,
+  "city": "Brisbane",
+  "state": "QLD",
+  "url": "https://leksasianmarket.com.au"
  }
 ]
