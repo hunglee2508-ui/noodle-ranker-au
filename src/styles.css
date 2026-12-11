@@ -2138,3 +2138,6 @@ html[data-dark] .hello-main.form .acct-form { box-shadow: 4px 4px 0 #F2B33D; }
   .hello-btn { min-height: 52px; }
 }
 @media (prefers-reduced-motion: reduce) { .hello-btn { transition: none; } }
+
+/* No signal: the app still works from the saved copy. */
+.offline-note { position: fixed; top: calc(10px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 69; padding: 8px 14px; border-radius: 99px; border: 2px solid #4A2C1A; background: #FBF3E2; color: #4A2C1A; font-weight: 700; font-size: 13px; box-shadow: 3px 3px 0 #4A2C1A; white-space: nowrap; pointer-events: none; animation: pop-in .35s ease; }

@@ -19,6 +19,15 @@ export default defineConfig({
       },
       enforce: 'pre',
     },
+    // precache.json lists the app's code and data files, so the service worker can save all of them
+    // for offline use, including screens the person hasn't opened yet.
+    {
+      name: 'precache-list',
+      generateBundle(_opts, bundle) {
+        const files = Object.keys(bundle).filter((f) => /\.(js|css|woff2?)$/.test(f)).map((f) => `/${f}`);
+        this.emitFile({ type: 'asset', fileName: 'precache.json', source: JSON.stringify({ files }) });
+      },
+    },
     { name: 'version-file', generateBundle() { this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ build: BUILD }) }); } },
     // The weekly alert run on the server reads shelf price history to spot price drops.
     { name: 'history-file', generateBundle() { this.emitFile({ type: 'asset', fileName: 'price-history.json', source: readFileSync('src/data/history.json', 'utf8') }); } },

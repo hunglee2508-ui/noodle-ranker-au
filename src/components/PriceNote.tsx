@@ -2,14 +2,14 @@ import { t } from '../i18n';
 import compare from '../data/compare.json';
 
 /** Newest date any online price was checked (YYYY-MM-DD). Moves on by itself after each price check. */
-const LAST_CHECK = (() => {
+export const LAST_CHECK = (() => {
   let m = '';
   for (const rows of Object.values(compare as Record<string, { checked?: string | null }[]>))
     for (const r of rows) if (r.checked && r.checked > m) m = r.checked;
   return m;
 })();
 
-function dayMonth(d: string) {
+export function dayMonth(d: string) {
   const [y, mo, day] = d.slice(0, 10).split('-').map(Number);
   if (!y || !mo || !day) return '';
   const lang = (typeof document !== 'undefined' && document.documentElement.lang) || 'en-AU';

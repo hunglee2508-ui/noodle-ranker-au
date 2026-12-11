@@ -1,11 +1,28 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v11';
+const CACHE = 'noodle-ranker-v12';
 const IMG = 'noodle-img-v1'; // pack photos from shop websites, kept so they show instantly next time
 
+const EXTRAS = ['/specials.json', '/favicon.png', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'];
+
+// Save every code and data file of the current version (precache.json, written at build time), so the
+// whole app, every noodle and the last prices work with no signal. Files from older versions are dropped.
+async function topUp() {
+  const r = await fetch('/precache.json', { cache: 'no-store' });
+  if (!r.ok) return;
+  const files = (await r.json()).files || [];
+  const c = await caches.open(CACHE);
+  const want = new Set(files.map((f) => new URL(f, self.location.origin).href));
+  const have = await c.keys();
+  await Promise.all(have.filter((k) => new URL(k.url).pathname.startsWith('/assets/') && !want.has(k.url)).map((k) => c.delete(k)));
+  const missing = [];
+  for (const f of [...files, ...EXTRAS]) if (!(await c.match(f))) missing.push(f);
+  await Promise.allSettled(missing.map((f) => c.add(f)));
+}
+
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/index.html', '/manifest.webmanifest'])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/index.html', '/manifest.webmanifest'])).then(() => topUp().catch(() => {})));
   self.skipWaiting();
 });
 
@@ -47,8 +64,10 @@ self.addEventListener('fetch', (e) => {
   if (!sameOrigin && !fonts) return;
 
   // Community noodles and app settings: network first, last copy when there's no signal.
-  if (sameOrigin && (url.pathname === '/api/submissions' || url.pathname === '/api/config')) {
-    e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req).then((hit) => hit || new Response('[]', { headers: { 'content-type': 'application/json' } }))));
+  // Community noodles, ratings, logged shelf prices and app settings: network first, last copy when there's no signal.
+  if (sameOrigin && ['/api/submissions', '/api/config', '/api/ratings', '/api/seen'].includes(url.pathname)) {
+    const empty = url.pathname === '/api/ratings' || url.pathname === '/api/config' ? '{}' : '[]';
+    e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req).then((hit) => hit || new Response(empty, { headers: { 'content-type': 'application/json' } }))));
     return;
   }
   if (sameOrigin && (url.pathname.endsWith('version.json') || url.pathname.startsWith('/api/'))) return; // always from the network
@@ -67,6 +86,8 @@ self.addEventListener('fetch', (e) => {
   if (req.mode === 'navigate' && /^\/(privacy|terms)(\.html)?\/?$/.test(url.pathname)) return;
   if (req.mode === 'navigate' && /\.[a-z0-9]+$/i.test(url.pathname) && url.pathname !== '/index.html') return;
   if (req.mode === 'navigate') {
+    // Each open also tops up the offline copy for the version that's live now.
+    e.waitUntil(topUp().catch(() => {}));
     // Network first so a new version shows on the next open; the cached app if offline or slow (0.9 s).
     e.respondWith((async () => {
       const cached = await caches.match('/index.html').catch(() => undefined);

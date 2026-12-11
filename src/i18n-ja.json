@@ -888,5 +888,7 @@
  "Terms of use": "利用規約",
  "Create your account": "アカウントを作成",
  "Welcome back": "おかえりなさい",
- "Back": "戻る"
+ "Back": "戻る",
+ "Offline · prices from {d}": "オフライン・{d}時点の価格",
+ "Offline · showing saved prices": "オフライン・保存済みの価格を表示中"
 }

@@ -31,18 +31,24 @@ loadLang(startLang()).finally(() => {
 });
 
 // Close the opening animation once the app has drawn: the screen shrinks into the bowl.
-// Waits for the animation to finish its build (about 1.4 s the first time, 0.55 s after), never longer than the app needs.
+// Waits for the animation to finish (about 7 s the first time, 0.5 s after) unless it's tapped to skip.
 function closeSplash() {
   const splash = document.getElementById('splash');
   if (splash) {
     const quick = splash.classList.contains('quick');
+    let done = false;
     const hide = () => {
+      if (done) return;
+      done = true;
       const r = splash.querySelector('svg')?.getBoundingClientRect();
       if (r && r.width) { splash.style.setProperty('--ix', `${r.left + r.width / 2}px`); splash.style.setProperty('--iy', `${r.top + r.height / 2}px`); }
       splash.classList.add('gone');
       window.setTimeout(() => splash.remove(), 650);
     };
     // performance.now() counts from when the page started opening.
+    // A tap on the opening animation skips the rest of it.
+    (window as unknown as { __skipSplash?: () => void }).__skipSplash = hide;
+    if (splash.hasAttribute('data-skip')) { requestAnimationFrame(hide); return; }
     requestAnimationFrame(() => window.setTimeout(hide, Math.max(60, (quick ? 500 : 6450) - performance.now())));
   }
 }

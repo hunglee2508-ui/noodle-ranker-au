@@ -46,6 +46,9 @@
           transition: clip-path .55s cubic-bezier(.7,0,.25,1), -webkit-clip-path .55s cubic-bezier(.7,0,.25,1);
           animation: sp-safety .3s 10s forwards; }
         #splash.gone { clip-path: circle(0 at var(--ix) var(--iy)); -webkit-clip-path: circle(0 at var(--ix) var(--iy)); pointer-events: none; }
+        #splash { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+        #splash .skip { position: absolute; left: 0; right: 0; bottom: calc(28px + env(safe-area-inset-bottom)); text-align: center; font: 500 13px/1 'Bricolage Grotesque', system-ui, sans-serif; color: rgba(251,243,226,.5); animation: sp-fade .5s 1.2s ease both; }
+        #splash.quick .skip { display: none; }
         #splash .sp { display: grid; justify-items: center; gap: 22px; padding-bottom: 6vh; }
         #splash svg { width: 168px; height: 168px; overflow: visible; transition: transform .55s cubic-bezier(.7,0,.25,1); }
         #splash.gone svg { transform: scale(.55) rotate(25deg); }
@@ -110,6 +113,7 @@
         <div class="word"><span><i>Noodle</i></span><span><i>Ranker</i></span></div>
         <small>Australia&#39;s instant noodles, ranked</small>
       </div>
+      <div class="skip">Tap to skip</div>
     </div>
     <script>
       // Opening animation only on the first open of a session, not every time you switch back.
@@ -118,6 +122,8 @@
         var sp = document.getElementById('splash');
         if (sessionStorage.getItem('noodle-splashed')) sp.remove();
         else {
+          // Tap anywhere to skip: closes as soon as the app is ready (see closeSplash in main.tsx).
+          sp.addEventListener('click', function () { sp.setAttribute('data-skip', '1'); if (window.__skipSplash) window.__skipSplash(); });
           sessionStorage.setItem('noodle-splashed', '1');
           if (localStorage.getItem('noodle-splash-full') || matchMedia('(prefers-reduced-motion: reduce)').matches) sp.classList.add('quick');
           else localStorage.setItem('noodle-splash-full', '1');

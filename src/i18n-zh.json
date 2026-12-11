@@ -888,5 +888,7 @@
  "Terms of use": "使用条款",
  "Create your account": "创建你的账号",
  "Welcome back": "欢迎回来",
- "Back": "返回"
+ "Back": "返回",
+ "Offline · prices from {d}": "离线 · 价格截至{d}",
+ "Offline · showing saved prices": "离线 · 显示已保存的价格"
 }

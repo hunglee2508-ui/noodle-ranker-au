@@ -7,6 +7,7 @@ import { flushSync } from 'react-dom';
 import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
+import OfflineNote from './components/OfflineNote';
 import { fuzzyMatch, haystack, suggest } from './search';
 import { BadgeCelebration, DealAlerts, CompareTray, OfflineScans, DealsPopup } from './components/Extras';
 import { SharedListSheet, loadRatings } from './components/Community';
@@ -375,6 +376,7 @@ export default function App() {
       )}
 
       <UpdateBanner />
+      <OfflineNote />
       <PullIndicator {...pull} />
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
         <Suspense fallback={<div className="loading" aria-label={t('Loading')}><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
