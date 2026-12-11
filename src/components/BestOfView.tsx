@@ -9,7 +9,8 @@ interface List {
   show: (n: ScoredNoodle) => string;
 }
 
-const money = (x: number | null) => (x == null ? '' : `$${x.toFixed(2)}`);
+// A noodle with no known price says so, never a dangling " ·".
+const money = (x: number | null) => (x == null ? t('no price yet') : `$${x.toFixed(2)}`);
 const overall = (n: ScoredNoodle) => n.scores.overall;
 const showOverall = (n: ScoredNoodle) => `${n.scores.overall ?? '–'} · ${money(n.scores.unitPrice)}`;
 const tasteThenPrice = (n: ScoredNoodle) => `${n.taste_rating ?? '–'}/5 · ${money(n.scores.unitPrice)}`;
@@ -20,9 +21,9 @@ const LISTS: List[] = [
   { title: 'Best dry noodles', blurb: 'Mi goreng style: drain, toss, eat.', filter: (n) => n.style === 'dry', score: overall, show: showOverall },
   { title: 'Best stir-fry', blurb: 'Buldak, jjajang, yakisoba.', filter: (n) => n.style === 'stir-fry', score: overall, show: showOverall },
   { title: 'Best cup', blurb: 'Just add hot water.', filter: (n) => n.format === 'cup', score: overall, show: showOverall },
-  { title: 'Best spicy 🌶🌶+', blurb: 'Tastiest of the hot ones.', filter: (n) => n.spice >= 2, score: (n) => n.scores.taste, show: tasteThenPrice },
+  { title: 'Best spicy 🌶🌶🌶+', blurb: 'Tastiest of the properly hot ones, 3 chillies and up.', filter: (n) => n.spice >= 3, score: (n) => n.scores.taste, show: tasteThenPrice },
   { title: 'Best under $1 a pack', blurb: 'Tastiest at a buck or less.', filter: (n) => n.scores.unitPrice != null && n.scores.unitPrice <= 1, score: (n) => n.scores.taste, show: tasteThenPrice },
-  { title: 'Healthiest', blurb: 'Lowest sodium and sat fat per 100 g.', filter: () => true, score: (n) => n.scores.health, show: (n) => t('{n} mg sodium', { n: n.nutrition_per_pack.sodium_mg ?? '?' }) },
+  { title: 'Healthiest', blurb: 'Least salt in a whole pack, then saturated fat and energy.', filter: () => true, score: (n) => n.scores.health, show: (n) => t('{n} mg sodium a pack', { n: n.nutrition_per_pack.sodium_mg ?? '?' }) },
   { title: 'Best Korean', blurb: '', filter: (n) => n.origin === 'South Korea', score: overall, show: showOverall },
   { title: 'Best Indonesian', blurb: '', filter: (n) => n.origin === 'Indonesia', score: overall, show: showOverall },
   { title: 'Best Thai & Malaysian', blurb: '', filter: (n) => n.origin === 'Thailand' || n.origin === 'Malaysia' || n.origin === 'Singapore', score: overall, show: showOverall },
@@ -49,7 +50,7 @@ export default function BestOfView({ data, onPick }: { data: ScoredNoodle[]; onP
             {l.blurb && <p>{t(l.blurb)}</p>}
             <ol>
               {top.map((n, i) => (
-                <li key={n.id} onClick={() => onPick(n)}>
+                <li key={n.id} role="button" tabIndex={0} onClick={() => onPick(n)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(n); } }}>
                   <span className={`medal m${i + 1}`}>{i + 1}</span>
                   <span className="who">
                     <small>{n.brand.replace(/\s*\(.*\)/, '')}</small>

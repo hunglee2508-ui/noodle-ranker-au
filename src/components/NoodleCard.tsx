@@ -34,7 +34,7 @@ export default function NoodleCard({
         <h3 className="row-name">{n.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)\s*/, '')}</h3>
         <div className="row-meta">
           <b>{money(low?.perPack ?? n.scores.unitPrice)}</b>
-          {low && <span>{low.store}</span>}
+          {low ? <span>{low.store}</span> : n.scores.unitPrice != null && <span>{n.stores?.length === 1 ? n.stores[0] : t('usual price')}</span>}
           {storeCount > 1 && <span className="row-stores">{t('{n} stores', { n: storeCount })}</span>}
           {n.spice > 0 && <HeatMeter level={n.spice} compact />}
           {special && <span className="row-deal">{t('Deal')}</span>}

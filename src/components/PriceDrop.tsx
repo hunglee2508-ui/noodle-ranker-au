@@ -25,10 +25,11 @@ export function PriceDrop({ now, was }: { now: number; was?: number | null }) {
     return () => { io.disconnect(); cancelAnimationFrame(raf); };
   }, [drop, now]);
   return (
-    <span className="pdrop" ref={ref}>
-      {drop && <s>${drop.toFixed(2)}</s>}
-      <b>${shown.toFixed(2)}</b>
-      {drop && done && <i className="pdrop-save">−${(drop - now).toFixed(2)}</i>}
+    // Screen readers (and page snapshots) get the real price straight away; the count-down is only for the eyes.
+    <span className="pdrop" ref={ref} role="text" aria-label={drop ? `$${now.toFixed(2)}, was $${drop.toFixed(2)}` : `$${now.toFixed(2)}`}>
+      {drop && <s aria-hidden="true">${drop.toFixed(2)}</s>}
+      <b aria-hidden="true">${shown.toFixed(2)}</b>
+      {drop && done && <i className="pdrop-save" aria-hidden="true">−${(drop - now).toFixed(2)}</i>}
     </span>
   );
 }
