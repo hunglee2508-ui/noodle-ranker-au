@@ -177,6 +177,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? t('Finding you…') : `📍 ${t('Shops near me')}`}</button>
             {locErr && <small className="pc-err">{locErr}</small>}
             <AreaPicker onPick={pickArea} />
+            {spot && <button className="pc-change" onClick={() => setChanging(false)}>{t('Cancel')}</button>}
           </>
         ) : (
           <>
@@ -188,7 +189,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
               {near.map((x) => (
                 <li key={x.name + x.area}>
                   <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${x.name === 'KMALL09' ? 'KMall09' : x.name} ${x.area}`)}`} target="_blank" rel="noreferrer">{x.name === 'KMALL09' ? 'KMall09' : x.name}</a>
-                  <span>{x.area}</span><b>{x.dist < 10 ? x.dist.toFixed(1) : Math.round(x.dist)} {t('km')}</b>
+                  <span>{x.area}</span><b>{x.dist < 1 ? '< 1' : x.dist < 10 ? x.dist.toFixed(1) : Math.round(x.dist)} {t('km')}</b>
                 </li>
               ))}
             </ul>

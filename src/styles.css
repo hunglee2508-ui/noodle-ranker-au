@@ -1378,6 +1378,7 @@ html[data-dark] .acct-tabs button.on { background: #F2B33D; color: #4A2C1A; }
 .pc-near-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .pc-change { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 14px; font-weight: 800; color: var(--ink); text-decoration: underline; cursor: pointer; }
 .pc-near .pc-note { font-weight: 600; }
+.pc-near > .pc-change { justify-self: start; }
 
 /* ===== v11: visible sticky close, where-to-buy, basket ===== */
 .sheet > .close { position: sticky; top: 6px; float: right; z-index: 6; margin: -2px -4px -36px 0; color: var(--ink); background: var(--card); border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); display: grid; place-items: center; line-height: 1; font-weight: 800; }
