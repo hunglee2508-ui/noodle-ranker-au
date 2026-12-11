@@ -53,7 +53,9 @@ self.addEventListener('fetch', (e) => {
   }
   if (sameOrigin && (url.pathname.endsWith('version.json') || url.pathname.startsWith('/api/'))) return; // always from the network
   if (sameOrigin && url.pathname.endsWith('specials.json')) {
-    e.respondWith(fetch(req).then((r) => put(req, r)).catch(() => caches.match(req)));
+    // The app adds ?t=<time> to skip the browser cache: keep one copy under the bare path.
+    const key = url.origin + url.pathname;
+    e.respondWith(fetch(req).then((r) => put(key, r)).catch(() => caches.match(key)));
     return;
   }
   // Shared links (/n/, /l/, /u/): network first so the page is fresh, cached app when offline.

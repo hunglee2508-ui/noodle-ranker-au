@@ -25,7 +25,7 @@ function TiltToggle() {
 }
 import { AccountCard } from './Account';
 import { DiaryCard, Challenges, PantryCard } from './Habits';
-import { enablePush, disablePush } from '../push';
+import { enablePush, disablePush, syncWatch } from '../push';
 import { FriendsSection, AdminPanel } from './Social';
 import { shareList } from './Community';
 import { t, LANGS, useLang } from '../i18n';
@@ -174,8 +174,9 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         <h2 className="home-title">{t('Deal alerts')}</h2>
         <p className="small">{t('Get a phone notification when a noodle you saved or put on your list goes on special, even when the app is closed.')}</p>
         <button className={`chip sm ${me.alerts ? 'on' : ''}`} onClick={async () => {
-          if (me.alerts) { me.setAlerts(false); disablePush(); return; }
-          const problem = await enablePush([...me.favs, ...me.list]);
+          // Off: stop deal pushes but keep the 9pm pick if it's on.
+          if (me.alerts) { me.setAlerts(false); if (me.nightly) syncWatch([], true); else disablePush(); return; }
+          const problem = await enablePush([...me.favs, ...me.list], me.nightly);
           if (problem) {
             // iPhone in Safari: show the add-to-Home-Screen steps instead of a plain message.
             if (/iPhone|iPad|iPod/.test(navigator.userAgent) && !(window as unknown as { PushManager?: unknown }).PushManager) window.dispatchEvent(new Event('noodle-install-help'));

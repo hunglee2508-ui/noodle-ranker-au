@@ -1,5 +1,12 @@
 import { type Env, json, bad, body, currentUser, sameOrigin, limited } from './_lib';
 import { notify } from './_notify';
+import { dayId } from '../../src/daily';
+
+/** Unix ms of midnight in Sydney at the start of a day id (tries both offsets, keeps the one that lands on that day). */
+const sydneyMidnight = (day: string) => {
+  for (const off of ['+11:00', '+10:00']) { const ms = Date.parse(`${day}T00:00:00${off}`); if (dayId(ms) === day && dayId(ms - 1) !== day) return ms; }
+  return Date.parse(`${day}T00:00:00+10:00`);
+};
 
 const MONTH = 30 * 86400_000;
 
@@ -40,7 +47,7 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
       WHERE f.follower = ? AND u.hide_public = 0 ORDER BY c.updated DESC LIMIT 40`).bind(u.id, u.id).all();
     friends = results;
     // Crew battle: you and the people you follow, new noodles rated this month.
-    const now = new Date(), monthStart = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1);
+    const monthStart = sydneyMidnight(`${dayId().slice(0, 7)}-01`);
     const c = await env.DB.prepare(`SELECT u.id, u.name, COUNT(c.noodle_key) AS n FROM users u
         LEFT JOIN checkins c ON c.user_id = u.id AND c.updated >= ?
       WHERE u.id = ? OR u.id IN (SELECT followee FROM follows WHERE follower = ?)

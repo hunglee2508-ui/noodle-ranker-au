@@ -3,6 +3,7 @@ import { t } from '../i18n';
 import { useMe, labelFor } from '../me';
 import { priceBoard } from '../prices';
 import { weekId } from '../week';
+import { dayId } from '../daily';
 import type { ScoredNoodle } from '../types';
 import { Thumb, EmptyState } from './ui';
 import photosData from '../data/photos.json';
@@ -80,7 +81,7 @@ export function Challenges({ scored }: { scored: ScoredNoodle[] }) {
   const me = useMe();
   const byKey = useMemo(() => new Map(scored.map((n) => [`r-${n.id}`, n])), [scored]);
   const thisWeek = weekId();
-  const month = new Date().toISOString().slice(0, 7);
+  const month = dayId().slice(0, 7); // Sydney month, so the 1st starts at midnight, not 11am
   const c = useMemo(() => {
     const eaten = [...(me.diary ?? []).map((d) => ({ key: d.key, at: d.at })), ...me.tried.map((x) => ({ key: x.key, at: x.date }))];
     const week = eaten.filter((e) => weekId(Date.parse(e.at)) === thisWeek).map((e) => byKey.get(e.key)).filter((n): n is ScoredNoodle => !!n);
@@ -88,7 +89,7 @@ export function Challenges({ scored }: { scored: ScoredNoodle[] }) {
     const countries = new Set(week.map((n) => n.origin));
     const firstSeen = new Map<string, string>();
     for (const e of [...eaten].sort((a, b) => a.at.localeCompare(b.at))) if (!firstSeen.has(e.key)) firstSeen.set(e.key, e.at);
-    const newThisMonth = [...firstSeen.values()].filter((at) => at.startsWith(month)).length;
+    const newThisMonth = [...firstSeen.values()].filter((at) => { const ms = Date.parse(at); return (Number.isNaN(ms) ? at : dayId(ms)).startsWith(month); }).length;
     return [
       { icon: '🌶️', title: t('Spice ladder'), text: t('Eat a noodle at every heat level, 1 to 5, this week'), have: heats.size, need: 5 },
       { icon: '🌏', title: t('Around the world'), text: t('Noodles from 3 different countries this week'), have: countries.size, need: 3 },

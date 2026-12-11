@@ -7,7 +7,7 @@ export default function UpdateBanner() {
   useEffect(() => {
     const check = () => {
       if (document.hidden) return;
-      fetch(`./version.json?t=${Date.now()}`, { cache: 'no-store' })
+      fetch(`/version.json?t=${Date.now()}`, { cache: 'no-store' })
         .then((r) => (r.ok ? r.json() : null))
         .then((j) => { if (j?.build && j.build !== __BUILD__) setReady(true); })
         .catch(() => {});

@@ -198,7 +198,7 @@ export default function App() {
 
   const [specials, setSpecials] = useState<Specials | null>(null);
   const loadSpecials = () =>
-    fetch(`./specials.json?t=${Date.now()}`, { cache: 'no-store' })
+    fetch(`/specials.json?t=${Date.now()}`, { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => { if (j && Array.isArray(j.items)) setSpecials(j); })
       .catch(() => {});

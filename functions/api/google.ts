@@ -45,7 +45,12 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!user && email && c.email_verified) {
     // Same email already signed up with a password: link Google to that account.
     user = await env.DB.prepare('SELECT id, email, name FROM users WHERE email = ?').bind(email).first();
-    if (user) await env.DB.prepare('UPDATE users SET google_sub = ? WHERE id = ?').bind(c.sub, user.id).run();
+    // Google has proved the email, but whoever set the password may not own it (signup doesn't check email).
+    // So the account becomes Google-only and any sessions opened with that password are signed out.
+    if (user) await env.DB.batch([
+      env.DB.prepare('UPDATE users SET google_sub = ?, pw_hash = \'\', salt = \'\' WHERE id = ?').bind(c.sub, user.id),
+      env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(user.id),
+    ]);
   }
   let created = false;
   if (!user) {

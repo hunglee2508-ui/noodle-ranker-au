@@ -20,6 +20,9 @@ export const onRequestDelete: PagesFunction<Env> = async ({ request, env }) => {
     env.DB.prepare('DELETE FROM follows WHERE follower = ? OR followee = ?').bind(u.id, u.id),
     env.DB.prepare('DELETE FROM reports WHERE user_id = ?').bind(u.id),
     env.DB.prepare('DELETE FROM push_subs WHERE user_id = ?').bind(u.id),
+    env.DB.prepare('DELETE FROM faceoff WHERE voter = ?').bind(u.id),
+    env.DB.prepare('DELETE FROM reactions WHERE owner = ? OR reactor = ?').bind(u.id, u.id),
+    env.DB.prepare('DELETE FROM notifs WHERE user_id = ? OR actor = ?').bind(u.id, u.id),
     env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id),
   ]);
   return json({ ok: true }, 200, { 'set-cookie': clearCookie() });
