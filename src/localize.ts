@@ -11,9 +11,14 @@ interface Named { id: string; brand: string; name: string; brand_en?: string; na
 /** Shown English name: the brand is already printed above it and the pack count is in the price, so drop both from the name. */
 export function tidyName(brand: string, name: string): string {
   const b = brand.replace(/\s*\(.*\)\s*/, '').trim();
-  let out = name;
+  // Brand alias in brackets, e.g. "Master Kong (Kang Shi Fu)": the name may start with either.
+  const alias = (brand.match(/\(([^)]*)\)/)?.[1] ?? '').trim();
+  // The Chinese/Japanese/Korean name in brackets repeats the English one, so drop it here.
+  let out = name.replace(/\s*\([^)]*[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af][^)]*\)/g, '').trim();
   // "Fantastic Noodles ..." is the range name, so it stays whole.
-  if (b && out.toLowerCase().startsWith(b.toLowerCase() + ' ') && !/^noodles\s/i.test(out.slice(b.length + 1))) out = out.slice(b.length + 1);
+  for (const pre of [b, alias]) {
+    if (pre && !/[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/.test(pre) && out.toLowerCase().startsWith(pre.toLowerCase() + ' ') && !/^noodles\s/i.test(out.slice(pre.length + 1))) { out = out.slice(pre.length + 1); break; }
+  }
   out = out.replace(/\s+\d+\s*(?:-\s*)?(?:serve\s+)?(?:pack|pk)$/i, '');
   return out.trim() || name;
 }
