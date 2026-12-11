@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useMe } from '../me';
 import { CommunityRating } from './Community';
 import { t } from '../i18n';
@@ -47,8 +47,16 @@ function alternatives(n: ScoredNoodle, all: ScoredNoodle[]) {
 
 export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: ScoredNoodle; onClose: () => void; all?: ScoredNoodle[]; onOpen?: (n: ScoredNoodle) => void }) {
   const [rateFirst, setRateFirst] = useState(false);
-  const alt = alternatives(n, all);
-  const altList = [...alt.better.map((x) => ({ x, why: 'Scores higher' })), ...(alt.cheaper ? [{ x: alt.cheaper, why: 'Cheaper, as good' }] : [])];
+  // Worked out once per noodle, not again on every scroll.
+  const altList = useMemo(() => {
+    const alt = alternatives(n, all);
+    return [...alt.better.map((x) => ({ x, why: 'Scores higher' })), ...(alt.cheaper ? [{ x: alt.cheaper, why: 'Cheaper, as good' }] : [])];
+  }, [n, all]);
+  const pick = useMemo(() => pickFromRanked(n), [n]);
+  // Open fast: the top of the page shows on the first frame, the parts below the fold
+  // (shop prices, recipe, photos, similar, nutrition) are built once the slide-up is done.
+  const [full, setFull] = useState(false);
+  useEffect(() => { const id = window.setTimeout(() => setFull(true), 260); return () => window.clearTimeout(id); }, []);
   const sodium = n.nutrition_per_pack.sodium_mg;
   const sodiumPct = sodium != null ? Math.round((sodium / SODIUM_TARGET) * 100) : null;
   const me = useMe();
@@ -138,12 +146,13 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
             <span><b>{t('Be the first to rate')}</b><small>{t('Nobody has rated how this one tastes yet.')}</small></span>
           </button>
         )}
-        {rateFirst && <CheckinSheet p={pickFromRanked(n)} onClose={() => setRateFirst(false)} />}
+        {rateFirst && <CheckinSheet p={pick} onClose={() => setRateFirst(false)} />}
 
         {/* Score first, then the buttons. */}
-        <ActionBar p={pickFromRanked(n)} />
+        <ActionBar p={pick} />
         <Tip id="detail" icon="👇" after="actions">{t('Scroll down and a bar sticks to the top with tabs for prices, cooking and nutrition. Swipe down from the top to close.')}</Tip>
 
+        {full ? <>
         {n.scores.incomplete && <p className="score-note">{t('Some data is missing for this one, so the gap counts as average (50). Treat the score as a rough guide.')}</p>}
 
         <details className="how-scores">
@@ -223,6 +232,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           {n.rating_source && <li><a href={n.rating_source} target="_blank" rel="noreferrer">{t('Rating')}</a></li>}
         </ul>
         <p className="small">{t('Data confidence:')} {n.confidence}</p>
+        </> : <div className="detail-rest" aria-busy="true" />}
       </div>
     </div>
   );

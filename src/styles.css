@@ -926,8 +926,8 @@ html[data-dark] .pc-hist svg { background: #3A2D24; }
 
 /* Sheets: slide up with a little spring; photo settles in */
 .sheet-backdrop { animation: fade-in .2s ease; }
-.sheet { animation: sheet-up .38s cubic-bezier(.2,1.1,.3,1); }
-.sheet .detail-thumb, .sheet .sheet-thumb { animation: photo-in .45s cubic-bezier(.3,1.4,.5,1) .05s both; }
+.sheet { animation: sheet-up .28s cubic-bezier(.2,1.1,.3,1); }
+.sheet .detail-thumb, .sheet .sheet-thumb { animation: photo-in .32s cubic-bezier(.3,1.4,.5,1) .05s both; }
 @keyframes fade-in { from { opacity: 0; } }
 @keyframes sheet-up { from { transform: translateY(40px) scale(.97); opacity: .4; } }
 @keyframes photo-in { from { transform: scale(.82) rotate(-4deg); opacity: 0; } }
@@ -1684,9 +1684,10 @@ html[data-dark] .peek-actions button { background: rgba(255,255,255,.08); }
 .peek-flash { margin: 0; text-align: center; font-weight: 900; font-size: 18px; padding: 14px; animation: pop-in .3s ease; }
 @keyframes peek-in { from { transform: scale(.85); opacity: 0; } }
 /* Photo flies from the list into the noodle page */
-::view-transition-group(np) { animation-duration: .38s; animation-timing-function: cubic-bezier(.2,.9,.3,1); }
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: .25s; }
+::view-transition-group(np) { animation-duration: .28s; animation-timing-function: cubic-bezier(.2,.9,.3,1); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
 .sheet .detail-thumb { view-transition-name: np; }
+.detail-rest { min-height: 60vh; }
 /* Noodle page: a compact bar sticks to the top once you scroll, with jump tabs */
 .detail-bar { position: sticky; top: -22px; height: 0; z-index: 7; margin: 0 -20px; }
 .db-inner { position: absolute; left: 0; right: 0; top: 0; padding: 8px 64px 6px 16px; background: var(--card); box-shadow: 0 6px 16px rgba(0,0,0,.12); border-radius: 0 0 18px 18px; transform: translateY(-110%); opacity: 0; transition: transform .25s cubic-bezier(.2,.9,.3,1), opacity .2s; pointer-events: none; }
