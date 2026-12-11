@@ -853,17 +853,21 @@ html[data-dark] .shop-main b { color: #FBF3E4; }
 @keyframes ptr-bounce { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-8px) rotate(8deg); } }
 
 /* Photos: grey shimmer until they arrive, then fade in */
-.thumb.skeleton { background: linear-gradient(100deg, #EEEBE2 30%, #F8F6F0 50%, #EEEBE2 70%) !important; background-size: 300% 100% !important; animation: shimmer 1.2s linear infinite; }
+.thumb.skeleton { background: #EEEBE2 !important; }
+/* The shine slides with transform, so the phone moves it without repainting every photo box. */
+.thumb.skeleton::before { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 300%; pointer-events: none;
+  background: linear-gradient(100deg, #EEEBE2 30%, #F8F6F0 50%, #EEEBE2 70%); animation: shimmer 1.2s linear infinite; will-change: transform; }
 .thumb.skeleton img { opacity: 0; }
 .thumb.loaded img { opacity: 1; transition: opacity .3s ease; }
 .thumb.loaded.instant img { transition: none; }
-@keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
-html[data-dark] .thumb.skeleton { background: linear-gradient(100deg, #3A2D24 30%, #4A392D 50%, #3A2D24 70%) !important; background-size: 300% 100% !important; }
+@keyframes shimmer { from { transform: translateX(-66.667%); } to { transform: none; } }
+html[data-dark] .thumb.skeleton { background: #3A2D24 !important; }
+html[data-dark] .thumb.skeleton::before { background: linear-gradient(100deg, #3A2D24 30%, #4A392D 50%, #3A2D24 70%); }
 
 /* Switching tabs: new screen fades and slides in */
 .view-in { animation: view-in .32s cubic-bezier(.2,.8,.2,1); }
 @keyframes view-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .view-in, .thumb.skeleton, .ptr-bowl.spin { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .view-in, .thumb.skeleton, .thumb.skeleton::before, .ptr-bowl.spin { animation: none; } }
 .my-score { display: grid; justify-items: end; line-height: 1; }
 .my-score b { font-family: var(--display); font-weight: 400; font-size: 20px; color: #3F7A2A; }
 .my-score small { font-size: 14px; color: var(--muted); font-weight: 800; }
@@ -990,8 +994,10 @@ html[data-dark] .sub-card, html[data-dark] .add-noodle, html[data-dark] .shared-
 .wel-card { width: min(380px, 100%); display: grid; justify-items: center; gap: 10px; text-align: center; background: #F2B33D; color: #4A2C1A; border: 3px solid #4A2C1A; border-radius: 28px; padding: 26px 22px 18px; box-shadow: 6px 6px 0 #C8401E; animation: pop-in .4s cubic-bezier(.3,1.5,.5,1); }
 .wel-card h2 { margin: 6px 0 0; font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.15; }
 .wel-card p { margin: 0; font-size: 15px; line-height: 1.45; }
-.wel-art { min-height: 76px; display: grid; place-items: center; }
-.wel-emoji { font-size: 64px; }
+/* Text slides keep one height, so Next stays under your thumb from slide to slide. */
+.wel-card p { min-height: calc(1.45em * 4); }
+.wel-art { height: 84px; display: grid; place-items: center; }
+.wel-emoji { font-size: 64px; line-height: 1; }
 .wel-badges { display: flex; gap: 8px; }
 .wel-dots { display: flex; gap: 6px; margin-top: 4px; }
 .wel-dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(74,44,26,.25); }
@@ -1501,8 +1507,8 @@ html[data-dark] .recap div, html[data-dark] .challenges li:not(.done), html[data
   .chip:active, .fc-btn:active, .card:active, .fc:active { transform: none; }
 }
 /* Score bars fill in when a noodle opens */
-.breakdown .fill { width: var(--w); animation: bar-fill .8s cubic-bezier(.2,.8,.2,1) .15s both; }
-@keyframes bar-fill { from { width: 0; } }
+.breakdown .fill { width: var(--w); transform-origin: left center; animation: bar-fill .8s cubic-bezier(.2,.8,.2,1) .15s both; }
+@keyframes bar-fill { from { transform: scaleX(0); } }
 @media (prefers-reduced-motion: reduce) { .breakdown .fill { animation: none; } }
 .ate-btn { position: relative; overflow: visible; }
 .hearts.flames i { color: inherit; font-size: 16px; }
@@ -1645,10 +1651,13 @@ html[data-dark] .sbadge.lg.ring { background: radial-gradient(closest-side, #2A2
 .kpis div:has(.sbadge.ring) { display: grid; justify-items: center; }
 /* Heat: flames flicker on the hot ones */
 .heat-flame { display: inline-block; margin-left: 2px; animation: flicker .9s ease-in-out infinite alternate; transform-origin: 50% 90%; }
-.heat-bars i.on.h4, .heat-bars i.on.h5 { animation: heat-glow 1.2s ease-in-out infinite alternate; }
+/* The glow sits on its own layer and fades, so it doesn't repaint the sheet every frame. */
+.heat-bars i.on.h4, .heat-bars i.on.h5 { position: relative; }
+.heat-bars i.on.h4::after, .heat-bars i.on.h5::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: 0 0 8px 1px rgba(255,80,20,.7); opacity: 0; animation: heat-glow 1.2s ease-in-out infinite alternate; }
 @keyframes flicker { 0% { transform: scale(1) rotate(-4deg); opacity: .85; } 50% { transform: scale(1.15, 1.25) rotate(3deg); opacity: 1; } 100% { transform: scale(.95, 1.1) rotate(-2deg); } }
-@keyframes heat-glow { to { box-shadow: 0 0 8px 1px rgba(255,80,20,.7); } }
-@media (prefers-reduced-motion: reduce) { .heat-flame, .heat-bars i { animation: none !important; } }
+@keyframes heat-glow { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .heat-flame, .heat-bars i, .heat-bars i::after { animation: none !important; } }
 .empty-state .mascot { margin-bottom: -4px; }
 .kpis .sbadge.lg.ring { width: 74px; height: 74px; min-width: 0; }
 .kpis .sbadge.lg.ring b { font-size: 24px; }

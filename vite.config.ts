@@ -32,6 +32,8 @@ export default defineConfig({
         manualChunks(id) {
           if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return 'react';
           if (id.includes('/src/data/catalog.json')) return 'catalog';
+          // Noodle data changes often; keep it apart so a data update doesn't re-download the app code.
+          if (id.includes('/src/data/')) return 'data';
         },
       },
     },

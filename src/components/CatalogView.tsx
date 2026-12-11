@@ -100,6 +100,8 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
   }, [q, brand]);
 
   const shownCount = groups.reduce((a, [, ps]) => a + ps.length, 0);
+  // Same list between renders, so the card drum doesn't jump back to the first card.
+  const deckPicks = useMemo(() => groups.flatMap(([, ps]) => ps).filter((p) => p.image).slice(0, 30).map(pickFromProduct), [groups]);
 
   if (!products.length) return <p className="empty">{t('Catalog is loading in soon.')}</p>;
 
@@ -118,7 +120,7 @@ export default function CatalogView({ onOpenRanked }: { onOpenRanked: (id: strin
       {q && <p className="small">{t('{n} match. Swipe through them, or scroll for every brand row.', { n: shownCount })}</p>}
       {q && shownCount > 0 && (
         <CardDeck
-          items={groups.flatMap(([, ps]) => ps).filter((p) => p.image).slice(0, 30).map(pickFromProduct)}
+          items={deckPicks}
           keyOf={(p) => p.key}
           label={t('Search results')}
           render={(p) => <FlashCard p={p} onOpen={openPick} />}

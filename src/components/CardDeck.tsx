@@ -1,7 +1,12 @@
 import { t } from '../i18n';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import { haptic } from '../haptics';
 import { play } from '../sound';
+
+/** One card's content. Memoised so the drum can move every frame without re-rendering the cards. */
+const Face = memo(function Face({ item, i, render }: { item: unknown; i: number; render: (item: never, i: number) => ReactNode }) {
+  return <>{render(item as never, i)}</>;
+});
 
 const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -129,7 +134,7 @@ export default function CardDeck<T>({
       >
         {cards.map((c) => (
           <div key={c.key} className={`deck-card ${c.front ? 'front' : ''}`} style={c.style} aria-hidden={!c.front}>
-            {render(c.item, ((c.slot % n) + n) % n)}
+            <Face item={c.item} i={((c.slot % n) + n) % n} render={render as (item: never, i: number) => ReactNode} />
           </div>
         ))}
       </div>

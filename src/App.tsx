@@ -91,12 +91,6 @@ export default function App() {
   const arrivedByLink = !!(deep.noodle || deep.list || deep.user);
   const welcomeSeen = (() => { try { return !!localStorage.getItem('noodle-welcome-seen'); } catch { return true; } })();
   // Count today's visit; on the first open of the day show the streak (not over a shared link or the first-run welcome).
-  const [scrolled, setScrolled] = useState(false);
-  useEffect(() => {
-    const on = () => setScrolled(window.scrollY > (view === 'home' ? 170 : 80));
-    window.addEventListener('scroll', on, { passive: true }); on();
-    return () => window.removeEventListener('scroll', on);
-  }, [view]);
   const [streakPop, setStreakPop] = useState(() => { const r = recordOpen(); return r.firstToday && welcomeSeen && !arrivedByLink && claimPop('streak') ? r.s : null; });
   // Tapping a 🔥 chip anywhere shows the streak card again.
   useEffect(() => {
@@ -356,18 +350,7 @@ export default function App() {
       ) : null}
       {(
         // Once the header scrolls away, a slim bar with the search slides in at the top (every tab).
-        <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
-          <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button><StreakChip className="sm" /><Bell className="sm" /></span>
-          {view !== 'home' && <span className="mini-tab">{t({ explore: 'Explore', noodles: 'Noodles', me: 'Me' }[view as 'explore' | 'noodles' | 'me'] ?? '')}</span>}
-          <button className="mini-search" tabIndex={scrolled ? 0 : -1} aria-label={t('Search')} onClick={() => {
-            // On tabs with their own search box, jump up to it; elsewhere open Explore's search.
-            const box = view === 'explore' || view === 'noodles' ? document.querySelector<HTMLInputElement>('main input[type="search"], main input.search, main .search input, main input') : null;
-            if (box) { window.scrollTo({ top: 0, behavior: 'smooth' }); window.setTimeout(() => box.focus(), 350); } else go('explore');
-          }}>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-            <span>{t('Search')}</span>
-          </button>
-        </div>
+        <MiniBar view={view} go={go} />
       )}
       {view !== 'home' && (
         <header className="hero slim">
@@ -571,4 +554,29 @@ function countBy(xs: string[]): [string, number][] {
   const m = new Map<string, number>();
   for (const x of xs) m.set(x, (m.get(x) ?? 0) + 1);
   return [...m.entries()].sort((a, b) => b[1] - a[1]);
+}
+
+/** The slim bar that slides in once the header scrolls away. It keeps its own scroll state,
+ *  so scrolling past the header doesn't re-render the whole app. */
+function MiniBar({ view, go }: { view: string; go: (v: View) => void }) {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > (view === 'home' ? 170 : 80));
+    window.addEventListener('scroll', on, { passive: true }); on();
+    return () => window.removeEventListener('scroll', on);
+  }, [view]);
+  return (
+  <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
+    <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button><StreakChip className="sm" /><Bell className="sm" /></span>
+    {view !== 'home' && <span className="mini-tab">{t({ explore: 'Explore', noodles: 'Noodles', me: 'Me' }[view as 'explore' | 'noodles' | 'me'] ?? '')}</span>}
+    <button className="mini-search" tabIndex={scrolled ? 0 : -1} aria-label={t('Search')} onClick={() => {
+      // On tabs with their own search box, jump up to it; elsewhere open Explore's search.
+      const box = view === 'explore' || view === 'noodles' ? document.querySelector<HTMLInputElement>('main input[type="search"], main input.search, main .search input, main input') : null;
+      if (box) { window.scrollTo({ top: 0, behavior: 'smooth' }); window.setTimeout(() => box.focus(), 350); } else go('explore');
+    }}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+      <span>{t('Search')}</span>
+    </button>
+  </div>
+  );
 }

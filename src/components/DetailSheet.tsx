@@ -56,7 +56,13 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
   const [tab, setTab] = useState('d-top');
   // Reset when another noodle opens in the same sheet.
   useEffect(() => { sheetRef.current?.scrollTo({ top: 0 }); setCompact(false); }, [n.id]);
+  // Work out the bar and section once per frame, not on every scroll event.
+  const scrollRaf = useRef(0);
+  useEffect(() => () => cancelAnimationFrame(scrollRaf.current), []);
   const onScroll = () => {
+    if (!scrollRaf.current) scrollRaf.current = requestAnimationFrame(() => { scrollRaf.current = 0; readScroll(); });
+  };
+  const readScroll = () => {
     const el = sheetRef.current; if (!el) return;
     setCompact(el.scrollTop > 220);
     // Highlight the section you're reading.
