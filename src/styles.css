@@ -1933,6 +1933,7 @@ html[data-dark] .nav-dot { border-color: #120D0A; }
 /* iPhone haptics: an invisible switch over each main button (see iosHaptics.ts). */
 .hx { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; opacity: .01; -webkit-appearance: none; appearance: none; background: none; z-index: 3; cursor: pointer; border-radius: inherit; }
 .hx:focus { outline: none; }
+.hx.hx-off { display: none !important; }
 .fc > .hx { z-index: 1; border-radius: inherit; }
 html[data-ioshx] .fc button { z-index: 2; }
 html[data-ioshx] .fc .fc-btn { position: relative; }

@@ -1,6 +1,7 @@
 import { NotifSettings } from './Notifs';
 import { resetTips } from './Tip';
 import { soundsOn, setSounds } from '../sound';
+import { hapticsOn, setHaptics } from '../haptics';
 import type { Look } from '../App';
 import { enableTilt, stopTilt, tiltPref, tiltNeedsPermission } from '../gestures';
 
@@ -9,6 +10,16 @@ function SoundToggle() {
   return (
     <button className={`chip sm ${on ? 'on' : ''}`} style={{ marginTop: 10, marginRight: 6 }} onClick={() => { setSounds(!on); setOn(!on); }}>
       {on ? `🔊 ${t('Sounds on')}` : `🔈 ${t('Turn on sounds')}`}
+    </button>
+  );
+}
+
+function HapticToggle() {
+  const [on, setOn] = useState(hapticsOn);
+  if (!matchMedia('(pointer: coarse)').matches) return null;
+  return (
+    <button className={`chip sm ${on ? 'on' : ''}`} style={{ marginTop: 10, marginRight: 6 }} aria-pressed={on} onClick={() => { setHaptics(!on); setOn(!on); }}>
+      {on ? `📳 ${t('Haptics on')}` : `📴 ${t('Turn on haptics')}`}
     </button>
   );
 }
@@ -136,6 +147,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         </div>
         <TiltToggle />
         <SoundToggle />
+        <HapticToggle />
         <button className="chip sm" style={{ marginTop: 10 }} onClick={() => { resetTips(); try { localStorage.removeItem('noodle-welcome-seen'); } catch { /* */ } location.reload(); }}>💡 {t('Show the tips again')}</button>
       </section>
 

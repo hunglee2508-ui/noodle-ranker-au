@@ -9,10 +9,12 @@ function Root() { const { lang } = useLang(); return <App key={lang} />; }
 import './styles.css';
 import { installSheetSwipe, autoTilt, installPeek } from './gestures';
 import { startIosHaptics } from './iosHaptics';
+import { installTapHaptics } from './haptics';
 
 installSheetSwipe();
 installPeek();
 autoTilt();
+installTapHaptics();
 startIosHaptics();
 
 loadLang(startLang()).finally(() => createRoot(document.getElementById('root')!).render(
