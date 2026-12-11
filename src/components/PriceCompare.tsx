@@ -27,11 +27,24 @@ let lastSpot: Spot | null = null;
 const NEAR_KM = 60;
 
 const money = (x: number) => `$${x.toFixed(2)}`;
-const mapsFor = (store: string) => {
-  const s = (shops as { name: string; area: string }[]).find((x) => x.name.toLowerCase().startsWith(store.toLowerCase()));
-  const q = s ? `${s.name} ${s.area}` : `${store} ${getCity()}`;
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
-};
+const mapsQ = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+/**
+ * Where a named store's 📍 chip goes. A grocer we know goes to its own branch (the nearest one to the
+ * picked spot, else one in the picked city), never a search around somewhere else. A chain we don't
+ * list goes to a search near the spot, or in the picked city.
+ */
+function storeMap(store: string, spot: Spot | null): { href: string; city: string | null } {
+  const branches = SHOPS.filter((x) => x.lat != null && x.name.toLowerCase().startsWith(store.toLowerCase()));
+  if (branches.length) {
+    const city = getCity();
+    const b = spot
+      ? branches.map((x) => ({ x, d: km(spot, { lat: x.lat!, lng: x.lng! }) })).sort((a, c) => a.d - c.d)[0].x
+      : branches.find((x) => (x.city ?? 'Sydney') === city) ?? branches[0];
+    const far = spot ? km(spot, { lat: b.lat!, lng: b.lng! }) > NEAR_KM : (b.city ?? 'Sydney') !== city;
+    return { href: mapsQ(`${b.name === 'KMALL09' ? 'KMall09' : b.name} ${b.area}`), city: far ? b.city ?? 'Sydney' : null };
+  }
+  return { href: spot ? `https://www.google.com/maps/search/${encodeURIComponent(store)}/@${spot.lat},${spot.lng},13z` : mapsQ(`${store} ${getCity()}`), city: null };
+}
 
 /** Every store's price for one noodle, side by side, with the gap to the cheapest. */
 /** "checked today", "checked 3 days ago" ... older than a month is flagged. */
@@ -212,9 +225,10 @@ export default function PriceCompare({ n }: { n: Noodle }) {
           <div className="pc-chips">
             {board.instore.map((s) => {
               const web = storeSearchUrl(s, n);
+              const m = storeMap(s, spot);
               return (
-                <a key={s} className="chip sm" href={web ?? (spot ? `https://www.google.com/maps/search/${encodeURIComponent(s)}/@${spot.lat},${spot.lng},13z` : mapsFor(s))} target="_blank" rel="noreferrer">
-                  {web ? '🛒' : '📍'} {s}
+                <a key={s} className="chip sm" href={web ?? m.href} target="_blank" rel="noreferrer">
+                  {web ? '🛒' : '📍'} {s}{!web && m.city ? ` · ${t(m.city)}` : ''}
                 </a>
               );
             })}
