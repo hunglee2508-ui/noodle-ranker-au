@@ -41,6 +41,12 @@ const ranked = JSON.parse(readFileSync(join(root, 'src/data/noodles.json'), 'utf
 const rankedKey = new Map(ranked.map((n) => [slug(`${normBrand(n.brand)} ${n.name}`), n.id]));
 
 const files = readdirSync(dir).filter((f) => /^cat-.*\.json$/.test(f)).sort();
+// Rechecks of single listings by url (research/checks/price-checks.json): new price, pack count,
+// special and stock, or dead: true for a listing the store has removed.
+const checksPath = join(dir, 'checks', 'price-checks.json');
+const CHECKS = existsSync(checksPath) ? JSON.parse(readFileSync(checksPath, 'utf8')) : {};
+let deadSkipped = 0, rechecked = 0;
+const deadPics = []; // photos of removed listings, still fine as pack shots
 const byKey = new Map();
 let listings = 0;
 
@@ -70,6 +76,20 @@ for (const f of files) {
       on_special: !!r.on_special,
       in_stock: r.in_stock !== false && r.available !== false,
     };
+    const chk = offer.url ? CHECKS[offer.url] : null;
+    if (chk?.dead) {
+      deadSkipped++;
+      if (goodImage(r.image)) deadPics.push({ brand, name, format: ['packet', 'cup', 'bowl'].includes(r.format) ? r.format : 'packet', image: r.image });
+      continue;
+    }
+    if (chk) {
+      rechecked++;
+      if (num(chk.price_aud) > 0) offer.price_aud = chk.price_aud;
+      if (num(chk.count) > 0) offer.count = chk.count;
+      if (typeof chk.on_special === 'boolean') offer.on_special = chk.on_special;
+      if (typeof chk.in_stock === 'boolean') offer.in_stock = chk.in_stock;
+      if (chk.checked) offer.checked = chk.checked;
+    }
     const prev = byKey.get(key);
     if (prev) {
       if (!prev.offers.some((o) => o.store === offer.store && o.count === offer.count && o.price_aud === offer.price_aud)) prev.offers.push(offer);
@@ -105,17 +125,20 @@ writeFileSync(join(root, 'src/data/catalog.json'), JSON.stringify(out, null, 1) 
 const brands = new Map();
 for (const p of out) brands.set(p.brand, (brands.get(p.brand) ?? 0) + 1);
 console.log(`files: ${files.join(', ')}`);
+console.log(`rechecked: ${rechecked}, dead listings dropped: ${deadSkipped}`);
 console.log(`listings: ${listings} -> products: ${out.length}, with photo: ${out.filter((p) => p.image).length}, linked to rankings: ${out.filter((p) => p.ranked_id).length}`);
 console.log('brands:', [...brands.entries()].sort((a, b) => b[1] - a[1]).map(([b, c]) => `${b} ${c}`).join(', '));
 
 // Photo for each ranked noodle: best catalog match by brand + name word overlap.
 const words = (s) => new Set(slug(s).split('-').filter((w) => w.length > 1 && !['noodle', 'noodles', 'instant', 'flavour', 'flavor', 'pack', 'ramen', 'cup', 'the'].includes(w)));
+const byName = (a, b) => a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name);
+const photoPool = [...out, ...deadPics].sort(byName);
 const photos = {};
 for (const n of ranked) {
   const brand = normBrand(n.brand);
   const want = words(n.name);
   let bestScore = 0, bestImg = null;
-  for (const p of out) {
+  for (const p of photoPool) {
     if (!p.image || p.brand !== brand) continue;
     const have = words(p.name);
     const inter = [...want].filter((w) => have.has(w)).length;
@@ -125,7 +148,7 @@ for (const n of ranked) {
   if (bestScore >= 0.6) photos[n.id] = bestImg;
   const o = PHOTO_OVERRIDES[n.id];
   if (o) {
-    const hit = out.find((p) => p.image && p.brand.toLowerCase().includes(o[0].toLowerCase()) && p.name === o[1]);
+    const hit = photoPool.find((p) => p.image && p.brand.toLowerCase().includes(o[0].toLowerCase()) && p.name === o[1]);
     if (hit) photos[n.id] = hit.image; else console.warn('override miss', n.id);
   }
 }

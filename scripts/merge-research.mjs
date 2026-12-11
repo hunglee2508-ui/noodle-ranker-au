@@ -7,6 +7,25 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(root, 'research');
 const NUT_KEYS = ['energy_kj', 'protein_g', 'fat_g', 'sat_fat_g', 'carbs_g', 'sugars_g', 'sodium_mg'];
+// Rechecks of single listings by url (research/checks/price-checks.json), applied last:
+// new price, pack count and special, or dead: true for a listing the store has removed.
+const checksPath = join(dir, 'checks', 'price-checks.json');
+const CHECKS = existsSync(checksPath) ? JSON.parse(readFileSync(checksPath, 'utf8')) : {};
+function applyChecks(list) {
+  const out = [];
+  for (const sp of list) {
+    const c = sp.url ? CHECKS[sp.url] : null;
+    if (c?.dead) continue;
+    if (c) {
+      if (num(c.price_aud) > 0) sp.price_aud = c.price_aud;
+      if (num(c.count) > 0) sp.count = c.count;
+      if (typeof c.on_special === 'boolean') sp.on_special = c.on_special;
+      if (c.checked) sp.checked = c.checked;
+    }
+    if (!out.some((x) => x.store === sp.store && x.count === sp.count)) out.push(sp);
+  }
+  return out;
+}
 // Keep one listing per store+pack size; valid entries only. Store names are also added to `stores`.
 function mergeStorePrices(prev, next) {
   const out = [...(prev ?? [])];
@@ -93,6 +112,7 @@ for (const f of files) {
 
 // Every store with a listed price counts as a place to buy it.
 for (const n of byId.values()) {
+  n.store_prices = applyChecks(n.store_prices);
   for (const sp of n.store_prices) if (!n.stores.includes(sp.store)) n.stores.push(sp.store);
 }
 

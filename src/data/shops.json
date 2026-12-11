@@ -3,11 +3,12 @@
   "name": "Gong Grocer",
   "area": "World Square, Sydney CBD",
   "kind": "Pan-Asian",
-  "note": "Big range, open late. Prices in store only.",
+  "note": "Flagship, Shop 8.01, 644 George St (World Square, lower ground). Big range, open late. Prices in store only.",
   "lat": -33.8774,
   "lng": 151.2063,
   "city": "Sydney",
-  "state": "NSW"
+  "state": "NSW",
+  "url": "https://gonggrocer.com.au/pages/contact"
  },
  {
   "name": "Thai Kee IGA",
@@ -141,7 +142,7 @@
   "name": "Tong Li Supermarket",
   "area": "Chatswood",
   "kind": "Pan-Asian",
-  "note": "Chatswood Chase, 345 Victoria Ave.",
+  "note": "Chatswood Chase, Chase Market (lower ground), 345 Victoria Ave.",
   "lat": -33.7935,
   "lng": 151.1865,
   "city": "Sydney",
@@ -479,8 +480,7 @@
   "lat": -27.5822,
   "lng": 153.0545,
   "city": "Brisbane",
-  "state": "QLD",
-  "url": "https://www.theurbanlist.com/brisbane/directory/tetra-fresh-grocer"
+  "state": "QLD"
  },
  {
   "name": "Burlington Supermarket",
@@ -523,8 +523,7 @@
   "lat": -27.5614,
   "lng": 153.0802,
   "city": "Brisbane",
-  "state": "QLD",
-  "url": "https://www.westfield.com.au/chermside/store/4p5MaGv8A3aldDZMgx2b1j/sunlit-asian-supermarket"
+  "state": "QLD"
  },
  {
   "name": "Sunlit Asian Grocer Indooroopilly",
@@ -589,8 +588,7 @@
   "lat": -28.0003,
   "lng": 153.4295,
   "city": "Gold Coast",
-  "state": "QLD",
-  "url": "https://www.chevronrenaissanceshoppingcentre.com.au/blog/July-2025/where-to-find-the-best-asian-groceries"
+  "state": "QLD"
  },
  {
   "name": "Ming Mei Asian Supermarket Southport",
@@ -623,7 +621,7 @@
   "lng": 153.3873,
   "city": "Gold Coast",
   "state": "QLD",
-  "url": "https://www.localsearch.com.au/find/asian-supermarkets/bonogin-qld"
+  "url": "https://www.hanaromartonline.com/hanaromart-shop"
  },
  {
   "name": "Exotic Asian Groceries",
@@ -646,17 +644,6 @@
   "city": "Gold Coast",
   "state": "QLD",
   "url": "https://www.pacificfair.com.au/stores-services/sunlit-asian-supermarket"
- },
- {
-  "name": "Gong Grocer World Square",
-  "area": "Sydney CBD",
-  "kind": "Pan-Asian",
-  "note": "Flagship, 800m2, Shop 8.01, 644 George St (World Square, lower ground). Phone (02) 8044 3058. Lat/lng approximate (from general knowledge, not a source).",
-  "lat": -33.8755,
-  "lng": 151.2063,
-  "city": "Sydney",
-  "state": "NSW",
-  "url": "https://gonggrocer.com.au/pages/contact"
  },
  {
   "name": "Gong Grocer IGA Kingsford",
@@ -860,7 +847,7 @@
   "name": "Foodle Highpoint",
   "area": "Maribyrnong (Highpoint)",
   "kind": "Pan-Asian",
-  "note": "13,000 lines, open 8am to 10pm daily",
+  "note": "Level 3. About 13,000 lines. Open 8am to 8pm, to 9pm Thu and Fri.",
   "lat": -37.7742,
   "lng": 144.8904,
   "city": "Melbourne",
@@ -946,9 +933,9 @@
  },
  {
   "name": "Asian Pantry",
-  "area": "Online, Melbourne delivery",
+  "area": "Online, Carrum Downs warehouse",
   "kind": "Online",
-  "note": "Springvale-based, same-day Melbourne metro delivery",
+  "note": "Online only, no walk-in. Melbourne metro delivery in 2 to 3 business days, ships Australia-wide.",
   "city": "Melbourne",
   "state": "VIC",
   "url": "https://asianpantry.com.au"
@@ -1034,7 +1021,7 @@
   "name": "T&E Asian Groceries",
   "area": "Fyshwick",
   "kind": "Pan-Asian",
-  "note": "Fyshwick Markets, 12 Dalby St. Japanese, Filipino lines",
+  "note": "Fyshwick Markets, 36 Mildura St, open Thu to Sun. Japanese, Filipino lines",
   "lat": -35.3154,
   "lng": 149.17,
   "city": "Canberra",
@@ -1335,8 +1322,7 @@
   "lat": -31.9488,
   "lng": 115.8599,
   "city": "Perth",
-  "state": "WA",
-  "url": "https://www.theurbanlist.com/perth/directory/oriental-market-grocer"
+  "state": "WA"
  },
  {
   "name": "Lunar Mart",
