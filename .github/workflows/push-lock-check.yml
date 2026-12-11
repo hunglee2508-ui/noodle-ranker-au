@@ -1,0 +1,21 @@
+name: Check push lock
+# Run by hand. Sends no alerts: checks that the push timer routes refuse strangers and accept this repo's jobs.
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Without a token the app says no
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://noodle-ranker-au.pages.dev/api/push/check)
+          echo "got $code"; test "$code" = 401
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://noodle-ranker-au.pages.dev/api/push/run)
+          echo "run without token got $code"; test "$code" = 401
+      - name: With this repo's GitHub token the app says yes
+        run: |
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=noodle-ranker-au" | jq -r .value)
+          curl -fsS -X POST -H "Authorization: Bearer $TOKEN" https://noodle-ranker-au.pages.dev/api/push/check
