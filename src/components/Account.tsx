@@ -110,6 +110,9 @@ export function GoogleButton({ onDone }: { onDone?: () => void }) {
 export function AccountCard() {
   const me = useMe();
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  const leave = async (how: () => Promise<string | null>) => { setBusy(true); setErr(null); const e = await how(); setBusy(false); setErr(e); };
   const [hidden, setHidden] = useState(() => { try { return !!localStorage.getItem('noodle-hide-public'); } catch { return false; } });
   const [formOpen, setFormOpen] = useState(false);
   if (!me.user) {
@@ -136,11 +139,12 @@ export function AccountCard() {
           try { localStorage.setItem('noodle-hide-public', next ? '1' : ''); } catch { /* ignore */ }
           await fetch('/api/me', { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ hidePublic: next }) }).catch(() => {});
         }}>{hidden ? `🙈 ${t('Hidden from top tasters')}` : `👀 ${t('Hide me from top tasters')}`}</button>
-        <button className="chip sm" onClick={() => me.signOut()}>{t('Sign out')}</button>
+        <button className="chip sm" disabled={busy} onClick={() => leave(me.signOut)}>{t('Sign out')}</button>
         {!confirmDelete
           ? <button className="chip sm" onClick={() => setConfirmDelete(true)}>{t('Delete account')}</button>
-          : <button className="chip sm danger" onClick={() => me.deleteAccount()}>{t('Tap again to delete for good')}</button>}
+          : <button className="chip sm danger" disabled={busy} onClick={() => leave(me.deleteAccount)}>{t('Tap again to delete for good')}</button>}
       </div>
+      {err && <p className="pc-err small">{t(err)}</p>}
     </section>
   );
 }

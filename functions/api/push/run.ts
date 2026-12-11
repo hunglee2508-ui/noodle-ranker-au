@@ -1,4 +1,5 @@
 import { type Env, json, bad, limited } from '../_lib';
+import { fromCron } from './_cron';
 import { pushKeys } from './_vapid';
 import { deliver, parsePrefs } from './_deliver';
 
@@ -12,6 +13,7 @@ interface Specials { updated: string; items: { id: string; store: string; price_
  * store the message and wake the phone (or hold it until 8 am during quiet hours).
  */
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+  if (!(await fromCron(request, env))) return bad('Not allowed.', 401);
   if (await limited(env, 'push-run', 1, 600)) return bad('Already ran in the last 10 minutes.', 429);
   const { pub, priv } = await pushKeys(env);
   const sp = (await (await env.ASSETS.fetch(new URL('/specials.json', request.url))).json()) as Specials;

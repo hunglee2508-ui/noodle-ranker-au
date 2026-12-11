@@ -6,6 +6,7 @@ export interface Env {
   GOOGLE_CLIENT_ID?: string;
   VAPID_PUBLIC?: string; // base64url uncompressed P-256 public key
   VAPID_PRIVATE?: string; // base64url private scalar (d)
+  CRON_SECRET?: string; // optional: lets a manual call fire the push timer routes
 }
 
 export const json = (data: unknown, status = 200, headers: Record<string, string> = {}) =>

@@ -1,4 +1,5 @@
 import { type Env, json, bad, limited } from '../_lib';
+import { fromCron } from './_cron';
 import { poke, pushKeys } from './_vapid';
 import { dayId, dailyPick } from '../../../src/daily';
 import noodles from '../../../src/data/noodles.json';
@@ -9,7 +10,8 @@ interface N { id: string; brand: string; name: string; taste_rating: number | nu
  * 9pm "noodle of the night" for phones that asked for it. Called daily by a GitHub Action.
  * Runs at most once every 20 hours; picks the same noodle the app shows as Noodle of the day.
  */
-export const onRequestPost: PagesFunction<Env> = async ({ env }) => {
+export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+  if (!(await fromCron(request, env))) return bad('Not allowed.', 401);
   if (await limited(env, 'push-nightly', 1, 20 * 3600)) return bad('Already sent today.', 429);
   const { pub, priv } = await pushKeys(env);
   const pool = (noodles as N[]).filter((n) => (n.taste_rating ?? 0) >= 4);

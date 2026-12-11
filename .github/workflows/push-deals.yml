@@ -5,10 +5,14 @@ on:
     - cron: '13 0 * * 6' # Saturday 11:13 am Sydney (summer), after the weekend specials are published
     - cron: '17 23 * * 6' # Sunday 10:17 am Sydney (summer), after the weekly shelf prices are published
   workflow_dispatch:
+permissions:
+  id-token: write # lets the job prove to the app that it is this repo's own scheduled run
+  contents: read
 jobs:
   push:
     runs-on: ubuntu-latest
     steps:
       - name: Wake phones whose saved noodles are on special or dropped in price
         run: |
-          curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/run
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=noodle-ranker-au" | jq -r .value)
+          curl -fsS -X POST -H "Authorization: Bearer $TOKEN" https://noodle-ranker-au.pages.dev/api/push/run

@@ -1,4 +1,5 @@
 import { type Env, json, bad, limited } from '../_lib';
+import { fromCron } from './_cron';
 import { poke, pushKeys } from './_vapid';
 import { deliver, parsePrefs } from './_deliver';
 
@@ -10,6 +11,7 @@ interface Specials { updated: string; items: { id: string; store: string; price_
  * 2. On Sundays, sends the weekly roundup: how many saved noodles are on special this week.
  */
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+  if (!(await fromCron(request, env))) return bad('Not allowed.', 401);
   if (await limited(env, 'push-morning', 1, 20 * 3600)) return bad('Already ran this morning.', 429);
   const { pub, priv } = await pushKeys(env);
   let released = 0, digests = 0;

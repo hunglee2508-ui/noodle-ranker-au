@@ -4,15 +4,12 @@ import { products, pickFromProduct, pickFromRanked, type Pick } from './picks';
 import type { Product } from './components/CatalogView';
 import { shareSeen } from './seen';
 import type { LoggedPrice } from './prices';
-import { mergeStreaks } from './streak';
+import { bump } from './streak';
+import { EMPTY, merge, stampChanges, type MeData, type Checkin, type Ate } from './meSync';
 
-/** Everything the person saves lives on their phone (localStorage). Signing in also syncs it to their account. */
-export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
-/** One noodle eaten (diary), with the price per pack paid if known. */
-export interface Ate { key: string; at: string; price?: number | null }
-interface MeData { favs: string[]; tried: Checkin[]; list: string[]; prices: LoggedPrice[]; myStores: string[]; ranks: string[]; compare: string[]; alerts: boolean; alerted: string[]; diary: Ate[]; pantry: Record<string, number>; nightly: boolean; qty: Record<string, number>; got: string[]; taste?: { countries: string[]; spice: number } | null; streak?: { last: string | null; count: number; best: number; days: string[] } | null }
-const EMPTY: MeData = { favs: [], tried: [], list: [], prices: [], myStores: [], ranks: [], compare: [], alerts: false, alerted: [], diary: [], pantry: {}, nightly: false, qty: {}, got: [] };
+export type { Checkin, Ate } from './meSync';
 const KEY = 'noodle-ranker-me-v1';
+const STREAK_KEY = 'noodle-open-streak-v1';
 
 function load(): MeData {
   try { return { ...EMPTY, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') }; } catch { return EMPTY; }
@@ -48,32 +45,29 @@ interface MeApi extends MeData {
   signUp: (email: string, password: string, name: string) => Promise<string | null>;
   signIn: (email: string, password: string) => Promise<string | null>;
   signInGoogle: (credential: string) => Promise<string | null>;
-  signOut: () => Promise<void>;
-  deleteAccount: () => Promise<void>;
+  signOut: () => Promise<string | null>;
+  deleteAccount: () => Promise<string | null>;
 }
 
 export interface Account { id: string; email: string; name: string; admin?: boolean }
 
-/** Merge two copies of saved data: union of lists, keep the newer check-ins and prices. */
-function merge(a: MeData, b: MeData): MeData {
-  const u = <T,>(x: T[], y: T[], key: (v: T) => string) => { const m = new Map<string, T>(); for (const v of [...x, ...y]) if (!m.has(key(v))) m.set(key(v), v); return [...m.values()]; };
-  return {
-    ...a, ...b,
-    favs: u(a.favs, b.favs, (x) => x),
-    list: u(a.list, b.list, (x) => x),
-    tried: u(a.tried, b.tried, (c) => `${c.key}@${c.date}`).sort((x, y) => y.date.localeCompare(x.date)),
-    prices: u(a.prices, b.prices, (p) => `${p.key}@${p.store}`),
-    myStores: u(a.myStores, b.myStores, (x) => x),
-    ranks: u(b.ranks, a.ranks, (x) => x),
-    alerted: u(a.alerted, b.alerted, (x) => x).slice(-200),
-    diary: u(a.diary ?? [], b.diary ?? [], (x) => `${x.key}@${x.at}`).sort((x, y) => y.at.localeCompare(x.at)).slice(0, 1000),
-    pantry: { ...(a.pantry ?? {}), ...(b.pantry ?? {}) },
-    qty: { ...(a.qty ?? {}), ...(b.qty ?? {}) },
-    got: [],
-    taste: b.taste ?? a.taste ?? null,
-    streak: mergeStreaks(a.streak, b.streak),
-    compare: a.compare,
-  };
+/** This phone's push address, if alerts are on, so sign-out can unlink it from the account. */
+async function pushEndpoint(): Promise<string | null> {
+  try {
+    const reg = await navigator.serviceWorker?.getRegistration();
+    return (await reg?.pushManager.getSubscription())?.endpoint ?? null;
+  } catch { return null; }
+}
+
+/** Turn off alerts on this phone (they were for the account that is leaving). */
+async function stopPush() {
+  try {
+    const reg = await navigator.serviceWorker?.getRegistration();
+    const sub = await reg?.pushManager.getSubscription();
+    if (!sub) return;
+    await fetch('/api/push/subscribe', { method: 'DELETE', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: sub.endpoint }) }).catch(() => {});
+    await sub.unsubscribe().catch(() => {});
+  } catch { /* no service worker */ }
 }
 
 async function api<T>(path: string, init?: RequestInit): Promise<{ ok: boolean; data: T & { error?: string } }> {
@@ -91,6 +85,8 @@ export function MeProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<Account | null>(null);
   const [syncing, setSyncing] = useState(false);
   const ready = useRef(false);
+  // Every change made on this phone notes what was added or removed, for syncing.
+  const update = (fn: (d: MeData) => MeData) => setData((d) => stampChanges(d, fn(d)));
   useEffect(() => {
     try { localStorage.setItem(KEY, JSON.stringify(data)); } catch { /* storage full or blocked: keep in memory */ }
   }, [data]);
@@ -120,6 +116,16 @@ export function MeProvider({ children }: { children: ReactNode }) {
     return () => window.clearTimeout(t);
   }, [data, user]);
 
+  // Signed out: this phone keeps nothing of the account, so the next person starts clean.
+  const forget = () => {
+    ready.current = false;
+    setUser(null);
+    setData(EMPTY);
+    try {
+      localStorage.removeItem(KEY);
+      localStorage.setItem(STREAK_KEY, JSON.stringify(bump(null).s)); // today's open still counts
+    } catch { /* storage blocked */ }
+  };
   const account = {
     user, syncing,
     signUp: async (email: string, password: string, name: string) => {
@@ -137,50 +143,67 @@ export function MeProvider({ children }: { children: ReactNode }) {
       if (!r.ok) return r.data.error ?? 'Google sign-in failed.';
       setUser(r.data.user); await pullMerge(); return null;
     },
-    signOut: async () => { await api('/api/logout', { method: 'POST' }); setUser(null); ready.current = false; },
-    deleteAccount: async () => { await api('/api/me', { method: 'DELETE' }); setUser(null); ready.current = false; },
+    signOut: async () => {
+      // Save the latest changes to the account first, so nothing made on this phone is lost.
+      if (ready.current) {
+        const r = await api('/api/data', { method: 'PUT', body: JSON.stringify(data) });
+        if (!r.ok) return r.data.error ?? 'Could not save your latest changes. Try again when you have signal.';
+      }
+      const endpoint = await pushEndpoint();
+      await api('/api/logout', { method: 'POST', body: JSON.stringify({ endpoint }) });
+      await stopPush();
+      forget();
+      return null;
+    },
+    deleteAccount: async () => {
+      const r = await api('/api/me', { method: 'DELETE' });
+      if (!r.ok) return r.data.error ?? 'Could not delete the account. Try again.';
+      await stopPush();
+      forget();
+      return null;
+    },
   };
   const meApi = useMemo<MeApi>(() => ({
     ...data,
     ...account,
     isFav: (k) => data.favs.includes(k),
-    toggleFav: (k) => setData((d) => ({ ...d, favs: d.favs.includes(k) ? d.favs.filter((x) => x !== k) : [k, ...d.favs] })),
+    toggleFav: (k) => update((d) => ({ ...d, favs: d.favs.includes(k) ? d.favs.filter((x) => x !== k) : [k, ...d.favs] })),
     inList: (k) => data.list.includes(k),
-    toggleList: (k) => setData((d) => ({ ...d, list: d.list.includes(k) ? d.list.filter((x) => x !== k) : [...d.list, k] })),
-    clearList: () => setData((d) => ({ ...d, list: [], qty: {}, got: [] })),
-    setQty: (k, n) => setData((d) => {
+    toggleList: (k) => update((d) => ({ ...d, list: d.list.includes(k) ? d.list.filter((x) => x !== k) : [...d.list, k] })),
+    clearList: () => update((d) => ({ ...d, list: [], qty: {}, got: [] })),
+    setQty: (k, n) => update((d) => {
       if (n <= 0) { const { [k]: _gone, ...rest } = d.qty ?? {}; void _gone; return { ...d, list: d.list.filter((x) => x !== k), qty: rest, got: (d.got ?? []).filter((x) => x !== k) }; }
       return { ...d, list: d.list.includes(k) ? d.list : [...d.list, k], qty: { ...(d.qty ?? {}), [k]: Math.min(99, n) } };
     }),
-    setStreak: (st) => setData((d) => ({ ...d, streak: st })),
-    setTaste: (x) => setData((d) => ({ ...d, taste: x })),
-    toggleGot: (k) => setData((d) => ({ ...d, got: (d.got ?? []).includes(k) ? (d.got ?? []).filter((x) => x !== k) : [...(d.got ?? []), k] })),
+    setStreak: (st) => update((d) => ({ ...d, streak: st })),
+    setTaste: (x) => update((d) => ({ ...d, taste: x })),
+    toggleGot: (k) => update((d) => ({ ...d, got: (d.got ?? []).includes(k) ? (d.got ?? []).filter((x) => x !== k) : [...(d.got ?? []), k] })),
     checkin: (c) => {
-      setData((d) => ({ ...d, tried: [c, ...d.tried] }));
+      update((d) => ({ ...d, tried: [c, ...d.tried] }));
       if (user) api('/api/ratings', { method: 'POST', body: JSON.stringify({ key: c.key, rating: c.rating }) });
     },
     logPrice: (lp) => {
-      setData((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] }));
+      update((d) => ({ ...d, prices: [lp, ...d.prices.filter((x) => !(x.key === lp.key && x.store === lp.store))] }));
       // Signed in: share it so others see the shelf price too.
       if (user) shareSeen({ key: lp.key, store: lp.store, price: lp.price, count: lp.count });
     },
-    ate: (key, price) => setData((d) => {
+    ate: (key, price) => update((d) => {
       const left = d.pantry?.[key];
       const pantry = left ? { ...d.pantry, [key]: Math.max(0, left - 1) } : d.pantry ?? {};
       return { ...d, diary: [{ key, at: new Date().toISOString(), price: price ?? null }, ...(d.diary ?? [])].slice(0, 1000), pantry };
     }),
-    unAte: (at) => setData((d) => ({ ...d, diary: (d.diary ?? []).filter((x) => x.at !== at) })),
-    setPantry: (key, count) => setData((d) => { const p = { ...(d.pantry ?? {}) }; if (count > 0) p[key] = Math.min(99, count); else delete p[key]; return { ...d, pantry: p }; }),
-    setNightly: (on) => setData((d) => ({ ...d, nightly: on })),
-    removePrice: (key, store) => setData((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
-    toggleMyStore: (st) => setData((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
-    placeRank: (key, index) => setData((d) => { const r = d.ranks.filter((x) => x !== key); r.splice(Math.max(0, Math.min(index, r.length)), 0, key); return { ...d, ranks: r }; }),
-    removeRank: (key) => setData((d) => ({ ...d, ranks: d.ranks.filter((x) => x !== key) })),
-    toggleCompare: (key) => setData((d) => ({ ...d, compare: d.compare.includes(key) ? d.compare.filter((x) => x !== key) : [...d.compare, key].slice(-2) })),
-    clearCompare: () => setData((d) => ({ ...d, compare: [] })),
-    setAlerts: (on) => setData((d) => ({ ...d, alerts: on })),
-    markAlerted: (ids) => setData((d) => ({ ...d, alerted: [...new Set([...d.alerted, ...ids])].slice(-200) })),
-    removeCheckin: (k, date) => setData((d) => ({ ...d, tried: d.tried.filter((t) => !(t.key === k && t.date === date)) })),
+    unAte: (at) => update((d) => ({ ...d, diary: (d.diary ?? []).filter((x) => x.at !== at) })),
+    setPantry: (key, count) => update((d) => { const p = { ...(d.pantry ?? {}) }; if (count > 0) p[key] = Math.min(99, count); else delete p[key]; return { ...d, pantry: p }; }),
+    setNightly: (on) => update((d) => ({ ...d, nightly: on })),
+    removePrice: (key, store) => update((d) => ({ ...d, prices: d.prices.filter((x) => !(x.key === key && x.store === store)) })),
+    toggleMyStore: (st) => update((d) => ({ ...d, myStores: d.myStores.includes(st) ? d.myStores.filter((x) => x !== st) : [...d.myStores, st] })),
+    placeRank: (key, index) => update((d) => { const r = d.ranks.filter((x) => x !== key); r.splice(Math.max(0, Math.min(index, r.length)), 0, key); return { ...d, ranks: r }; }),
+    removeRank: (key) => update((d) => ({ ...d, ranks: d.ranks.filter((x) => x !== key) })),
+    toggleCompare: (key) => update((d) => ({ ...d, compare: d.compare.includes(key) ? d.compare.filter((x) => x !== key) : [...d.compare, key].slice(-2) })),
+    clearCompare: () => update((d) => ({ ...d, compare: [] })),
+    setAlerts: (on) => update((d) => ({ ...d, alerts: on })),
+    markAlerted: (ids) => update((d) => ({ ...d, alerted: [...new Set([...d.alerted, ...ids])].slice(-200) })),
+    removeCheckin: (k, date) => update((d) => ({ ...d, tried: d.tried.filter((t) => !(t.key === k && t.date === date)) })),
   }), [data, user, syncing]);
   return <Ctx.Provider value={meApi}>{children}</Ctx.Provider>;
 }

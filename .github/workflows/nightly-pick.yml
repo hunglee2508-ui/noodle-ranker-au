@@ -3,9 +3,14 @@ on:
   schedule:
     - cron: '3 10 * * *' # 9:03 pm Sydney (summer time)
   workflow_dispatch:
+permissions:
+  id-token: write # lets the job prove to the app that it is this repo's own scheduled run
+  contents: read
 jobs:
   push:
     runs-on: ubuntu-latest
     steps:
       - name: Send tonight's noodle pick to phones that opted in
-        run: curl -fsS -X POST https://noodle-ranker-au.pages.dev/api/push/nightly
+        run: |
+          TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=noodle-ranker-au" | jq -r .value)
+          curl -fsS -X POST -H "Authorization: Bearer $TOKEN" https://noodle-ranker-au.pages.dev/api/push/nightly
