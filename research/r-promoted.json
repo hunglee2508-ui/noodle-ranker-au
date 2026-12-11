@@ -1,0 +1,3158 @@
+[
+ {
+  "id": "nissin-donbei-tempura-udon",
+  "brand": "Nissin",
+  "name": "Donbei Tempura Udon",
+  "origin": "Hong Kong",
+  "format": "cup",
+  "net_weight_g": 83,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "Umall"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 3.2,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-4897878470051",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "Umall",
+    "price_aud": 3.49,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/nissin-donbei-tempura-udon-cup-noodles-83g-japanese-instant-udon",
+    "checked": "2026-12-08",
+    "on_special": true
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-4897878470051",
+  "nutrition_per_pack": {
+   "energy_kj": 1515,
+   "protein_g": 7.0,
+   "fat_g": 14.4,
+   "sat_fat_g": 9.3,
+   "carbs_g": 51.1,
+   "sugars_g": 3.0,
+   "sodium_mg": 1892
+  },
+  "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/nissin-donbei/Tempura-Cup-Udon",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "tempura udon",
+  "notes": "No rating found for the Hong Kong 83 g cup (Ramen Rater only has Japanese Donbei variants). Nutrition from Nissin HK per 83 g cup; 362 kcal converted to kJ. Contains fish and shrimp.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-chapaguri-big-bowl",
+  "brand": "Nongshim",
+  "name": "Chapaguri Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 114,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.4,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/chapaguri-big-bowl-114g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/chapaguri-big-bowl-114g",
+  "nutrition_per_pack": {
+   "energy_kj": 2230,
+   "protein_g": 8.4,
+   "fat_g": 22.9,
+   "sat_fat_g": 8.8,
+   "carbs_g": 73,
+   "sugars_g": 6.7,
+   "sodium_mg": 1020
+  },
+  "nutrition_source": "https://www.fatsecret.com.au/calories-nutrition/nong-shim/chapaguri/1-serving",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 2,
+  "vegetarian": false,
+  "style": "dry",
+  "flavour": "chapaguri black bean",
+  "notes": "Rating is the US-made ChapaGuri bowl (#3875), not the Korean big bowl. FatSecret AU gives one 114 g serving; contains seafood seasoning.",
+  "confidence": "low"
+ },
+ {
+  "id": "nongshim-kimchi-bowl-noodle-soup-big",
+  "brand": "Nongshim",
+  "name": "Kimchi Bowl Noodle Soup (Big)",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 100,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8801043055628",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 10.8,
+    "count": 6,
+    "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EA%B9%80%EC%B9%98-%EC%82%AC%EB%B0%9C%EB%A9%B4-%EC%9C%A1%EA%B0%9C%EC%9E%A5-%EC%82%AC%EB%B0%9C%EB%A9%B4-6%EA%B0%9C%EC%9E%85-nongshim-bowl-noodle-soup-kimchi-flavour-hot-spicy-86g-6ea",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8801043055628",
+  "nutrition_per_pack": {
+   "energy_kj": 1845,
+   "protein_g": 7.9,
+   "fat_g": 15,
+   "sat_fat_g": 7.3,
+   "carbs_g": 68,
+   "sugars_g": 2.0,
+   "sodium_mg": 2120
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801043055628",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 3,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "kimchi",
+  "notes": "No rating for this exact bowl. Open Food Facts entry for same barcode (8801043055628), 100 g serving = whole bowl.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-neoguri-cup",
+  "brand": "Nongshim",
+  "name": "Neoguri Cup",
+  "origin": "South Korea",
+  "format": "cup",
+  "net_weight_g": 62,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 1.99,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-0031146017072",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 10.65,
+    "count": 6,
+    "url": "https://kmall09.com.au/products/nongsim-neagoori-62g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-0031146017072",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2018/01/20/2696-nongshim-neoguri-cup/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "spicy seafood",
+  "notes": "Ramen Rater #2696 is the US-made Neoguri cup; this listing's barcode (0031146...) is also US-made. No nutrition panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-neoguri-stir-fry-spicy-seafood",
+  "brand": "Nongshim",
+  "name": "Neoguri Stir-Fry Spicy Seafood",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 12.95,
+    "count": 5,
+    "url": "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-stir-fry-noodles-spicy-seafood-flavour-5-packs-best-before-04-03-2027",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 9.1,
+    "count": 4,
+    "url": "https://kmall09.com.au/products/kmall-0031146039685",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-stir-fry-noodles-spicy-seafood-flavour-5-packs-best-before-04-03-2027",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2017/10/28/2597-nongshim-neoguri-stir-fry/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "dry",
+  "flavour": "spicy seafood stir-fry",
+  "notes": "Ramen Rater #2597 South Korean Neoguri stir-fry pack. No nutrition panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-shin-kimchi-big-bowl",
+  "brand": "Nongshim",
+  "name": "Shin Kimchi Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 112,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.25,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/nongsim-gimchi-keunsabalmyeon-112g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/nongsim-gimchi-keunsabalmyeon-112g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2023/04/02/4430-nongshim-shin-kimchi-big-bowl/",
+  "spice": 3,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "kimchi",
+  "notes": "Ramen Rater #4430 South Korean Shin Kimchi Big Bowl. No nutrition panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Cheese Stir Fried 4 pack",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 136,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "Umall"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 7.1,
+    "count": 4,
+    "url": "https://kmall09.com.au/products/kmall-8801043068765",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "Umall",
+    "price_aud": 8.39,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/nongshim-spicy-cheese-stir-fried-noodles-4-pack-544g",
+    "checked": "2026-12-08",
+    "on_special": true
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8801043068765",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2025/09/19/5312-nongshim-shin-ramyun-stir-fry-with-cheese-south-korea",
+  "spice": 3,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "cheese stir fry",
+  "notes": "Rating from Ramen Rater #5312 Shin Ramyun Stir Fry With Cheese (South Korea). No nutrition panel found.",
+  "confidence": "high"
+ },
+ {
+  "id": "nongshim-shin-ramyun-chicken-4-pack",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Chicken 4 pack",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 4.95,
+    "count": 4,
+    "url": "https://kmall09.com.au/products/kmall-8801043068840",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 10.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-noodle-soup-spicy-chicken-4-120g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8801043068840",
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 10.0,
+   "fat_g": 15.6,
+   "sat_fat_g": 7.7,
+   "carbs_g": 74.4,
+   "sugars_g": 3.6,
+   "sodium_mg": 1652
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801043069588",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "chicken",
+  "notes": "No rating found; chicken flavour so not vegetarian. Nutrition from Open Food Facts entry for Nongshim hot chicken-flavour 120 g noodles (per 100 g x1.2, salt converted); match to this AU barcode not confirmed.",
+  "confidence": "low"
+ },
+ {
+  "id": "nongshim-shrimp-tang-big-bowl",
+  "brand": "Nongshim",
+  "name": "Shrimp Tang Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 115,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/nonsim-seafood-ramen",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/nonsim-seafood-ramen",
+  "nutrition_per_pack": {
+   "energy_kj": 2004,
+   "protein_g": 9.7,
+   "fat_g": 13.8,
+   "sat_fat_g": 6.8,
+   "carbs_g": 78.2,
+   "sugars_g": 3.7,
+   "sodium_mg": 1674
+  },
+  "nutrition_source": "https://www.nikankitchen.com/en/products/558/nongshim-shrimp-ramen-big-bowl-115g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2017/02/10/2319-nongshim-saeutang-sabalmyeon/",
+  "spice": 2,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "seafood shrimp",
+  "notes": "Rating from Ramen Rater #2319 Saeutang Sabalmyeon (South Korea bowl). Nutrition from Nikan Kitchen per-100 g panel scaled x1.15 to the 115 g bowl; salt 4.26 g converted to sodium.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-soon-veggie-cup-noodle-soup",
+  "brand": "Nongshim",
+  "name": "Soon Veggie Cup Noodle Soup",
+  "origin": "South Korea",
+  "format": "cup",
+  "net_weight_g": 67,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 2.3,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/nong-shim-soon-veggie-cup-gourmet-mild-67g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/nong-shim-soon-veggie-cup-gourmet-mild-67g",
+  "nutrition_per_pack": {
+   "energy_kj": 1222,
+   "protein_g": 4.9,
+   "fat_g": 11.4,
+   "sat_fat_g": 5.7,
+   "carbs_g": 42.2,
+   "sugars_g": 5.2,
+   "sodium_mg": 1608
+  },
+  "nutrition_source": "https://sainsburys.co.uk/groceries/product/nongshim-soon-veggie-cup-noodle-67g",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 1,
+  "vegetarian": true,
+  "style": "soup",
+  "flavour": "vegetable",
+  "notes": "Rating is Ramen Rater #1824 for the US-made Soon Veggie cup; Korean-made cup sold here. Nutrition from Sainsbury's UK per-100 g panel scaled x0.67 to the 67 g cup; salt 4.09 g converted to sodium; labelled vegan.",
+  "confidence": "low"
+ },
+ {
+  "id": "nongshim-shin-noodle-soup-big-bowl",
+  "brand": "Nongshim",
+  "name": "Shin Noodle Soup Big Bowl",
+  "origin": "Unknown",
+  "format": "bowl",
+  "net_weight_g": 114,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Coles",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "Coles",
+    "price_aud": 3.75,
+    "count": 1,
+    "url": "https://www.coles.com.au/product/9768016",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 2.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/nogsim-sinramen",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.coles.com.au/product/9768016",
+  "nutrition_per_pack": {
+   "energy_kj": 2101,
+   "protein_g": 8.4,
+   "fat_g": 19.4,
+   "sat_fat_g": 9.7,
+   "carbs_g": 73.0,
+   "sugars_g": 5.2,
+   "sodium_mg": 1480
+  },
+  "nutrition_source": "https://groceries.morrisons.com/products/nongshim-big-bowl-spicy-shin-noodle-soup/105213096",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2011/04/06/342-nong-shim-shin-big-bowl-gourmet-spicy-noodle-soup",
+  "spice": 3,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": null,
+  "notes": "Rating from Ramen Rater #342 Shin Big Bowl (2011 review, Korean category). Nutrition from Morrisons UK per-100 g panel scaled x1.14 to the 114 g bowl; salt 3.76 g converted to sodium.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-shin-ramyun-black-big-bowl",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Black Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 101,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 3.15,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2018/12/06/3030-shin-black-bowl/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "beef bone broth spicy",
+  "notes": "Rating from Ramen Rater #3030 Shin Black bowl (South Korea); bowl size not confirmed. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nongshim-tempura-udon-big-bowl",
+  "brand": "Nongshim",
+  "name": "Tempura Udon Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 111,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/tempura-udon-big-bowl",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/tempura-udon-big-bowl",
+  "nutrition_per_pack": {
+   "energy_kj": 2037,
+   "protein_g": 7.8,
+   "fat_g": 17.5,
+   "sat_fat_g": 7.8,
+   "carbs_g": 74.0,
+   "sugars_g": 3.9,
+   "sodium_mg": 2025
+  },
+  "nutrition_source": "https://www.heb.com/product-detail/nongshim-tempura-noodle-udon-big-bowl-soup/2220446",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "tempura udon",
+  "notes": "Rating is a 2012 review of the US Bowl Noodle Tempura Udon, a related product. Nutrition is the US 4.02 oz (114 g) Big Bowl panel (2 servings x 250 kcal) scaled to 111 g.",
+  "confidence": "low"
+ },
+ {
+  "id": "nissin-assari-oishii-cup-noodle",
+  "brand": "Nissin",
+  "name": "Assari Oishii Cup Noodle",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 57,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Ichiba Junction",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "Ichiba Junction",
+    "price_aud": 4.5,
+    "count": 1,
+    "url": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-57g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 4.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/nisshin-foods-light-curry-cup-noodle-70g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-57g",
+  "nutrition_per_pack": {
+   "energy_kj": 1100,
+   "protein_g": 6.6,
+   "fat_g": 11.2,
+   "sat_fat_g": null,
+   "carbs_g": 34.0,
+   "sugars_g": null,
+   "sodium_mg": 1534
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105252489/details",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2023/06/01/4487-nissin-assari-oishii-cup-noodle-curry-japan/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "original",
+  "notes": "Japanese per-cup (57 g) panel: 263 kcal, salt 3.9 g converted. Contains pork, chicken and shrimp. No Ramen Rater score found.",
+  "confidence": "high"
+ },
+ {
+  "id": "nissin-easy-seafood-cup-noodles",
+  "brand": "Nissin",
+  "name": "Easy Seafood Cup Noodles",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 60,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 3.29,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/nissin-easy-seafood-flavour-cup-noodles-60g",
+    "checked": "2026-12-08",
+    "on_special": true
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/nissin-easy-seafood-flavour-cup-noodles-60g",
+  "nutrition_per_pack": {
+   "energy_kj": 1155,
+   "protein_g": 6.5,
+   "fat_g": 11.5,
+   "sat_fat_g": null,
+   "carbs_g": 36.7,
+   "sugars_g": null,
+   "sodium_mg": 1495
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105252502/details",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Seafood",
+  "notes": "Assumed to be the same Japanese Assari Oishii (light) Seafood 60 g cup under an English shop name; not confirmed. Per-cup panel converted.",
+  "confidence": "low"
+ },
+ {
+  "id": "nissin-cup-noodle-tantan",
+  "brand": "Nissin",
+  "name": "Cup Noodle Tantan",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 87,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Ichiba Junction"
+  ],
+  "store_prices": [
+   {
+    "store": "Ichiba Junction",
+    "price_aud": 5.5,
+    "count": 1,
+    "url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-tantan-87g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-tantan-87g",
+  "nutrition_per_pack": {
+   "energy_kj": 1807,
+   "protein_g": 10.0,
+   "fat_g": 22.4,
+   "sat_fat_g": null,
+   "carbs_g": 47.6,
+   "sugars_g": null,
+   "sodium_mg": 1810
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105279592/details",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 2,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "tantanmen",
+  "notes": "Japanese per-cup (87 g) panel: 432 kcal, salt 4.6 g converted. No Ramen Rater score found for this exact cup.",
+  "confidence": "high"
+ },
+ {
+  "id": "nissin-cup-noodle-miso",
+  "brand": "Nissin",
+  "name": "Cup Noodle Miso",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 82,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Ichiba Junction"
+  ],
+  "store_prices": [
+   {
+    "store": "Ichiba Junction",
+    "price_aud": 5.5,
+    "count": 1,
+    "url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-miso-82g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-miso-82g",
+  "nutrition_per_pack": {
+   "energy_kj": 1611,
+   "protein_g": 9.1,
+   "fat_g": 18.1,
+   "sat_fat_g": null,
+   "carbs_g": 46.5,
+   "sugars_g": null,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105271275/details",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "miso",
+  "notes": "Japanese per-cup (82 g) panel: 385 kcal, salt 4.9 g converted. No Ramen Rater score found.",
+  "confidence": "high"
+ },
+ {
+  "id": "nissin-cup-noodle-oufu-cheese-curry",
+  "brand": "Nissin",
+  "name": "Cup Noodle Oufu Cheese Curry",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 85,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Ichiba Junction"
+  ],
+  "store_prices": [
+   {
+    "store": "Ichiba Junction",
+    "price_aud": 5.5,
+    "count": 1,
+    "url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-ofu-cheese-curry-85g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-ofu-cheese-curry-85g",
+  "nutrition_per_pack": {
+   "energy_kj": 1757,
+   "protein_g": 8.8,
+   "fat_g": 21.9,
+   "sat_fat_g": null,
+   "carbs_g": 46.9,
+   "sugars_g": null,
+   "sodium_mg": 1731
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105266288/details",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "cheese curry",
+  "notes": "Japanese per-cup (85 g) panel: 420 kcal, salt 4.4 g converted. No Ramen Rater score found.",
+  "confidence": "high"
+ },
+ {
+  "id": "nissin-demae-roast-beef",
+  "brand": "Nissin",
+  "name": "Demae Roast Beef",
+  "origin": "Japan",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 8.95,
+    "count": 5,
+    "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-roast-beef-flavour-instant-noodles-5p",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/nissin-demae-roast-beef-flavour-instant-noodles-5p",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/wp-content/uploads/2025/11/11212025The-Ramen-Rater.pdf",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "roast beef",
+  "notes": "Big List entry #3864: Nissin Demae Ramen Roast Artificial Beef, Pack, Hong Kong, 3.5 stars.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-hakodate-shio-ramen",
+  "brand": "Nissin",
+  "name": "Hakodate Shio Ramen",
+  "origin": "Japan",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian Pantry"
+  ],
+  "store_prices": [
+   {
+    "store": "Asian Pantry",
+    "price_aud": 11.99,
+    "count": 1,
+    "url": "https://asianpantry.com.au/products/nissin-hakodate-ramen-instant-noodles-435g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://asianpantry.com.au/products/nissin-hakodate-ramen-instant-noodles-435g",
+  "nutrition_per_pack": {
+   "energy_kj": 1657,
+   "protein_g": 7.3,
+   "fat_g": 15.9,
+   "sat_fat_g": null,
+   "carbs_g": 55.8,
+   "sugars_g": null,
+   "sodium_mg": 1731
+  },
+  "nutrition_source": "https://int.japanesetaste.com/products/nissin-ramen-yasan-hakodate-shio-ramen-instant-noodles-5-servings",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "shio",
+  "notes": "Nissin Ramen-ya-san Hakodate Shio (5x87g). Japanese panel per 87g serving: 396 kcal, salt 4.4g converted to kJ and sodium. No numeric review found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-irvins-mala-salted-egg-565g",
+  "brand": "Nissin",
+  "name": "Irvins Mala Salted Egg 565g",
+  "origin": "Singapore",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian Pantry",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "Asian Pantry",
+    "price_aud": 13.99,
+    "count": 1,
+    "url": "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 13.95,
+    "count": 5,
+    "url": "https://www.arcasiangrocer.com.au/products/nissin-mala-salted-egg-flavour-instant-dry-noodles-5x-113g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2025/05/12/5192-nissin-x-irvins-salted-egg-mala-flavour-singapore",
+  "spice": 3,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "mala salted egg",
+  "notes": "Ramen Rater 3.5 for Nissin x Irvins Salted Egg Mala packet. 565g = 5x113g; no panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-salted-egg-instant-dry-noodles",
+  "brand": "Nissin",
+  "name": "Salted Egg Instant Dry Noodles",
+  "origin": "Singapore",
+  "format": "packet",
+  "net_weight_g": 113,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 13.95,
+    "count": 5,
+    "url": "https://www.arcasiangrocer.com.au/products/nissin-salted-egg-instant-dry-noodles-5x-113g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/nissin-salted-egg-instant-dry-noodles-5x-113g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2025/02/05/5096-irwins-salted-egg/",
+  "spice": 1,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "salted egg",
+  "notes": "Ramen Rater 5.0 for Nissin x Irvins Salted Egg packet. No panel found for 113g pack.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-raoh-miso-3-serve-pack",
+  "brand": "Nissin",
+  "name": "Raoh Miso 3 Serve Pack",
+  "origin": "Japan",
+  "format": "packet",
+  "net_weight_g": 101,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Ichiba Junction"
+  ],
+  "store_prices": [
+   {
+    "store": "Ichiba Junction",
+    "price_aud": 8,
+    "count": 3,
+    "url": "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2021/09/07/3941-nissin-raoh-rich-miso-ramen-japan/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "miso",
+  "notes": "Ramen Rater 5.0 for Nissin Raoh Rich Miso (Japan) packet. No nutrition panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "ottogi-jin-ramen-mild-120g",
+  "brand": "Ottogi",
+  "name": "Jin Ramen Mild",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer",
+   "Umall",
+   "Coles"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 6.95,
+    "count": 5,
+    "url": "https://www.arcasiangrocer.com.au/products/ottogi-jin-ramen-mild-5x120g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "Umall",
+    "price_aud": 6.49,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/ottogi-korean-jin-ramen-mild-flavor-120g-x-5-packs",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "Coles",
+    "price_aud": 1.4,
+    "count": 1,
+    "url": "https://www.coles.com.au/product/9957610",
+    "checked": "2026-12-08",
+    "on_special": true
+   },
+   {
+    "store": "Coles",
+    "price_aud": 7,
+    "count": 5,
+    "url": "https://www.coles.com.au/product/4677401",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/ottogi-jin-ramen-mild-5x120g",
+  "nutrition_per_pack": {
+   "energy_kj": 2120,
+   "protein_g": 12.2,
+   "fat_g": 15.8,
+   "sat_fat_g": 8.5,
+   "carbs_g": 78.4,
+   "sugars_g": 3.1,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/06/22/780-ottogi-jin-ramen-mild-korean-version/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "mild",
+  "notes": "Ramen Rater 3.5 for Korean-version Jin Ramen Mild packet (2012 review). No panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-thai-style-crab-curry-cup-noodles",
+  "brand": "Nissin",
+  "name": "Thai Style Crab Curry Cup Noodles",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 79,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/nissin-thai-style-crab-curry-cup-noodles-79g-best-before-16-08-2026",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/nissin-thai-style-crab-curry-cup-noodles-79g-best-before-16-08-2026",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2023/12/16/4675-nissin-cup-noodles-thai-style-crab-curry-flavour-hong-kong/",
+  "spice": 2,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "crab curry",
+  "notes": "Ramen Rater 3.75 for Nissin Hong Kong Thai Style Crab Curry cup; AU stock listed as made in China (HK line). No panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen",
+  "brand": "Nissin",
+  "name": "x Moko Tanmen Nakamoto Spicy Miso Cup Ramen",
+  "origin": "Japan",
+  "format": "cup",
+  "net_weight_g": 122,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 6.59,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g-japanese-instant-cup-noodles",
+    "checked": "2026-12-08",
+    "on_special": true
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g-japanese-instant-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2019/10/04/3302-7-eleven-nissin-mouko-tanmen-nakamoto/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "Spicy Miso",
+  "notes": "Ramen Rater 4.25 for the 7-Eleven/Nissin Mouko Tanmen Nakamoto cup (Japan); may be an earlier edition of this 122g cup. No panel found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "samyang-2x-spicy-buldak-hot-chicken-big-bowl",
+  "brand": "Samyang",
+  "name": "2x Spicy Buldak Hot Chicken Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 3.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8801073211216",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-original-big-bowl-105g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8801073211216",
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 9,
+   "fat_g": 15,
+   "sat_fat_g": 7,
+   "carbs_g": 64,
+   "sugars_g": 6,
+   "sodium_mg": 970
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211216",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 5,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "extra hot chicken",
+  "notes": "Rating is for the 2x Spicy packet, not the bowl. Open Food Facts per-pack (105 g) values; 430 kcal converted to kJ.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-buldak-carbonara-cup",
+  "brand": "Samyang",
+  "name": "Buldak Carbonara Cup",
+  "origin": "South Korea",
+  "format": "cup",
+  "net_weight_g": 80,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.45,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8801073211667",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8801073211667",
+  "nutrition_per_pack": {
+   "energy_kj": 1390,
+   "protein_g": 6.1,
+   "fat_g": 10.4,
+   "sat_fat_g": 4.2,
+   "carbs_g": 52,
+   "sugars_g": 4.8,
+   "sodium_mg": 1102
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211667",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 3,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "carbonara",
+  "notes": "Rating is for the Carbo Buldak packet, not the 80 g cup. Open Food Facts per-100 g values scaled to 80 g; OFF salt figures inconsistent, so sodium is approximate.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-buldak-cheese-hot-chicken-ramen-cup",
+  "brand": "Samyang",
+  "name": "Buldak Cheese Hot Chicken Ramen Cup",
+  "origin": "South Korea",
+  "format": "cup",
+  "net_weight_g": 105,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-cheese-hot-chicken-ramen-cup-105g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 2.4,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8801073210776",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/samyang-buldak-cheese-hot-chicken-ramen-cup-105g",
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 9,
+   "fat_g": 16,
+   "sat_fat_g": 4.0,
+   "carbs_g": 63,
+   "sugars_g": 5,
+   "sodium_mg": 1000
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211056",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 4,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "cheese hot chicken",
+  "notes": "105 g cheese cup treated as the Big Bowl; rating is for the packet. Open Food Facts per-pack (105 g) values; sat fat not listed.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-buldak-hot-chicken-stew-type-soup-big-bowl",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Stew Type Soup Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-stew-type-soup-big-bowl-120g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 3.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8801073211063",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-stew-type-soup-big-bowl-120g",
+  "nutrition_per_pack": {
+   "energy_kj": 1925,
+   "protein_g": 9,
+   "fat_g": 16,
+   "sat_fat_g": 8,
+   "carbs_g": 69,
+   "sugars_g": 6,
+   "sodium_mg": 1930
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211063",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 4,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "hot chicken stew",
+  "notes": "Rating is for the stew packet, not the bowl. Open Food Facts per 120 g bowl; 460 kcal converted to kJ.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-buldak-swicy-sweet-spicy-cup",
+  "brand": "Samyang",
+  "name": "Buldak Swicy Sweet & Spicy Cup",
+  "origin": "South Korea",
+  "format": "cup",
+  "net_weight_g": 105,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-swicy-sweet-spicy-cup-105g-best-before-10-08-2027",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/samyang-buldak-swicy-sweet-spicy-cup-105g-best-before-10-08-2027",
+  "nutrition_per_pack": {
+   "energy_kj": 1715,
+   "protein_g": 7,
+   "fat_g": 12,
+   "sat_fat_g": 6,
+   "carbs_g": 69,
+   "sugars_g": 7,
+   "sodium_mg": 870
+  },
+  "nutrition_source": "https://www.heb.com/product-detail/samyang-buldak-swicy-sweet-spicy-ramen-instant-soup/15871525",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 2,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "sweet spicy hot chicken",
+  "notes": "Rating is US 'Sweet Buldak' Big Bowl, assumed same as Swicy. HEB (US) label for the 105 g Swicy bowl; 410 kcal converted to kJ. US version.",
+  "confidence": "low"
+ },
+ {
+  "id": "samyang-cheese-ramen",
+  "brand": "Samyang",
+  "name": "Cheese Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 12.95,
+    "count": 5,
+    "url": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 9.1,
+    "count": 5,
+    "url": "https://kmall09.com.au/products/kmall-8801073142510",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2019/07/26/3237-samyang-cheese-ramen-south-korea/",
+  "spice": 2,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "cheese",
+  "notes": "Rating is Ramen Rater's Korean Samyang Cheese Ramen; contains fish and ham-flavour broth. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "samyang-ramen-big-bowl",
+  "brand": "Samyang",
+  "name": "Ramen Big Bowl",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 115,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 3.1,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8801073112278",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8801073112278",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2011/06/26/438-samyang-ramen-beef-flavor-big-bowl-noodle-soup",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "original beef",
+  "notes": "Ramen Rater #438 Samyang Ramen Beef Flavor Big Bowl 3.75 stars (2011 review, packaging may have changed). No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-cup-noodles-beef",
+  "brand": "Mama",
+  "name": "Cup Noodles Beef",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 70,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 1.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8850987123429",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8850987123429",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/01/21/1568-MAMA-beef-flavour/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "beef",
+  "notes": "Ramen Rater #1568 MAMA Cup Beef Flavour 3.5 stars. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-cup-noodles-creamy-tom-yum-shrimp",
+  "brand": "Mama",
+  "name": "Cup Noodles Creamy Tom Yum Shrimp",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 70,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "ARC Asian Grocer",
+   "Coles"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 1.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8850987146084",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 1.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-shrimp-tom-yum-flavour-70g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "Coles",
+    "price_aud": 1.75,
+    "count": 1,
+    "url": "https://www.coles.com.au/product/5049856",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8850987146084",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2015/06/11/1695-MAMA-cup-shrimp-creamy-tom-yum/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "creamy tom yum shrimp",
+  "notes": "Ramen Rater #1695 MAMA Cup Shrimp Creamy Tom Yum 5.0 stars. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-cup-noodles-pork",
+  "brand": "Mama",
+  "name": "Cup Noodles Pork",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 70,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 1.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8850987123399",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 1.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-pork-flavour-70g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8850987123399",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 2.0,
+  "rating_source": "https://theramenrater.com/2011/01/15/267-MAMA-cup-pork-flavour",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "pork",
+  "notes": "Ramen Rater #267 MAMA Cup Pork Flavour 2.0 stars (2011 review). No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-cup-noodles-seafood",
+  "brand": "Mama",
+  "name": "Cup Noodles Seafood",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 70,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 1.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8850987123405",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 1.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-seafood-flavour-70g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8850987123405",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2014/02/23/1320-MAMA-instant-noodles-cup-seafood-flavour/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "seafood",
+  "notes": "Ramen Rater #1320 MAMA Cup Seafood Flavour 3.75 stars. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-cup-noodles-tom-yum-goong",
+  "brand": "Mama",
+  "name": "Cup Noodles Tom Yum Goong",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 70,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.75,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8851876001439",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8851876001439",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/12/16/1865-MAMA-shrimp-tom-yum-flavour-cup-noodles",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "tom yum goong",
+  "notes": "Ramen Rater #1865 MAMA Shrimp Tom Yum Flavour Cup 3.5 stars. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-instant-bowl-rice-noodles-tom-yum-goong",
+  "brand": "Mama",
+  "name": "Instant Bowl Rice Noodles Tom Yum Goong",
+  "origin": "Thailand",
+  "format": "bowl",
+  "net_weight_g": 70,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-instant-bowl-rice-noodles-soup-spicy-shrimp-flavour-tom-yum-gong-70g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/mama-instant-bowl-rice-noodles-soup-spicy-shrimp-flavour-tom-yum-gong-70g",
+  "nutrition_per_pack": {
+   "energy_kj": 1060,
+   "protein_g": 3.8,
+   "fat_g": 5.1,
+   "sat_fat_g": 2.6,
+   "carbs_g": 47.5,
+   "sugars_g": 9.4,
+   "sodium_mg": 2480
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/680786/mama-pho-tom-yum-noodle-bowl",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "tom yum shrimp",
+  "notes": "Nutrition per 70 g bowl from Woolworths AU 'Mama Pho Tom Yum Noodle Bowl 70g' (rice noodles), assumed same product; Woolworths values approximate. No rating found.",
+  "confidence": "low"
+ },
+ {
+  "id": "mama-instant-rice-vermicelli-clear-soup",
+  "brand": "Mama",
+  "name": "Instant Rice Vermicelli Clear Soup",
+  "origin": "Thailand",
+  "format": "cup",
+  "net_weight_g": 55,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 1.39,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g",
+    "checked": "2026-12-08",
+    "on_special": true
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2015/05/13/1668-MAMA-cup-rice-vermicelli-clear-soup",
+  "spice": 0,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "Clear Soup",
+  "notes": "Ramen Rater #1668 MAMA Cup Rice Vermicelli Clear Soup 3.5 stars. No nutrition found.",
+  "confidence": "high"
+ },
+ {
+  "id": "mama-noodles-bowl-pho-bo-beef",
+  "brand": "Mama",
+  "name": "Noodles Bowl Pho Bo Beef",
+  "origin": "Unknown",
+  "format": "bowl",
+  "net_weight_g": 65,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Coles",
+   "Umall",
+   "ARC Asian Grocer",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "Coles",
+    "price_aud": 3.5,
+    "count": 1,
+    "url": "https://www.coles.com.au/product/4755141",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "Umall",
+    "price_aud": 3.19,
+    "count": 1,
+    "url": "https://www.umall.com.au/products/mama-pho-bo-rice-noodles-with-artificial-beef-flavour-65g",
+    "checked": "2026-12-08",
+    "on_special": true
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 3.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-instant-bowl-rice-noodles-with-artificial-beef-flavour-65g",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 2.75,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8851876001309",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.coles.com.au/product/4755141",
+  "nutrition_per_pack": {
+   "energy_kj": 994,
+   "protein_g": 5.1,
+   "fat_g": 3.6,
+   "sat_fat_g": 1.2,
+   "carbs_g": 44.9,
+   "sugars_g": 3.2,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2011/02/20/304-MAMA-phở-bo-rice-noodles-with-artificial-beef-flavor-vietnamese-style",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": null,
+  "notes": "Ramen Rater #304 MAMA Pho Bo rice noodles bowl 3.5 stars (2011 review). Nutrition from Ocado UK per-100 g (dry) values scaled to 65 g; salt 4.9 g converted to sodium (UK pack, may differ from AU).",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-rice-vermicelli-clear-soup",
+  "brand": "Mama",
+  "name": "Rice Vermicelli Clear Soup",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 55,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 1.2,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-rice-vermicelli-clear-soup-55g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/mama-rice-vermicelli-clear-soup-55g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2016/09/24/meet-manufacturer-2182/",
+  "spice": 0,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "clear soup",
+  "notes": "Ramen Rater #2182 MAMA Instant Rice Vermicelli Clear Soup packet 3.5 stars.",
+  "confidence": "high"
+ },
+ {
+  "id": "mama-rice-noodles-chicken",
+  "brand": "Mama",
+  "name": "Rice Noodles Chicken",
+  "origin": "Thailand",
+  "format": "bowl",
+  "net_weight_g": 65,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.75,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-8851876001316",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-8851876001316",
+  "nutrition_per_pack": {
+   "energy_kj": 999,
+   "protein_g": 5.6,
+   "fat_g": 3.5,
+   "sat_fat_g": 1.1,
+   "carbs_g": 45.0,
+   "sugars_g": 3.2,
+   "sodium_mg": 1967
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-ga-chicken-rice-noodles/617099011",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "chicken",
+  "notes": "Assumed to be MAMA Pho Ga 65 g chicken rice-noodle bowl. Ocado UK per-bowl values (485 g prepared = one bowl); salt 5.0 g converted to sodium. No rating found.",
+  "confidence": "low"
+ },
+ {
+  "id": "mama-thai-hot-spicy",
+  "brand": "Mama",
+  "name": "Thai Hot & Spicy",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 65,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 1.95,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/mama-thai-hot-spicy-instant-noodle-65g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/mama-thai-hot-spicy-instant-noodle-65g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://theramenrater.com/2016/05/08/re-review-mama-oriental-style-instant-noodles-hot-spicy-flavor",
+  "spice": 3,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "hot spicy",
+  "notes": "Ramen Rater 2016 re-review of MAMA Hot & Spicy packet (pack size not stated). No per-pack nutrition found (Tesco gives prepared per-100g only).",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-bulk-jjamppong-seafood",
+  "brand": "Paldo",
+  "name": "Bulk Jjamppong Seafood",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 139,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 10.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-bulk-jjamppong-seafood-noodle-pack-139gx4",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/paldo-bulk-jjamppong-seafood-noodle-pack-139gx4",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2020/02/23/3429-paldo-bul-jjamppong-south-korea/",
+  "spice": 4,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "spicy seafood",
+  "notes": "Catalog name looks like Bul Jjamppong; Ramen Rater #3429 (Korean packet) gives 5.0. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-cheese-ramyun",
+  "brand": "Paldo",
+  "name": "Cheese Ramyun",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 115,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 9.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-cheese-ramyun-4-packs",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 6.65,
+    "count": 4,
+    "url": "https://kmall09.com.au/products/kmall-0648436100941",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/paldo-cheese-ramyun-4-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2021/10/25/3985-paldo-cheese-ramyun-south-korea/",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "cheese",
+  "notes": "Ramen Rater #3985 Paldo Cheese Ramyun (South Korea). No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-dosirac-chicken",
+  "brand": "Paldo",
+  "name": "Dosirac Chicken",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 86,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 2.2,
+    "count": 1,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-dosirac-chicken-flavour-instant-noodle-86g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/paldo-dosirac-chicken-flavour-instant-noodle-86g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.25,
+  "rating_source": "https://www.theramenrater.com/2011/02/18/303-paldo-dosirac-artificial-chicken-flavor-instant-noodle/",
+  "spice": 0,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "chicken",
+  "notes": "Ramen Rater #303 (2011) Paldo Dosirac Artificial Chicken. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-dosirak-beef-cup",
+  "brand": "Paldo",
+  "name": "Dosirak Beef Cup",
+  "origin": "South Korea",
+  "format": "cup",
+  "net_weight_g": 86,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 1.75,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2011/02/24/309-paldo-dosirac-beef-flavor-instant-noodle/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "beef",
+  "notes": "Ramen Rater #309 (2011) Paldo Dosirac Beef. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-gompaghetti-korean-beef",
+  "brand": "Paldo",
+  "name": "Gompaghetti Korean Beef",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 10.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-korean-beef-flavour-gompaghetti-instant-noodles-4-packs",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/paldo-korean-beef-flavour-gompaghetti-instant-noodles-4-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2024/05/28/4859-paldo-gompaghetti-korean-beef-flavored-noodles-united-states/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "dry",
+  "flavour": "beef",
+  "notes": "Ramen Rater #4859, US-market pack. Dry creamy beef gomtang-style noodle. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-hwa-ramyun-hot-spicy",
+  "brand": "Paldo",
+  "name": "Hwa Ramyun Hot & Spicy",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 8.19,
+    "count": 5,
+    "url": "https://www.umall.com.au/products/paldo-hwa-ramyun-hot-spicy-instant-noodles-120g-x-5-packs-korean-spicy-ramen",
+    "checked": "2026-12-08",
+    "on_special": true
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 8.35,
+    "count": 5,
+    "url": "https://kmall09.com.au/products/kmall-0648436000029",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/paldo-hwa-ramyun-hot-spicy-instant-noodles-120g-x-5-packs-korean-spicy-ramen",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-hwa-ramyun-with-soy-peptide/",
+  "spice": 4,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "Hot & Spicy",
+  "notes": "Ramen Rater 2012 re-review of Hwa Ramyun packet. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-hwa-ramyun-king-cup",
+  "brand": "Paldo",
+  "name": "Hwa Ramyun King Cup",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.25,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-0648436100620",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-0648436100620",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/11/04/re-review-paldo-hwa-king-cup-noodle-soup/",
+  "spice": 4,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "extra spicy",
+  "notes": "Ramen Rater 2012 re-review of Hwa King Cup. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-jjamppong-wangttukkeong",
+  "brand": "Paldo",
+  "name": "Jjamppong Wangttukkeong",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-0648436100927",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-0648436100927",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2014/11/13/1523-paldo-jjamppong/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "spicy seafood",
+  "notes": "Ramen Rater #1523 Paldo Jjamppong Seafood King Bowl (Wangttukkeong = king bowl). No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-kimchi-wangttukkeong",
+  "brand": "Paldo",
+  "name": "Kimchi Wangttukkeong",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/11/re-review-meet-the-manufacturer-paldo-king-cup-kimchi-pot-stew-instant-noodle/",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "kimchi",
+  "notes": "Ramen Rater 2012 re-review of Paldo King Cup Kimchi Pot Stew. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-lobster-king-cup",
+  "brand": "Paldo",
+  "name": "Lobster King Cup",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 116,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.3,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/kmall-0648436100279",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-0648436100279",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2012/11/07/re-review-paldo-lobster-taste-king-noodle/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "lobster seafood",
+  "notes": "Ramen Rater 2012 re-review of Paldo Lobster Taste King Noodle cup. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-mr-kimchi-handmade-kimchi-ramen",
+  "brand": "Paldo",
+  "name": "Mr. Kimchi Handmade Kimchi Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 115,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall",
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 7.99,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-kimchi-ramen-115g-x-4-packs",
+    "checked": "2026-12-08",
+    "on_special": true
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 10.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-mr-kimchi-stirfried-kimchi-ramen-4-packs",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-kimchi-ramen-115g-x-4-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2019/12/23/3368-paldo-mr-kimchi-kimchi-ramen-south-korea/",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "Kimchi",
+  "notes": "Ramen Rater #3368. Reviewer says it looks meat free but did not confirm. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen",
+  "brand": "Paldo",
+  "name": "Mr. Kimchi Handmade Stir-Fried Kimchi Ramen",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 134,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 8.49,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g-x-4-packs",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g-x-4-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2020/03/08/3442-paldo-mr-kimchi-stirfried-kimchi-ramen-south-korea/",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "Stir-Fried Kimchi",
+  "notes": "Ramen Rater #3442. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-premium-gomtang",
+  "brand": "Paldo",
+  "name": "Premium Gomtang",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 9.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-premium-gomtang-noodle-4-packs",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/paldo-premium-gomtang-noodle-4-packs",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/09/24/2561-paldo-premium-gomtang/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "beef bone broth",
+  "notes": "Ramen Rater #2561. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup",
+  "brand": "Paldo",
+  "name": "Rabokki Stir Fried Noodle Hot & Spicy Soup",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 135,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "ARC Asian Grocer"
+  ],
+  "store_prices": [
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 9.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-rabokki-noodle-stir-fried-noodle-with-korean-hot-spicy-soup-4-135g",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.arcasiangrocer.com.au/products/paldo-rabokki-noodle-stir-fried-noodle-with-korean-hot-spicy-soup-4-135g",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2015/05/24/1677-paldo-rabokki/",
+  "spice": 3,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "spicy rabokki",
+  "notes": "Ramen Rater #1677 Rabokki export version. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-seolleongtang-ramyun-4-pack",
+  "brand": "Paldo",
+  "name": "Seolleongtang Ramyun 4 pack",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 125,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 7.75,
+    "count": 4,
+    "url": "https://kmall09.com.au/products/kmall-0648436101252",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/kmall-0648436101252",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/08/15/828-meet-the-manufacturer-paldo-seolleongtangmyeon/",
+  "spice": 0,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "beef bone broth",
+  "notes": "Ramen Rater #828 Seolleongtangmyeon packet. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-stir-fried-chicken-noodle",
+  "brand": "Paldo",
+  "name": "Stir Fried Chicken Noodle",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": null,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian Pantry",
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "Asian Pantry",
+    "price_aud": 10.5,
+    "count": 1,
+    "url": "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle",
+    "checked": "2026-12-08",
+    "on_special": false
+   },
+   {
+    "store": "KMall09",
+    "price_aud": 5.1,
+    "count": 4,
+    "url": "https://kmall09.com.au/products/kmall-0648436101283",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle",
+  "nutrition_per_pack": {
+   "energy_kj": 2092,
+   "protein_g": 10,
+   "fat_g": 13,
+   "sat_fat_g": 6,
+   "carbs_g": 84,
+   "sugars_g": 12,
+   "sodium_mg": 1280
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/stir-fried-chicken-noodle-with-spicy-soy-sauce-4055796",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2022/12/27/4349-paldo-stir-fried-noodle-with-spicy-soy-sauce-south-korea/",
+  "spice": 2,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "stir fried chicken",
+  "notes": "Ramen Rater #4349 (Stir-Fried Noodle w/ Spicy Soy Sauce, described as stir-fried chicken flavour) assumed same product. Nutrition per 130 g pack (500 kcal); AU pack weight not confirmed.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-volcano-carbonara-chicken-noodles",
+  "brand": "Paldo",
+  "name": "Volcano Carbonara Chicken Noodles",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 130,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Umall",
+   "ARC Asian Grocer",
+   "Asian Pantry"
+  ],
+  "store_prices": [
+   {
+    "store": "Umall",
+    "price_aud": 8.79,
+    "count": 4,
+    "url": "https://www.umall.com.au/products/paldo-volcano-carbonara-chicken-noodles-130g-x-4-pack-korean-spicy-carbonara-ramen",
+    "checked": "2026-12-08",
+    "on_special": true
+   },
+   {
+    "store": "ARC Asian Grocer",
+    "price_aud": 9.95,
+    "count": 4,
+    "url": "https://www.arcasiangrocer.com.au/products/paldo-volcano-chicken-noodle-5packs",
+    "checked": "2026-12-10",
+    "on_special": false
+   },
+   {
+    "store": "Asian Pantry",
+    "price_aud": 9.99,
+    "count": 1,
+    "url": "https://asianpantry.com.au/products/paldo-volcano-spicy-chicken-noodle",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://www.umall.com.au/products/paldo-volcano-carbonara-chicken-noodles-130g-x-4-pack-korean-spicy-carbonara-ramen",
+  "nutrition_per_pack": {
+   "energy_kj": 2227,
+   "protein_g": 12.0,
+   "fat_g": 17.0,
+   "sat_fat_g": 8.2,
+   "carbs_g": 82.0,
+   "sugars_g": 9.0,
+   "sodium_mg": 1432
+  },
+  "nutrition_source": "https://www.kifli.hu/en-HU/123371-paldo-volcano-carbonara-chicken-instant-noodles-130-g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2026/01/26/5436-paldo-volcano-carbonara-chicken-noodle-united-states/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "dry",
+  "flavour": "Spicy Carbonara Chicken",
+  "notes": "Ramen Rater #5436 (US packet; the bowl version #5457 got 4.25). Nutrition per 100 g (EU label) scaled x1.3 to 130 g; sodium from salt 2.8 g/100 g.",
+  "confidence": "medium"
+ },
+ {
+  "id": "paldo-wangttukkeong",
+  "brand": "Paldo",
+  "name": "Wangttukkeong",
+  "origin": "South Korea",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "KMall09"
+  ],
+  "store_prices": [
+   {
+    "store": "KMall09",
+    "price_aud": 2.7,
+    "count": 1,
+    "url": "https://kmall09.com.au/products/paldo-jumbo-bowl-110g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://kmall09.com.au/products/paldo-jumbo-bowl-110g",
+  "nutrition_per_pack": {
+   "energy_kj": 1987,
+   "protein_g": 9,
+   "fat_g": 17,
+   "sat_fat_g": 9,
+   "carbs_g": 71,
+   "sugars_g": 4,
+   "sodium_mg": 1750
+  },
+  "nutrition_source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Paldo-Jumbo-Bowl-Noodle-110g-x-18/p/524049",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 2,
+  "vegetarian": null,
+  "style": "soup",
+  "flavour": "original",
+  "notes": "No numeric review found. Nutrition from Costco Korea listing per 110 g bowl (475 kcal).",
+  "confidence": "medium"
+ },
+ {
+  "id": "samyang-chacharoni-black-bean-noodles",
+  "brand": "Samyang",
+  "name": "Chacharoni Black Bean Noodles",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 140,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian Pantry"
+  ],
+  "store_prices": [
+   {
+    "store": "Asian Pantry",
+    "price_aud": 12.99,
+    "count": 1,
+    "url": "https://asianpantry.com.au/products/samyang-chacharoni-black-bean-noodles-140g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://asianpantry.com.au/products/samyang-chacharoni-black-bean-noodles-140g",
+  "nutrition_per_pack": {
+   "energy_kj": 2259,
+   "protein_g": 14,
+   "fat_g": 17,
+   "sat_fat_g": 7,
+   "carbs_g": 83,
+   "sugars_g": 8,
+   "sodium_mg": 1330
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/chacharoni-sweet-soy-bean-sauce-stir-fried-noodles-4591575",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2017/11/13/2614-samyang-foods-chacharoni/",
+  "spice": 0,
+  "vegetarian": null,
+  "style": "dry",
+  "flavour": "black bean",
+  "notes": "Ramen Rater #2614 (reviewer says looks meat free, contains TVP). Nutrition per 140 g pack (540 kcal).",
+  "confidence": "high"
+ },
+ {
+  "id": "samyang-ramen-mild",
+  "brand": "Samyang",
+  "name": "Ramen Mild",
+  "origin": "South Korea",
+  "format": "packet",
+  "net_weight_g": 120,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Asian Pantry"
+  ],
+  "store_prices": [
+   {
+    "store": "Asian Pantry",
+    "price_aud": 11.99,
+    "count": 1,
+    "url": "https://asianpantry.com.au/products/samyang-ramen-mild-120g",
+    "checked": "2026-12-08",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://asianpantry.com.au/products/samyang-ramen-mild-120g",
+  "nutrition_per_pack": {
+   "energy_kj": 2170,
+   "protein_g": 11.0,
+   "fat_g": 16.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 79.9,
+   "sugars_g": 6.0,
+   "sodium_mg": 2040
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073115118/samyang-ramen",
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2023/11/07/4646-samyang-foods-samyang-ramen-united-states/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "mild",
+  "notes": "Ramen Rater #4646 (US, the original 1963 variety, 4.23 oz pack; mildly spicy). Open Food Facts per 100 g scaled x1.2 to 120 g; sodium from listed 1.7 g/100 g.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-noodle-duck-palo",
+  "brand": "Mama",
+  "name": "Noodle Duck Palo",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 55,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Lek's Asian Market"
+  ],
+  "store_prices": [
+   {
+    "store": "Lek's Asian Market",
+    "price_aud": 0.75,
+    "count": 1,
+    "url": "https://leksasianmarket.com.au/mama-noodle-duck-palo-55g/",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://leksasianmarket.com.au/mama-noodle-duck-palo-55g/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 0.1,
+  "rating_source": "https://www.theramenrater.com/2010/09/06/MAMA-oriental-style-instant-noodles-artificial-pa-lo-duck-flavour/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "pa-lo duck",
+  "notes": "Ramen Rater #128 (2010), 0.1/5, broth called too salty. Old review; recipe may have changed. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-ok-dried-instant-noodles-carbonara-bacon",
+  "brand": "Mama",
+  "name": "OK Dried Instant Noodles Carbonara Bacon",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 85,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Lek's Asian Market"
+  ],
+  "store_prices": [
+   {
+    "store": "Lek's Asian Market",
+    "price_aud": 1.49,
+    "count": 1,
+    "url": "https://leksasianmarket.com.au/mama-ok-dried-instant-noodles-carbonara-bacon-flavour-85g/",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://leksasianmarket.com.au/mama-ok-dried-instant-noodles-carbonara-bacon-flavour-85g/",
+  "nutrition_per_pack": {
+   "energy_kj": 1586,
+   "protein_g": 7.3,
+   "fat_g": 15.3,
+   "sat_fat_g": 7.6,
+   "carbs_g": 53.6,
+   "sugars_g": 2.4,
+   "sodium_mg": 869
+  },
+  "nutrition_source": "https://www.nikankitchen.com/en/Products/5461/mama-ok-carbonara-bacon-85g",
+  "taste_rating": null,
+  "rating_source": null,
+  "spice": 0,
+  "vegetarian": false,
+  "style": "dry",
+  "flavour": "carbonara bacon",
+  "notes": "No numeric review found. Nutrition per 100 g (446 kcal, salt 2.6 g) scaled x0.85 to 85 g pack.",
+  "confidence": "medium"
+ },
+ {
+  "id": "mama-ok-instant-noodles-mala-beef",
+  "brand": "Mama",
+  "name": "OK Instant Noodles Mala Beef",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 85,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Lek's Asian Market"
+  ],
+  "store_prices": [
+   {
+    "store": "Lek's Asian Market",
+    "price_aud": 1.49,
+    "count": 1,
+    "url": "https://leksasianmarket.com.au/mama-ok-instant-noodles-mala-beef-flavour-85g/",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://leksasianmarket.com.au/mama-ok-instant-noodles-mala-beef-flavour-85g/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2024/02/05/4724-mama-oriental-kitchen-instant-noodles-mala-beef-flavour-thailand/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "mala beef",
+  "notes": "Ramen Rater #4724 (Thailand). No nutrition found.",
+  "confidence": "high"
+ },
+ {
+  "id": "mama-pork-tom-yum-noodle-box",
+  "brand": "Mama",
+  "name": "Pork Tom Yum Noodle Box",
+  "origin": "Thailand",
+  "format": "packet",
+  "net_weight_g": 60,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Lek's Asian Market"
+  ],
+  "store_prices": [
+   {
+    "store": "Lek's Asian Market",
+    "price_aud": 19.99,
+    "count": 30,
+    "url": "https://leksasianmarket.com.au/mama-instant-noodle-pork-tom-yum-flavor-60g-x-30-box/",
+    "checked": "2026-12-10",
+    "on_special": false
+   }
+  ],
+  "price_source": "https://leksasianmarket.com.au/mama-instant-noodle-pork-tom-yum-flavor-60g-x-30-box/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2014/10/30/1513-MAMA/",
+  "spice": 3,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": "pork tom yum",
+  "notes": "Ramen Rater #1513 MAMA Instant Noodles Tom Yum Pork Flavour pack. No nutrition found.",
+  "confidence": "medium"
+ },
+ {
+  "id": "ottogi-bowl-jin-ramen-mild",
+  "brand": "Ottogi",
+  "name": "Bowl Jin Ramen Mild",
+  "origin": "Unknown",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "price_aud": null,
+  "multipack": null,
+  "stores": [
+   "Coles"
+  ],
+  "store_prices": [
+   {
+    "store": "Coles",
+    "price_aud": 2.8,
+    "count": 1,
+    "url": "https://www.coles.com.au/product/1447697",
+    "checked": "2026-12-08",
+    "on_special": true
+   }
+  ],
+  "price_source": "https://www.coles.com.au/product/1447697",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "taste_rating": 5,
+  "rating_source": "https://www.theramenrater.com/2025/10/08/5331-otoki-jin-ramen-mild-united-states/",
+  "spice": 1,
+  "vegetarian": false,
+  "style": "soup",
+  "flavour": null,
+  "notes": "Ramen Rater #5331 (US); format inferred as bowl (lidded, microwavable); the cup #5639 got 3.75 and the pack #5409 is separate. Coles page blocked, no nutrition.",
+  "confidence": "medium"
+ }
+]

@@ -34,6 +34,7 @@ research/*.json  ──npm run data──▶  src/data/noodles.json  ──▶  
   node scripts/set-price.mjs indomie-mi-goreng-original 0.95 --multi 5 3.80 --store Woolworths
   npm run data
   ```
+- `research-queue/`: shop-catalog noodles picked for scoring (`batch-*.json`) and what research found for them (`q-batch-*.json`). `python3 scripts/promote-catalog.py` turns those into ranked records in `research/r-promoted.json`: it drops low-confidence (borrowed) ratings, skips noodles already ranked, merges the same noodle sold in other packs or shops, and bounds sodium and energy. Then run `npm run data && npm run catalog`.
 - `npm run data` prints a coverage report and lists every noodle still missing a price, nutrition or a rating.
 
 Every record has `price_source`, `nutrition_source`, `rating_source` and a `confidence` flag (shown in the app).

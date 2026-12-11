@@ -1,0 +1,822 @@
+[
+ {
+  "catalog_id": "ottogi-jin-ramen-mild-instant-noodles-120g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/06/22/780-ottogi-jin-ramen-mild-korean-version",
+  "nutrition_per_pack": {
+   "energy_kj": 2120,
+   "protein_g": 12.2,
+   "fat_g": 15.8,
+   "sat_fat_g": 8.5,
+   "carbs_g": 78.4,
+   "sugars_g": 3.1,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/862808/otoki-jin-ramen-mild-instant-noodles",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater rating is the Korean-version Jin Mild pack. Soup is beef-based. Woolworths AU panel, per 120 g pack."
+ },
+ {
+  "catalog_id": "samyang-2x-spicy-buldak-hot-chicken-big-bowl-105g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2367-samyang-haek-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 9,
+   "fat_g": 15,
+   "sat_fat_g": 7,
+   "carbs_g": 64,
+   "sugars_g": 6,
+   "sodium_mg": 970
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211216",
+  "spice": 5,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the 2x Spicy packet, not the bowl. Open Food Facts per-pack (105 g) values; 430 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-2x-spicy-buldak-hot-chicken-ramen-5-pack-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2367-samyang-haek-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 7,
+   "carbs_g": 84,
+   "sugars_g": 7,
+   "sodium_mg": 1640
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073141896",
+  "spice": 5,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Korean 2x (Haek) Buldak pack. Open Food Facts per 140 g pack (barcode 8801073141896, 2x Spicy export); 560 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-2x-spicy-hot-chicken-ramen-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2367-samyang-haek-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 7,
+   "carbs_g": 84,
+   "sugars_g": 7,
+   "sodium_mg": 1640
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073141896",
+  "spice": 5,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Same product as the 2x Spicy 140 g pack. Open Food Facts per 140 g pack (barcode 8801073141896, 2x Spicy export); 560 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-2x-spicy-chicken-ramen-5-pack-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2367-samyang-haek-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 7,
+   "carbs_g": 84,
+   "sugars_g": 7,
+   "sodium_mg": 1640
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073141896",
+  "spice": 5,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Same product as the 2x Spicy 140 g pack. Open Food Facts per 140 g pack (barcode 8801073141896, 2x Spicy export); 560 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-carbonara-cup-80g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1390,
+   "protein_g": 6.1,
+   "fat_g": 10.4,
+   "sat_fat_g": 4.2,
+   "carbs_g": 52,
+   "sugars_g": 4.8,
+   "sodium_mg": 1102
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211667",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the Carbo Buldak packet, not the 80 g cup. Open Food Facts per-100 g values scaled to 80 g; OFF salt figures inconsistent, so sodium is approximate."
+ },
+ {
+  "catalog_id": "samyang-buldak-carbonara-hot-chicken-cup-105g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1970,
+   "protein_g": 7.0,
+   "fat_g": 21.0,
+   "sat_fat_g": 11.0,
+   "carbs_g": 63.0,
+   "sugars_g": 7.0,
+   "sodium_mg": 1190
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6058414/samyang-buldak-carbonara-spicy-ramen-big-bowl",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "105 g carbonara cup treated as the Big Bowl; rating is for the packet. Woolworths AU panel, per 105 g bowl."
+ },
+ {
+  "catalog_id": "samyang-buldak-cheese-hot-chicken-big-bowl-105g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2364-samyang-cheese-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 9,
+   "fat_g": 16,
+   "sat_fat_g": null,
+   "carbs_g": 63,
+   "sugars_g": 5,
+   "sodium_mg": 1000
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211056",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the Cheese Buldak packet, not the bowl. Open Food Facts per-pack (105 g) values; sat fat not listed."
+ },
+ {
+  "catalog_id": "samyang-buldak-cheese-hot-chicken-ramen-5-pack-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2364-samyang-cheese-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2251,
+   "protein_g": 13,
+   "fat_g": 18,
+   "sat_fat_g": 7.5,
+   "carbs_g": 81,
+   "sugars_g": 7.9,
+   "sodium_mg": 1470
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073113312/buldak-cheese-hot-chicken-flavor-ramen",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Cheese Buldak pack. Open Food Facts per 140 g pack; 538 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-cheese-hot-chicken-ramen-cup-105g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2364-samyang-cheese-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 9,
+   "fat_g": 16,
+   "sat_fat_g": null,
+   "carbs_g": 63,
+   "sugars_g": 5,
+   "sodium_mg": 1000
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211056",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "105 g cheese cup treated as the Big Bowl; rating is for the packet. Open Food Facts per-pack (105 g) values; sat fat not listed."
+ },
+ {
+  "catalog_id": "samyang-buldak-cream-carbonara-hot-chicken-ramen-5-pack-140g",
+  "taste_rating": 5.0,
+  "rating_source": "https://theramenrater.com/2023/05/11/4467-samyang-buldak-cream-carbonara-artificial-hot-chicken-flavor-ramen-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": 2301,
+   "protein_g": 11.1,
+   "fat_g": 16.9,
+   "sat_fat_g": 9.0,
+   "carbs_g": 88.1,
+   "sugars_g": 9.0,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://www.fitatu.com/catalog/en/buldak-hot-chicken-flavor-ramen-creamcarbonara--116729574",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Korean Cream Carbonara pack. Fitatu per-100 g values scaled to 140 g; 550 kcal per pack converted to kJ; sodium not listed."
+ },
+ {
+  "catalog_id": "samyang-buldak-creamy-carbonara-ramen",
+  "taste_rating": 5.0,
+  "rating_source": "https://theramenrater.com/2023/05/11/4467-samyang-buldak-cream-carbonara-artificial-hot-chicken-flavor-ramen-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": 2301,
+   "protein_g": 11.1,
+   "fat_g": 16.9,
+   "sat_fat_g": 9.0,
+   "carbs_g": 88.1,
+   "sugars_g": 9.0,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://www.fitatu.com/catalog/en/buldak-hot-chicken-flavor-ramen-creamcarbonara--116729574",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Assumed to be Cream Carbonara Buldak; weight unknown. Fitatu per-100 g values scaled to 140 g; 550 kcal per pack converted to kJ; sodium not listed."
+ },
+ {
+  "catalog_id": "samyang-buldak-habanero-lime-hot-chicken-ramen-5-pack-135g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2022/08/24/4400-samyang-buldak-habanero-lime-artificial-spicy-chicken-flavor-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2130,
+   "protein_g": 14.0,
+   "fat_g": 14.0,
+   "sat_fat_g": 5.9,
+   "carbs_g": 83.0,
+   "sugars_g": 8.0,
+   "sodium_mg": 1580
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6057431/samyang-buldak-habanero-lime-spicy-ramen",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is the US-labelled version. Woolworths AU panel, per 135 g pack."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-big-bowl-105g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1780,
+   "protein_g": 9.0,
+   "fat_g": 14.9,
+   "sat_fat_g": 8.0,
+   "carbs_g": 63.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 949
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/67153/samyang-buldak-original-spicy-ramen-big-bowl",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the original packet, not the bowl. Woolworths AU panel, per 105 g bowl."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-cheese-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2364-samyang-cheese-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2251,
+   "protein_g": 13,
+   "fat_g": 18,
+   "sat_fat_g": 7.5,
+   "carbs_g": 81,
+   "sugars_g": 7.9,
+   "sodium_mg": 1470
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073113312/buldak-cheese-hot-chicken-flavor-ramen",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Same product as Cheese Buldak 140 g pack. Open Food Facts per 140 g pack; 538 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-cup-70g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1189,
+   "protein_g": 5.4,
+   "fat_g": 9.1,
+   "sat_fat_g": 4.0,
+   "carbs_g": 44.1,
+   "sugars_g": 3.3,
+   "sodium_mg": 964
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073210776",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the original packet, not the 70 g cup. Open Food Facts per-100 g values scaled to 70 g; OFF per-serving column disagrees (sodium 630 mg), so treat as approximate."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-habanero-lime-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2022/08/24/4400-samyang-buldak-habanero-lime-artificial-spicy-chicken-flavor-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2130,
+   "protein_g": 14.0,
+   "fat_g": 14.0,
+   "sat_fat_g": 5.9,
+   "carbs_g": 83.0,
+   "sugars_g": 8.0,
+   "sodium_mg": 1580
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6057431/samyang-buldak-habanero-lime-spicy-ramen",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Habanero Lime packs are 135 g (catalog says 140 g); rating is US version. Woolworths AU panel, per 135 g pack."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-original-big-bowl-105g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1780,
+   "protein_g": 9.0,
+   "fat_g": 14.9,
+   "sat_fat_g": 8.0,
+   "carbs_g": 63.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 949
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/67153/samyang-buldak-original-spicy-ramen-big-bowl",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the original packet, not the bowl. Woolworths AU panel, per 105 g bowl."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-big-bowl-carbonara-105g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1970,
+   "protein_g": 7.0,
+   "fat_g": 21.0,
+   "sat_fat_g": 11.0,
+   "carbs_g": 63.0,
+   "sugars_g": 7.0,
+   "sodium_mg": 1190
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6058414/samyang-buldak-carbonara-spicy-ramen-big-bowl",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the Carbo packet, not the bowl. Woolworths AU panel, per 105 g bowl."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-carbonara",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 9,
+   "fat_g": 21,
+   "sat_fat_g": 9,
+   "carbs_g": 83,
+   "sugars_g": 10,
+   "sodium_mg": 1330
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073142312/samyang-buldak-hot-chicken-carbonara-pack",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Assumed 130 g Carbo pack. Open Food Facts per 130 g pack (5x130 g export pack); 560 kcal converted to kJ. Another OFF entry lists 523 kcal/18 g fat."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-cream-carbonara",
+  "taste_rating": 5.0,
+  "rating_source": "https://theramenrater.com/2023/05/11/4467-samyang-buldak-cream-carbonara-artificial-hot-chicken-flavor-ramen-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": 2301,
+   "protein_g": 11.1,
+   "fat_g": 16.9,
+   "sat_fat_g": 9.0,
+   "carbs_g": 88.1,
+   "sugars_g": 9.0,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://www.fitatu.com/catalog/en/buldak-hot-chicken-flavor-ramen-creamcarbonara--116729574",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Korean Cream Carbonara pack. Fitatu per-100 g values scaled to 140 g; 550 kcal per pack converted to kJ; sodium not listed."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-habanero-lime",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2022/08/24/4400-samyang-buldak-habanero-lime-artificial-spicy-chicken-flavor-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2130,
+   "protein_g": 14.0,
+   "fat_g": 14.0,
+   "sat_fat_g": 5.9,
+   "carbs_g": 83.0,
+   "sugars_g": 8.0,
+   "sodium_mg": 1580
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6057431/samyang-buldak-habanero-lime-spicy-ramen",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Assumed 135 g pack; rating is US version. Woolworths AU panel, per 135 g pack."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-stew-ramen-5-pack-145g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2365-samyang-stew-buldak-bokkeumtangmyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://fitia.app/calories-nutritional-information/buldak-hot-chicken-ramen-stew-F64scmpel9/",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Stew Buldak (Bokkeumtangmyun) pack. Only energy found: 560 kcal per 145 g pack (Fitia), converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-stew-type-soup-big-bowl-120g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2365-samyang-stew-buldak-bokkeumtangmyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1925,
+   "protein_g": 9,
+   "fat_g": 16,
+   "sat_fat_g": 8,
+   "carbs_g": 69,
+   "sugars_g": 6,
+   "sodium_mg": 1930
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211063",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the stew packet, not the bowl. Open Food Facts per 120 g bowl; 460 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-jjajang-hot-chicken-ramen-5-pack-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2018/04/01/2784-samyang-jjajang-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Jjajang Buldak 140 g pack. No nutrition found."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-2x-spicy-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2367-samyang-haek-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 7,
+   "carbs_g": 84,
+   "sugars_g": 7,
+   "sodium_mg": 1640
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073141896",
+  "spice": 5,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Same product as the 2x Spicy 140 g pack. Open Food Facts per 140 g pack (barcode 8801073141896, 2x Spicy export); 560 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-big-bowl-carbonara-105g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1970,
+   "protein_g": 7.0,
+   "fat_g": 21.0,
+   "sat_fat_g": 11.0,
+   "carbs_g": 63.0,
+   "sugars_g": 7.0,
+   "sodium_mg": 1190
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6058414/samyang-buldak-carbonara-spicy-ramen-big-bowl",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the Carbo packet, not the bowl. Woolworths AU panel, per 105 g bowl."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-big-bowl-original-105g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1780,
+   "protein_g": 9.0,
+   "fat_g": 14.9,
+   "sat_fat_g": 8.0,
+   "carbs_g": 63.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 949
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/67153/samyang-buldak-original-spicy-ramen-big-bowl",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the original packet, not the bowl. Woolworths AU panel, per 105 g bowl."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-carbonara-130g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 9,
+   "fat_g": 21,
+   "sat_fat_g": 9,
+   "carbs_g": 83,
+   "sugars_g": 10,
+   "sodium_mg": 1330
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073142312/samyang-buldak-hot-chicken-carbonara-pack",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Carbo Buldak pack. Open Food Facts per 130 g pack (5x130 g export pack); 560 kcal converted to kJ. Another OFF entry lists 523 kcal/18 g fat."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-cheese-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2364-samyang-cheese-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2251,
+   "protein_g": 13,
+   "fat_g": 18,
+   "sat_fat_g": 7.5,
+   "carbs_g": 81,
+   "sugars_g": 7.9,
+   "sodium_mg": 1470
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073113312/buldak-cheese-hot-chicken-flavor-ramen",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Cheese Buldak pack. Open Food Facts per 140 g pack; 538 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-habanero-lime-135g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2022/08/24/4400-samyang-buldak-habanero-lime-artificial-spicy-chicken-flavor-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2130,
+   "protein_g": 14.0,
+   "fat_g": 14.0,
+   "sat_fat_g": 5.9,
+   "carbs_g": 83.0,
+   "sugars_g": 8.0,
+   "sodium_mg": 1580
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/6057431/samyang-buldak-habanero-lime-spicy-ramen",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is US version. Woolworths AU panel, per 135 g pack."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-original-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2385,
+   "protein_g": 14,
+   "fat_g": 19,
+   "sat_fat_g": 7,
+   "carbs_g": 86,
+   "sugars_g": 7,
+   "sodium_mg": 1520
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073110502/buldak-hot-chicken-flavor-ramen-samyang",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Buldak Bokkeummyun pack. Open Food Facts per 140 g bag; 570 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-taco-135g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/22/5463-samyang-buldak-taco-spicy-ramen-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2176,
+   "protein_g": 12,
+   "fat_g": 14,
+   "sat_fat_g": null,
+   "carbs_g": 87,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073145139",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is US version. Open Food Facts per 135 g serving; sodium, sugars, sat fat missing; 520 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-taco-ramen",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/22/5463-samyang-buldak-taco-spicy-ramen-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2176,
+   "protein_g": 12,
+   "fat_g": 14,
+   "sat_fat_g": null,
+   "carbs_g": 87,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073145139",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Assumed 135 g pack; rating is US version. Open Food Facts per 135 g serving; sodium, sugars, sat fat missing; 520 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-stew-ramen-5-pack-145g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2365-samyang-stew-buldak-bokkeumtangmyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://fitia.app/calories-nutritional-information/buldak-hot-chicken-ramen-stew-F64scmpel9/",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Stew Buldak pack. Only energy found: 560 kcal per 145 g pack (Fitia), converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-stew-ramen-bowl-120g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2365-samyang-stew-buldak-bokkeumtangmyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 1925,
+   "protein_g": 9,
+   "fat_g": 16,
+   "sat_fat_g": 8,
+   "carbs_g": 69,
+   "sugars_g": 6,
+   "sodium_mg": 1930
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073211063",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the stew packet, not the bowl. Open Food Facts per 120 g bowl; 460 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-buldak-swicy-sweet-spicy-bowl-105g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2025/08/27/5289-samyang-sweet-buldak-spicy-ramen-big-bowl-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 1715,
+   "protein_g": 7,
+   "fat_g": 12,
+   "sat_fat_g": 6,
+   "carbs_g": 69,
+   "sugars_g": 7,
+   "sodium_mg": 870
+  },
+  "nutrition_source": "https://www.heb.com/product-detail/samyang-buldak-swicy-sweet-spicy-ramen-instant-soup/15871525",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is US 'Sweet Buldak' Big Bowl, assumed same as Swicy. HEB (US) label for the 105 g Swicy bowl; 410 kcal converted to kJ. US version."
+ },
+ {
+  "catalog_id": "samyang-buldak-swicy-sweet-spicy-cup-105g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2025/08/27/5289-samyang-sweet-buldak-spicy-ramen-big-bowl-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 1715,
+   "protein_g": 7,
+   "fat_g": 12,
+   "sat_fat_g": 6,
+   "carbs_g": 69,
+   "sugars_g": 7,
+   "sodium_mg": 870
+  },
+  "nutrition_source": "https://www.heb.com/product-detail/samyang-buldak-swicy-sweet-spicy-ramen-instant-soup/15871525",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is US 'Sweet Buldak' Big Bowl, assumed same as Swicy. HEB (US) label for the 105 g Swicy bowl; 410 kcal converted to kJ. US version."
+ },
+ {
+  "catalog_id": "samyang-buldak-taco-hot-chicken-ramen-5-pack-135g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/22/5463-samyang-buldak-taco-spicy-ramen-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2176,
+   "protein_g": 12,
+   "fat_g": 14,
+   "sat_fat_g": null,
+   "carbs_g": 87,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073145139",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is US version. Open Food Facts per 135 g serving; sodium, sugars, sat fat missing; 520 kcal converted to kJ."
+ },
+ {
+  "catalog_id": "samyang-cheese-ramen-120g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2019/07/26/3237-samyang-cheese-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Korean Samyang Cheese Ramen; contains fish and ham-flavour broth. No nutrition found."
+ },
+ {
+  "catalog_id": "samyang-carbo-hot-chicken-ramen-130g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2343,
+   "protein_g": 9,
+   "fat_g": 21,
+   "sat_fat_g": 9,
+   "carbs_g": 83,
+   "sugars_g": 10,
+   "sodium_mg": 1330
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073142312/samyang-buldak-hot-chicken-carbonara-pack",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater's Carbo Buldak pack. Open Food Facts per 130 g pack (5x130 g export pack); 560 kcal converted to kJ. Another OFF entry lists 523 kcal/18 g fat."
+ }
+]

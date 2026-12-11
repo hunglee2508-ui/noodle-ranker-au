@@ -1,0 +1,412 @@
+[
+ {
+  "catalog_id": "nissin-hakodate-shio-ramen",
+  "brand": "Nissin",
+  "name": "Hakodate Shio Ramen",
+  "flavour": "shio",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://asianpantry.com.au/products/nissin-hakodate-ramen-instant-noodles-435g"
+ },
+ {
+  "catalog_id": "nissin-hokkaido-miso-noodles-106g",
+  "brand": "Nissin",
+  "name": "Hokkaido Miso Noodles",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 106,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3293062"
+ },
+ {
+  "catalog_id": "nissin-irvins-hot-boom-spicy-salted-egg",
+  "brand": "Nissin",
+  "name": "Irvins Hot Boom Spicy Salted Egg",
+  "flavour": "spicy salted egg",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Singapore",
+  "shop_url": "https://asianpantry.com.au/products/nissin-irvins-hot-boom-spicy-salted-egg-flavour"
+ },
+ {
+  "catalog_id": "nissin-irvins-mala-salted-egg-565g",
+  "brand": "Nissin",
+  "name": "Irvins Mala Salted Egg 565g",
+  "flavour": "mala salted egg",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Singapore",
+  "shop_url": "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1"
+ },
+ {
+  "catalog_id": "nissin-irvins-salted-egg-instant-noodles",
+  "brand": "Nissin",
+  "name": "Irvins Salted Egg Instant Noodles",
+  "flavour": "salted egg",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Singapore",
+  "shop_url": "https://asianpantry.com.au/products/nissin-irvins-salted-egg-flavour-instant-noodles"
+ },
+ {
+  "catalog_id": "nissin-laksa-cup-noodles-73g",
+  "brand": "Nissin",
+  "name": "Laksa Cup Noodles",
+  "flavour": "laksa",
+  "format": "cup",
+  "net_weight_g": 73,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-laksa-flavour-cup-noodles-73g-best-before-17-01-2027"
+ },
+ {
+  "catalog_id": "nissin-laksa-flavour-instant-cup-noodles-75g",
+  "brand": "Nissin",
+  "name": "Laksa Flavour Instant Cup Noodles",
+  "flavour": null,
+  "format": "cup",
+  "net_weight_g": 75,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9315747"
+ },
+ {
+  "catalog_id": "nissin-light-curry-cup-noodle-70g",
+  "brand": "Nissin",
+  "name": "Light Curry Cup Noodle",
+  "flavour": "curry",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nisshin-foods-light-curry-cup-noodle-70g"
+ },
+ {
+  "catalog_id": "nissin-lightly-delicious-cup-noodle-57g",
+  "brand": "Nissin",
+  "name": "Lightly Delicious Cup Noodle",
+  "flavour": "original",
+  "format": "cup",
+  "net_weight_g": 57,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nisshin-foods-lightly-delicious-cup-noodle-57g"
+ },
+ {
+  "catalog_id": "nissin-lightly-delicious-cup-noodle-seafood-60g",
+  "brand": "Nissin",
+  "name": "Lightly Delicious Cup Noodle Seafood",
+  "flavour": "seafood",
+  "format": "cup",
+  "net_weight_g": 60,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-foods-lightly-delicious-cup-noodle-seafood-60g"
+ },
+ {
+  "catalog_id": "nissin-mala-salted-egg-dry-noodles-113g",
+  "brand": "Nissin",
+  "name": "Mala Salted Egg Dry Noodles",
+  "flavour": "mala salted egg",
+  "format": "packet",
+  "net_weight_g": 113,
+  "origin": "Singapore",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-mala-salted-egg-flavour-instant-dry-noodles-5x-113g"
+ },
+ {
+  "catalog_id": "nissin-mug-noodles-94g",
+  "brand": "Nissin",
+  "name": "Mug Noodles",
+  "flavour": "chicken",
+  "format": "cup",
+  "net_weight_g": 94,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-mug-noodles-94g"
+ },
+ {
+  "catalog_id": "nissin-mug-udon-94g",
+  "brand": "Nissin",
+  "name": "Mug Udon",
+  "flavour": "udon",
+  "format": "cup",
+  "net_weight_g": 94,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-mug-udon-94g"
+ },
+ {
+  "catalog_id": "nissin-original-flavor-cup-noodles-78g",
+  "brand": "Nissin",
+  "name": "Original Flavor Cup Noodles",
+  "flavour": "Original",
+  "format": "cup",
+  "net_weight_g": 78,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-original-flavor-cup-noodles-78g"
+ },
+ {
+  "catalog_id": "nissin-ramen-hokkaido-miso",
+  "brand": "Nissin",
+  "name": "Ramen Hokkaido Miso",
+  "flavour": "miso",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-ramen-hokkaido-miso-with-secret-spice-flavour-5p"
+ },
+ {
+  "catalog_id": "nissin-ramen-kyushu-black-noodle-106g",
+  "brand": "Nissin",
+  "name": "Ramen Kyushu Black Noodle",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 106,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3308750"
+ },
+ {
+  "catalog_id": "nissin-ramen-kyushu-black-roasted-garlic",
+  "brand": "Nissin",
+  "name": "Ramen Kyushu Black Roasted Garlic",
+  "flavour": "garlic tonkotsu",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-ramen-kyshu-black-rich-creamy-broth-with-roasted-garlic-instant-noodels-5p"
+ },
+ {
+  "catalog_id": "nissin-ramen-tokyo-shoyu-noodles-106g",
+  "brand": "Nissin",
+  "name": "Ramen Tokyo Shoyu Noodles",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 106,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3273564"
+ },
+ {
+  "catalog_id": "nissin-raoh-miso-3-serve-pack-101g",
+  "brand": "Nissin",
+  "name": "Raoh Miso 3 Serve Pack",
+  "flavour": "miso",
+  "format": "packet",
+  "net_weight_g": 101,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g"
+ },
+ {
+  "catalog_id": "nissin-raoh-shoyu",
+  "brand": "Nissin",
+  "name": "Raoh Shoyu",
+  "flavour": "soy sauce",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-raoh-shoyu-flavour-instant-noodles-5-packs"
+ },
+ {
+  "catalog_id": "nissin-salted-egg-instant-dry-noodles-113g",
+  "brand": "Nissin",
+  "name": "Salted Egg Instant Dry Noodles",
+  "flavour": "salted egg",
+  "format": "packet",
+  "net_weight_g": 113,
+  "origin": "Singapore",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-salted-egg-instant-dry-noodles-5x-113g"
+ },
+ {
+  "catalog_id": "nissin-seabura-shoyu-ramen-by-kairikiya-103g",
+  "brand": "Nissin",
+  "name": "Seabura Shoyu Ramen by Kairikiya",
+  "flavour": "soy sauce",
+  "format": "packet",
+  "net_weight_g": 103,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nissin-seabura-shoyu-ramen-by-kairikiya-309g-103gx3pc"
+ },
+ {
+  "catalog_id": "nissin-seafood-noodle-cup-72g",
+  "brand": "Nissin",
+  "name": "Seafood Noodle Cup",
+  "flavour": null,
+  "format": "cup",
+  "net_weight_g": 72,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9316400"
+ },
+ {
+  "catalog_id": "nissin-spicy-salted-egg-instant-dry-noodles-113g",
+  "brand": "Nissin",
+  "name": "Spicy Salted Egg Instant Dry Noodles",
+  "flavour": "spicy salted egg",
+  "format": "packet",
+  "net_weight_g": 113,
+  "origin": "Singapore",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-spicy-salted-egg-flavour-instant-dry-noodles-5x-113g"
+ },
+ {
+  "catalog_id": "nissin-spicy-seafood-cup-noodles-72g",
+  "brand": "Nissin",
+  "name": "Spicy Seafood Cup Noodles",
+  "flavour": "spicy seafood",
+  "format": "cup",
+  "net_weight_g": 72,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-cup-noodle-spicy-seafood-73g"
+ },
+ {
+  "catalog_id": "nissin-spicy-seafood-cup-noodles-72g-72g",
+  "brand": "Nissin",
+  "name": "Spicy Seafood Cup Noodles (72g)",
+  "flavour": "spicy seafood",
+  "format": "cup",
+  "net_weight_g": 72,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-cup-noodles-seafood-74g"
+ },
+ {
+  "catalog_id": "nissin-spicy-seafood-noodle-cup-72g",
+  "brand": "Nissin",
+  "name": "Spicy Seafood Noodle Cup",
+  "flavour": null,
+  "format": "cup",
+  "net_weight_g": 72,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/8772335"
+ },
+ {
+  "catalog_id": "nissin-thai-style-crab-curry-cup-noodles-79g",
+  "brand": "Nissin",
+  "name": "Thai Style Crab Curry Cup Noodles",
+  "flavour": "crab curry",
+  "format": "cup",
+  "net_weight_g": 79,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-thai-style-crab-curry-cup-noodles-79g-best-before-16-08-2026"
+ },
+ {
+  "catalog_id": "nissin-tom-yam-seafood-noodle-cup-73g",
+  "brand": "Nissin",
+  "name": "Tom Yam Seafood Noodle Cup",
+  "flavour": null,
+  "format": "cup",
+  "net_weight_g": 73,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9316422"
+ },
+ {
+  "catalog_id": "nissin-tom-yum-seafood-cup-noodles-73g",
+  "brand": "Nissin",
+  "name": "Tom Yum Seafood Cup Noodles",
+  "flavour": "tom yum seafood",
+  "format": "cup",
+  "net_weight_g": 73,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-tom-yum-seafood-flavour-cup-noodles-73g-best-before-17-02-2027"
+ },
+ {
+  "catalog_id": "nissin-ufo-yakisoba-big-bowl-167g",
+  "brand": "Nissin",
+  "name": "UFO Yakisoba Big Bowl",
+  "flavour": "yakisoba",
+  "format": "bowl",
+  "net_weight_g": 167,
+  "origin": "Japan",
+  "shop_url": "https://kmall09.com.au/products/kmall-4902105244302"
+ },
+ {
+  "catalog_id": "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g",
+  "brand": "Nissin",
+  "name": "x Moko Tanmen Nakamoto Spicy Miso Cup Ramen",
+  "flavour": "Spicy Miso",
+  "format": "cup",
+  "net_weight_g": 122,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g-japanese-instant-cup-noodles"
+ },
+ {
+  "catalog_id": "nissin-yakisoba-fried-flavour-ramen",
+  "brand": "Nissin",
+  "name": "Yakisoba Fried Flavour Ramen",
+  "flavour": "yakisoba",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-yakisoba-fried-noodles-5p-exp-13-08-2025"
+ },
+ {
+  "catalog_id": "nissin-instant-noodles-garlic-chicken-82g",
+  "brand": "Nissin",
+  "name": "Instant Noodles Garlic Chicken",
+  "flavour": "garlic chicken",
+  "format": "packet",
+  "net_weight_g": 82,
+  "origin": null,
+  "shop_url": "https://asianpantry.com.au/products/nissin-instant-noodles-garlic-chicken-82g"
+ },
+ {
+  "catalog_id": "nissin-instant-noodles-spicy-sesame-82g",
+  "brand": "Nissin",
+  "name": "Instant Noodles Spicy Sesame",
+  "flavour": "spicy sesame",
+  "format": "packet",
+  "net_weight_g": 82,
+  "origin": null,
+  "shop_url": "https://asianpantry.com.au/products/nissin-instant-noodles-spicy-sesame-82g"
+ },
+ {
+  "catalog_id": "nissin-instant-noodles-tom-yam-85g",
+  "brand": "Nissin",
+  "name": "Instant Noodles Tom Yam",
+  "flavour": "tom yam",
+  "format": "packet",
+  "net_weight_g": 85,
+  "origin": null,
+  "shop_url": "https://asianpantry.com.au/products/nissin-instant-noodles-tom-yam-85g"
+ },
+ {
+  "catalog_id": "samyang-buldak-carbonara-hot-chicken-ramen-5-pack-130g",
+  "brand": "Samyang",
+  "name": "Buldak Carbonara Hot Chicken Ramen 5 pack",
+  "flavour": "carbonara",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EA%B9%8C%EB%A5%B4%EB%B3%B4-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-samyang-carbo-buldak-ramyeon-5pack-copy"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-5-pack-140g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Ramen 5 pack",
+  "flavour": "original hot chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/buldak-original"
+ },
+ {
+  "catalog_id": "samyang-potato-ramen-5-pack-120g",
+  "brand": "Samyang",
+  "name": "Potato Ramen 5 pack",
+  "flavour": "potato",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/samyang-gamjaramyeon-120g-5gaeip-meoltipaek"
+ },
+ {
+  "catalog_id": "mama-shrimp-tom-yum-instant-noodles-90g",
+  "brand": "Mama",
+  "name": "Shrimp Tom Yum Instant Noodles",
+  "flavour": "Shrimp Tom Yum",
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g-x-5-packs-thai-spicy-shrimp-tom-yum-instant-ramen"
+ },
+ {
+  "catalog_id": "ottogi-jin-ramen-mild-120g",
+  "brand": "Ottogi",
+  "name": "Jin Ramen Mild",
+  "flavour": "mild",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/ottogi-jin-ramen-mild-5x120g"
+ }
+]

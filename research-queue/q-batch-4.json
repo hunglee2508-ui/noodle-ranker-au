@@ -1,0 +1,622 @@
+[
+ {
+  "catalog_id": "nissin-hakodate-shio-ramen",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1657,
+   "protein_g": 7.3,
+   "fat_g": 15.9,
+   "sat_fat_g": null,
+   "carbs_g": 55.8,
+   "sugars_g": null,
+   "sodium_mg": 1731
+  },
+  "nutrition_source": "https://int.japanesetaste.com/products/nissin-ramen-yasan-hakodate-shio-ramen-instant-noodles-5-servings",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Nissin Ramen-ya-san Hakodate Shio (5x87g). Japanese panel per 87g serving: 396 kcal, salt 4.4g converted to kJ and sodium. No numeric review found."
+ },
+ {
+  "catalog_id": "nissin-hokkaido-miso-noodles-106g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2018/01/05/2677-nissin-hokkaido-miso-japanese-ramen/",
+  "nutrition_per_pack": {
+   "energy_kj": 1940,
+   "protein_g": 11.0,
+   "fat_g": 16.3,
+   "sat_fat_g": 8.2,
+   "carbs_g": 67.4,
+   "sugars_g": 5.0,
+   "sodium_mg": 1930
+  },
+  "nutrition_source": "https://poppin-candy.com/collections/crisps-snacks/products/nissin-ramen-hokkaido-miso-instant-noodles-singapore-106g",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater reviewed the Nissin Singapore packet (4.0). Nutrition per 106g pack from shop panel; contains bonito, chilli and Sichuan pepper."
+ },
+ {
+  "catalog_id": "nissin-ramen-hokkaido-miso",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2018/01/05/2677-nissin-hokkaido-miso-japanese-ramen/",
+  "nutrition_per_pack": {
+   "energy_kj": 1940,
+   "protein_g": 11.0,
+   "fat_g": 16.3,
+   "sat_fat_g": 8.2,
+   "carbs_g": 67.4,
+   "sugars_g": 5.0,
+   "sodium_mg": 1930
+  },
+  "nutrition_source": "https://poppin-candy.com/collections/crisps-snacks/products/nissin-ramen-hokkaido-miso-instant-noodles-singapore-106g",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Same Nissin Singapore Hokkaido Miso packet (106g); Ramen Rater 4.0. Nutrition per 106g pack."
+ },
+ {
+  "catalog_id": "nissin-ramen-kyushu-black-noodle-106g",
+  "taste_rating": 5.0,
+  "rating_source": "https://theramenrater.com/2014/08/11/1453-kyushu-black",
+  "nutrition_per_pack": {
+   "energy_kj": 1980,
+   "protein_g": 10.6,
+   "fat_g": 17.5,
+   "sat_fat_g": 8.9,
+   "carbs_g": 68.1,
+   "sugars_g": 4.5,
+   "sodium_mg": 2070
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/67190",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater 5.0 for Nissin Singapore Kyushu Black packet. Nutrition per 106g serve from Woolworths NZ 5-pack panel (same product)."
+ },
+ {
+  "catalog_id": "nissin-ramen-kyushu-black-roasted-garlic",
+  "taste_rating": 5.0,
+  "rating_source": "https://theramenrater.com/2014/08/11/1453-kyushu-black",
+  "nutrition_per_pack": {
+   "energy_kj": 1980,
+   "protein_g": 10.6,
+   "fat_g": 17.5,
+   "sat_fat_g": 8.9,
+   "carbs_g": 68.1,
+   "sugars_g": 4.5,
+   "sodium_mg": 2070
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/67190",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Same Kyushu Black roasted garlic tonkotsu packet; Ramen Rater 5.0. Nutrition per 106g pack from Woolworths NZ."
+ },
+ {
+  "catalog_id": "nissin-ramen-tokyo-shoyu-noodles-106g",
+  "taste_rating": 5.0,
+  "rating_source": "https://theramenrater.com/2014/08/08/1450-tokyo-shoyu",
+  "nutrition_per_pack": {
+   "energy_kj": 1990,
+   "protein_g": 10.7,
+   "fat_g": 19.6,
+   "sat_fat_g": 9.8,
+   "carbs_g": 64.0,
+   "sugars_g": 5.3,
+   "sodium_mg": 2070
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=67613",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater 5.0 for Nissin Singapore Tokyo Shoyu packet. Nutrition per 106g serve from Woolworths NZ 5-pack panel."
+ },
+ {
+  "catalog_id": "nissin-irvins-hot-boom-spicy-salted-egg",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2025/05/03/5183-nissin-x-irwins-spicy-salted-egg-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "AU shop lists Indonesia origin; Ramen Rater 3.75 for the Nissin x Irvins Spicy Salted Egg packet (Singapore). No panel found for the 113g pack."
+ },
+ {
+  "catalog_id": "nissin-irvins-mala-salted-egg-565g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2025/05/12/5192-nissin-x-irvins-salted-egg-mala-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 3.5 for Nissin x Irvins Salted Egg Mala packet. 565g = 5x113g; no panel found."
+ },
+ {
+  "catalog_id": "nissin-irvins-salted-egg-instant-noodles",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2025/02/05/5096-irwins-salted-egg/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "AU shop lists Vietnam origin; Ramen Rater 5.0 for Nissin x Irvins Salted Egg packet, 'hint of heat'. No panel found for SG 113g pack (HK 100g version differs)."
+ },
+ {
+  "catalog_id": "nissin-mala-salted-egg-dry-noodles-113g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2025/05/12/5192-nissin-x-irvins-salted-egg-mala-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 3.5 for Nissin x Irvins Salted Egg Mala packet. No panel found."
+ },
+ {
+  "catalog_id": "nissin-salted-egg-instant-dry-noodles-113g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2025/02/05/5096-irwins-salted-egg/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 5.0 for Nissin x Irvins Salted Egg packet. No panel found for 113g pack."
+ },
+ {
+  "catalog_id": "nissin-spicy-salted-egg-instant-dry-noodles-113g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2025/05/03/5183-nissin-x-irwins-spicy-salted-egg-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 3.75 for Nissin x Irvins Spicy Salted Egg packet. No panel found."
+ },
+ {
+  "catalog_id": "nissin-laksa-cup-noodles-73g",
+  "taste_rating": 4.25,
+  "rating_source": "https://theramenrater.com/2017/09/23/2560-nissin-cup-noodles-laksa-flavour",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater 4.25 for the Hong Kong Nissin Cup Noodles Laksa; exact 73g AU cup not reviewed (Singapore laksa cup got 5.0 in #2617). No 73g panel found."
+ },
+ {
+  "catalog_id": "nissin-laksa-flavour-instant-cup-noodles-75g",
+  "taste_rating": 4.25,
+  "rating_source": "https://theramenrater.com/2017/09/23/2560-nissin-cup-noodles-laksa-flavour",
+  "nutrition_per_pack": {
+   "energy_kj": 1347,
+   "protein_g": 7.1,
+   "fat_g": 12.9,
+   "sat_fat_g": 5.7,
+   "carbs_g": 44.3,
+   "sugars_g": 4.1,
+   "sodium_mg": 1831
+  },
+  "nutrition_source": "https://nissinfoods.com.hk/eng/products/cup-noodles/laksa-flavour",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "AU 75g cup is made in China like the HK line; rating is Ramen Rater 4.25 for HK Laksa cup. Nutrition from Nissin HK 75g cup panel (322 kcal converted)."
+ },
+ {
+  "catalog_id": "nissin-seafood-noodle-cup-72g",
+  "taste_rating": 4.5,
+  "rating_source": "https://theramenrater.com/2024/06/28/4894-nissin-cup-noodles-seafood-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": 1320,
+   "protein_g": 8.0,
+   "fat_g": 12.3,
+   "sat_fat_g": 6.0,
+   "carbs_g": 41.8,
+   "sugars_g": 4.6,
+   "sodium_mg": 1550
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/172248",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Nutrition per cup (332g prepared serve) from Woolworths NZ 72g cup panel. Rating is Ramen Rater 4.5 for the Singapore Seafood cup, not this exact cup."
+ },
+ {
+  "catalog_id": "nissin-spicy-seafood-cup-noodles-72g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/06/11/4875-nissin-cup-noodles-spicy-seafood-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater 5.0 for the Singapore Spicy Seafood cup; AU 72g cup (made in China/Thailand) not reviewed. No 72g panel found."
+ },
+ {
+  "catalog_id": "nissin-spicy-seafood-cup-noodles-72g-72g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/06/11/4875-nissin-cup-noodles-spicy-seafood-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Shop page titles it Spicy Seafood 72g, Product of China (URL slug says seafood 74g). Rating is Ramen Rater 5.0 for Singapore Spicy Seafood cup."
+ },
+ {
+  "catalog_id": "nissin-spicy-seafood-noodle-cup-72g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/06/11/4875-nissin-cup-noodles-spicy-seafood-flavour-singapore",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater 5.0 for the Singapore Spicy Seafood cup, not this exact AU cup. No 72g panel found."
+ },
+ {
+  "catalog_id": "nissin-tom-yam-seafood-noodle-cup-73g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2023/09/25/4603-nissin-cup-noodles-tom-yam-seafood-flavour-singapore/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater 5.0 for the Singapore Tom Yam Seafood cup, not this exact AU cup. No 73g panel found."
+ },
+ {
+  "catalog_id": "nissin-tom-yum-seafood-cup-noodles-73g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2023/09/25/4603-nissin-cup-noodles-tom-yam-seafood-flavour-singapore/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater 5.0 for the Singapore Tom Yam Seafood cup, not this exact AU cup. No 73g panel found."
+ },
+ {
+  "catalog_id": "nissin-raoh-miso-3-serve-pack-101g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2021/09/07/3941-nissin-raoh-rich-miso-ramen-japan/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 5.0 for Nissin Raoh Rich Miso (Japan) packet. No nutrition panel found."
+ },
+ {
+  "catalog_id": "nissin-raoh-shoyu",
+  "taste_rating": 4.75,
+  "rating_source": "https://www.theramenrater.com/2016/02/28/1955-nissin-raoh-ramen-noodle-soup-umami-soy-sauce-flavor",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "AU 5-pack is made in Vietnam; rating is Ramen Rater 4.75 for the US Raoh Umami Soy Sauce pack. No panel found."
+ },
+ {
+  "catalog_id": "nissin-ufo-yakisoba-big-bowl-167g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2012/05/14/738-nissin-u-f-o-unidentified-flying-object-yakisoba/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soupless",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Ramen Rater 3.75 is for the regular Japanese UFO yakisoba, not the 167g big bowl. No panel found."
+ },
+ {
+  "catalog_id": "samyang-buldak-carbonara-hot-chicken-ramen-5-pack-130g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2018/01/08/2680-carbo-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soupless",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater 4.25 for Korean Carbo Buldak packet (about 2,600 SHU). No panel found."
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-5-pack-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 4,
+  "style": "soupless",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater 4.0 for Korean Buldak Bokkeummyun packet (4,404 SHU). No panel found."
+ },
+ {
+  "catalog_id": "samyang-potato-ramen-5-pack-120g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2018/05/31/2840-samyang-foods-potato-ramen/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater 4.5 for Samyang Potato Ramen packet, described as light on spice. No panel found."
+ },
+ {
+  "catalog_id": "mama-shrimp-tom-yum-instant-noodles-90g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/12/13/5045-mama-oriental-style-instant-noodles-shrimp-flavor-tom-yum-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater 5.0 for MAMA Shrimp (Tom Yum) packet, Thailand. No panel found."
+ },
+ {
+  "catalog_id": "ottogi-jin-ramen-mild-120g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/06/22/780-ottogi-jin-ramen-mild-korean-version/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 3.5 for Korean-version Jin Ramen Mild packet (2012 review). No panel found."
+ },
+ {
+  "catalog_id": "nissin-light-curry-cup-noodle-70g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2023/06/01/4487-nissin-assari-oishii-cup-noodle-curry-japan/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Matched to Nissin Assari Oishii (lightly delicious) Cup Noodle Curry, Japan; Ramen Rater 3.75. No panel found."
+ },
+ {
+  "catalog_id": "nissin-thai-style-crab-curry-cup-noodles-79g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2023/12/16/4675-nissin-cup-noodles-thai-style-crab-curry-flavour-hong-kong/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 3.75 for Nissin Hong Kong Thai Style Crab Curry cup; AU stock listed as made in China (HK line). No panel found."
+ },
+ {
+  "catalog_id": "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2019/10/04/3302-7-eleven-nissin-mouko-tanmen-nakamoto/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 4.25 for the 7-Eleven/Nissin Mouko Tanmen Nakamoto cup (Japan); may be an earlier edition of this 122g cup. No panel found."
+ }
+]

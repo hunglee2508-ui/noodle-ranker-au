@@ -1,0 +1,412 @@
+[
+ {
+  "catalog_id": "nongshim-sweet-spicy-kimchi-stir-fry",
+  "brand": "Nongshim",
+  "name": "Sweet & Spicy Kimchi Stir Fry",
+  "flavour": "kimchi stir fry",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/nongshim-sweet-spicy-kimchi-stir-fry-548g"
+ },
+ {
+  "catalog_id": "nongshim-tempura-udon-5-pack-118g",
+  "brand": "Nongshim",
+  "name": "Tempura Udon 5 pack",
+  "flavour": "tempura udon",
+  "format": "packet",
+  "net_weight_g": 118,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/ns-tempura-udon-noodle-soup"
+ },
+ {
+  "catalog_id": "nongshim-tempura-udon-big-bowl-111g",
+  "brand": "Nongshim",
+  "name": "Tempura Udon Big Bowl",
+  "flavour": "tempura udon",
+  "format": "bowl",
+  "net_weight_g": 111,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/tempura-udon-big-bowl"
+ },
+ {
+  "catalog_id": "nongshim-tempura-udon-cup-6-pack-62g",
+  "brand": "Nongshim",
+  "name": "Tempura Udon Cup 6 pack",
+  "flavour": "tempura udon",
+  "format": "cup",
+  "net_weight_g": 62,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongsim-woodong-62g"
+ },
+ {
+  "catalog_id": "nongshim-yukgaejang-bowl-noodle-soup-6-pack-86g",
+  "brand": "Nongshim",
+  "name": "Yukgaejang Bowl Noodle Soup 6 pack",
+  "flavour": "spicy beef",
+  "format": "bowl",
+  "net_weight_g": 86,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongshim-bowl-noodle-soup-86g-6ea-hot-spicy"
+ },
+ {
+  "catalog_id": "nongshim-champong-noodle-soup-130g",
+  "brand": "Nongshim",
+  "name": "Champong Noodle Soup",
+  "flavour": "spicy seafood",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/nongshim-champong-noodle-soup-spicy-seafood-flavour-130g"
+ },
+ {
+  "catalog_id": "nongshim-chapagetti-spicy-137g",
+  "brand": "Nongshim",
+  "name": "Chapagetti Spicy",
+  "flavour": "spicy black bean",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/nongshim-chapagetti-spicy-instant-noodles-137g"
+ },
+ {
+  "catalog_id": "nissin-assari-oishii-cup-noodle-57g",
+  "brand": "Nissin",
+  "name": "Assari Oishii Cup Noodle",
+  "flavour": "original",
+  "format": "cup",
+  "net_weight_g": 57,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-57g"
+ },
+ {
+  "catalog_id": "nissin-assari-oishii-cup-noodle-curry-70g",
+  "brand": "Nissin",
+  "name": "Assari Oishii Cup Noodle Curry",
+  "flavour": "curry",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-curry-70g"
+ },
+ {
+  "catalog_id": "nissin-assari-oishii-cup-noodle-seafood-60g",
+  "brand": "Nissin",
+  "name": "Assari Oishii Cup Noodle Seafood",
+  "flavour": "seafood",
+  "format": "cup",
+  "net_weight_g": 60,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-seafood-60g"
+ },
+ {
+  "catalog_id": "nissin-big-cup-classic-cup-noodles-99g",
+  "brand": "Nissin",
+  "name": "Big Cup Classic Cup Noodles",
+  "flavour": "Original",
+  "format": "cup",
+  "net_weight_g": 99,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-big-cup-classic-cup-noodles-99g"
+ },
+ {
+  "catalog_id": "nissin-big-cup-noodles-classic-curry-99g",
+  "brand": "Nissin",
+  "name": "Big Cup Noodles Classic Curry",
+  "flavour": "Curry",
+  "format": "cup",
+  "net_weight_g": 99,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-big-cup-noodles-classic-curry-flavor-99g"
+ },
+ {
+  "catalog_id": "nissin-chicken-cup-noodles-73g",
+  "brand": "Nissin",
+  "name": "Chicken Cup Noodles",
+  "flavour": "chicken",
+  "format": "cup",
+  "net_weight_g": 73,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-chicken-flavour-cup-noodles-73g"
+ },
+ {
+  "catalog_id": "nissin-chicken-noodle-cup-73g",
+  "brand": "Nissin",
+  "name": "Chicken Noodle Cup",
+  "flavour": null,
+  "format": "cup",
+  "net_weight_g": 73,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9315394"
+ },
+ {
+  "catalog_id": "nissin-chicken-ramen",
+  "brand": "Nissin",
+  "name": "Chicken Ramen",
+  "flavour": "chicken",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-chicken-ramen-5-packs"
+ },
+ {
+  "catalog_id": "nissin-classic-seafood-cup-noodles-104g",
+  "brand": "Nissin",
+  "name": "Classic Seafood Cup Noodles",
+  "flavour": "Seafood",
+  "format": "cup",
+  "net_weight_g": 104,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-classic-seafood-cup-noodles-104g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodle-chilli-tomato-76g",
+  "brand": "Nissin",
+  "name": "Cup Noodle Chilli Tomato",
+  "flavour": "chilli tomato",
+  "format": "cup",
+  "net_weight_g": 76,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-chilli-tomato-noodle-76g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodle-karamen-82g",
+  "brand": "Nissin",
+  "name": "Cup Noodle Karamen",
+  "flavour": "spicy",
+  "format": "cup",
+  "net_weight_g": 82,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-karamen-82g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodle-miso-82g",
+  "brand": "Nissin",
+  "name": "Cup Noodle Miso",
+  "flavour": "miso",
+  "format": "cup",
+  "net_weight_g": 82,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-miso-82g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodle-original-big-101g",
+  "brand": "Nissin",
+  "name": "Cup Noodle Original Big",
+  "flavour": "original",
+  "format": "cup",
+  "net_weight_g": 101,
+  "origin": "Japan",
+  "shop_url": "https://kmall09.com.au/products/kmall-4902105003374"
+ },
+ {
+  "catalog_id": "nissin-cup-noodle-oufu-cheese-curry-85g",
+  "brand": "Nissin",
+  "name": "Cup Noodle Oufu Cheese Curry",
+  "flavour": "cheese curry",
+  "format": "cup",
+  "net_weight_g": 85,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-ofu-cheese-curry-85g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodle-tantan-87g",
+  "brand": "Nissin",
+  "name": "Cup Noodle Tantan",
+  "flavour": "tantanmen",
+  "format": "cup",
+  "net_weight_g": 87,
+  "origin": "Japan",
+  "shop_url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-tantan-87g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodles-artificial-chicken-73g",
+  "brand": "Nissin",
+  "name": "Cup Noodles Artificial Chicken",
+  "flavour": "Chicken",
+  "format": "cup",
+  "net_weight_g": 73,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-cup-noodles-artificial-chicken-flavor-73g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodles-big-seafood-108g",
+  "brand": "Nissin",
+  "name": "Cup Noodles Big Seafood",
+  "flavour": "Seafood",
+  "format": "cup",
+  "net_weight_g": 108,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-cup-noodles-big-seafood-flavor-108g"
+ },
+ {
+  "catalog_id": "nissin-cup-noodles-chili-tomato-107g",
+  "brand": "Nissin",
+  "name": "Cup Noodles Chili Tomato",
+  "flavour": "Chili Tomato",
+  "format": "cup",
+  "net_weight_g": 107,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-cup-noodles-chili-tomato-flavor-107g"
+ },
+ {
+  "catalog_id": "nissin-demae-black-garlic-oil-tonkotsu",
+  "brand": "Nissin",
+  "name": "Demae Black Garlic Oil Tonkotsu",
+  "flavour": "garlic tonkotsu",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-demae-black-garlic-oil-tonkotsu-flavour-instant-5p"
+ },
+ {
+  "catalog_id": "nissin-demae-chicken",
+  "brand": "Nissin",
+  "name": "Demae Chicken",
+  "flavour": "chicken",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-demae-chicken-flavour-instant-5p"
+ },
+ {
+  "catalog_id": "nissin-demae-five-spice-beef-100g",
+  "brand": "Nissin",
+  "name": "Demae Five Spice Beef",
+  "flavour": "five spice beef",
+  "format": "packet",
+  "net_weight_g": 100,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-demae-ramen-five-spice-beef-flavour-noodles-100g-5"
+ },
+ {
+  "catalog_id": "nissin-demae-iccho-black-garlic-oil-tonkotsu-72g",
+  "brand": "Nissin",
+  "name": "Demae Iccho Black Garlic Oil Tonkotsu",
+  "flavour": "Black Garlic Oil Tonkotsu",
+  "format": "packet",
+  "net_weight_g": 72,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-demae-ramen-black-garlic-oil-tonkotsu-pork-flavour-72g"
+ },
+ {
+  "catalog_id": "nissin-demae-iccho-sesame-oil-71g",
+  "brand": "Nissin",
+  "name": "Demae Iccho Sesame Oil",
+  "flavour": "Sesame Oil",
+  "format": "packet",
+  "net_weight_g": 71,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-demae-iccho-sesame-oil-flavour-instant-noodles-71g"
+ },
+ {
+  "catalog_id": "nissin-demae-iccho-tonkotsu-73g",
+  "brand": "Nissin",
+  "name": "Demae Iccho Tonkotsu",
+  "flavour": "Tonkotsu",
+  "format": "packet",
+  "net_weight_g": 73,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-demae-ramen-pork-bone-soup-flavor-73g"
+ },
+ {
+  "catalog_id": "nissin-demae-itcho-chu-qian-yi-ding-braised-beef-100g",
+  "brand": "Nissin",
+  "name": "Demae Itcho Chu Qian Yi Ding Braised Beef",
+  "flavour": "Braised Beef",
+  "format": "packet",
+  "net_weight_g": 100,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-demae-itcho-chu-qian-yi-ding-braised-beef-flavour-instant-noodles-100g-pack-of-5-bags"
+ },
+ {
+  "catalog_id": "nissin-demae-itcho-chu-qian-yi-ding-kyushu-pork-bone-thick-soup-100g",
+  "brand": "Nissin",
+  "name": "Demae Itcho Chu Qian Yi Ding Kyushu Pork Bone Thick Soup",
+  "flavour": "Kyushu Pork Bone",
+  "format": "packet",
+  "net_weight_g": 100,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-demae-itcho-chu-qian-yi-ding-kyushu-pork-bone-thick-soup-flavour-instant-noodles-100g-5-bags-per-pack"
+ },
+ {
+  "catalog_id": "nissin-demae-itcho-chu-qian-yi-ding-sesame-oil-91g",
+  "brand": "Nissin",
+  "name": "Demae Itcho Chu Qian Yi Ding Sesame Oil",
+  "flavour": "Sesame Oil",
+  "format": "packet",
+  "net_weight_g": 91,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-demae-itcho-chu-qian-yi-ding-sesame-oil-flavour-instant-noodles-100g-pack-of-5-bags"
+ },
+ {
+  "catalog_id": "nissin-demae-roast-beef",
+  "brand": "Nissin",
+  "name": "Demae Roast Beef",
+  "flavour": "roast beef",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-demae-roast-beef-flavour-instant-noodles-5p"
+ },
+ {
+  "catalog_id": "nissin-demae-sesame-oil",
+  "brand": "Nissin",
+  "name": "Demae Sesame Oil",
+  "flavour": "sesame oil",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-demae-sesame-oil-flavour-instant-5p"
+ },
+ {
+  "catalog_id": "nissin-demae-tonkotsu",
+  "brand": "Nissin",
+  "name": "Demae Tonkotsu",
+  "flavour": "tonkotsu",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-demae-tonkotsu-flavour-noodles-5p"
+ },
+ {
+  "catalog_id": "nissin-donbei-aburaage-udon-131g",
+  "brand": "Nissin",
+  "name": "Donbei Aburaage Udon",
+  "flavour": "fried tofu udon",
+  "format": "cup",
+  "net_weight_g": 131,
+  "origin": "Japan",
+  "shop_url": "https://kmall09.com.au/products/kmall-4902105042052"
+ },
+ {
+  "catalog_id": "nissin-donbei-cup-udon-82g",
+  "brand": "Nissin",
+  "name": "Donbei Cup Udon",
+  "flavour": "udon",
+  "format": "cup",
+  "net_weight_g": 82,
+  "origin": "Hong Kong",
+  "shop_url": "https://kmall09.com.au/products/kmall-4897878470044"
+ },
+ {
+  "catalog_id": "nissin-easy-seafood-cup-noodles-60g",
+  "brand": "Nissin",
+  "name": "Easy Seafood Cup Noodles",
+  "flavour": "Seafood",
+  "format": "cup",
+  "net_weight_g": 60,
+  "origin": "Japan",
+  "shop_url": "https://www.umall.com.au/products/nissin-easy-seafood-flavour-cup-noodles-60g"
+ },
+ {
+  "catalog_id": "nissin-hakodate-salt-ramen",
+  "brand": "Nissin",
+  "name": "Hakodate Salt Ramen",
+  "flavour": "salt",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Japan",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nissin-hakodate-ramen-5p"
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "catalog_id": "samyang-cheese-ramen-5-pack",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2019/07/26/3237-samyang-cheese-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3237 Samyang Cheese Ramen (South Korea) 5.0 stars; soup with mild spicy Korean broth. No nutrition panel found."
+ },
+ {
+  "catalog_id": "samyang-cheese-spicy-chicken-ramen-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2364-samyang-cheese-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2301,
+   "protein_g": 14,
+   "fat_g": 18,
+   "sat_fat_g": 8,
+   "carbs_g": 84,
+   "sugars_g": 6,
+   "sodium_mg": 1510
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5324220_ea_000",
+  "spice": 3,
+  "style": "soupless",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Ramen Rater #2364 Cheese Buldak packet 4.0 stars. Nutrition per 140 g serve (= one pack) from NZ PAK'nSAVE panel (AU/NZ format)."
+ },
+ {
+  "catalog_id": "samyang-kimchi-ramen-multi-pack-120g",
+  "taste_rating": 3.75,
+  "rating_source": "https://theramenrater.com/2023/12/06/4666-samyang-foods-kimchi-ramen-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the US-market Samyang Kimchi Ramen (#4666, 3.75 stars, pack shows vegan logo there); AU pack may differ. No nutrition panel found."
+ },
+ {
+  "catalog_id": "samyang-potato-ramen-multi",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2018/05/31/2840-samyang-foods-potato-ramen/",
+  "nutrition_per_pack": {
+   "energy_kj": 2092,
+   "protein_g": 10,
+   "fat_g": 16,
+   "sat_fat_g": 7,
+   "carbs_g": 81,
+   "sugars_g": 4,
+   "sodium_mg": 1991
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/4580352290121/potato-ramen-samyang",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #2840 4.5 stars. Open Food Facts per-serving (120 g) label values, 500 kcal converted to kJ; sodium scaled from 1659 mg/100 g x1.2 as listed per-serving sodium was inconsistent."
+ },
+ {
+  "catalog_id": "samyang-ramen-120g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2023/11/07/4646-samyang-foods-samyang-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 11.0,
+   "fat_g": 18.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 76.0,
+   "sugars_g": 7.0,
+   "sodium_mg": 2425
+  },
+  "nutrition_source": "https://baldivis.spudshed.com.au/lines/samyang-ramen-5x120g",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the US-market Samyang Ramen packet (#4646, 5.0 stars). Nutrition per 120 g pack from Spudshed AU panel."
+ },
+ {
+  "catalog_id": "samyang-ramen-5-pack",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2023/11/07/4646-samyang-foods-samyang-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 11.0,
+   "fat_g": 18.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 76.0,
+   "sugars_g": 7.0,
+   "sodium_mg": 2425
+  },
+  "nutrition_source": "https://baldivis.spudshed.com.au/lines/samyang-ramen-5x120g",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Same product as samyang-ramen-120g; US-market rating (#4646). Nutrition per 120 g pack from Spudshed AU panel, assuming 120 g packs."
+ },
+ {
+  "catalog_id": "samyang-ramen-big-bowl-115g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2011/06/26/438-samyang-ramen-beef-flavor-big-bowl-noodle-soup",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #438 Samyang Ramen Beef Flavor Big Bowl 3.75 stars (2011 review, packaging may have changed). No nutrition found."
+ },
+ {
+  "catalog_id": "samyang-super-spicy-hot-chicken-ramen-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/14/2363-samyang-foods-buldak-bokkeummyun/",
+  "nutrition_per_pack": {
+   "energy_kj": 2340,
+   "protein_g": 13.0,
+   "fat_g": 20.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 81.1,
+   "sugars_g": 7.0,
+   "sodium_mg": 1560
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=805128",
+  "spice": 4,
+  "style": "soupless",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Assumed to be original Buldak Hot Chicken 140g (shop listing does not say original vs 2x). Ramen Rater #2363 4.0 stars; nutrition per 140 g pack from Woolworths NZ panel."
+ },
+ {
+  "catalog_id": "mama-chicken-noodles-5-pack-90g",
+  "taste_rating": 2.5,
+  "rating_source": "https://www.theramenrater.com/2010/08/03/MAMA-artificial-chicken-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Ramen Rater 2010 review of MAMA chicken packet (regular size, not 90 g jumbo) 2.5 stars. No reliable AU nutrition panel found."
+ },
+ {
+  "catalog_id": "mama-cup-noodles-beef-70g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/01/21/1568-MAMA-beef-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1568 MAMA Cup Beef Flavour 3.5 stars. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-cup-noodles-chicken-70g",
+  "taste_rating": 3.75,
+  "rating_source": "https://theramenrater.com/2016/02/12/1937-mama-chicken-soup-flavour-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Ramen Rater #1937 MAMA Chicken Soup Flavour cup 3.75 stars; may not be the identical 70 g chicken cup."
+ },
+ {
+  "catalog_id": "mama-cup-noodles-creamy-tom-yum-shrimp-70g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2015/06/11/1695-MAMA-cup-shrimp-creamy-tom-yum/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1695 MAMA Cup Shrimp Creamy Tom Yum 5.0 stars. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-cup-noodles-pork-70g",
+  "taste_rating": 2.0,
+  "rating_source": "https://theramenrater.com/2011/01/15/267-MAMA-cup-pork-flavour",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #267 MAMA Cup Pork Flavour 2.0 stars (2011 review). No nutrition found."
+ },
+ {
+  "catalog_id": "mama-cup-noodles-seafood-70g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2014/02/23/1320-MAMA-instant-noodles-cup-seafood-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1320 MAMA Cup Seafood Flavour 3.75 stars. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-cup-noodles-tom-yum-goong-70g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/12/16/1865-MAMA-shrimp-tom-yum-flavour-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1865 MAMA Shrimp Tom Yum Flavour Cup 3.5 stars. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-instant-bowl-rice-noodles-tom-yum-goong-70g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1060,
+   "protein_g": 3.8,
+   "fat_g": 5.1,
+   "sat_fat_g": 2.6,
+   "carbs_g": 47.5,
+   "sugars_g": 9.4,
+   "sodium_mg": 2480
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/680786/mama-pho-tom-yum-noodle-bowl",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Nutrition per 70 g bowl from Woolworths AU 'Mama Pho Tom Yum Noodle Bowl 70g' (rice noodles), assumed same product; Woolworths values approximate. No rating found."
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-chicken-70g",
+  "taste_rating": 3.75,
+  "rating_source": "https://theramenrater.com/2016/02/12/1937-mama-chicken-soup-flavour-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Ramen Rater #1937 MAMA Chicken Soup Flavour cup 3.75 stars; may not be identical product."
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-pork-70g",
+  "taste_rating": 2.0,
+  "rating_source": "https://theramenrater.com/2011/01/15/267-MAMA-cup-pork-flavour",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #267 MAMA Cup Pork Flavour 2.0 stars (2011 review)."
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-seafood-70g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2014/02/23/1320-MAMA-instant-noodles-cup-seafood-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1320 MAMA Cup Seafood Flavour 3.75 stars."
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-shrimp-tom-yum-70g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/12/16/1865-MAMA-shrimp-tom-yum-flavour-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1865 MAMA Shrimp Tom Yum Flavour Cup 3.5 stars."
+ },
+ {
+  "catalog_id": "mama-instant-rice-vermicelli-clear-soup-55g",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2015/05/13/1668-MAMA-cup-rice-vermicelli-clear-soup",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Ramen Rater #1668 MAMA Cup Rice Vermicelli Clear Soup 3.5 stars. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-noodles-bowl-pho-bo-beef-65g",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2011/02/20/304-MAMA-ph\u1edf-bo-rice-noodles-with-artificial-beef-flavor-vietnamese-style",
+  "nutrition_per_pack": {
+   "energy_kj": 994,
+   "protein_g": 5.1,
+   "fat_g": 3.6,
+   "sat_fat_g": 1.2,
+   "carbs_g": 44.9,
+   "sugars_g": 3.2,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #304 MAMA Pho Bo rice noodles bowl 3.5 stars (2011 review). Nutrition from Ocado UK per-100 g (dry) values scaled to 65 g; salt 4.9 g converted to sodium (UK pack, may differ from AU)."
+ },
+ {
+  "catalog_id": "mama-noodles-cup-shrimp-tom-yum-70g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/12/16/1865-MAMA-shrimp-tom-yum-flavour-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1865 MAMA Shrimp Tom Yum Flavour Cup 3.5 stars."
+ },
+ {
+  "catalog_id": "mama-noodles-pork-90g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2013/01/04/re-review-MAMA-jumbo-pack-pork-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": 1676,
+   "protein_g": 7.4,
+   "fat_g": 17.2,
+   "sat_fat_g": 8.3,
+   "carbs_g": 53.9,
+   "sugars_g": 3.4,
+   "sodium_mg": 1764
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/482811/mama-instant-noodles-jumbo-pack-pork-flavour",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater re-review of MAMA Jumbo Pack Pork 3.5 stars. Woolworths AU panel is per prepared serve (~490 g incl. water = one 90 g pack); per-serve values used, energy derived as 342 kJ/100 g x4.9."
+ },
+ {
+  "catalog_id": "mama-noodles-shrimp-tom-yum-90g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/12/13/5045-mama-oriental-style-instant-noodles-shrimp-flavor-tom-yum-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": 1676,
+   "protein_g": 7.4,
+   "fat_g": 17.2,
+   "sat_fat_g": 8.8,
+   "carbs_g": 53.9,
+   "sugars_g": 3.4,
+   "sodium_mg": 1568
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/482810/mama-jumbo-noodles-tom-yum",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater #5045 regular Shrimp Tom Yum packet 5.0 stars (not jumbo). Woolworths AU panel is per prepared serve (~490 g incl. water = one 90 g pack); per-serve values used, energy derived as 342 kJ/100 g x4.9."
+ },
+ {
+  "catalog_id": "mama-oriental-style-artificial-pork-60g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2013/01/04/re-review-MAMA-jumbo-pack-pork-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is from the Jumbo Pack Pork re-review (3.5 stars), not the 60 g pack."
+ },
+ {
+  "catalog_id": "mama-pho-bo-rice-noodle-cup-65g",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2011/02/20/304-MAMA-ph\u1edf-bo-rice-noodles-with-artificial-beef-flavor-vietnamese-style",
+  "nutrition_per_pack": {
+   "energy_kj": 994,
+   "protein_g": 5.1,
+   "fat_g": 3.6,
+   "sat_fat_g": 1.2,
+   "carbs_g": 44.9,
+   "sugars_g": 3.2,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #304 MAMA Pho Bo rice noodles 3.5 stars (2011). Nutrition from Ocado UK per-100 g (dry) values scaled to 65 g; salt 4.9 g converted to sodium (UK pack, may differ from AU)."
+ },
+ {
+  "catalog_id": "mama-pork-flavour-instant-noodles-90g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2013/01/04/re-review-MAMA-jumbo-pack-pork-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": 1676,
+   "protein_g": 7.4,
+   "fat_g": 17.2,
+   "sat_fat_g": 8.3,
+   "carbs_g": 53.9,
+   "sugars_g": 3.4,
+   "sodium_mg": 1764
+  },
+  "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/482811/mama-instant-noodles-jumbo-pack-pork-flavour",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater Jumbo Pack Pork re-review 3.5 stars. Woolworths AU panel is per prepared serve (~490 g incl. water = one 90 g pack); per-serve values used, energy derived as 342 kJ/100 g x4.9."
+ },
+ {
+  "catalog_id": "mama-pork-noodles-60g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2013/01/04/re-review-MAMA-jumbo-pack-pork-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is from the Jumbo Pack Pork re-review (3.5 stars), not the 60 g pack."
+ },
+ {
+  "catalog_id": "mama-pork-noodles-5-pack",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2013/01/04/re-review-MAMA-jumbo-pack-pork-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Pack size unknown; rating from Jumbo Pack Pork re-review 3.5 stars."
+ },
+ {
+  "catalog_id": "mama-rice-vermicelli-clear-soup-55g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2016/09/24/meet-manufacturer-2182/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Ramen Rater #2182 MAMA Instant Rice Vermicelli Clear Soup packet 3.5 stars."
+ },
+ {
+  "catalog_id": "mama-noodles-chicken-90g",
+  "taste_rating": 2.5,
+  "rating_source": "https://www.theramenrater.com/2010/08/03/MAMA-artificial-chicken-flavour-oriental-style-instant-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating from 2010 Ramen Rater review of regular MAMA chicken packet (not 90 g jumbo), 2.5 stars. No AU panel found."
+ },
+ {
+  "catalog_id": "mama-minced-pork-noodles-60g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2015/06/07/1691-MAMA-minced-pork-flavour",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is for MAMA Instant Cup Noodles Minced Pork (#1691, 3.5 stars), a cup not this packet."
+ },
+ {
+  "catalog_id": "mama-instant-bowl-rice-noodles-beef-65g",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2011/02/20/304-MAMA-ph\u1edf-bo-rice-noodles-with-artificial-beef-flavor-vietnamese-style",
+  "nutrition_per_pack": {
+   "energy_kj": 994,
+   "protein_g": 5.1,
+   "fat_g": 3.6,
+   "sat_fat_g": 1.2,
+   "carbs_g": 44.9,
+   "sugars_g": 3.2,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Assumed to be the MAMA Pho Bo 65 g beef rice-noodle bowl. Rating Ramen Rater #304 3.5 stars (2011). Nutrition from Ocado UK per-100 g (dry) values scaled to 65 g; salt 4.9 g converted to sodium (UK pack, may differ from AU)."
+ },
+ {
+  "catalog_id": "mama-rice-noodles-beef-65g",
+  "taste_rating": 3.5,
+  "rating_source": "https://theramenrater.com/2011/02/20/304-MAMA-ph\u1edf-bo-rice-noodles-with-artificial-beef-flavor-vietnamese-style",
+  "nutrition_per_pack": {
+   "energy_kj": 994,
+   "protein_g": 5.1,
+   "fat_g": 3.6,
+   "sat_fat_g": 1.2,
+   "carbs_g": 44.9,
+   "sugars_g": 3.2,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Assumed to be the MAMA Pho Bo 65 g beef rice-noodle bowl. Rating Ramen Rater #304 3.5 stars (2011). Nutrition from Ocado UK per-100 g (dry) values scaled to 65 g; salt 4.9 g converted to sodium (UK pack, may differ from AU)."
+ },
+ {
+  "catalog_id": "mama-rice-noodles-chicken-65g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 999,
+   "protein_g": 5.6,
+   "fat_g": 3.5,
+   "sat_fat_g": 1.1,
+   "carbs_g": 45.0,
+   "sugars_g": 3.2,
+   "sodium_mg": 1967
+  },
+  "nutrition_source": "https://www.ocado.com/products/mama-vietnamese-pho-ga-chicken-rice-noodles/617099011",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Assumed to be MAMA Pho Ga 65 g chicken rice-noodle bowl. Ocado UK per-bowl values (485 g prepared = one bowl); salt 5.0 g converted to sodium. No rating found."
+ }
+]

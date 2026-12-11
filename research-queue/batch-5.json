@@ -1,0 +1,412 @@
+[
+ {
+  "catalog_id": "ottogi-jin-ramen-mild-instant-noodles-120g",
+  "brand": "Ottogi",
+  "name": "Jin Ramen Mild Instant Noodles",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9957610"
+ },
+ {
+  "catalog_id": "samyang-2x-spicy-buldak-hot-chicken-big-bowl-105g",
+  "brand": "Samyang",
+  "name": "2x Spicy Buldak Hot Chicken Big Bowl",
+  "flavour": "extra hot chicken",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073211216"
+ },
+ {
+  "catalog_id": "samyang-2x-spicy-buldak-hot-chicken-ramen-5-pack-140g",
+  "brand": "Samyang",
+  "name": "2x Spicy Buldak Hot Chicken Ramen 5 pack",
+  "flavour": "extra hot chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073141896"
+ },
+ {
+  "catalog_id": "samyang-2x-spicy-hot-chicken-ramen-140g",
+  "brand": "Samyang",
+  "name": "2x Spicy Hot Chicken Ramen",
+  "flavour": "2x Spicy Hot Chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/samyang-2x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs"
+ },
+ {
+  "catalog_id": "samyang-buldak-2x-spicy-chicken-ramen-5-pack-140g",
+  "brand": "Samyang",
+  "name": "Buldak 2x Spicy Chicken Ramen 5 pack",
+  "flavour": "extra hot chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/samyang-2x-spicy-chicken-ramen-5-pack-700g"
+ },
+ {
+  "catalog_id": "samyang-buldak-carbonara-cup-80g",
+  "brand": "Samyang",
+  "name": "Buldak Carbonara Cup",
+  "flavour": "carbonara",
+  "format": "cup",
+  "net_weight_g": 80,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073211667"
+ },
+ {
+  "catalog_id": "samyang-buldak-carbonara-hot-chicken-cup-105g",
+  "brand": "Samyang",
+  "name": "Buldak Carbonara Hot Chicken Cup",
+  "flavour": "carbonara",
+  "format": "cup",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/carbo-hot-chicken-ramen-cup-105g"
+ },
+ {
+  "catalog_id": "samyang-buldak-cheese-hot-chicken-big-bowl-105g",
+  "brand": "Samyang",
+  "name": "Buldak Cheese Hot Chicken Big Bowl",
+  "flavour": "cheese",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073211056"
+ },
+ {
+  "catalog_id": "samyang-buldak-cheese-hot-chicken-ramen-5-pack-140g",
+  "brand": "Samyang",
+  "name": "Buldak Cheese Hot Chicken Ramen 5 pack",
+  "flavour": "cheese",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EC%B9%98%EC%A6%88-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-samyang-cheese-buldak-ramyeon"
+ },
+ {
+  "catalog_id": "samyang-buldak-cheese-hot-chicken-ramen-cup-105g",
+  "brand": "Samyang",
+  "name": "Buldak Cheese Hot Chicken Ramen Cup",
+  "flavour": "cheese hot chicken",
+  "format": "cup",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-cheese-hot-chicken-ramen-cup-105g"
+ },
+ {
+  "catalog_id": "samyang-buldak-cream-carbonara-hot-chicken-ramen-5-pack-140g",
+  "brand": "Samyang",
+  "name": "Buldak Cream Carbonara Hot Chicken Ramen 5 pack",
+  "flavour": "cream carbonara",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/samyangsikpum-keurimkkareubo-buldakbokeummyeon-140g-5gaeip"
+ },
+ {
+  "catalog_id": "samyang-buldak-creamy-carbonara-ramen",
+  "brand": "Samyang",
+  "name": "Buldak Creamy Carbonara Ramen",
+  "flavour": "creamy carbonara",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/samyang-buldak-creamy-carbonara-ramen"
+ },
+ {
+  "catalog_id": "samyang-buldak-habanero-lime-hot-chicken-ramen-5-pack-135g",
+  "brand": "Samyang",
+  "name": "Buldak Habanero Lime Hot Chicken Ramen 5 pack",
+  "flavour": "habanero lime",
+  "format": "packet",
+  "net_weight_g": 135,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%ED%95%98%EB%B0%94%EB%84%A4%EB%A1%9C%EB%9D%BC%EC%9E%84-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-smayang-habanero-lime-buldak-ramyeon-5ea"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-big-bowl-105g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Big Bowl",
+  "flavour": "original hot chicken",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/samyang-buldakbokeummyeon-keunkeop-105g"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-cheese-140g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Cheese",
+  "flavour": "cheese hot chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-hot-chicken-flavour-ramen-cheese-flavour-5x140g"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-cup-70g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Cup",
+  "flavour": "original hot chicken",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073210776"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-habanero-lime-140g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Habanero Lime",
+  "flavour": "habanero lime hot chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-jjajang-hot-chicken-noodles-5x140g-copy"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-original-big-bowl-105g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Original Big Bowl",
+  "flavour": "hot chicken",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-original-big-bowl-105g"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-big-bowl-carbonara-105g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Ramen Big Bowl Carbonara",
+  "flavour": "carbonara hot chicken",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-big-bowl-carbonara-105g"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-carbonara",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Ramen Carbonara",
+  "flavour": "carbonara hot chicken",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-carbonara-5-pack"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-cream-carbonara",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Ramen Cream Carbonara",
+  "flavour": "cream carbonara hot chicken",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-cream-carbonara-5-pack"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-ramen-habanero-lime",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Ramen Habanero Lime",
+  "flavour": "habanero lime",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-habanero-lime"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-stew-ramen-5-pack-145g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Stew Ramen 5 pack",
+  "flavour": "hot chicken stew",
+  "format": "packet",
+  "net_weight_g": 145,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/samyang-hot-chicken-ramen-stew-type-5-pack-725g"
+ },
+ {
+  "catalog_id": "samyang-buldak-hot-chicken-stew-type-soup-big-bowl-120g",
+  "brand": "Samyang",
+  "name": "Buldak Hot Chicken Stew Type Soup Big Bowl",
+  "flavour": "hot chicken stew",
+  "format": "bowl",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-stew-type-soup-big-bowl-120g"
+ },
+ {
+  "catalog_id": "samyang-buldak-jjajang-hot-chicken-ramen-5-pack-140g",
+  "brand": "Samyang",
+  "name": "Buldak Jjajang Hot Chicken Ramen 5 pack",
+  "flavour": "jjajang",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-2x-spicy-140g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen 2x Spicy",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/5049823"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-big-bowl-carbonara-105g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Big Bowl Carbonara",
+  "flavour": null,
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3877948"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-big-bowl-original-105g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Big Bowl Original",
+  "flavour": null,
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3877802"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-carbonara-130g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Carbonara",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/5049834"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-cheese-140g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Cheese",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3877529"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-habanero-lime-135g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Habanero Lime",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 135,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/1641463"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-original-140g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Original",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3877380"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-ramen-taco-135g",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Ramen Taco",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 135,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/1840619"
+ },
+ {
+  "catalog_id": "samyang-buldak-spicy-taco-ramen",
+  "brand": "Samyang",
+  "name": "Buldak Spicy Taco Ramen",
+  "flavour": "taco",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/samyang-buldak-taco-spicy-ramen"
+ },
+ {
+  "catalog_id": "samyang-buldak-stew-ramen-5-pack-145g",
+  "brand": "Samyang",
+  "name": "Buldak Stew Ramen 5 pack",
+  "flavour": "hot chicken stew",
+  "format": "packet",
+  "net_weight_g": 145,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EB%A9%B4-smayang-habanero-lime-buldak-ramyeon-5ea-copy"
+ },
+ {
+  "catalog_id": "samyang-buldak-stew-ramen-bowl-120g",
+  "brand": "Samyang",
+  "name": "Buldak Stew Ramen Bowl",
+  "flavour": "hot chicken stew",
+  "format": "bowl",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073211063"
+ },
+ {
+  "catalog_id": "samyang-buldak-swicy-sweet-spicy-bowl-105g",
+  "brand": "Samyang",
+  "name": "Buldak Swicy Sweet & Spicy Bowl",
+  "flavour": "Swicy (Sweet & Spicy)",
+  "format": "bowl",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/samyang-buldak-swicy-sweet-spicy-instant-noodles-bowl-105g"
+ },
+ {
+  "catalog_id": "samyang-buldak-swicy-sweet-spicy-cup-105g",
+  "brand": "Samyang",
+  "name": "Buldak Swicy Sweet & Spicy Cup",
+  "flavour": "sweet spicy hot chicken",
+  "format": "cup",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-swicy-sweet-spicy-cup-105g-best-before-10-08-2027"
+ },
+ {
+  "catalog_id": "samyang-buldak-taco-hot-chicken-ramen-5-pack-135g",
+  "brand": "Samyang",
+  "name": "Buldak Taco Hot Chicken Ramen 5 pack",
+  "flavour": "taco",
+  "format": "packet",
+  "net_weight_g": 135,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073145139"
+ },
+ {
+  "catalog_id": "samyang-carbo-hot-chicken-ramen-130g",
+  "brand": "Samyang",
+  "name": "Carbo Hot Chicken Ramen",
+  "flavour": "Creamy Carbo Hot Chicken",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/samyang-creamy-spicy-chicken-ramen-130g-x-5-packs"
+ },
+ {
+  "catalog_id": "samyang-cheese-ramen-120g",
+  "brand": "Samyang",
+  "name": "Cheese Ramen",
+  "flavour": "cheese",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g"
+ }
+]

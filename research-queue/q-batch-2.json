@@ -1,0 +1,722 @@
+[
+ {
+  "catalog_id": "nongshim-shin-light-non-fried-low-fat-ramen-97g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/03/17/3451-shin-light",
+  "nutrition_per_pack": {
+   "energy_kj": 1520,
+   "protein_g": 9.7,
+   "fat_g": 3.4,
+   "sat_fat_g": 1.0,
+   "carbs_g": 72.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": "https://fatsecret.com.au/calories-nutrition/nong-shim/shin-light-non-fried-noodle-soup/1-serving?frc=True",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #3451 Shin Light (Korean air-dried pack, 5.0); pack contains anchovy. Nutrition from FatSecret AU entry for 1 serving (97 g pack)."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-6-pack-68g-68g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/18/2248-nongshim-shin-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": 1230,
+   "protein_g": 5.2,
+   "fat_g": 9.3,
+   "sat_fat_g": 4.5,
+   "carbs_g": 47.0,
+   "sugars_g": 3.2,
+   "sodium_mg": 1320
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/668740/nongshim-instant-noodles-cup-shin-ramyun",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2248 for the US-made Shin cup, not the Korean-made cup sold here. Nutrition from Woolworths NZ per-serve (68 g cup) panel."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-air-dried-4-pack-97g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/03/17/3451-shin-light",
+  "nutrition_per_pack": {
+   "energy_kj": 1520,
+   "protein_g": 9.7,
+   "fat_g": 3.4,
+   "sat_fat_g": 1.0,
+   "carbs_g": 72.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": "https://fatsecret.com.au/calories-nutrition/nong-shim/shin-light-non-fried-noodle-soup/1-serving?frc=True",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #3451 Shin Light (Korean air-dried pack, 5.0); pack contains anchovy. Nutrition from FatSecret AU entry for 1 serving (97 g pack)."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-black-4-pack-130g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/08/25/2533-nongshim-shin-ramyun-black/",
+  "nutrition_per_pack": {
+   "energy_kj": 2339,
+   "protein_g": 11.1,
+   "fat_g": 16.9,
+   "sat_fat_g": 8.2,
+   "carbs_g": 89.7,
+   "sugars_g": 3.3,
+   "sodium_mg": 2097
+  },
+  "nutrition_source": "https://www.knuspr.de/en-DE/95705-nongshim-instant-noodles-shin-ramyun-black",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #2533 Shin Black South Korean packet; beef bone broth so not vegetarian. Nutrition from Knuspr DE per-100 g panel scaled x1.3 to the 130 g pack; salt 5.33 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack-136g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2025/09/19/5312-nongshim-shin-ramyun-stir-fry-with-cheese-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Rating from Ramen Rater #5312 Shin Ramyun Stir Fry With Cheese (South Korea). No nutrition panel found."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-chicken-4-pack-120g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 10.0,
+   "fat_g": 15.6,
+   "sat_fat_g": 7.7,
+   "carbs_g": 74.4,
+   "sugars_g": 3.6,
+   "sodium_mg": 1652
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801043069588",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "No rating found; chicken flavour so not vegetarian. Nutrition from Open Food Facts entry for Nongshim hot chicken-flavour 120 g noodles (per 100 g x1.2, salt converted); match to this AU barcode not confirmed."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-cup-6-pack-68g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/18/2248-nongshim-shin-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": 1230,
+   "protein_g": 5.2,
+   "fat_g": 9.3,
+   "sat_fat_g": 4.5,
+   "carbs_g": 47.0,
+   "sugars_g": 3.2,
+   "sodium_mg": 1320
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/668740/nongshim-instant-noodles-cup-shin-ramyun",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2248 for the US-made Shin cup, not the Korean-made cup. Nutrition from Woolworths NZ per-serve (68 g cup) panel."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-cup-small-68g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/18/2248-nongshim-shin-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": 1230,
+   "protein_g": 5.2,
+   "fat_g": 9.3,
+   "sat_fat_g": 4.5,
+   "carbs_g": 47.0,
+   "sugars_g": 3.2,
+   "sodium_mg": 1320
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/668740/nongshim-instant-noodles-cup-shin-ramyun",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2248 for the US-made Shin cup; this listing's barcode (0031146...) suggests a US-made cup. Nutrition from Woolworths NZ per-serve (68 g cup) panel."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-korean-spicy-120g",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2017/07/21/2504-nongshim-shin-ramyun-south-korean/",
+  "nutrition_per_pack": {
+   "energy_kj": 2100,
+   "protein_g": 9.8,
+   "fat_g": 15,
+   "sat_fat_g": 7.3,
+   "carbs_g": 81,
+   "sugars_g": 3.6,
+   "sodium_mg": 1840
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5045463-EA-000",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Rating from Ramen Rater #2504 Shin Ramyun (South Korean packet). Nutrition from Pak'nSave NZ per-serve (120 g = 1 pack) panel of the same Korean-made Shin Ramyun."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-light-97g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/03/17/3451-shin-light",
+  "nutrition_per_pack": {
+   "energy_kj": 1520,
+   "protein_g": 9.7,
+   "fat_g": 3.4,
+   "sat_fat_g": 1.0,
+   "carbs_g": 72.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": "https://fatsecret.com.au/calories-nutrition/nong-shim/shin-light-non-fried-noodle-soup/1-serving?frc=True",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #3451 Shin Light (Korean air-dried pack, 5.0); pack contains anchovy. Nutrition from FatSecret AU entry for 1 serving (97 g pack)."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-light-non-fried",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/03/17/3451-shin-light",
+  "nutrition_per_pack": {
+   "energy_kj": 1520,
+   "protein_g": 9.7,
+   "fat_g": 3.4,
+   "sat_fat_g": 1.0,
+   "carbs_g": 72.0,
+   "sugars_g": 4.0,
+   "sodium_mg": 1880
+  },
+  "nutrition_source": "https://fatsecret.com.au/calories-nutrition/nong-shim/shin-light-non-fried-noodle-soup/1-serving?frc=True",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #3451 Shin Light (Korean air-dried pack, 5.0); pack contains anchovy. Pack weight not given in catalog; assumed 97 g. Nutrition from FatSecret AU entry for 1 serving (97 g pack)."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-mini-cup-2-pack-68g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/18/2248-nongshim-shin-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": 1230,
+   "protein_g": 5.2,
+   "fat_g": 9.3,
+   "sat_fat_g": 4.5,
+   "carbs_g": 47.0,
+   "sugars_g": 3.2,
+   "sodium_mg": 1320
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/product-details/668740/nongshim-instant-noodles-cup-shin-ramyun",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2248 for the US-made Shin cup, not the Korean-made cup. Nutrition from Woolworths NZ per-serve (68 g cup) panel."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-noodle-120g",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2017/07/21/2504-nongshim-shin-ramyun-south-korean/",
+  "nutrition_per_pack": {
+   "energy_kj": 2100,
+   "protein_g": 9.8,
+   "fat_g": 15,
+   "sat_fat_g": 7.3,
+   "carbs_g": 81,
+   "sugars_g": 3.6,
+   "sodium_mg": 1840
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5045463-EA-000",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #2504 Shin Ramyun (South Korean packet); Coles page could not be read to confirm origin. Nutrition from Pak'nSave NZ per-serve (120 g = 1 pack) panel of the same Korean-made Shin Ramyun."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-noodles-4-pack-120g",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2017/07/21/2504-nongshim-shin-ramyun-south-korean/",
+  "nutrition_per_pack": {
+   "energy_kj": 2100,
+   "protein_g": 9.8,
+   "fat_g": 15,
+   "sat_fat_g": 7.3,
+   "carbs_g": 81,
+   "sugars_g": 3.6,
+   "sodium_mg": 1840
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5045463-EA-000",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Rating from Ramen Rater #2504 Shin Ramyun (South Korean packet). Nutrition from Pak'nSave NZ per-serve (120 g = 1 pack) panel of the same Korean-made Shin Ramyun."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-red-5-pack-120g",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2017/07/21/2504-nongshim-shin-ramyun-south-korean/",
+  "nutrition_per_pack": {
+   "energy_kj": 2100,
+   "protein_g": 9.8,
+   "fat_g": 15,
+   "sat_fat_g": 7.3,
+   "carbs_g": 81,
+   "sugars_g": 3.6,
+   "sodium_mg": 1840
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5045463-EA-000",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "120 g red pack is the standard Shin Ramyun; rating from Ramen Rater #2504 (South Korean packet). Nutrition from Pak'nSave NZ per-serve (120 g = 1 pack) panel of the same Korean-made Shin Ramyun."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-spicy-creamy-toomba-137g",
+  "taste_rating": 2.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/10/5451-nongshim-shin-ramyun-toomba-stir-fry-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2367,
+   "protein_g": 17.8,
+   "fat_g": 17.8,
+   "sat_fat_g": 9.2,
+   "carbs_g": 80.8,
+   "sugars_g": 7.1,
+   "sodium_mg": 1347
+  },
+  "nutrition_source": "https://www.ocado.com/products/nongshim-shin-toomba-creamy-instant-noodles-137g-679513011",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5451 for the US Toomba Stir Fry, not the Korean pack. Nutrition from Ocado UK per-100 g panel scaled x1.37 to the 137 g pack; salt 3.43 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-spicy-chicken-120g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 10.0,
+   "fat_g": 15.6,
+   "sat_fat_g": 7.7,
+   "carbs_g": 74.4,
+   "sugars_g": 3.6,
+   "sodium_mg": 1652
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801043069588",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "No rating found; chicken flavour so not vegetarian. Nutrition from Open Food Facts entry for Nongshim hot chicken-flavour 120 g noodles (per 100 g x1.2, salt converted); match to this AU barcode not confirmed."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-stir-fry-toomba-4-pack-137g",
+  "taste_rating": 2.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/10/5451-nongshim-shin-ramyun-toomba-stir-fry-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2367,
+   "protein_g": 17.8,
+   "fat_g": 17.8,
+   "sat_fat_g": 9.2,
+   "carbs_g": 80.8,
+   "sugars_g": 7.1,
+   "sodium_mg": 1347
+  },
+  "nutrition_source": "https://www.ocado.com/products/nongshim-shin-toomba-creamy-instant-noodles-137g-679513011",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5451 for the US Toomba Stir Fry, not the Korean pack. Nutrition from Ocado UK per-100 g panel scaled x1.37 to the 137 g pack; salt 3.43 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-tom-yum-4-pack-123g",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2025/09/22/5315-nongshim-shin-ramyun-x-jayfai-tom-yum-flavour-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #5315 Shin Ramyun x Jayfai Tom Yum (South Korea, soup version). No nutrition found."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-tom-yum-big-bowl-117g",
+  "taste_rating": 3.0,
+  "rating_source": "https://www.theramenrater.com/2025/09/22/5315-nongshim-shin-ramyun-x-jayfai-tom-yum-flavour-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5315 for the packet soup version, not the big bowl."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-toomba-big-bowl-113g",
+  "taste_rating": 2.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/10/5451-nongshim-shin-ramyun-toomba-stir-fry-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5451 for the US-made Toomba Stir Fry; Korean big bowl not reviewed."
+ },
+ {
+  "catalog_id": "nongshim-shin-red-ramyun-super-spicy",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2020/12/10/3678-nongshim-shin-red-super-spicy-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Rating from Ramen Rater #3678 Shin Red Super Spicy (South Korea)."
+ },
+ {
+  "catalog_id": "nongshim-shin-toomba-stir-fry-137g",
+  "taste_rating": 2.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/10/5451-nongshim-shin-ramyun-toomba-stir-fry-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2367,
+   "protein_g": 17.8,
+   "fat_g": 17.8,
+   "sat_fat_g": 9.2,
+   "carbs_g": 80.8,
+   "sugars_g": 7.1,
+   "sodium_mg": 1347
+  },
+  "nutrition_source": "https://www.ocado.com/products/nongshim-shin-toomba-creamy-instant-noodles-137g-679513011",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5451 for the US Toomba Stir Fry, not the Korean pack. Nutrition from Ocado UK per-100 g panel scaled x1.37 to the 137 g pack; salt 3.43 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shrimp-tang-big-bowl-115g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2017/02/10/2319-nongshim-saeutang-sabalmyeon/",
+  "nutrition_per_pack": {
+   "energy_kj": 2004,
+   "protein_g": 9.7,
+   "fat_g": 13.8,
+   "sat_fat_g": 6.8,
+   "carbs_g": 78.2,
+   "sugars_g": 3.7,
+   "sodium_mg": 1674
+  },
+  "nutrition_source": "https://www.nikankitchen.com/en/products/558/nongshim-shrimp-ramen-big-bowl-115g",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #2319 Saeutang Sabalmyeon (South Korea bowl). Nutrition from Nikan Kitchen per-100 g panel scaled x1.15 to the 115 g bowl; salt 4.26 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shrimp-tang-cup",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2017/02/10/2319-nongshim-saeutang-sabalmyeon/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2319 for the Saeutang big bowl, not the cup."
+ },
+ {
+  "catalog_id": "nongshim-shrimp-tang-cup-6-pack-67g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2017/02/10/2319-nongshim-saeutang-sabalmyeon/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2319 for the Saeutang big bowl, not the cup."
+ },
+ {
+  "catalog_id": "nongshim-soon-veggie-cup-noodle-soup-67g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2015/11/03/1824-nongshim-soon-veggie-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": 1222,
+   "protein_g": 4.9,
+   "fat_g": 11.4,
+   "sat_fat_g": 5.7,
+   "carbs_g": 42.2,
+   "sugars_g": 5.2,
+   "sodium_mg": 1608
+  },
+  "nutrition_source": "https://sainsburys.co.uk/groceries/product/nongshim-soon-veggie-cup-noodle-67g",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": true,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #1824 for the US-made Soon Veggie cup; Korean-made cup sold here. Nutrition from Sainsbury's UK per-100 g panel scaled x0.67 to the 67 g cup; salt 4.09 g converted to sodium; labelled vegan."
+ },
+ {
+  "catalog_id": "nongshim-spicy-creamy-toomba",
+  "taste_rating": 2.0,
+  "rating_source": "https://www.theramenrater.com/2026/02/10/5451-nongshim-shin-ramyun-toomba-stir-fry-united-states",
+  "nutrition_per_pack": {
+   "energy_kj": 2367,
+   "protein_g": 17.8,
+   "fat_g": 17.8,
+   "sat_fat_g": 9.2,
+   "carbs_g": 80.8,
+   "sugars_g": 7.1,
+   "sodium_mg": 1347
+  },
+  "nutrition_source": "https://www.ocado.com/products/nongshim-shin-toomba-creamy-instant-noodles-137g-679513011",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5451 for the US Toomba Stir Fry; pack weight assumed 137 g. Nutrition from Ocado UK per-100 g panel scaled x1.37 to the 137 g pack; salt 3.43 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-spicy-cheese-stir-fried-noodles-136g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2025/09/19/5312-nongshim-shin-ramyun-stir-fry-with-cheese-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Rating from Ramen Rater #5312 Shin Ramyun Stir Fry With Cheese (South Korea). No nutrition panel found."
+ },
+ {
+  "catalog_id": "nongshim-stir-fried-neoguri-4-pack-137g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/10/28/2597-nongshim-neoguri-stir-fry",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #2597 Neoguri Stir-Fry (South Korea); seafood flavour."
+ },
+ {
+  "catalog_id": "nongshim-shin-noodle-soup-big-bowl-114g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2011/04/06/342-nong-shim-shin-big-bowl-gourmet-spicy-noodle-soup",
+  "nutrition_per_pack": {
+   "energy_kj": 2101,
+   "protein_g": 8.4,
+   "fat_g": 19.4,
+   "sat_fat_g": 9.7,
+   "carbs_g": 73.0,
+   "sugars_g": 5.2,
+   "sodium_mg": 1480
+  },
+  "nutrition_source": "https://groceries.morrisons.com/products/nongshim-big-bowl-spicy-shin-noodle-soup/105213096",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #342 Shin Big Bowl (2011 review, Korean category). Nutrition from Morrisons UK per-100 g panel scaled x1.14 to the 114 g bowl; salt 3.76 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-big-bowl-114g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2011/04/06/342-nong-shim-shin-big-bowl-gourmet-spicy-noodle-soup",
+  "nutrition_per_pack": {
+   "energy_kj": 2101,
+   "protein_g": 8.4,
+   "fat_g": 19.4,
+   "sat_fat_g": 9.7,
+   "carbs_g": 73.0,
+   "sugars_g": 5.2,
+   "sodium_mg": 1480
+  },
+  "nutrition_source": "https://groceries.morrisons.com/products/nongshim-big-bowl-spicy-shin-noodle-soup/105213096",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #342 Shin Big Bowl (2011 review, Korean category). Nutrition from Morrisons UK per-100 g panel scaled x1.14 to the 114 g bowl; salt 3.76 g converted to sodium."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-black-big-bowl-101g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2018/12/06/3030-shin-black-bowl/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating from Ramen Rater #3030 Shin Black bowl (South Korea); bowl size not confirmed. No nutrition found."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-jay-fai-stir-fry-tom-yum-130g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2025/08/26/5288-nongshim-shin-x-jayfai-tom-yum-flavor-stir-fry-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5288 for the Thailand-market Shin x Jayfai Tom Yum Stir Fry. No nutrition found."
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-stir-fry-tom-yum-4-pack-130g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2025/08/26/5288-nongshim-shin-x-jayfai-tom-yum-flavor-stir-fry-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #5288 for the Thailand-market Shin x Jayfai Tom Yum Stir Fry. No nutrition found."
+ },
+ {
+  "catalog_id": "nongshim-soon-veggie-ramyun-5-pack-112g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2014/02/10/1308-nongshim-soon-veggie-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": 2015,
+   "protein_g": 10.1,
+   "fat_g": 15.7,
+   "sat_fat_g": 7.6,
+   "carbs_g": 75.0,
+   "sugars_g": 3.4,
+   "sodium_mg": 1806
+  },
+  "nutrition_source": "https://www.gurkerl.at/en-AT/40543-nongshim-instantnudeln-soon-veggie-ramyun-mild",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": true,
+  "confidence": "high",
+  "notes": "Rating from Ramen Rater #1308 Soon Veggie packet (South Korea); Soon line is vegan. Nutrition from Gurkerl AT per-100 g panel (430 kcal) scaled x1.12 to the 112 g pack; kcal converted to kJ, salt 4.59 g to sodium."
+ }
+]

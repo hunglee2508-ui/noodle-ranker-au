@@ -6594,7 +6594,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-cup-noodles-beef"
  },
  {
   "id": "mama-cup-noodles-chicken-70g",
@@ -6638,7 +6638,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-cup-noodles-creamy-tom-yum-shrimp"
  },
  {
   "id": "mama-cup-noodles-pork-70g",
@@ -6660,7 +6660,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-cup-noodles-pork"
  },
  {
   "id": "mama-cup-noodles-seafood-70g",
@@ -6682,7 +6682,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-cup-noodles-seafood"
  },
  {
   "id": "mama-cup-noodles-tom-yum-goong-70g",
@@ -6704,7 +6704,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-cup-noodles-tom-yum-goong"
  },
  {
   "id": "mama-instant-bowl-rice-noodles-beef-65g",
@@ -6748,7 +6748,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-instant-bowl-rice-noodles-tom-yum-goong"
  },
  {
   "id": "mama-instant-clear-chicken-soup-noodles-cup-65g",
@@ -6880,7 +6880,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-instant-rice-vermicelli-clear-soup"
  },
  {
   "id": "mama-mince-pork-tom-yum-noodles-60g",
@@ -6968,7 +6968,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-noodle-duck-palo"
  },
  {
   "id": "mama-noodles-bowl-pho-bo-beef-65g",
@@ -6990,7 +6990,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-noodles-bowl-pho-bo-beef"
  },
  {
   "id": "mama-noodles-chicken-90g",
@@ -7100,7 +7100,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-ok-dried-instant-noodles-carbonara-bacon"
  },
  {
   "id": "mama-ok-instant-noodles-chilli-carbonara-85g",
@@ -7144,7 +7144,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-ok-instant-noodles-mala-beef"
  },
  {
   "id": "mama-oriental-kitchen-stir-fried-salted-egg-yolk-85g",
@@ -7342,7 +7342,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-pork-tom-yum-noodle-box"
  },
  {
   "id": "mama-ramen-duck-60g",
@@ -7409,7 +7409,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-rice-noodles-chicken"
  },
  {
   "id": "mama-rice-vermicelli-clear-soup-55g",
@@ -7431,7 +7431,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-rice-vermicelli-clear-soup"
  },
  {
   "id": "mama-shrimp-creamy-tom-yum-90g",
@@ -7660,7 +7660,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "mama-thai-hot-spicy"
  },
  {
   "id": "mama-tom-yum-goong-noodles-5-pack",
@@ -9964,7 +9964,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-assari-oishii-cup-noodle"
  },
  {
   "id": "nissin-assari-oishii-cup-noodle-curry-70g",
@@ -10251,7 +10251,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-cup-noodle-miso"
  },
  {
   "id": "nissin-cup-noodle-original-big-101g",
@@ -10295,7 +10295,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-cup-noodle-oufu-cheese-curry"
  },
  {
   "id": "nissin-cup-noodle-tantan-87g",
@@ -10317,7 +10317,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-cup-noodle-tantan"
  },
  {
   "id": "nissin-cup-noodles-artificial-chicken-73g",
@@ -10700,7 +10700,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-demae-roast-beef"
  },
  {
   "id": "nissin-demae-sesame-oil",
@@ -10885,7 +10885,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-donbei-tempura-udon"
  },
  {
   "id": "nissin-easy-seafood-cup-noodles-60g",
@@ -10907,7 +10907,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-easy-seafood-cup-noodles"
  },
  {
   "id": "nissin-hakodate-salt-ramen",
@@ -10952,7 +10952,7 @@
     "multi_unknown": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-hakodate-shio-ramen"
  },
  {
   "id": "nissin-hokkaido-miso-noodles-106g",
@@ -11089,7 +11089,7 @@
     "multi_unknown": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-irvins-mala-salted-egg-565g"
  },
  {
   "id": "nissin-irvins-salted-egg-instant-noodles",
@@ -11420,7 +11420,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-raoh-miso-3-serve-pack"
  },
  {
   "id": "nissin-raoh-shoyu",
@@ -11508,7 +11508,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-salted-egg-instant-dry-noodles"
  },
  {
   "id": "nissin-seabura-shoyu-ramen-by-kairikiya-103g",
@@ -11662,7 +11662,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-thai-style-crab-curry-cup-noodles"
  },
  {
   "id": "nissin-tom-yam-seafood-noodle-cup-73g",
@@ -11750,7 +11750,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen"
  },
  {
   "id": "nissin-yakisoba-fried-flavour-ramen",
@@ -12061,7 +12061,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-chapaguri-big-bowl"
  },
  {
   "id": "nongshim-dakgaejang-bowl-noodle-soup-100g",
@@ -12171,7 +12171,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-kimchi-bowl-noodle-soup-big"
  },
  {
   "id": "nongshim-kimchi-bowl-noodle-soup-6-pack-86g",
@@ -12281,7 +12281,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-neoguri-cup"
  },
  {
   "id": "nongshim-neoguri-cup-6-pack-62g",
@@ -12446,7 +12446,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-neoguri-stir-fry-spicy-seafood"
  },
  {
   "id": "nongshim-potato-noodle-4-pack-100g",
@@ -12733,7 +12733,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-shin-kimchi-big-bowl"
  },
  {
   "id": "nongshim-shin-kimchi-ramyun",
@@ -12822,7 +12822,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-shin-noodle-soup-big-bowl"
  },
  {
   "id": "nongshim-shin-ramyun-120g",
@@ -13039,7 +13039,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-shin-ramyun-black-big-bowl"
  },
  {
   "id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack-136g",
@@ -13061,7 +13061,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack"
  },
  {
   "id": "nongshim-shin-ramyun-chicken-4-pack-120g",
@@ -13083,7 +13083,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-shin-ramyun-chicken-4-pack"
  },
  {
   "id": "nongshim-shin-ramyun-chicken-cup-68g",
@@ -13590,7 +13590,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-shrimp-tang-big-bowl"
  },
  {
   "id": "nongshim-shrimp-tang-cup",
@@ -13678,7 +13678,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-soon-veggie-cup-noodle-soup"
  },
  {
   "id": "nongshim-soon-veggie-ramyun",
@@ -13888,7 +13888,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "nongshim-tempura-udon-big-bowl"
  },
  {
   "id": "nongshim-tempura-udon-cup-6-pack-62g",
@@ -14262,7 +14262,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "ottogi-bowl-jin-ramen-mild"
  },
  {
   "id": "ottogi-bowl-jin-ramen-spicy-110g",
@@ -14742,7 +14742,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "ottogi-jin-ramen-mild-120g"
  },
  {
   "id": "ottogi-jin-ramen-mild",
@@ -14765,7 +14765,7 @@
     "multi_unknown": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "ottogi-jin-ramen-mild-120g"
  },
  {
   "id": "ottogi-jin-ramen-mild-5-pack-120g",
@@ -15313,7 +15313,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-bulk-jjamppong-seafood"
  },
  {
   "id": "paldo-cheese-ramyun-115g",
@@ -15335,7 +15335,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-cheese-ramyun"
  },
  {
   "id": "paldo-cheese-ramyun-4-pack-111g",
@@ -15379,7 +15379,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-dosirac-chicken"
  },
  {
   "id": "paldo-dosirak-beef-cup-86g",
@@ -15401,7 +15401,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-dosirak-beef-cup"
  },
  {
   "id": "paldo-gompaghetti-korean-beef",
@@ -15423,7 +15423,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-gompaghetti-korean-beef"
  },
  {
   "id": "paldo-gomtang-korean-seaweed-noodle-soup-110g",
@@ -15512,7 +15512,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-hwa-ramyun-hot-spicy"
  },
  {
   "id": "paldo-hwa-ramyun-king-cup-110g",
@@ -15534,7 +15534,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-hwa-ramyun-king-cup"
  },
  {
   "id": "paldo-hwa-ramyun-original",
@@ -15734,7 +15734,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-jjamppong-wangttukkeong"
  },
  {
   "id": "paldo-kimchi-wangttukkeong-110g",
@@ -15756,7 +15756,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-kimchi-wangttukkeong"
  },
  {
   "id": "paldo-lobster-king-cup-116g",
@@ -15778,7 +15778,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-lobster-king-cup"
  },
  {
   "id": "paldo-lobster-ramen-original",
@@ -15867,7 +15867,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-mr-kimchi-handmade-kimchi-ramen"
  },
  {
   "id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g",
@@ -15889,7 +15889,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen"
  },
  {
   "id": "paldo-mr-kimchi-stirfried-kimchi-ramen",
@@ -15977,7 +15977,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-premium-gomtang"
  },
  {
   "id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup-135g",
@@ -15999,7 +15999,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup"
  },
  {
   "id": "paldo-seafood-king-cup-110g",
@@ -16065,7 +16065,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-seolleongtang-ramyun-4-pack"
  },
  {
   "id": "paldo-spicy-cold-ramen-130g",
@@ -16110,7 +16110,7 @@
     "multi_unknown": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-stir-fried-chicken-noodle"
  },
  {
   "id": "paldo-teum-sae-ramen-120g",
@@ -16198,7 +16198,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-volcano-carbonara-chicken-noodles"
  },
  {
   "id": "paldo-volcano-chicken-noodle",
@@ -16287,7 +16287,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "paldo-wangttukkeong"
  },
  {
   "id": "prima-taste-chilli-crab-noodles-160g",
@@ -16800,7 +16800,7 @@
     "in_stock": false
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-2x-spicy-buldak-hot-chicken-big-bowl"
  },
  {
   "id": "samyang-2x-spicy-buldak-hot-chicken-ramen-5-pack-140g",
@@ -16888,7 +16888,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-buldak-carbonara-cup"
  },
  {
   "id": "samyang-buldak-carbonara-hot-chicken-cup-105g",
@@ -17029,7 +17029,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-buldak-cheese-hot-chicken-ramen-cup"
  },
  {
   "id": "samyang-buldak-cream-carbonara-hot-chicken-ramen-5-pack-140g",
@@ -17370,7 +17370,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-buldak-hot-chicken-stew-type-soup-big-bowl"
  },
  {
   "id": "samyang-buldak-jjajang-hot-chicken-ramen-5-pack-140g",
@@ -17679,7 +17679,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-buldak-swicy-sweet-spicy-cup"
  },
  {
   "id": "samyang-buldak-taco-hot-chicken-ramen-5-pack-135g",
@@ -17746,7 +17746,7 @@
     "multi_unknown": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-chacharoni-black-bean-noodles"
  },
  {
   "id": "samyang-cheese-ramen-120g",
@@ -17768,7 +17768,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-cheese-ramen"
  },
  {
   "id": "samyang-cheese-ramen-5-pack",
@@ -17953,7 +17953,7 @@
     "in_stock": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-ramen-big-bowl"
  },
  {
   "id": "samyang-ramen-mild-120g",
@@ -17976,7 +17976,7 @@
     "multi_unknown": true
    }
   ],
-  "ranked_id": null
+  "ranked_id": "samyang-ramen-mild"
  },
  {
   "id": "samyang-super-spicy-hot-chicken-ramen-140g",

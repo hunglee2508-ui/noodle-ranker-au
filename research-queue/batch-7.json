@@ -1,0 +1,412 @@
+[
+ {
+  "catalog_id": "mama-shrimp-creamy-tom-yum-instant-noodles-90g",
+  "brand": "Mama",
+  "name": "Shrimp Creamy Tom Yum Instant Noodles",
+  "flavour": "Creamy Tom Yum Shrimp",
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-shrimp-creamy-tom-yum-flavour-instant-noodles-90g"
+ },
+ {
+  "catalog_id": "mama-shrimp-tom-yum-noodles-60g",
+  "brand": "Mama",
+  "name": "Shrimp Tom Yum Noodles",
+  "flavour": "shrimp tom yum",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-shrimp-tom-yum-noodles-60g"
+ },
+ {
+  "catalog_id": "mama-thai-hot-spicy-65g",
+  "brand": "Mama",
+  "name": "Thai Hot & Spicy",
+  "flavour": "hot spicy",
+  "format": "packet",
+  "net_weight_g": 65,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-thai-hot-spicy-instant-noodle-65g"
+ },
+ {
+  "catalog_id": "mama-tom-yum-goong-noodles-5-pack",
+  "brand": "Mama",
+  "name": "Tom Yum Goong Noodles 5 pack",
+  "flavour": "tom yum goong",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987149344"
+ },
+ {
+  "catalog_id": "mama-vegetable-noodles-60g",
+  "brand": "Mama",
+  "name": "Vegetable Noodles",
+  "flavour": "vegetable",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g"
+ },
+ {
+  "catalog_id": "indomie-mi-goreng-10-pack-85g",
+  "brand": "Indomie",
+  "name": "Mi Goreng 10 pack",
+  "flavour": "fried noodle",
+  "format": "packet",
+  "net_weight_g": 85,
+  "origin": "Indonesia",
+  "shop_url": "https://kmall09.com.au/products/indomi-migoraeng-85g-x-10gaeip"
+ },
+ {
+  "catalog_id": "maggi-2-minute-instant-noodles-chicken-flavour-72g",
+  "brand": "Maggi",
+  "name": "2 Minute Instant Noodles Chicken Flavour",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 72,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/5366972"
+ },
+ {
+  "catalog_id": "paldo-bibimmen-spicy-cold-130g",
+  "brand": "Paldo",
+  "name": "Bibimmen Spicy Cold",
+  "flavour": "spicy cold",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-bibimmen-spicy-cold-noodle-5x130g"
+ },
+ {
+  "catalog_id": "paldo-bibimmen-spicy-cold-noodles",
+  "brand": "Paldo",
+  "name": "Bibimmen Spicy Cold Noodles",
+  "flavour": "spicy cold mixed",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/paldo-bibimmen-spicy-cold-noodles"
+ },
+ {
+  "catalog_id": "paldo-bulk-jjamppong-seafood-139g",
+  "brand": "Paldo",
+  "name": "Bulk Jjamppong Seafood",
+  "flavour": "spicy seafood",
+  "format": "packet",
+  "net_weight_g": 139,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-bulk-jjamppong-seafood-noodle-pack-139gx4"
+ },
+ {
+  "catalog_id": "paldo-cheese-ramyun-115g",
+  "brand": "Paldo",
+  "name": "Cheese Ramyun",
+  "flavour": "cheese",
+  "format": "packet",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-cheese-ramyun-4-packs"
+ },
+ {
+  "catalog_id": "paldo-cheese-ramyun-4-pack-111g",
+  "brand": "Paldo",
+  "name": "Cheese Ramyun 4 pack",
+  "flavour": "cheese",
+  "format": "packet",
+  "net_weight_g": 111,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100941"
+ },
+ {
+  "catalog_id": "paldo-dosirac-chicken-86g",
+  "brand": "Paldo",
+  "name": "Dosirac Chicken",
+  "flavour": "chicken",
+  "format": "packet",
+  "net_weight_g": 86,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-dosirac-chicken-flavour-instant-noodle-86g"
+ },
+ {
+  "catalog_id": "paldo-dosirak-beef-cup-86g",
+  "brand": "Paldo",
+  "name": "Dosirak Beef Cup",
+  "flavour": "beef",
+  "format": "cup",
+  "net_weight_g": 86,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4"
+ },
+ {
+  "catalog_id": "paldo-gompaghetti-korean-beef",
+  "brand": "Paldo",
+  "name": "Gompaghetti Korean Beef",
+  "flavour": "beef",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-korean-beef-flavour-gompaghetti-instant-noodles-4-packs"
+ },
+ {
+  "catalog_id": "paldo-gomtang-korean-seaweed-noodle-soup-110g",
+  "brand": "Paldo",
+  "name": "Gomtang Korean Seaweed Noodle Soup",
+  "flavour": "Seaweed Gomtang",
+  "format": "packet",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-gomtang-korean-seaweed-noodle-soup-110g-x-4-packs"
+ },
+ {
+  "catalog_id": "paldo-gomtang-noodles-102g",
+  "brand": "Paldo",
+  "name": "Gomtang Noodles",
+  "flavour": "Gomtang (Beef Bone)",
+  "format": "packet",
+  "net_weight_g": 102,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-gomtang-noodles-102g-x-5-packs"
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-hot-spicy-120g",
+  "brand": "Paldo",
+  "name": "Hwa Ramyun Hot & Spicy",
+  "flavour": "Hot & Spicy",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-hwa-ramyun-hot-spicy-instant-noodles-120g-x-5-packs-korean-spicy-ramen"
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-king-cup-110g",
+  "brand": "Paldo",
+  "name": "Hwa Ramyun King Cup",
+  "flavour": "extra spicy",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100620"
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-original-5-pack-120g",
+  "brand": "Paldo",
+  "name": "Hwa Ramyun Original 5 pack",
+  "flavour": "extra spicy",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436000029"
+ },
+ {
+  "catalog_id": "paldo-ilpum-jjajang-cup-190g",
+  "brand": "Paldo",
+  "name": "Ilpum Jjajang Cup",
+  "flavour": "black bean",
+  "format": "cup",
+  "net_weight_g": 190,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/paldo-ilpum-jjajang-keop-190g"
+ },
+ {
+  "catalog_id": "paldo-ilpum-jjajangmyeon-4-pack-200g",
+  "brand": "Paldo",
+  "name": "Ilpum Jjajangmyeon 4 pack",
+  "flavour": "black bean",
+  "format": "packet",
+  "net_weight_g": 200,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/paldo-ilpum-jjajangmyeon-meolti-200g-x-4ip"
+ },
+ {
+  "catalog_id": "paldo-instant-noodles-lobster-bowl-110g",
+  "brand": "Paldo",
+  "name": "Instant Noodles Lobster Bowl",
+  "flavour": "lobster",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/paldo-instant-noodle-lobster-bowl-110g"
+ },
+ {
+  "catalog_id": "paldo-jjajang-men-black-bean-noodles-200g",
+  "brand": "Paldo",
+  "name": "Jjajang Men Black Bean Noodles",
+  "flavour": "Black Bean (Jjajang)",
+  "format": "packet",
+  "net_weight_g": 200,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs"
+ },
+ {
+  "catalog_id": "paldo-jjajangmen-black-bean",
+  "brand": "Paldo",
+  "name": "Jjajangmen Black Bean",
+  "flavour": "black bean",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/paldo-jjajangmen-instant-noodles-with-black-bean-sauce"
+ },
+ {
+  "catalog_id": "paldo-jjamppong-wangttukkeong-120g",
+  "brand": "Paldo",
+  "name": "Jjamppong Wangttukkeong",
+  "flavour": "spicy seafood",
+  "format": "bowl",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100927"
+ },
+ {
+  "catalog_id": "paldo-kimchi-wangttukkeong-110g",
+  "brand": "Paldo",
+  "name": "Kimchi Wangttukkeong",
+  "flavour": "kimchi",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g"
+ },
+ {
+  "catalog_id": "paldo-lobster-king-cup-116g",
+  "brand": "Paldo",
+  "name": "Lobster King Cup",
+  "flavour": "lobster seafood",
+  "format": "bowl",
+  "net_weight_g": 116,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100279"
+ },
+ {
+  "catalog_id": "paldo-lobster-ramen-original",
+  "brand": "Paldo",
+  "name": "Lobster Ramen Original",
+  "flavour": "lobster",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/paldo-lobster-ramen-original"
+ },
+ {
+  "catalog_id": "paldo-lobster-ramyun-4-pack-120g",
+  "brand": "Paldo",
+  "name": "Lobster Ramyun 4 pack",
+  "flavour": "lobster seafood",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436310081"
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-handmade-kimchi-ramen-115g",
+  "brand": "Paldo",
+  "name": "Mr. Kimchi Handmade Kimchi Ramen",
+  "flavour": "Kimchi",
+  "format": "packet",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-kimchi-ramen-115g-x-4-packs"
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g",
+  "brand": "Paldo",
+  "name": "Mr. Kimchi Handmade Stir-Fried Kimchi Ramen",
+  "flavour": "Stir-Fried Kimchi",
+  "format": "packet",
+  "net_weight_g": 134,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g-x-4-packs"
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-stirfried-kimchi-ramen",
+  "brand": "Paldo",
+  "name": "Mr. Kimchi Stirfried Kimchi Ramen",
+  "flavour": "kimchi stir-fry",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-mr-kimchi-stirfried-kimchi-ramen-4-packs"
+ },
+ {
+  "catalog_id": "paldo-namja-ramen-115g",
+  "brand": "Paldo",
+  "name": "Namja Ramen",
+  "flavour": "spicy",
+  "format": "packet",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-namja-flavour-ramen-instant-noodles-115g-5"
+ },
+ {
+  "catalog_id": "paldo-namja-ramyun-5-pack-115g",
+  "brand": "Paldo",
+  "name": "Namja Ramyun 5 pack",
+  "flavour": "spicy",
+  "format": "packet",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100736"
+ },
+ {
+  "catalog_id": "paldo-premium-gomtang",
+  "brand": "Paldo",
+  "name": "Premium Gomtang",
+  "flavour": "beef bone broth",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-premium-gomtang-noodle-4-packs"
+ },
+ {
+  "catalog_id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup-135g",
+  "brand": "Paldo",
+  "name": "Rabokki Stir Fried Noodle Hot & Spicy Soup",
+  "flavour": "spicy rabokki",
+  "format": "packet",
+  "net_weight_g": 135,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-rabokki-noodle-stir-fried-noodle-with-korean-hot-spicy-soup-4-135g"
+ },
+ {
+  "catalog_id": "paldo-seafood-king-cup-110g",
+  "brand": "Paldo",
+  "name": "Seafood King Cup",
+  "flavour": "seafood",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100552"
+ },
+ {
+  "catalog_id": "paldo-seolleongtang-cup-large-105g",
+  "brand": "Paldo",
+  "name": "Seolleongtang Cup (Large)",
+  "flavour": "beef bone broth",
+  "format": "cup",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436100293"
+ },
+ {
+  "catalog_id": "paldo-seolleongtang-ramyun-4-pack-125g",
+  "brand": "Paldo",
+  "name": "Seolleongtang Ramyun 4 pack",
+  "flavour": "beef bone broth",
+  "format": "packet",
+  "net_weight_g": 125,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436101252"
+ },
+ {
+  "catalog_id": "paldo-spicy-cold-ramen-130g",
+  "brand": "Paldo",
+  "name": "Spicy Cold Ramen",
+  "flavour": "spicy cold",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/paldo-spicy-cold-flavour-ramen-instant-noodles-130g-4"
+ }
+]

@@ -1,0 +1,702 @@
+[
+ {
+  "catalog_id": "mama-shrimp-creamy-tom-yum-instant-noodles-90g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2014/08/31/1471-shrimp-creamy-tom-yum/",
+  "nutrition_per_pack": {
+   "energy_kj": 1913,
+   "protein_g": 8.2,
+   "fat_g": 21.2,
+   "sat_fat_g": 9.8,
+   "carbs_g": 57.2,
+   "sugars_g": 5.0,
+   "sodium_mg": 2762
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0052066002054/shrimp-creamy-tom-yum-instant-noodle-mama",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Rating is Ramen Rater #1471 for the 90g Jumbo Pack. Nutrition is Open Food Facts per-100g dry values for the US 55g pack scaled to 90g; sodium from salt 7.8g/100g x393.4 (OFF sodium entry is wrong)."
+ },
+ {
+  "catalog_id": "mama-shrimp-tom-yum-noodles-60g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2012/11/30/re-review-MAMA-shrimp-flavour-tom-yum-oriental-style-instant-noodles/",
+  "nutrition_per_pack": {
+   "energy_kj": 1172,
+   "protein_g": 5,
+   "fat_g": 12,
+   "sat_fat_g": 6,
+   "carbs_g": 38,
+   "sugars_g": 3,
+   "sodium_mg": 1630
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8850987101083/oriental-style-instant-noodles-shrimp-flavour-mama",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review. Nutrition is the Open Food Facts per-serving (one 60g pack) label column; 280 kcal converted to kJ. OFF per-100g column is inconsistent, so per-pack column used."
+ },
+ {
+  "catalog_id": "mama-thai-hot-spicy-65g",
+  "taste_rating": 3.75,
+  "rating_source": "https://theramenrater.com/2016/05/08/re-review-mama-oriental-style-instant-noodles-hot-spicy-flavor",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2016 re-review of MAMA Hot & Spicy packet (pack size not stated). No per-pack nutrition found (Tesco gives prepared per-100g only)."
+ },
+ {
+  "catalog_id": "indomie-mi-goreng-10-pack-85g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2015/01/04/indomie-mi-goreng",
+  "nutrition_per_pack": {
+   "energy_kj": 1660,
+   "protein_g": 7.8,
+   "fat_g": 17.2,
+   "sat_fat_g": 8.3,
+   "carbs_g": 52.4,
+   "sugars_g": 6,
+   "sodium_mg": 777
+  },
+  "nutrition_source": "https://www.paknsave.co.nz/shop/product/5026741-ea-000",
+  "spice": 1,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 5.0 for Indomie Mi Goreng. Nutrition from NZ PAK'nSAVE listing of the 10x85g pack, per-serve column (one pack, listed as 175g prepared)."
+ },
+ {
+  "catalog_id": "maggi-2-minute-instant-noodles-chicken-flavour-72g",
+  "taste_rating": 3.25,
+  "rating_source": "https://www.theramenrater.com/2017/03/29/2396-maggi-2-minute-noodles-chicken",
+  "nutrition_per_pack": {
+   "energy_kj": 1250,
+   "protein_g": 7.2,
+   "fat_g": 11.4,
+   "sat_fat_g": 5.2,
+   "carbs_g": 40.6,
+   "sugars_g": null,
+   "sodium_mg": 935
+  },
+  "nutrition_source": "https://www.maggi.com.au/product/maggi-2-minute-noodles-chicken",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Rating is for the Fiji-market Maggi 2 Minute Chicken, not the AU pack. Nutrition from maggi.com.au per serve (one pack, prepared); sugars listed as <1g so left null."
+ },
+ {
+  "catalog_id": "paldo-bibimmen-spicy-cold-130g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/09/2234-paldo-bibim-men/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #2234 Paldo Bibim Men (packet). No nutrition found; ARC listing shows ingredients only (no meat listed, flavour source unknown)."
+ },
+ {
+  "catalog_id": "paldo-bibimmen-spicy-cold-noodles",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/09/2234-paldo-bibim-men/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #2234 Paldo Bibim Men. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-spicy-cold-ramen-130g",
+  "taste_rating": 4.5,
+  "rating_source": "https://www.theramenrater.com/2016/11/09/2234-paldo-bibim-men/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Assumed to be Paldo Bibim Men (130g spicy cold noodle); rating from Ramen Rater #2234. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-bulk-jjamppong-seafood-139g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/02/23/3429-paldo-bul-jjamppong-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Catalog name looks like Bul Jjamppong; Ramen Rater #3429 (Korean packet) gives 5.0. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-cheese-ramyun-115g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2021/10/25/3985-paldo-cheese-ramyun-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3985 Paldo Cheese Ramyun (South Korea). No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-cheese-ramyun-4-pack-111g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2021/10/25/3985-paldo-cheese-ramyun-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3985 Paldo Cheese Ramyun (South Korea). No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-dosirac-chicken-86g",
+  "taste_rating": 3.25,
+  "rating_source": "https://www.theramenrater.com/2011/02/18/303-paldo-dosirac-artificial-chicken-flavor-instant-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #303 (2011) Paldo Dosirac Artificial Chicken. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-dosirak-beef-cup-86g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2011/02/24/309-paldo-dosirac-beef-flavor-instant-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #309 (2011) Paldo Dosirac Beef. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-gompaghetti-korean-beef",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/05/28/4859-paldo-gompaghetti-korean-beef-flavored-noodles-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #4859, US-market pack. Dry creamy beef gomtang-style noodle. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-gomtang-noodles-102g",
+  "taste_rating": 4.75,
+  "rating_source": "https://www.theramenrater.com/2012/08/08/re-review-meet-the-manufacturer-paldo-gomtang-oriental-style-noodles-with-soup-base/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Paldo Gomtang packet. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-hot-spicy-120g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-hwa-ramyun-with-soy-peptide/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Hwa Ramyun packet. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-original-5-pack-120g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-hwa-ramyun-with-soy-peptide/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Hwa Ramyun packet. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-king-cup-110g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/11/04/re-review-paldo-hwa-king-cup-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Hwa King Cup. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-ilpum-jjajangmyeon-4-pack-200g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/02/13/2324-paldo-jjajangmyeon/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Ramen Rater #2324 Paldo Jjajangmyeon (2017) does not name Ilpum; match is inferred. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-jjajang-men-black-bean-noodles-200g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-jjajangmen-chajang-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Ramen Rater 2012 re-review of Paldo Jjajangmen Chajang packet; the 200g pack may be the newer Ilpum version. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-jjajangmen-black-bean",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-jjajangmen-chajang-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Paldo Jjajangmen Chajang packet. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-jjamppong-wangttukkeong-120g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2014/11/13/1523-paldo-jjamppong/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1523 Paldo Jjamppong Seafood King Bowl (Wangttukkeong = king bowl). No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-kimchi-wangttukkeong-110g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2012/08/11/re-review-meet-the-manufacturer-paldo-king-cup-kimchi-pot-stew-instant-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Paldo King Cup Kimchi Pot Stew. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-lobster-king-cup-116g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2012/11/07/re-review-paldo-lobster-taste-king-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater 2012 re-review of Paldo Lobster Taste King Noodle cup. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-instant-noodles-lobster-bowl-110g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2012/11/07/re-review-paldo-lobster-taste-king-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating from Ramen Rater review of Paldo Lobster King cup; assumed same bowl product. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-handmade-kimchi-ramen-115g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2019/12/23/3368-paldo-mr-kimchi-kimchi-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3368. Reviewer says it looks meat free but did not confirm. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/03/08/3442-paldo-mr-kimchi-stirfried-kimchi-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3442. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-stirfried-kimchi-ramen",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/03/08/3442-paldo-mr-kimchi-stirfried-kimchi-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3442. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-namja-ramen-115g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2021/10/07/3967-paldo-namja-mens-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3967 (2021). No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-namja-ramyun-5-pack-115g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2021/10/07/3967-paldo-namja-mens-ramen-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3967 (2021). No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-premium-gomtang",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2017/09/24/2561-paldo-premium-gomtang/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #2561. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup-135g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2015/05/24/1677-paldo-rabokki/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1677 Rabokki export version. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-seafood-king-cup-110g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2012/08/14/re-review-meet-the-manufacturer-paldo-seafood-noodle-soup/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is for the Paldo Seafood Noodle Soup packet, not the King Cup. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-seolleongtang-cup-large-105g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/08/15/828-meet-the-manufacturer-paldo-seolleongtangmyeon/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is for the Seolleongtangmyeon packet, not the cup. No nutrition found."
+ },
+ {
+  "catalog_id": "paldo-seolleongtang-ramyun-4-pack-125g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/08/15/828-meet-the-manufacturer-paldo-seolleongtangmyeon/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #828 Seolleongtangmyeon packet. No nutrition found."
+ }
+]

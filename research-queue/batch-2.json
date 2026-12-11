@@ -1,0 +1,412 @@
+[
+ {
+  "catalog_id": "nongshim-shin-light-non-fried-low-fat-ramen-97g",
+  "brand": "Nongshim",
+  "name": "Shin Light Non-Fried Low-Fat Ramen",
+  "flavour": "Shin Light",
+  "format": "packet",
+  "net_weight_g": 97,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/nongshim-shin-light-non-fried-low-fat-ramen-97g-x-4-packs-388g"
+ },
+ {
+  "catalog_id": "nongshim-shin-noodle-soup-big-bowl-114g",
+  "brand": "Nongshim",
+  "name": "Shin Noodle Soup Big Bowl",
+  "flavour": null,
+  "format": "bowl",
+  "net_weight_g": 114,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9768016"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-6-pack-68g-68g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun 6 pack (68g)",
+  "flavour": "spicy beef",
+  "format": "cup",
+  "net_weight_g": 68,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043048804"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-air-dried-4-pack-97g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Air-dried 4 pack",
+  "flavour": "spicy beef",
+  "format": "packet",
+  "net_weight_g": 97,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongsim-sinramyeon-geonmyeon-meolti-97g-4ip"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-big-bowl-114g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Big Bowl",
+  "flavour": "spicy beef",
+  "format": "bowl",
+  "net_weight_g": 114,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nogsim-sinramen"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-black-4-pack-130g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Black 4 pack",
+  "flavour": "beef bone broth spicy",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/50-off%F0%9F%94%A5-shin-ramyun-black-4packs-copy"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-black-big-bowl-101g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Black Big Bowl",
+  "flavour": "beef bone broth spicy",
+  "format": "bowl",
+  "net_weight_g": 101,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack-136g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Cheese Stir Fried 4 pack",
+  "flavour": "cheese stir fry",
+  "format": "packet",
+  "net_weight_g": 136,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043068765"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-chicken-4-pack-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Chicken 4 pack",
+  "flavour": "chicken",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043068840"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-chicken-cup-68g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Chicken Cup",
+  "flavour": "chicken",
+  "format": "cup",
+  "net_weight_g": 68,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongsim-sinramyeon-keop-68g-chikin-suchulhyeong-byeonhyeong"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-cup-6-pack-68g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Cup 6 pack",
+  "flavour": "spicy beef",
+  "format": "cup",
+  "net_weight_g": 68,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongsim-sinramyeonkeop-65g-6gaeip"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-cup-small-68g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Cup Small",
+  "flavour": "spicy beef",
+  "format": "cup",
+  "net_weight_g": 68,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0031146030996"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-jay-fai-stir-fry-tom-yum-130g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Jay Fai Stir Fry Tom Yum",
+  "flavour": "tom yum",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-jay-fai-stir-fry-tom-yum-4x130g"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-kimchi-stir-fried-4-pack-137g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Kimchi Stir Fried 4 pack",
+  "flavour": "kimchi stir fry",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EC%8B%A0-%EB%B3%B6%EC%9D%8C%EA%B9%80%EC%B9%98%EB%A9%B4"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-korean-spicy-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Korean Spicy",
+  "flavour": "Spicy Beef",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/nongshim-shin-ramyun-noodles-120g-pack-of-5-bags"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-light-97g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Light",
+  "flavour": "spicy light",
+  "format": "packet",
+  "net_weight_g": 97,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-light-97g-4"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-light-non-fried",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Light Non-Fried",
+  "flavour": "spicy beef",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/nongshim-shin-ramyun-light-non-fried-noodle-soup"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-mini-cup-2-pack-68g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Mini Cup 2-Pack",
+  "flavour": "Shin Spicy",
+  "format": "cup",
+  "net_weight_g": 68,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/nongshim-shin-ramyun-mini-cup-68g-x-2"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-noodle-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Noodle",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/3581293"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-noodles-4-pack-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Noodles 4 Pack",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "Korea",
+  "shop_url": "https://www.aldi.com.au/product/nong-shim-shin-ramyun-shin-ramyun-noodles-4-pack-480g-000000000000370635"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-red-5-pack-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Red 5 pack",
+  "flavour": "spicy beef",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043053181"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-rose-creamy-tomato-stir-fry-noodles-137g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Rose Creamy Tomato Stir-Fry Noodles",
+  "flavour": "Rose Creamy Tomato",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/nongshim-shin-ramyun-ros-creamy-tomato-stir-fry-noodles-548g-4-pack"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-spicy-creamy-toomba-137g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Spicy & Creamy Toomba",
+  "flavour": "spicy creamy",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-spicy-creamy-toomba-4x137g"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-spicy-chicken-120g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Spicy Chicken",
+  "flavour": "spicy chicken",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-noodle-soup-spicy-chicken-4-120g"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-stir-fry-tom-yum-4-pack-130g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Stir Fry Tom Yum 4 pack",
+  "flavour": "tom yum stir fry",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongshim-shinramyun-stir-fry-tomyum-flavour-130gx4pack"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-stir-fry-toomba-4-pack-137g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Stir Fry Toomba 4 pack",
+  "flavour": "toomba creamy spicy",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongshim-shin-ramyun-stir-fry-toomba-flavour-137gx4pack"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-tom-yum-4-pack-123g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Tom Yum 4 pack",
+  "flavour": "tom yum",
+  "format": "packet",
+  "net_weight_g": 123,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043014090"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-tom-yum-big-bowl-117g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Tom Yum Big Bowl",
+  "flavour": "tom yum",
+  "format": "bowl",
+  "net_weight_g": 117,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043070973"
+ },
+ {
+  "catalog_id": "nongshim-shin-ramyun-toomba-big-bowl-113g",
+  "brand": "Nongshim",
+  "name": "Shin Ramyun Toomba Big Bowl",
+  "flavour": "toomba creamy spicy",
+  "format": "bowl",
+  "net_weight_g": 113,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongsim-sinramyeon-tumba-keunsabal-113g"
+ },
+ {
+  "catalog_id": "nongshim-shin-red-ramyun-super-spicy",
+  "brand": "Nongshim",
+  "name": "Shin Red Ramyun Super Spicy",
+  "flavour": "super spicy",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-red-ramyun-super-spicy-5-packs"
+ },
+ {
+  "catalog_id": "nongshim-shin-toomba-stir-fry-137g",
+  "brand": "Nongshim",
+  "name": "Shin Toomba Stir Fry",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/9955137"
+ },
+ {
+  "catalog_id": "nongshim-shrimp-tang-big-bowl-115g",
+  "brand": "Nongshim",
+  "name": "Shrimp Tang Big Bowl",
+  "flavour": "seafood shrimp",
+  "format": "bowl",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nonsim-seafood-ramen"
+ },
+ {
+  "catalog_id": "nongshim-shrimp-tang-cup",
+  "brand": "Nongshim",
+  "name": "Shrimp Tang Cup",
+  "flavour": "seafood shrimp",
+  "format": "cup",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0031146017119"
+ },
+ {
+  "catalog_id": "nongshim-shrimp-tang-cup-6-pack-67g",
+  "brand": "Nongshim",
+  "name": "Shrimp Tang Cup 6 pack",
+  "flavour": "seafood shrimp",
+  "format": "cup",
+  "net_weight_g": 67,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/nongsim-seafood-ramen-86g"
+ },
+ {
+  "catalog_id": "nongshim-sichuan-chapagetti-5-pack-137g",
+  "brand": "Nongshim",
+  "name": "Sichuan Chapagetti 5 pack",
+  "flavour": "sichuan spicy black bean",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801043044073"
+ },
+ {
+  "catalog_id": "nongshim-soon-veggie-cup-noodle-soup-67g",
+  "brand": "Nongshim",
+  "name": "Soon Veggie Cup Noodle Soup",
+  "flavour": "vegetable",
+  "format": "cup",
+  "net_weight_g": 67,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nong-shim-soon-veggie-cup-gourmet-mild-67g"
+ },
+ {
+  "catalog_id": "nongshim-soon-veggie-ramyun-5-pack-112g",
+  "brand": "Nongshim",
+  "name": "Soon Veggie Ramyun 5 pack",
+  "flavour": "vegetable",
+  "format": "packet",
+  "net_weight_g": 112,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%88%9C%EB%9D%BC%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-5%EA%B0%9C%EC%9E%85-nongshim-soon-ramen-multi-pack-5-packs"
+ },
+ {
+  "catalog_id": "nongshim-spicy-creamy-toomba",
+  "brand": "Nongshim",
+  "name": "Spicy & Creamy Toomba",
+  "flavour": "toomba creamy spicy",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/nongshim-spicy-creamy-toomba"
+ },
+ {
+  "catalog_id": "nongshim-spicy-cheese-stir-fried-noodles-136g",
+  "brand": "Nongshim",
+  "name": "Spicy Cheese Stir-Fried Noodles",
+  "flavour": "Spicy Cheese",
+  "format": "packet",
+  "net_weight_g": 136,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/nongshim-spicy-cheese-stir-fried-noodles-4-pack-544g"
+ },
+ {
+  "catalog_id": "nongshim-spicy-chicken-shin-cup-noodle-soup-68g",
+  "brand": "Nongshim",
+  "name": "Spicy Chicken Shin Cup Noodle Soup",
+  "flavour": "spicy chicken",
+  "format": "cup",
+  "net_weight_g": 68,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/nongshim-spicy-chicken-shin-cup-noodle-soup-68g"
+ },
+ {
+  "catalog_id": "nongshim-stir-fried-neoguri-4-pack-137g",
+  "brand": "Nongshim",
+  "name": "Stir Fried Neoguri 4 pack",
+  "flavour": "stir fry seafood",
+  "format": "packet",
+  "net_weight_g": 137,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0031146039685"
+ }
+]

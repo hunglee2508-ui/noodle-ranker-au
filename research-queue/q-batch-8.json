@@ -1,0 +1,442 @@
+[
+ {
+  "catalog_id": "paldo-stir-fried-chicken-noodle",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2022/12/27/4349-paldo-stir-fried-noodle-with-spicy-soy-sauce-south-korea/",
+  "nutrition_per_pack": {
+   "energy_kj": 2092,
+   "protein_g": 10,
+   "fat_g": 13,
+   "sat_fat_g": 6,
+   "carbs_g": 84,
+   "sugars_g": 12,
+   "sodium_mg": 1280
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/stir-fried-chicken-noodle-with-spicy-soy-sauce-4055796",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #4349 (Stir-Fried Noodle w/ Spicy Soy Sauce, described as stir-fried chicken flavour) assumed same product. Nutrition per 130 g pack (500 kcal); AU pack weight not confirmed."
+ },
+ {
+  "catalog_id": "paldo-teum-sae-ramen-120g",
+  "taste_rating": 4.0,
+  "rating_source": "https://theramenrater.com/2019/10/13/3311-paldo-teumsae-ramen-9413-shu-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 11,
+   "fat_g": 15,
+   "sat_fat_g": 8,
+   "carbs_g": 78,
+   "sugars_g": 4,
+   "sodium_mg": 1780
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-teum-sae-spicy-ramen-noodles-5-ct-21-15-oz-bag/409747",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #3311 (South Korea, 9,413 SHU). Nutrition from US label per 4.23 oz (120 g) pack, 490 kcal."
+ },
+ {
+  "catalog_id": "paldo-teumsae-ramyun-5-pack-120g",
+  "taste_rating": 4.0,
+  "rating_source": "https://theramenrater.com/2019/10/13/3311-paldo-teumsae-ramen-9413-shu-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 11,
+   "fat_g": 15,
+   "sat_fat_g": 8,
+   "carbs_g": 78,
+   "sugars_g": 4,
+   "sodium_mg": 1780
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-teum-sae-spicy-ramen-noodles-5-ct-21-15-oz-bag/409747",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Same product as Teum-sae Ramen 120 g. Ramen Rater #3311; nutrition from US label per 120 g pack, 490 kcal."
+ },
+ {
+  "catalog_id": "paldo-teumsae-spicy-ramen-120g",
+  "taste_rating": 4.0,
+  "rating_source": "https://theramenrater.com/2019/10/13/3311-paldo-teumsae-ramen-9413-shu-south-korea",
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 11,
+   "fat_g": 15,
+   "sat_fat_g": 8,
+   "carbs_g": 78,
+   "sugars_g": 4,
+   "sodium_mg": 1780
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-teum-sae-spicy-ramen-noodles-5-ct-21-15-oz-bag/409747",
+  "spice": 4,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Same product as Teum-sae Ramen 120 g. Ramen Rater #3311; nutrition from US label per 120 g pack, 490 kcal."
+ },
+ {
+  "catalog_id": "paldo-volcano-carbonara-chicken-noodles-130g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2026/01/26/5436-paldo-volcano-carbonara-chicken-noodle-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2227,
+   "protein_g": 12.0,
+   "fat_g": 17.0,
+   "sat_fat_g": 8.2,
+   "carbs_g": 82.0,
+   "sugars_g": 9.0,
+   "sodium_mg": 1432
+  },
+  "nutrition_source": "https://www.kifli.hu/en-HU/123371-paldo-volcano-carbonara-chicken-instant-noodles-130-g",
+  "spice": 3,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #5436 (US packet; the bowl version #5457 got 4.25). Nutrition per 100 g (EU label) scaled x1.3 to 130 g; sodium from salt 2.8 g/100 g."
+ },
+ {
+  "catalog_id": "paldo-volcano-chicken-noodle",
+  "taste_rating": 4.0,
+  "rating_source": "https://fullcontactcooking.blogspot.com/2020/10/tasting-paldo-volcano-spicy-chicken.html",
+  "nutrition_per_pack": {
+   "energy_kj": 2176,
+   "protein_g": 10,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 88,
+   "sugars_g": 13,
+   "sodium_mg": 1260
+  },
+  "nutrition_source": "https://www.kroger.com/p/-/0064843610128",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "No Ramen Rater score; blog gave 8/10 taste (converted to 4.0). Nutrition from US label per 140 g pack (520 kcal); AU pack weight not given."
+ },
+ {
+  "catalog_id": "paldo-volcano-chicken-stir-fried-noodles-4-pack-140g",
+  "taste_rating": 4.0,
+  "rating_source": "https://fullcontactcooking.blogspot.com/2020/10/tasting-paldo-volcano-spicy-chicken.html",
+  "nutrition_per_pack": {
+   "energy_kj": 2176,
+   "protein_g": 10,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 88,
+   "sugars_g": 13,
+   "sodium_mg": 1260
+  },
+  "nutrition_source": "https://www.kroger.com/p/-/0064843610128",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Barcode matches the US Paldo Volcano Chicken Noodle. Blog score 8/10 converted to 4.0; nutrition per 140 g pack (520 kcal)."
+ },
+ {
+  "catalog_id": "paldo-volcano-spicy-chicken-noodle",
+  "taste_rating": 4.0,
+  "rating_source": "https://fullcontactcooking.blogspot.com/2020/10/tasting-paldo-volcano-spicy-chicken.html",
+  "nutrition_per_pack": {
+   "energy_kj": 2176,
+   "protein_g": 10,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 88,
+   "sugars_g": 13,
+   "sodium_mg": 1260
+  },
+  "nutrition_source": "https://www.kroger.com/p/-/0064843610128",
+  "spice": 4,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Assumed same as Paldo Volcano Chicken Noodle 140 g. Blog score 8/10 converted to 4.0; nutrition per 140 g pack (520 kcal)."
+ },
+ {
+  "catalog_id": "paldo-wangttukkeong-110g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1987,
+   "protein_g": 9,
+   "fat_g": 17,
+   "sat_fat_g": 9,
+   "carbs_g": 71,
+   "sugars_g": 4,
+   "sodium_mg": 1750
+  },
+  "nutrition_source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Paldo-Jumbo-Bowl-Noodle-110g-x-18/p/524049",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "No numeric review found. Nutrition from Costco Korea listing per 110 g bowl (475 kcal)."
+ },
+ {
+  "catalog_id": "samyang-chacharoni-black-bean-noodles-140g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2017/11/13/2614-samyang-foods-chacharoni/",
+  "nutrition_per_pack": {
+   "energy_kj": 2259,
+   "protein_g": 14,
+   "fat_g": 17,
+   "sat_fat_g": 7,
+   "carbs_g": 83,
+   "sugars_g": 8,
+   "sodium_mg": 1330
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/chacharoni-sweet-soy-bean-sauce-stir-fried-noodles-4591575",
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "high",
+  "notes": "Ramen Rater #2614 (reviewer says looks meat free, contains TVP). Nutrition per 140 g pack (540 kcal)."
+ },
+ {
+  "catalog_id": "samyang-ramen-mild-120g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2023/11/07/4646-samyang-foods-samyang-ramen-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 2170,
+   "protein_g": 11.0,
+   "fat_g": 16.0,
+   "sat_fat_g": 8.0,
+   "carbs_g": 79.9,
+   "sugars_g": 6.0,
+   "sodium_mg": 2040
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801073115118/samyang-ramen",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #4646 (US, the original 1963 variety, 4.23 oz pack; mildly spicy). Open Food Facts per 100 g scaled x1.2 to 120 g; sodium from listed 1.7 g/100 g."
+ },
+ {
+  "catalog_id": "mama-mince-pork-tom-yum-noodles-60g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2014/10/30/1513-MAMA/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Ramen Rater #1513 MAMA Tom Yum Pork Flavour pack; not confirmed as the minced pork version. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-moo-nam-tock-cup-60g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2014/09/08/1477-moo-nam-tok/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is for the Moo Nam Tok pack (#1477), not the cup. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-noodle-duck-palo-55g",
+  "taste_rating": 0.1,
+  "rating_source": "https://www.theramenrater.com/2010/09/06/MAMA-oriental-style-instant-noodles-artificial-pa-lo-duck-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #128 (2010), 0.1/5, broth called too salty. Old review; recipe may have changed. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-ok-dried-instant-noodles-carbonara-bacon-85g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1586,
+   "protein_g": 7.3,
+   "fat_g": 15.3,
+   "sat_fat_g": 7.6,
+   "carbs_g": 53.6,
+   "sugars_g": 2.4,
+   "sodium_mg": 869
+  },
+  "nutrition_source": "https://www.nikankitchen.com/en/Products/5461/mama-ok-carbonara-bacon-85g",
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "No numeric review found. Nutrition per 100 g (446 kcal, salt 2.6 g) scaled x0.85 to 85 g pack."
+ },
+ {
+  "catalog_id": "mama-ok-instant-noodles-mala-beef-85g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2024/02/05/4724-mama-oriental-kitchen-instant-noodles-mala-beef-flavour-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater #4724 (Thailand). No nutrition found."
+ },
+ {
+  "catalog_id": "mama-pork-tom-yum-noodle-box-60g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2014/10/30/1513-MAMA/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1513 MAMA Instant Noodles Tom Yum Pork Flavour pack. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-shrimp-tom-yum-box-95g-95g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2014/09/04/1474-MAMA-shrimp-tom-yum/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Ramen Rater #1474 is the 90 g Shrimp Tom Yum jumbo pack, not confirmed as this 95 g pack. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-shrimp-tom-yum-noodle-box-55g-55g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/12/13/5045-mama-oriental-style-instant-noodles-shrimp-flavor-tom-yum-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #5045 (Thailand pack); pack weight not stated in review. No nutrition found."
+ },
+ {
+  "catalog_id": "ottogi-bowl-jin-ramen-mild-110g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2025/10/08/5331-otoki-jin-ramen-mild-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #5331 (US); format inferred as bowl (lidded, microwavable); the cup #5639 got 3.75 and the pack #5409 is separate. Coles page blocked, no nutrition."
+ },
+ {
+  "catalog_id": "ottogi-jin-jjambbong-spicy-seafood-noodle-130g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/25/2391-ottogi-jin-jjambbong-spicy-seafood/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater #2391 (pack, #2 in its South Korea top ten). Coles page blocked, no nutrition."
+ },
+ {
+  "catalog_id": "ottogi-jin-jjamppong-4-pack-130g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/03/25/2391-ottogi-jin-jjambbong-spicy-seafood/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater #2391 (pack). No nutrition found."
+ }
+]

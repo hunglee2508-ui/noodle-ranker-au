@@ -1,0 +1,412 @@
+[
+ {
+  "catalog_id": "samyang-cheese-ramen-5-pack",
+  "brand": "Samyang",
+  "name": "Cheese Ramen 5 pack",
+  "flavour": "cheese",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073142510"
+ },
+ {
+  "catalog_id": "samyang-cheese-spicy-chicken-ramen-140g",
+  "brand": "Samyang",
+  "name": "Cheese Spicy Chicken Ramen",
+  "flavour": "Cheese Hot Chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/samyang-cheese-spicy-chicken-ramen-140g-x-5-packs"
+ },
+ {
+  "catalog_id": "samyang-kimchi-ramen-multi-pack-120g",
+  "brand": "Samyang",
+  "name": "Kimchi Ramen Multi-Pack",
+  "flavour": "kimchi",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-kimchi-ramen-multi-pack-5-x-120g"
+ },
+ {
+  "catalog_id": "samyang-potato-ramen-multi",
+  "brand": "Samyang",
+  "name": "Potato Ramen Multi",
+  "flavour": "potato",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-potato-ramen-multi-pack-5-120g"
+ },
+ {
+  "catalog_id": "samyang-ramen-120g",
+  "brand": "Samyang",
+  "name": "Ramen",
+  "flavour": "original",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/samyang-ramen-5-120g"
+ },
+ {
+  "catalog_id": "samyang-ramen-5-pack",
+  "brand": "Samyang",
+  "name": "Ramen 5 pack",
+  "flavour": "original beef",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/samyang-ramen"
+ },
+ {
+  "catalog_id": "samyang-ramen-big-bowl-115g",
+  "brand": "Samyang",
+  "name": "Ramen Big Bowl",
+  "flavour": "original beef",
+  "format": "bowl",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801073112278"
+ },
+ {
+  "catalog_id": "samyang-super-spicy-hot-chicken-ramen-140g",
+  "brand": "Samyang",
+  "name": "Super Spicy Hot Chicken Ramen",
+  "flavour": "Hot Chicken",
+  "format": "packet",
+  "net_weight_g": 140,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/samyang-super-spicy-hot-chicken-ramen-140g-x-5-packs"
+ },
+ {
+  "catalog_id": "mama-chicken-noodles-5-pack-90g",
+  "brand": "Mama",
+  "name": "Chicken Noodles 5 pack",
+  "flavour": "chicken",
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987151422"
+ },
+ {
+  "catalog_id": "mama-coriander-instant-rice-noodles-cup-60g",
+  "brand": "Mama",
+  "name": "Coriander Instant Rice Noodles Cup",
+  "flavour": "Coriander",
+  "format": "cup",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-coriander-instant-rice-noodles-cup-60g"
+ },
+ {
+  "catalog_id": "mama-cup-noodles-beef-70g",
+  "brand": "Mama",
+  "name": "Cup Noodles Beef",
+  "flavour": "beef",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987123429"
+ },
+ {
+  "catalog_id": "mama-cup-noodles-chicken-70g",
+  "brand": "Mama",
+  "name": "Cup Noodles Chicken",
+  "flavour": "chicken",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987123412"
+ },
+ {
+  "catalog_id": "mama-cup-noodles-creamy-tom-yum-shrimp-70g",
+  "brand": "Mama",
+  "name": "Cup Noodles Creamy Tom Yum Shrimp",
+  "flavour": "creamy tom yum shrimp",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987146084"
+ },
+ {
+  "catalog_id": "mama-cup-noodles-pork-70g",
+  "brand": "Mama",
+  "name": "Cup Noodles Pork",
+  "flavour": "pork",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987123399"
+ },
+ {
+  "catalog_id": "mama-cup-noodles-seafood-70g",
+  "brand": "Mama",
+  "name": "Cup Noodles Seafood",
+  "flavour": "seafood",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987123405"
+ },
+ {
+  "catalog_id": "mama-cup-noodles-tom-yum-goong-70g",
+  "brand": "Mama",
+  "name": "Cup Noodles Tom Yum Goong",
+  "flavour": "tom yum goong",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8851876001439"
+ },
+ {
+  "catalog_id": "mama-instant-bowl-rice-noodles-beef-65g",
+  "brand": "Mama",
+  "name": "Instant Bowl Rice Noodles Beef",
+  "flavour": "beef",
+  "format": "bowl",
+  "net_weight_g": 65,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-instant-bowl-rice-noodles-with-artificial-beef-flavour-65g"
+ },
+ {
+  "catalog_id": "mama-instant-bowl-rice-noodles-tom-yum-goong-70g",
+  "brand": "Mama",
+  "name": "Instant Bowl Rice Noodles Tom Yum Goong",
+  "flavour": "tom yum shrimp",
+  "format": "bowl",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-instant-bowl-rice-noodles-soup-spicy-shrimp-flavour-tom-yum-gong-70g"
+ },
+ {
+  "catalog_id": "mama-instant-clear-chicken-soup-noodles-cup-65g",
+  "brand": "Mama",
+  "name": "Instant Clear Chicken Soup Noodles Cup",
+  "flavour": "Clear Chicken Soup",
+  "format": "cup",
+  "net_weight_g": 65,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-instant-clear-chicken-soup-noodles-cup-65g"
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-chicken-70g",
+  "brand": "Mama",
+  "name": "Instant Cup Noodles Chicken",
+  "flavour": "chicken",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-chicken-flavour-70g"
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-pork-70g",
+  "brand": "Mama",
+  "name": "Instant Cup Noodles Pork",
+  "flavour": "pork",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-pork-flavour-70g"
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-seafood-70g",
+  "brand": "Mama",
+  "name": "Instant Cup Noodles Seafood",
+  "flavour": "seafood",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-seafood-flavour-70g"
+ },
+ {
+  "catalog_id": "mama-instant-cup-noodles-shrimp-tom-yum-70g",
+  "brand": "Mama",
+  "name": "Instant Cup Noodles Shrimp Tom Yum",
+  "flavour": "tom yum shrimp",
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-instant-cup-noodles-shrimp-tom-yum-flavour-70g"
+ },
+ {
+  "catalog_id": "mama-instant-rice-vermicelli-clear-soup-55g",
+  "brand": "Mama",
+  "name": "Instant Rice Vermicelli Clear Soup",
+  "flavour": "Clear Soup",
+  "format": "cup",
+  "net_weight_g": 55,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g"
+ },
+ {
+  "catalog_id": "mama-minced-pork-noodles-60g",
+  "brand": "Mama",
+  "name": "Minced Pork Noodles",
+  "flavour": "minced pork",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-minced-pork-noodles-90g"
+ },
+ {
+  "catalog_id": "mama-noodles-bowl-pho-bo-beef-65g",
+  "brand": "Mama",
+  "name": "Noodles Bowl Pho Bo Beef",
+  "flavour": null,
+  "format": "bowl",
+  "net_weight_g": 65,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/4755141"
+ },
+ {
+  "catalog_id": "mama-noodles-chicken-90g",
+  "brand": "Mama",
+  "name": "Noodles Chicken",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/6475587"
+ },
+ {
+  "catalog_id": "mama-noodles-cup-shrimp-tom-yum-70g",
+  "brand": "Mama",
+  "name": "Noodles Cup Shrimp Tom Yum",
+  "flavour": null,
+  "format": "cup",
+  "net_weight_g": 70,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/5049856"
+ },
+ {
+  "catalog_id": "mama-noodles-pork-90g",
+  "brand": "Mama",
+  "name": "Noodles Pork",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/6475601"
+ },
+ {
+  "catalog_id": "mama-noodles-shrimp-tom-yum-90g",
+  "brand": "Mama",
+  "name": "Noodles Shrimp Tom Yum",
+  "flavour": null,
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/6475598"
+ },
+ {
+  "catalog_id": "mama-oriental-style-artificial-pork-60g",
+  "brand": "Mama",
+  "name": "Oriental Style Artificial Pork",
+  "flavour": "pork",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-brand-oriental-style-instant-noodles-artificial-pork-flavour-60g"
+ },
+ {
+  "catalog_id": "mama-oriental-style-duck-60g",
+  "brand": "Mama",
+  "name": "Oriental Style Duck",
+  "flavour": "duck",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-oriental-style-instant-noodles-duck-flavour-60g"
+ },
+ {
+  "catalog_id": "mama-oriental-style-pa-lo-duck-55g",
+  "brand": "Mama",
+  "name": "Oriental Style Pa-lo Duck",
+  "flavour": "pa-lo duck",
+  "format": "packet",
+  "net_weight_g": 55,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-oriental-style-instant-noodles-pa-lo-duck-flavour-55g"
+ },
+ {
+  "catalog_id": "mama-pho-bo-rice-noodle-cup-65g",
+  "brand": "Mama",
+  "name": "Pho Bo Rice Noodle Cup",
+  "flavour": "Pho Bo (Beef)",
+  "format": "cup",
+  "net_weight_g": 65,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-pho-bo-rice-noodles-with-artificial-beef-flavour-65g"
+ },
+ {
+  "catalog_id": "mama-pork-flavour-instant-noodles-90g",
+  "brand": "Mama",
+  "name": "Pork Flavour Instant Noodles",
+  "flavour": "Pork",
+  "format": "packet",
+  "net_weight_g": 90,
+  "origin": "Thailand",
+  "shop_url": "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs"
+ },
+ {
+  "catalog_id": "mama-pork-noodles-60g",
+  "brand": "Mama",
+  "name": "Pork Noodles",
+  "flavour": "pork",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-pork-flavour-noodles-60g"
+ },
+ {
+  "catalog_id": "mama-pork-noodles-5-pack",
+  "brand": "Mama",
+  "name": "Pork Noodles 5 pack",
+  "flavour": "pork",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987149320"
+ },
+ {
+  "catalog_id": "mama-ramen-duck-60g",
+  "brand": "Mama",
+  "name": "Ramen Duck",
+  "flavour": "duck",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-ramen-duck-flavour-60g"
+ },
+ {
+  "catalog_id": "mama-rice-noodles-beef-65g",
+  "brand": "Mama",
+  "name": "Rice Noodles Beef",
+  "flavour": "beef",
+  "format": "bowl",
+  "net_weight_g": 65,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8851876001309"
+ },
+ {
+  "catalog_id": "mama-rice-noodles-chicken-65g",
+  "brand": "Mama",
+  "name": "Rice Noodles Chicken",
+  "flavour": "chicken",
+  "format": "bowl",
+  "net_weight_g": 65,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8851876001316"
+ },
+ {
+  "catalog_id": "mama-rice-vermicelli-clear-soup-55g",
+  "brand": "Mama",
+  "name": "Rice Vermicelli Clear Soup",
+  "flavour": "clear soup",
+  "format": "packet",
+  "net_weight_g": 55,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-rice-vermicelli-clear-soup-55g"
+ }
+]
