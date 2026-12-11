@@ -5,6 +5,7 @@ import { hapticsOn, setHaptics } from '../haptics';
 import type { Look } from '../App';
 import { enableTilt, stopTilt, tiltPref, tiltNeedsPermission } from '../gestures';
 import { useCity } from '../city';
+import { SwipeRow, removeSaved, removeFromList } from './Swipe';
 
 function SoundToggle() {
   const [on, setOn] = useState(soundsOn);
@@ -52,14 +53,17 @@ import { StreakCard } from './Streak';
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 
-function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (p: Pick) => void }) {
-  return (
-    <li className="me-row" onClick={() => onOpen(p)}>
+function Row({ p, right, onOpen, onRemove }: { p: Pick; right?: React.ReactNode; onOpen: (p: Pick) => void; onRemove?: () => void }) {
+  const inner = (
+    <>
       <Thumb src={p.image} brand={p.brand} name={p.name} className="me-thumb" />
       <div className="me-name"><small>{p.brand}</small><b>{p.name}</b></div>
       <div className="me-right">{right}</div>
-    </li>
+    </>
   );
+  // Saved and shopping list rows: swipe left to remove (the × button does the same).
+  if (onRemove) return <SwipeRow className="me-row" onClick={() => onOpen(p)} onRemove={onRemove}>{inner}</SwipeRow>;
+  return <li className="me-row" onClick={() => onOpen(p)}>{inner}</li>;
 }
 
 // Big chains are everywhere; the grocers with tracked prices are all in Sydney, so outside Sydney they go last and say so.
@@ -215,8 +219,9 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
         {favs.length ? (
           <ul className="me-list">
             {favs.map((p) => (
-              <Row key={p.key} p={p} onOpen={openPick}
-                right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('Deal')}</i>}</>} />
+              <Row key={p.key} p={p} onOpen={openPick} onRemove={() => removeSaved(me, p.key)}
+                right={<><span className="me-price">{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('Deal')}</i>}</span>
+                  <button className="x sm" aria-label={t('Remove from saved')} onClick={(e) => { e.stopPropagation(); removeSaved(me, p.key); }}>×</button></>} />
             ))}
           </ul>
         ) : <EmptyState mood="happy" text={t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")} action={t('Find noodles')} onAction={onBrowse} />}
@@ -228,8 +233,8 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
           <>
             <ul className="me-list">
               {plan.items.map((it) => (
-                <Row key={it.key} p={it.pick!} onOpen={openPick}
-                  right={<button className="x" aria-label={t('Remove')} onClick={(e) => { e.stopPropagation(); me.toggleList(it.key); }}>×</button>} />
+                <Row key={it.key} p={it.pick!} onOpen={openPick} onRemove={() => removeFromList(me, it.key)}
+                  right={<button className="x" aria-label={t('Remove')} onClick={(e) => { e.stopPropagation(); removeFromList(me, it.key); }}>×</button>} />
               ))}
             </ul>
             {plan.best && (

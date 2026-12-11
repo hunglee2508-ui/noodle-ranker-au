@@ -7,11 +7,12 @@ import { LangProvider, useLang, loadLang, startLang } from './i18n';
 /** Remount the app when the language changes so every label updates. */
 function Root() { const { lang } = useLang(); return <App key={lang} />; }
 import './styles.css';
-import { installSheetSwipe, autoTilt, installPeek } from './gestures';
+import { installSheetSwipe, installSheetClose, autoTilt, installPeek } from './gestures';
 import { startIosHaptics } from './iosHaptics';
 import { installTapHaptics } from './haptics';
 
 installSheetSwipe();
+installSheetClose();
 installPeek();
 autoTilt();
 installTapHaptics();

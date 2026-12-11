@@ -7,7 +7,7 @@ import type { ScoredNoodle } from '../types';
 import { weekId, weekOptions } from '../week';
 import { AccountForm } from './Account';
 import { claimPop } from '../popslot';
-import { Thumb, ScoreBadge } from './ui';
+import { Thumb, ScoreBadge, SkeletonCards } from './ui';
 import photos from '../data/photos.json';
 
 const photoOf = photos as Record<string, string>;
@@ -62,6 +62,7 @@ export function BowlGallery({ k }: { k: string }) {
         <button className="chip xs" onClick={() => setAdding((a) => !a)}>📸 {t('Add yours')}</button>
       </div>
       {adding && (me.user ? <BowlUpload k={k} onDone={() => { setAdding(false); load(); }} /> : <AccountForm reason={t('Sign in to share a photo of your bowl.')} />)}
+      {!bowls && <SkeletonCards n={3} kind="tile" label={t('Loading bowls')} />}
       {bowls && bowls.length > 0 && (
         <div className="bowl-rail">
           {bowls.map((b) => (

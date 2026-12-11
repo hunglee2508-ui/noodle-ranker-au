@@ -20,6 +20,10 @@ interface MeApi extends MeData {
   toggleFav: (k: string) => void;
   inList: (k: string) => boolean;
   toggleList: (k: string) => void;
+  /** Put a removed saved noodle back where it was (Undo). */
+  restoreFav: (k: string, index: number) => void;
+  /** Put a removed list item back where it was, with its count and tick (Undo). */
+  restoreListItem: (k: string, index: number, qty: number | undefined, got: boolean) => void;
   clearList: () => void;
   setQty: (k: string, n: number) => void;
   toggleGot: (k: string) => void;
@@ -171,6 +175,18 @@ export function MeProvider({ children }: { children: ReactNode }) {
     inList: (k) => data.list.includes(k),
     toggleList: (k) => update((d) => ({ ...d, list: d.list.includes(k) ? d.list.filter((x) => x !== k) : [...d.list, k] })),
     clearList: () => update((d) => ({ ...d, list: [], qty: {}, got: [] })),
+    restoreFav: (k, i) => update((d) => {
+      if (d.favs.includes(k)) return d;
+      const favs = [...d.favs]; favs.splice(Math.max(0, Math.min(i, favs.length)), 0, k);
+      return { ...d, favs };
+    }),
+    restoreListItem: (k, i, q, got) => update((d) => {
+      if (d.list.includes(k)) return d;
+      const list = [...d.list]; list.splice(Math.max(0, Math.min(i, list.length)), 0, k);
+      const qty = { ...(d.qty ?? {}) }; if (q && q > 1) qty[k] = q;
+      const g = (d.got ?? []).filter((x) => x !== k);
+      return { ...d, list, qty, got: got ? [...g, k] : g };
+    }),
     setQty: (k, n) => update((d) => {
       if (n <= 0) { const { [k]: _gone, ...rest } = d.qty ?? {}; void _gone; return { ...d, list: d.list.filter((x) => x !== k), qty: rest, got: (d.got ?? []).filter((x) => x !== k) }; }
       return { ...d, list: d.list.includes(k) ? d.list : [...d.list, k], qty: { ...(d.qty ?? {}), [k]: Math.min(99, n) } };

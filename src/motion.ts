@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { haptic } from './haptics';
 
 export const reduceMotion = typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -81,16 +82,19 @@ export function usePullToRefresh(onRefresh: () => Promise<unknown>) {
   cb.current = onRefresh;
   const busyRef = useRef(false);
   useEffect(() => {
-    let startY: number | null = null, dist = 0;
+    let startY: number | null = null, dist = 0, wasFull = false;
     const down = (e: TouchEvent) => {
       if (window.scrollY > 0 || busyRef.current || document.querySelector('.sheet-backdrop')) { startY = null; return; }
-      startY = e.touches[0].clientY; dist = 0;
+      startY = e.touches[0].clientY; dist = 0; wasFull = false;
     };
     const move = (e: TouchEvent) => {
       if (startY == null) return;
       dist = Math.max(0, e.touches[0].clientY - startY);
       if (window.scrollY > 0) { startY = null; setPull(0); return; }
       setPull(Math.min(110, dist * 0.5));
+      // A light tick the moment the bowl is full.
+      const full = dist * 0.5 >= 70;
+      if (full !== wasFull) { wasFull = full; if (full) haptic(8); }
     };
     const up = async () => {
       if (startY == null) return;

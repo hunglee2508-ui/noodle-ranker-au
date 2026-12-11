@@ -4,6 +4,7 @@ import { haptic } from './haptics';
 import { lazy, startTransition, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Progressive } from './components/Progressive';
 import { flushSync } from 'react-dom';
+import { UndoToast } from './components/Swipe';
 import { useReveal, usePullToRefresh } from './motion';
 import PullIndicator from './components/PullIndicator';
 import UpdateBanner from './components/UpdateBanner';
@@ -19,7 +20,7 @@ import raw from './data/noodles.json';
 import type { Noodle, ScoredNoodle, Weights } from './types';
 import { scoreAll } from './scoring';
 import NoodleCard from './components/NoodleCard';
-import { HEAT_LABELS, RollingHint } from './components/ui';
+import { HEAT_LABELS, RollingHint, SkeletonCards } from './components/ui';
 import DetailSheet from './components/DetailSheet';
 const ScatterView = lazy(() => import('./components/ScatterView'));
 const ShopsView = lazy(() => import('./components/ShopsView'));
@@ -195,6 +196,16 @@ export default function App() {
     haptic(8);
     if (v === view && (!s || s === sub)) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
     setNavView(v);
+    // Cross-fade between tabs where the browser can (Chrome, Safari 18+): the old screen fades out
+    // as the new one fades in. Elsewhere the new screen just fades and slides in (.view-in).
+    const vt = (document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void> } }).startViewTransition;
+    if (vt && v !== view && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const root = document.documentElement;
+      root.dataset.vt = '';
+      const tr = vt.call(document, () => { flushSync(() => { setView(v); if (s) setSub(s); }); window.scrollTo({ top: 0 }); });
+      tr.finished.finally(() => { delete root.dataset.vt; });
+      return;
+    }
     startTransition(() => { setView(v); if (s) setSub(s); });
     window.scrollTo({ top: 0 });
   };
@@ -266,7 +277,12 @@ export default function App() {
     const vt = (document as unknown as { startViewTransition?: (cb: () => void) => unknown }).startViewTransition;
     if (!vt || !src || matchMedia('(prefers-reduced-motion: reduce)').matches) { setSelected(n); return; }
     src.style.viewTransitionName = 'np';
-    vt.call(document, () => { flushSync(() => setSelected(n)); src.style.viewTransitionName = ''; });
+    // The page slides up as its own layer while the photo flies in (CSS: np-sheet).
+    const root = document.documentElement;
+    root.dataset.vtOpen = '';
+    const tr = vt.call(document, () => { flushSync(() => setSelected(n)); src.style.viewTransitionName = ''; }) as { finished?: Promise<void> } | undefined;
+    if (tr?.finished) tr.finished.finally(() => { delete root.dataset.vtOpen; });
+    else delete root.dataset.vtOpen;
   };
   // Same function every render, so the memoised list rows don't redraw.
   const openRankedRef = useRef(openRanked);
@@ -379,7 +395,7 @@ export default function App() {
       <OfflineNote />
       <PullIndicator {...pull} />
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
-        <Suspense fallback={<div className="loading" aria-label={t('Loading')}><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
+        <Suspense fallback={<div className="pad"><SkeletonCards n={5} /></div>}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} deals={deals} onSeeDeals={() => { go('noodles'); setSub('ranked'); setSpecialsOnly(true); }} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}
             onScan={() => { setScanKey((k) => k + 1); setScanning(true); }} onSeeAll={() => { go('noodles'); setSub('ranked'); }}
@@ -451,7 +467,7 @@ export default function App() {
             {sub === 'all' && <CatalogView onOpenRanked={openRanked} />}
             {sub === 'best' && <BestOfView data={shown} onPick={setSelected} />}
             {sub === 'chart' && <ScatterView data={shown} onPick={setSelected} />}
-            {sub === 'shops' && <Suspense fallback={<p className="empty">{t('Loading map…')}</p>}><ShopsView /></Suspense>}
+            {sub === 'shops' && <Suspense fallback={<div className="pad"><SkeletonCards n={1} kind="block" label={t('Loading map…')} /><SkeletonCards n={3} /></div>}><ShopsView /></Suspense>}
           </>
         )}
               </Suspense>
@@ -476,6 +492,7 @@ export default function App() {
       {!arrivedByLink && <Welcome />}
       <CompareTray scored={scored} onOpenRanked={openRanked} />
       <CartBar scored={scored} onOpenRanked={openRanked} />
+      <UndoToast />
       <Peek scored={scored} onOpenRanked={openRanked} onOpenPick={setScanPick} />
       <BadgeCelebration scored={scored} />
       <DealAlerts specialIds={specialIds} updated={specials?.updated ?? null} />

@@ -1423,10 +1423,10 @@ body:has(.cart-bar) .float-timer { bottom: calc(150px + env(safe-area-inset-bott
 .cart-group h4 { display: flex; justify-content: space-between; margin: 14px 0 6px; }
 .cart-group h4 small { color: var(--muted); }
 .cart-items { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-.cart-items li { display: grid; grid-template-columns: 30px 1fr auto; gap: 8px; align-items: center; background: var(--card); border-radius: 14px; padding: 6px 8px; }
-.cart-items li.got .cart-main { opacity: .45; text-decoration: line-through; }
+.cart-items .cart-row { display: grid; grid-template-columns: 30px 1fr auto; gap: 8px; align-items: center; background: var(--card); border-radius: 14px; padding: 6px 8px; }
+.cart-items .cart-row.got .cart-main { opacity: .45; text-decoration: line-through; }
 .cart-tick { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--ink); background: transparent; color: var(--bg); font-weight: 900; cursor: pointer; }
-.cart-items li.got .cart-tick { background: #2e8b2e; border-color: #2e8b2e; color: #fff; }
+.cart-items .cart-row.got .cart-tick { background: #2e8b2e; border-color: #2e8b2e; color: #fff; }
 .cart-main { display: grid; grid-template-columns: 48px 1fr; gap: 8px; align-items: center; text-align: left; background: none; border: 0; color: var(--ink); padding: 0; cursor: pointer; min-width: 0; }
 .cart-main span { display: grid; gap: 1px; min-width: 0; }
 .cart-main b { font-size: 14px; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
@@ -1499,7 +1499,7 @@ html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', s
 .thumb.packet.alt-thumb .pk-name, .thumb.packet.vote-img .pk-name, .thumb.packet.ct-thumb .pk-name, .thumb.packet.alt-thumb .pk-bowl, .thumb.packet.ct-thumb .pk-bowl { display: none; }
 .fc-thumb.packet .pk-name, .row-thumb.packet .pk-name { display: none; }
 /* Dark mode: rows inside sheets need their own surface */
-html[data-dark] .sheet .wtb li, html[data-dark] .sheet .cart-items li, html[data-dark] .sheet .dle-guesses li:not(.right), html[data-dark] .sheet .tonight button,
+html[data-dark] .sheet .wtb li, html[data-dark] .sheet .cart-items .cart-row, html[data-dark] .sheet .dle-guesses li:not(.right), html[data-dark] .sheet .tonight button,
 html[data-dark] .sheet .hl-card, html[data-dark] .sheet .face-card, html[data-dark] .sheet .notd-card, html[data-dark] .sheet .dle-clues li, html[data-dark] .sheet .facts-mini span, html[data-dark] .sheet .dle-result:not(.won) {
   background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.14);
 }
@@ -2204,3 +2204,117 @@ html[data-dark] .gi-pack-band, html[data-dark] .gi-stick-band { fill: #E8684A; }
 @media (max-width: 359px) { .mini-bar .streak-chip { display: none; } }
 /* Hide the sliver of the next or previous card in the side gutters, so every card you see is whole */
 .home .today-rail.fit, .home .fy-rail.fit { clip-path: inset(0 16px 0 16px); }
+
+/* ================= Motion pass (Dec 2026) ================= */
+/* Sheets slide up from the bottom like iOS, and slide back down when closed. */
+.sheet { animation: sheet-up .42s cubic-bezier(.32,.72,0,1); }
+@keyframes sheet-up { from { transform: translateY(100%); } }
+.sheet-backdrop.closing { animation: fade-out .22s ease forwards; pointer-events: none; }
+.sheet-backdrop.closing > .sheet { animation: sheet-down .22s cubic-bezier(.4,0,1,1) forwards; }
+@keyframes fade-out { to { background-color: transparent; } }
+@keyframes sheet-down { to { transform: translateY(100%); } }
+/* Noodle page opened from a card: the photo flies in while the page slides up as its own layer. */
+html[data-vt-open] .detail-sheet { animation: none; view-transition-name: np-sheet; }
+::view-transition-new(np-sheet) { animation: vt-sheet-up .42s cubic-bezier(.32,.72,0,1) both; }
+::view-transition-group(np-sheet) { animation-duration: .42s; }
+::view-transition-group(np) { animation-duration: .38s; animation-timing-function: cubic-bezier(.32,.72,0,1); }
+@keyframes vt-sheet-up { from { transform: translateY(100%); } }
+/* Tabs cross-fade (browsers with View Transitions); the new tab's own slide-in is off meanwhile. */
+html[data-vt] .view-in { animation: none; }
+::view-transition-old(root) { animation: vt-fade-out .16s ease both; }
+::view-transition-new(root) { animation: vt-fade-in .22s ease both; }
+@keyframes vt-fade-out { to { opacity: 0; } }
+@keyframes vt-fade-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .sheet-backdrop.closing, .sheet-backdrop.closing > .sheet { animation: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+/* Score on a noodle page: ring counts up, then the word pops in and the ring gives a little bounce. */
+.sbadge.counting:not(.landed) small { opacity: 0; }
+.sbadge.landed small { animation: word-pop .42s cubic-bezier(.3,1.7,.5,1) both; }
+.sbadge.lg.ring.landed { animation: ring-bump .38s cubic-bezier(.3,1.6,.5,1); }
+@keyframes word-pop { from { opacity: 0; transform: scale(.3) translateY(4px); } }
+@keyframes ring-bump { 45% { transform: scale(1.08); } }
+
+/* Win moment: bowl pops up and broth splashes out */
+.splash { position: fixed; inset: 0; z-index: 96; pointer-events: none; display: grid; place-items: center; }
+.splash-bowl { position: relative; width: 96px; height: 84px; animation: splash-bowl .9s cubic-bezier(.3,1.6,.5,1) both; }
+.splash.big .splash-bowl { width: 128px; height: 112px; animation-duration: 1.5s; }
+.splash-bowl svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(3px 3px 0 #4A2C1A); }
+.sb-broth { fill: #F2B33D; }
+.sb-noodles { fill: none; stroke: #FFE9B0; stroke-width: 3; stroke-linecap: round; }
+.sb-rim { fill: none; stroke: #4A2C1A; stroke-width: 3.5; stroke-linejoin: round; }
+.splash-bowl i { position: absolute; left: 50%; top: 42%; width: 11px; height: 11px; margin: -5px; border-radius: 50%; border: 1.5px solid #4A2C1A;
+  transform: rotate(var(--a)) translateX(0) scale(.4); opacity: 0; animation: splash-drop .7s cubic-bezier(.15,.8,.3,1) .08s forwards; }
+@keyframes splash-bowl { 0% { transform: scale(.2) translateY(30px); opacity: 0; } 18% { transform: scale(1.12); opacity: 1; } 30% { transform: none; } 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-14px) scale(.9); } }
+@keyframes splash-drop { 0% { opacity: 1; } 100% { transform: rotate(var(--a)) translateX(var(--d)) scale(1); opacity: 0; } }
+html[data-dark] .sb-rim { stroke: #FBF6EE; }
+html[data-dark] .splash-bowl svg { filter: drop-shadow(3px 3px 0 #C8401E); }
+@media (prefers-reduced-motion: reduce) { .splash { display: none; } }
+
+/* Pull to refresh: a pill with a bowl that fills with broth, floating over the page */
+.ptr { position: fixed; left: 50%; top: calc(env(safe-area-inset-top) + 4px); z-index: 45; height: auto; padding: 6px 14px 6px 8px;
+  display: flex; align-items: center; gap: 6px; border-radius: 99px; background: var(--card); border: 2px solid #4A2C1A; box-shadow: 3px 3px 0 #4A2C1A; pointer-events: none; overflow: visible; }
+.ptr .ptr-bowl { width: 34px; height: 31px; font-size: 0; animation: none; }
+.ptr-broth { fill: #F2B33D; transition: y .08s linear; }
+.ptr.ready .ptr-broth { fill: #E8A23A; }
+.ptr-rim { fill: none; stroke: #4A2C1A; stroke-width: 3; stroke-linejoin: round; }
+.ptr-noodles { fill: none; stroke: #FFE9B0; stroke-width: 2.5; stroke-linecap: round; }
+.ptr-sticks { stroke: #C8401E; stroke-width: 2.5; stroke-linecap: round; transition: opacity .15s; }
+.ptr-steam path { fill: none; stroke: #9C8670; stroke-width: 2; stroke-linecap: round; animation: ptr-steam 1s ease-in-out infinite; }
+.ptr-steam path:nth-child(2) { animation-delay: .25s; } .ptr-steam path:nth-child(3) { animation-delay: .5s; }
+.ptr.ready:not(.busy) .ptr-bowl { animation: ptr-ready .3s cubic-bezier(.3,1.7,.5,1); }
+.ptr.busy .ptr-bowl { animation: steam-bob .9s ease-in-out infinite; }
+.ptr small { font-size: 14px; font-weight: 800; color: #4A2C1A; white-space: nowrap; }
+@keyframes ptr-steam { 0% { opacity: 0; transform: translateY(3px); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(-4px); } }
+@keyframes ptr-ready { 50% { transform: scale(1.18); } }
+html[data-dark] .ptr { background: #2A201B; border-color: #F2B33D; box-shadow: 3px 3px 0 #C8401E; }
+html[data-dark] .ptr small { color: #FBF6EE; }
+html[data-dark] .ptr-rim { stroke: #FBF6EE; }
+@media (prefers-reduced-motion: reduce) { .ptr .ptr-bowl, .ptr-steam path { animation: none !important; } }
+
+/* Loading cards */
+.skel-list { display: grid; gap: 10px; margin: 8px 0; }
+.skel-list.tile { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+.skel-card { display: grid; grid-template-columns: 52px 1fr; gap: 10px; align-items: center; padding: 10px; border-radius: 16px; background: var(--card); border: 1.5px solid var(--line);
+  animation: skel-in .3s ease both; animation-delay: calc(var(--i) * 60ms); }
+.skel-list.tile .skel-card { grid-template-columns: 1fr; }
+.skel-list.tile .skel-img { width: 100%; height: 96px; }
+.skel-list.block .skel-card { grid-template-columns: 1fr; min-height: 180px; align-items: end; }
+.skel { position: relative; overflow: hidden; display: block; background: #EEE6D8; border-radius: 10px; }
+.skel::after { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 300%; background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.55) 50%, transparent 70%); animation: shimmer 1.2s linear infinite; }
+.skel-img { width: 52px; height: 52px; border-radius: 12px; }
+.skel-lines { display: grid; gap: 8px; }
+.skel-line { height: 12px; width: 80%; }
+.skel-line.short { width: 45%; }
+html[data-dark] .skel-card { background: #2A201B; border-color: #3A2D24; }
+html[data-dark] .skel { background: #3A2D24; }
+html[data-dark] .skel::after { background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.08) 50%, transparent 70%); }
+@keyframes skel-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .skel::after, .skel-card { animation: none; } }
+.face-skel { margin-top: 10px; }
+
+/* Swipe left to remove (saved, shopping list) */
+.swipe-wrap { position: relative; list-style: none; border-radius: 14px; --sw: 0; }
+.swipe-bg { position: absolute; inset: 0; border-radius: 14px; background: #C8401E; color: #fff; display: flex; align-items: center; justify-content: flex-end; gap: 6px; padding-right: 18px;
+  opacity: var(--sw); pointer-events: none; }
+.swipe-bg b { font-size: 14px; font-weight: 800; }
+.swipe-bg span { font-size: 18px; transition: transform .15s cubic-bezier(.3,1.7,.5,1); }
+.swipe-wrap.armed .swipe-bg { background: #A8321A; }
+.swipe-wrap.armed .swipe-bg span { transform: scale(1.3); }
+.swipe-fg { position: relative; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+.me-list .swipe-fg.me-row { margin: 0; }
+.me-right:has(> .x) { display: flex; align-items: center; gap: 8px; }
+.me-price { display: grid; justify-items: end; gap: 4px; }
+.x.sm { width: 34px; height: 34px; font-size: 18px; flex: 0 0 auto; }
+
+/* Undo toast */
+.undo-toast { position: fixed; left: 50%; bottom: calc(150px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 80; display: flex; align-items: center; gap: 14px;
+  padding: 10px 10px 10px 18px; border-radius: 99px; background: #4A2C1A; color: #FBF6EE; font-weight: 700; font-size: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.3);
+  white-space: nowrap; max-width: calc(100% - 24px); animation: undo-in .3s cubic-bezier(.3,1.5,.5,1); }
+.undo-toast button { border: 0; border-radius: 99px; padding: 8px 14px; background: #F2B33D; color: #4A2C1A; font: inherit; font-weight: 900; cursor: pointer; }
+html[data-dark] .undo-toast { background: #F2B33D; color: #4A2C1A; }
+html[data-dark] .undo-toast button { background: #4A2C1A; color: #F2B33D; }
+@keyframes undo-in { from { transform: translate(-50%, 20px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .undo-toast { animation: none; } }

@@ -7,7 +7,7 @@ import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
 import { ActionBar, CheckinSheet } from './Actions';
 import { pickFromRanked } from '../picks';
-import { Thumb, ScoreBadge, HeatMeter } from './ui';
+import { Thumb, ScoreBadge, HeatMeter, SkeletonCards } from './ui';
 import { CookCard } from './Cook';
 import { Mascot } from './Mascot';
 import { Tip } from './Tip';
@@ -57,7 +57,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
   // Open fast: the top of the page shows on the first frame, the parts below the fold
   // (shop prices, recipe, photos, similar, nutrition) are built once the slide-up is done.
   const [full, setFull] = useState(false);
-  useEffect(() => { const id = window.setTimeout(() => setFull(true), 260); return () => window.clearTimeout(id); }, []);
+  useEffect(() => { const id = window.setTimeout(() => setFull(true), 400); return () => window.clearTimeout(id); }, []);
   const sodium = n.nutrition_per_pack.sodium_mg;
   const sodiumPct = sodium != null ? Math.round((sodium / SODIUM_TARGET) * 100) : null;
   const me = useMe();
@@ -128,7 +128,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         </div>
 
         <div className="kpis">
-          <div><ScoreBadge score={n.scores.overall} size="lg" animate /><span>{t('Overall')}</span></div>
+          <div><ScoreBadge key={n.id} score={n.scores.overall} size="lg" animate /><span>{t('Overall')}</span></div>
           <div><b>{n.taste_rating != null ? `${n.taste_rating}/5` : '–'}</b><span>{n.taste_from_community ? t('Taste · {n} people', { n: n.taste_from_community }) : t('Taste')}</span></div>
           <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>{t('Per pack')}</span></div>
           <div><b>{n.scores.health ?? '–'}</b><span>{t('Health')}</span></div>
@@ -232,7 +232,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           {n.rating_source && <li><a href={n.rating_source} target="_blank" rel="noreferrer">{t('Rating')}</a></li>}
         </ul>
         <p className="small">{t('Data confidence:')} {n.confidence}</p>
-        </> : <div className="detail-rest" aria-busy="true" />}
+        </> : <div className="detail-rest"><SkeletonCards n={3} label={t('Loading prices')} /></div>}
       </div>
     </div>
   );

@@ -54,12 +54,13 @@ export function grade(score: number | null | undefined) {
   return { word: 'Meh', tone: 'meh' };
 }
 
-/** Counts from 0 up to `to` over ~0.7s (skipped for reduced motion). */
-export function useCountUp(to: number | null | undefined, run = true) {
+/** Counts from 0 up to `to` over ~0.7s, after `delay` ms (skipped for reduced motion). */
+export function useCountUp(to: number | null | undefined, run = true, delay = 0) {
   const [v, setV] = useState(run && to != null ? 0 : to ?? null);
   useEffect(() => {
     if (to == null || !run || matchMedia('(prefers-reduced-motion: reduce)').matches) { setV(to ?? null); return; }
-    let raf = 0; const t0 = performance.now();
+    setV(0);
+    let raf = 0; const t0 = performance.now() + delay;
     const step = (now: number) => {
       const k = Math.min(1, Math.max(0, (now - t0) / 700));
       setV(Math.round(to * (1 - Math.pow(1 - k, 3))));
@@ -67,15 +68,18 @@ export function useCountUp(to: number | null | undefined, run = true) {
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [to, run]);
+  }, [to, run, delay]);
   return v;
 }
 
 export function ScoreBadge({ score, size = 'md', animate = false }: { score: number | null | undefined; size?: 'sm' | 'md' | 'lg'; animate?: boolean }) {
   const g = grade(score);
-  const shown = useCountUp(score, animate);
+  // The big ring on a noodle page waits for the page to finish sliding up, then counts up,
+  // and the word ("Great", "Good"…) pops in once the number lands.
+  const shown = useCountUp(score, animate, animate && size === 'lg' ? 260 : 0);
+  const landed = animate && score != null && shown === score;
   return (
-    <span className={`sbadge ${g.tone} ${size} ${size === 'lg' && score != null ? 'ring' : ''}`} title={t('Score {n} out of 100', { n: score ?? '–' })}
+    <span className={`sbadge ${g.tone} ${size} ${size === 'lg' && score != null ? 'ring' : ''} ${animate && score != null ? 'counting' : ''} ${landed ? 'landed' : ''}`} title={t('Score {n} out of 100', { n: score ?? '–' })}
       style={size === 'lg' && score != null ? ({ ['--p' as string]: shown ?? 0 }) : undefined}>
       <b>{shown ?? '–'}</b>
       <small>{t(g.word)}</small>
@@ -133,6 +137,20 @@ export function EmptyState({ art, text, action, onAction, mood }: { art?: string
       {mood ? <Mascot mood={mood} size={88} /> : <span className="es-art" aria-hidden="true">{art}</span>}
       <p>{text}</p>
       {action && onAction && <button className="chip sm" onClick={onAction}>{action}</button>}
+    </div>
+  );
+}
+
+/* ---------- Loading cards: soft placeholders while something loads, so nothing flashes blank ---------- */
+export function SkeletonCards({ n = 3, kind = 'row', label }: { n?: number; kind?: 'row' | 'tile' | 'block'; label?: string }) {
+  return (
+    <div className={`skel-list ${kind}`} role="status" aria-busy="true" aria-label={label ?? t('Loading')}>
+      {Array.from({ length: n }, (_, i) => (
+        <div key={i} className="skel-card" style={{ ['--i' as string]: i }}>
+          {kind !== 'block' && <span className="skel skel-img" />}
+          <span className="skel-lines"><span className="skel skel-line" /><span className="skel skel-line short" /></span>
+        </div>
+      ))}
     </div>
   );
 }

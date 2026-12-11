@@ -160,3 +160,38 @@ export function installPeek() {
   document.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest?.('[data-haptic], #haptic-switch')) return; if (fired) { e.stopPropagation(); e.preventDefault(); fired = false; } }, true);
   document.addEventListener('contextmenu', (e) => { if ((e.target as HTMLElement).closest('[data-peek]')) e.preventDefault(); });
 }
+
+/**
+ * Sheets slide back down when closed, like iOS, instead of vanishing.
+ * Catches a real tap on the backdrop or a sheet's × before React sees it, plays the slide-down,
+ * then passes the same tap on. Only for ones that close on tap (they have a click handler);
+ * the swipe-down above already slid its sheet away, and its tap is synthetic, so it goes straight through.
+ */
+export function installSheetClose() {
+  const hasClick = (el: Element) => {
+    const k = Object.keys(el).find((x) => x.startsWith('__reactProps'));
+    return !!k && typeof (el as unknown as Record<string, { onClick?: unknown }>)[k]?.onClick === 'function';
+  };
+  document.addEventListener('click', (e) => {
+    if (!e.isTrusted || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const target = e.target as HTMLElement;
+    let back: HTMLElement | null = null, hit: HTMLElement | null = null;
+    if (target.classList?.contains('sheet-backdrop')) { back = target; hit = target; }
+    else {
+      const x = target.closest?.<HTMLElement>('.close');
+      const s = x?.parentElement;
+      if (x && s?.classList.contains('sheet') && s.parentElement?.classList.contains('sheet-backdrop')) { back = s.parentElement; hit = x; }
+    }
+    if (!back || !hit || back.classList.contains('closing') || !hasClick(hit)) return;
+    const sheet = back.querySelector<HTMLElement>(':scope > .sheet');
+    if (!sheet) return;
+    e.stopPropagation(); e.preventDefault();
+    back.classList.add('closing');
+    const go = hit;
+    window.setTimeout(() => {
+      go.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+      // Didn't close after all (a sheet that asks first): put it back.
+      window.setTimeout(() => { if (back!.isConnected) back!.classList.remove('closing'); }, 60);
+    }, 200);
+  }, true);
+}

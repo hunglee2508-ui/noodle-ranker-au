@@ -8,7 +8,7 @@ import { dayId, dayNumber, dailyPick, addDays } from '../daily';
 import { priceBoard } from '../prices';
 import { recipeFor } from '../recipes';
 import type { ScoredNoodle } from '../types';
-import { Thumb, ScoreBadge, HEAT_LABELS } from './ui';
+import { Thumb, ScoreBadge, HEAT_LABELS, SkeletonCards } from './ui';
 import { Mascot } from './Mascot';
 import { useFitRail, RailBar } from './RailBar';
 import { play } from '../sound';
@@ -100,16 +100,37 @@ export function Confetti() {
   );
 }
 
+/** Win moment: a bowl pops up in the middle and broth splashes out of it. `big` adds confetti. */
+export function BowlSplash({ big = false }: { big?: boolean }) {
+  const drops = ['#F2B33D', '#C8401E', '#E8A23A', '#4A2C1A', '#F2B33D', '#C8401E'];
+  return createPortal(
+    <div className={`splash ${big ? 'big' : ''}`} aria-hidden="true">
+      {big && <Confetti />}
+      <div className="splash-bowl">
+        <svg viewBox="0 0 64 56">
+          <path className="sb-broth" d="M7 26h50c0 14-11 25-25 25S7 40 7 26z" />
+          <path className="sb-noodles" d="M13 30c4 4 7-4 11 0s7-4 11 0 7-4 11 0 6-4 9 0" />
+          <path className="sb-rim" d="M7 26h50c0 14-11 25-25 25S7 40 7 26z" />
+        </svg>
+        {Array.from({ length: big ? 16 : 11 }, (_, i, a) => (
+          <i key={i} style={{ ['--a' as string]: `${-160 + (i * 140) / (a.length - 1)}deg`, ['--d' as string]: `${48 + ((i * 29) % 5) * 12}px`, background: drops[i % drops.length], animationDelay: `${(i % 3) * 25}ms` }} />
+        ))}
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
   const g = useDle(scored);
   const [q, setQ] = useState('');
   const [party, setParty] = useState(false);
   const guessAndCheer = (id: string) => {
     g.guess(id);
-    if (id === g.answer?.id) { play('win'); setParty(true); window.setTimeout(() => setParty(false), 2800); } else play('nope');
+    if (id === g.answer?.id) { play('win'); setParty(true); window.setTimeout(() => setParty(false), 2600); } else play('nope');
   };
   const a = g.answer;
-  if (!a) return <p className="small">{t('Loading…')}</p>;
+  if (!a) return <SkeletonCards n={1} kind="block" />;
   const byId = new Map(scored.map((n) => [n.id, n]));
   const clues = [
     `🌏 ${t(a.origin)}`,
@@ -129,7 +150,7 @@ function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRan
     <>
       <h2 className="game-head"><GameIcon game="dle" /> Noodle-dle <small className="dle-num">#{dayNumber(g.day)}</small></h2>
       <p className="small">{t('Guess today\'s noodle in 6 tries. Each wrong guess unlocks a clue and un-blurs the pack.')}</p>
-      {party && <Confetti />}
+      {party && <BowlSplash big />}
       <div className={`dle-photo ${g.done ? 'reveal' : ''}`}><img src={photoOf[a.id]} alt="" style={{ filter: `blur(${blur}px)` }} /></div>
       <ul className="dle-clues">{clues.slice(0, shown).map((c) => <li key={c}>{c}</li>)}</ul>
       {g.st.guesses.length > 0 && (
@@ -241,7 +262,7 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
   };
   const total = pair.reduce((s, n) => s + (f?.counts[`r-${n.id}`] ?? 0), 0);
   const byId = new Map(scored.map((n) => [n.id, n]));
-  if (pair.length < 2) return <><h2 className="game-head"><GameIcon game="face" /> {t('Daily face-off')}</h2><p className="small">{t('Loading…')}</p></>;
+  if (pair.length < 2) return <><h2 className="game-head"><GameIcon game="face" /> {t('Daily face-off')}</h2><div className="face-skel"><SkeletonCards n={2} kind="tile" /></div></>;
   const myPick = !!f?.mine && pair.some((n) => f.mine === `r-${n.id}`);
   return (
     <>
@@ -305,6 +326,7 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
   const [score, setScore] = useState(0);
   const [reveal, setReveal] = useState<null | boolean>(null);
   const [best, setBest] = useState(() => read<{ best: number }>('noodle-hl', { best: 0 }).best);
+  const [splash, setSplash] = useState<null | { big: boolean; id: number }>(null);
   if (!cur || !next) return null;
   const pick = (higher: boolean) => {
     if (reveal != null) return;
@@ -312,6 +334,12 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
     const right = Math.abs(a - b) < 0.005 || (higher ? b > a : b < a);
     setReveal(right);
     play(right ? 'ding' : 'nope');
+    if (right) {
+      const s = score + 1, big = s % 5 === 0 || (s > best && best > 0 && s === best + 1);
+      const id = Date.now();
+      setSplash({ big, id });
+      window.setTimeout(() => setSplash((x) => (x?.id === id ? null : x)), big ? 2400 : 1100);
+    }
     haptic(right ? 10 : [30, 40, 30]);
     window.setTimeout(() => {
       if (right) {
@@ -324,6 +352,7 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
   };
   return (
     <>
+      {splash && <BowlSplash key={splash.id} big={splash.big} />}
       <h2 className="game-head"><GameIcon game="hl" /> {t('Higher or lower')}</h2>
       <p className="small">{t('Is the next noodle dearer or cheaper per pack? Keep the streak going.')}</p>
       <div className="hl-score"><b>{score}</b><small>{t('streak')}</small><b>{best}</b><small>{t('best')}</small></div>

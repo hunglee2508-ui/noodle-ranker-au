@@ -5,6 +5,7 @@ import { useMe, resolvePick, offersFor } from '../me';
 import { shareList } from './Community';
 import type { ScoredNoodle } from '../types';
 import { Thumb } from './ui';
+import { SwipeRow, removeFromList } from './Swipe';
 
 const money = (n: number) => `$${n.toFixed(2)}`;
 
@@ -74,18 +75,18 @@ export function CartSheet({ scored, onClose, onOpenRanked }: { scored: ScoredNoo
                 const p = it.pick!;
                 const per = it.offers[0]?.perPack;
                 return (
-                  <li key={it.key} className={it.got ? 'got' : ''}>
+                  <SwipeRow key={it.key} className={`cart-row ${it.got ? 'got' : ''}`} onRemove={() => removeFromList(me, it.key)}>
                     <button className="cart-tick" onClick={() => me.toggleGot(it.key)} aria-label={it.got ? t('Untick') : t('Tick off')}>{it.got ? '✓' : ''}</button>
                     <button className="cart-main" onClick={() => p.rankedId && onOpenRanked(p.rankedId)}>
                       <Thumb src={p.image} brand={p.brand} name={p.name} className="alt-thumb" />
                       <span><small>{p.brand}</small><b>{p.name}</b>{per != null && <em>{money(per)} {t('a pack')}{it.offers.length > 1 ? ` · ${t('{n} shops', { n: it.offers.length })}` : ''}</em>}</span>
                     </button>
                     <span className="qty">
-                      <button onClick={() => me.setQty(it.key, it.qty - 1)} aria-label={t('One less')}>{it.qty === 1 ? '🗑' : '−'}</button>
+                      <button onClick={() => (it.qty === 1 ? removeFromList(me, it.key) : me.setQty(it.key, it.qty - 1))} aria-label={it.qty === 1 ? t('Remove') : t('One less')}>{it.qty === 1 ? '🗑' : '−'}</button>
                       <b>{it.qty}</b>
                       <button onClick={() => me.setQty(it.key, it.qty + 1)} aria-label={t('One more')}>+</button>
                     </span>
-                  </li>
+                  </SwipeRow>
                 );
               })}
             </ul>
