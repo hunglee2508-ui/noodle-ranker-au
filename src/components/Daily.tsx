@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
 import { useMe } from '../me';
@@ -21,13 +22,15 @@ const write = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.st
 const money = (n: number) => `$${n.toFixed(2)}`;
 
 function Sheet({ onClose, children, label }: { onClose: () => void; children: React.ReactNode; label: string }) {
-  return (
+  // Rendered on the page itself, not inside the Today row, so it floats over everything.
+  return createPortal(
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet daily-sheet" role="dialog" aria-label={label} onClick={(e) => e.stopPropagation()}>
         <button className="close" onClick={onClose} aria-label={t('Close')}>×</button>
         {children}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

@@ -69,7 +69,7 @@ export default function HomeView({ scored, specials, deals, onSeeDeals, onMood, 
               <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" vt={p.rankedId ?? undefined} />
               {p.special && <i className="dcard-tag">{t('Deal')}</i>}
               <small>{p.brand.replace(/\s*\(.*\)\s*/, '')}</small>
-              <b className="dcard-name">{p.name}</b>
+              <b className="dcard-name">{p.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '')}</b>
               <span className="dcard-price">{p.price != null ? <PriceDrop now={p.price} was={p.was} /> : '–'}<em>{p.store ?? ''}</em></span>
             </button>
           ))}

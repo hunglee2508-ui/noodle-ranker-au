@@ -90,7 +90,7 @@ const ago = (ms: number) => {
   if (m < 1) return t('just now');
   if (m < 60) return t('{n} min ago', { n: m });
   const h = Math.round(m / 60);
-  return h < 24 ? t('{n} h ago', { n: h }) : t('{n} days ago', { n: Math.round(h / 24) });
+  return h < 24 ? t('{n} h ago', { n: h }) : Math.round(h / 24) === 1 ? t('yesterday') : t('{n} days ago', { n: Math.round(h / 24) });
 };
 
 /* ---------- Bell with a red count, for the header ---------- */

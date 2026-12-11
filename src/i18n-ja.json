@@ -864,5 +864,7 @@
  "Only one grocer we know near here so far.": "この近くで分かっているお店はまだ1軒だけです。",
  "Nothing we know within {n} km, this is the closest.": "{n}km以内にお店がありません。一番近いのはこちらです。",
  "1 vote today. Change your mind any time before midnight.": "今日の投票数1。夜12時までなら変更できます。",
- "That vote didn't go through. Try again.": "投票できませんでした。もう一度どうぞ。"
+ "That vote didn't go through. Try again.": "投票できませんでした。もう一度どうぞ。",
+ "Best: 1 day": "最高：1日",
+ "1 more day to a {m}-day streak": "あと1日で{m}日連続"
 }

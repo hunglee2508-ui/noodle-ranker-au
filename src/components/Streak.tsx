@@ -75,10 +75,10 @@ export function StreakCard() {
         ))}
       </ul>
       <div className="stc-goal">
-        <span>{t('{n} more days to a {m}-day streak', { n: goal - s.count, m: goal })}</span>
+        <span>{goal - s.count === 1 ? t('1 more day to a {m}-day streak', { m: goal }) : t('{n} more days to a {m}-day streak', { n: goal - s.count, m: goal })}</span>
         <span className="stc-bar"><i style={{ width: `${Math.round(((s.count - prev) / Math.max(1, goal - prev)) * 100)}%` }} /></span>
       </div>
-      <small className="stc-best">{t('Best: {n} days', { n: Math.max(s.best, s.count) })} · {t('Open the app once a day to keep it going.')}</small>
+      <small className="stc-best">{Math.max(s.best, s.count) === 1 ? t('Best: 1 day') : t('Best: {n} days', { n: Math.max(s.best, s.count) })} · {t('Open the app once a day to keep it going.')}</small>
     </section>
   );
 }
@@ -112,7 +112,7 @@ export function StreakPopup({ s, onClose, onPlay }: { s: Streak; onClose: () => 
             </li>
           ))}
         </ul>
-        {s.best > s.count && <small className="streak-best">{t('Best: {n} days', { n: s.best })}</small>}
+        {s.best > s.count && <small className="streak-best">{s.best === 1 ? t('Best: 1 day') : t('Best: {n} days', { n: s.best })}</small>}
         <button className="fc-btn" onClick={() => close(onPlay)}>🎯 {t('Play today\'s Noodle-dle')}</button>
         <button className="linkish" onClick={() => close()}>{t('Later')}</button>
       </div>

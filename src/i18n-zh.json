@@ -864,5 +864,7 @@
  "Only one grocer we know near here so far.": "这附近我们目前只知道一家超市。",
  "Nothing we know within {n} km, this is the closest.": "{n} 公里内没有我们知道的店，这是最近的一家。",
  "1 vote today. Change your mind any time before midnight.": "今天 1 票。午夜前随时可以改票。",
- "That vote didn't go through. Try again.": "投票没成功，再试一次。"
+ "That vote didn't go through. Try again.": "投票没成功，再试一次。",
+ "Best: 1 day": "最佳：1 天",
+ "1 more day to a {m}-day streak": "再坚持 1 天就到 {m} 天连续"
 }

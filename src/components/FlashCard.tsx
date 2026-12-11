@@ -65,7 +65,7 @@ export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) =>
       </div>
       <div className="fc-body">
         <small className="pbrand">{p.brand}</small>
-        <h4 className="fc-name">{p.name}</h4>
+        <h4 className="fc-name">{p.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '')}</h4>
         <div className="fc-price">
           {p.price != null ? <b>${p.price.toFixed(2)}</b> : <b>–</b>}
           <small> /{t('pack')}{p.store ? ` · ${p.store}` : ''}{p.taste != null ? ` · ${p.taste}★` : ''}</small>

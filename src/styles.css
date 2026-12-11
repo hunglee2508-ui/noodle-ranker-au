@@ -2067,3 +2067,7 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 .roll-hint > span:first-child, .roll-word-box { display: block; height: 1.3em; line-height: 1.3; }
 .roll-word-box { vertical-align: top; }
 .roll-word { display: block; }
+
+/* Fix pass: titles keep 2 full lines (no half-cut second line), Today row sits close to the next block. */
+.fc-name, .dcard-name, .fy-card b, .alt-body b, .row-name { line-height: 1.28; padding-bottom: 1px; }
+.home > .today { margin-bottom: 0; }
