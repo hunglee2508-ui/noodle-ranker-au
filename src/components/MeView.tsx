@@ -4,6 +4,7 @@ import { soundsOn, setSounds } from '../sound';
 import { hapticsOn, setHaptics } from '../haptics';
 import type { Look } from '../App';
 import { enableTilt, stopTilt, tiltPref, tiltNeedsPermission } from '../gestures';
+import { useCity } from '../city';
 
 function SoundToggle() {
   const [on, setOn] = useState(soundsOn);
@@ -61,11 +62,16 @@ function Row({ p, right, onOpen }: { p: Pick; right?: React.ReactNode; onOpen: (
   );
 }
 
-const MY_STORE_OPTIONS = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall', 'Coles', 'Woolworths', 'Aldi', 'IGA', 'Asian Pantry'];
+// Big chains are everywhere; the grocers with tracked prices are all in Sydney, so outside Sydney they go last and say so.
+const CHAIN_STORES = ['Coles', 'Woolworths', 'Aldi', 'IGA'];
+const SYDNEY_STORES = ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09', 'Umall'];
 
 export default function MeView({ scored, specialIds, onOpenRanked, look, setLook, onBrowse }: { scored: ScoredNoodle[]; specialIds: Set<string>; onOpenRanked: (id: string) => void; onBrowse?: () => void; look: Look; setLook: (l: Look) => void }) {
   const { lang, setLang } = useLang();
   const me = useMe();
+  const cityName = useCity();
+  const inSydney = (cityName ?? 'Sydney') === 'Sydney';
+  const storeOptions = inSydney ? [...SYDNEY_STORES, ...CHAIN_STORES, 'Asian Pantry'] : [...CHAIN_STORES, 'Asian Pantry', ...SYDNEY_STORES];
   const [open, setOpen] = useState<Pick | null>(null);
   // Ranked noodles open straight into the full page (scores, prices, nutrition, recipe).
   const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -153,11 +159,11 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
 
       <section>
         <h2 className="home-title">{t('Where you shop')}</h2>
-        <p className="small">{t('Pick your stores. Noodle lists then show your price next to the cheapest.')}</p>
+        <p className="small">{inSydney ? t('Pick your stores. Noodle lists then show your price next to the cheapest.') : t('Pick your stores. The grocer prices we track are from Sydney shops for now, so the big chains and online shops suit you best.')}</p>
         <div className="chip-wrap">
-          {MY_STORE_OPTIONS.map((st) => (
+          {storeOptions.map((st) => (
             <button key={st} className={`chip sm ${me.myStores.includes(st) ? 'on' : ''}`} aria-pressed={me.myStores.includes(st)} onClick={() => me.toggleMyStore(st)}>
-              {me.myStores.includes(st) ? '★ ' : ''}{st}
+              {me.myStores.includes(st) ? '★ ' : ''}{st}{!inSydney && SYDNEY_STORES.includes(st) ? ` · ${t('Sydney')}` : ''}
             </button>
           ))}
         </div>

@@ -106,8 +106,9 @@ function BowlUpload({ k, onDone }: { k: string; onDone: () => void }) {
 interface VoteState { week: string; counts: Record<string, number>; mine: string | null; winner: { key: string; votes: number } | null }
 
 export function useVote() {
-  const [v, setV] = useState<VoteState | null>(null);
-  useEffect(() => { call<VoteState>('/api/vote').then((r) => r.ok && setV(r.data)); }, []);
+  // Start from the last vote result this phone saw, so Noodle of the week doesn't swap a second after Home opens.
+  const [v, setV] = useState<VoteState | null>(() => { try { return JSON.parse(localStorage.getItem('noodle-vote') ?? 'null'); } catch { return null; } });
+  useEffect(() => { call<VoteState>('/api/vote').then((r) => { if (r.ok) { setV(r.data); try { localStorage.setItem('noodle-vote', JSON.stringify(r.data)); } catch { /* */ } } }); }, []);
   const vote = async (key: string) => {
     const r = await call<{ counts: Record<string, number>; mine: string }>('/api/vote', { method: 'POST', body: JSON.stringify({ key }) });
     if (r.ok) setV((s) => (s ? { ...s, counts: r.data.counts, mine: r.data.mine } : s));
