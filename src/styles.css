@@ -2202,3 +2202,5 @@ html[data-dark] .gi-pack-band, html[data-dark] .gi-stick-band { fill: #E8684A; }
 @media (max-width: 599px) { .mini-tab { display: none; } }
 @media (max-width: 459px) { .mini-search span { display: none; } .mini-search { padding: 7px 9px; } }
 @media (max-width: 359px) { .mini-bar .streak-chip { display: none; } }
+/* Hide the sliver of the next or previous card in the side gutters, so every card you see is whole */
+.home .today-rail.fit, .home .fy-rail.fit { clip-path: inset(0 16px 0 16px); }
