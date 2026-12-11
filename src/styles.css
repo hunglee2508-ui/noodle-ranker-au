@@ -115,6 +115,8 @@ footer { margin: 28px 16px 0; font-size: 14px; color: var(--muted); text-align: 
 @keyframes up { from { transform: translateY(40px); opacity: 0; } }
 .sheet h2 { font-family: var(--display); font-size: 26px; margin: 2px 0 4px; letter-spacing: -0.02em; }
 .sheet h4 { margin: 20px 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+/* Cards shown inside a sheet (scan results) keep their own bold noodle name, not the sheet's small section heading style. */
+.sheet h4.fc-name { margin: 0; font-size: 17px; text-transform: none; letter-spacing: normal; color: inherit; }
 .close { position: absolute; right: 14px; top: 10px; border: 0; background: var(--bg); width: 34px; height: 34px; border-radius: 50%; font-size: 20px; cursor: pointer; }
 .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 14px; }
 .kpis div { background: var(--bg); border-radius: 12px; padding: 10px 6px; text-align: center; }

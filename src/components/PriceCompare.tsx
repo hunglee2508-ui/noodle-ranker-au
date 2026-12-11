@@ -147,6 +147,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
                   <b>{money(r.perPack)}</b>
                   {r.per100 != null && <small className="pc-100">{money(r.per100)}/100g</small>}
                   {isLow ? <small className="pc-best">{t('Cheapest_badge')}</small>
+                    : diff < 0.005 ? <small className="pc-best">{t('Same price')}</small>
                     : <small className="pc-diff">+{money(diff)}{low ? ` (+${Math.round((diff / low) * 100)}%)` : ''}</small>}
                 </div>
                 <div className="pc-go">

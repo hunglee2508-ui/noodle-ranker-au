@@ -5,6 +5,7 @@ import { priceBoard, storeSearchUrl } from '../prices';
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge } from './ui';
 import photos from '../data/photos.json';
+import { useCity } from '../city';
 
 const photoOf = photos as Record<string, string>;
 
@@ -49,8 +50,10 @@ function useStoreItems(store: string, scored: ScoredNoodle[], specials: Specials
 export function ShopByStore({ scored, specials, onOpenRanked }: { scored: ScoredNoodle[]; specials: Specials | null; onOpenRanked: (id: string) => void }) {
   const [open, setOpen] = useState<string | null>(null);
   const me = useMe();
-  // Your own shops first.
-  const list = [...STORES].sort((a, b) => Number(me.myStores.includes(b.name)) - Number(me.myStores.includes(a.name)));
+  const city = useCity() ?? 'Sydney';
+  // Your own shops first; outside Sydney the chains and online shops come before the Sydney-only grocers.
+  const local = (k: string) => city === 'Sydney' || k === 'Supermarket' || k === 'Online';
+  const list = [...STORES].sort((a, b) => Number(me.myStores.includes(b.name)) - Number(me.myStores.includes(a.name)) || Number(local(b.kind)) - Number(local(a.kind)));
   return (
     <section>
       <h2 className="home-title">{t('Shopping at…?')}</h2>
@@ -60,7 +63,7 @@ export function ShopByStore({ scored, specials, onOpenRanked }: { scored: Scored
           <button key={s.name} className="store-chip" onClick={() => setOpen(s.name)}>
             <span className="store-icon" aria-hidden="true">{s.icon}</span>
             <b>{s.name}</b>
-            <small>{t(s.kind)}</small>
+            <small>{t(s.kind)}{local(s.kind) ? '' : ` · ${t('Sydney')}`}</small>
           </button>
         ))}
       </div>
