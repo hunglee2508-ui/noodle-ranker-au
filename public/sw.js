@@ -1,7 +1,7 @@
 // Offline + instant start.
 // Pages: serve the cached copy straight away, refresh it in the background (stale-while-revalidate).
 // specials.json: network first, so deals are fresh. Hashed assets and icons: cache first.
-const CACHE = 'noodle-ranker-v10';
+const CACHE = 'noodle-ranker-v11';
 const IMG = 'noodle-img-v1'; // pack photos from shop websites, kept so they show instantly next time
 
 self.addEventListener('install', (e) => {
