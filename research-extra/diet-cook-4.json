@@ -49,8 +49,8 @@
     "source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011"
   },
   "mama-cup-noodles-pork": {
-    "vegan": true,
-    "vegetarian": true,
+    "vegan": null,
+    "vegetarian": null,
     "msg": true,
     "gluten_free": false,
     "cook_min": 3,
@@ -59,8 +59,8 @@
     "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-cup-noodles-pork"
   },
   "mama-rice-vermicelli-clear-soup": {
-    "vegan": true,
-    "vegetarian": true,
+    "vegan": null,
+    "vegetarian": null,
     "msg": true,
     "water_ml": 350,
     "cook_min": 3,
