@@ -14,7 +14,7 @@ export function tidyName(brand: string, name: string): string {
   let out = name;
   // "Fantastic Noodles ..." is the range name, so it stays whole.
   if (b && out.toLowerCase().startsWith(b.toLowerCase() + ' ') && !/^noodles\s/i.test(out.slice(b.length + 1))) out = out.slice(b.length + 1);
-  out = out.replace(/\s+\d+\s*(?:-\s*)?(?:pack|pk)$/i, '');
+  out = out.replace(/\s+\d+\s*(?:-\s*)?(?:serve\s+)?(?:pack|pk)$/i, '');
   return out.trim() || name;
 }
 

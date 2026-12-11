@@ -399,7 +399,8 @@ export default function App() {
 
             {(sub === 'ranked' || sub === 'best' || sub === 'chart') && (
               <section className="controls">
-                {vibeBar}
+                {/* Rank by only changes the Ranked list; Best of and Chart sort themselves. */}
+                {sub === 'ranked' && vibeBar}
                 <div className="chipscroll countries">
                   {specialIds.size > 0 && (
                     <button className={`chip sm deal ${specialsOnly ? 'on' : ''}`} onClick={() => setSpecialsOnly(!specialsOnly)}>🏷 {t('Deals {n}', { n: specialIds.size })}</button>
