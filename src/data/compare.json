@@ -81,16 +81,6 @@
    "in_stock": true,
    "listing": "Shin Ramyun Black",
    "checked": "2026-12-08"
-  },
-  {
-   "store": "KMall09",
-   "price_aud": 9.8,
-   "count": 4,
-   "url": "https://kmall09.com.au/products/50-off%F0%9F%94%A5-shin-ramyun-black-4packs-copy",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Shin Ramyun Black 4 pack",
-   "checked": "2026-12-08"
   }
  ],
  "nongshim-neoguri": [
@@ -169,29 +159,9 @@
    "in_stock": true,
    "listing": "Soon Veggie Ramyun",
    "checked": "2026-12-11"
-  },
-  {
-   "store": "KMall09",
-   "price_aud": 6.2,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%88%9C%EB%9D%BC%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-5%EA%B0%9C%EC%9E%85-nongshim-soon-ramen-multi-pack-5-packs",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Soon Veggie Ramyun 5 pack",
-   "checked": "2026-12-08"
   }
  ],
  "samyang-buldak-2x-spicy": [
-  {
-   "store": "KMall09",
-   "price_aud": 9.45,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/kmall-8801073141896",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "2x Spicy Buldak Hot Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
-  },
   {
    "store": "Umall",
    "price_aud": 9.99,
@@ -214,16 +184,6 @@
   }
  ],
  "samyang-buldak-cheese": [
-  {
-   "store": "KMall09",
-   "price_aud": 9.45,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EC%B9%98%EC%A6%88-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-samyang-cheese-buldak-ramyeon",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Buldak Cheese Hot Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
-  },
   {
    "store": "Asian Pantry",
    "price_aud": 12.49,
@@ -312,16 +272,6 @@
   }
  ],
  "indomie-mi-goreng-hot-spicy": [
-  {
-   "store": "KMall09",
-   "price_aud": 4.15,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/kmall-0089686171686",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Hot & Spicy Mi Goreng 5 pack",
-   "checked": "2026-12-08"
-  },
   {
    "store": "Asian Pantry",
    "price_aud": 4.4,
@@ -417,16 +367,6 @@
    "in_stock": true,
    "listing": "Pork Flavour Instant Noodles",
    "checked": "2026-12-11"
-  },
-  {
-   "store": "KMall09",
-   "price_aud": 4.2,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/kmall-8850987149320",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Pork Noodles 5 pack",
-   "checked": "2026-12-08"
   }
  ],
  "mykuali-penang-white-curry": [
@@ -603,16 +543,6 @@
  ],
  "nissin-cup-noodles-seafood": [
   {
-   "store": "KMall09",
-   "price_aud": 2.8,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-4897878100057",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Cup Noodles Seafood",
-   "checked": "2026-12-08"
-  },
-  {
    "store": "Umall",
    "price_aud": 2.99,
    "count": 1,
@@ -760,16 +690,6 @@
   }
  ],
  "nissin-cup-noodles-laksa": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.8,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8888279102081",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Cup Noodles Laksa",
-   "checked": "2026-12-08"
-  },
   {
    "store": "ARC Asian Grocer",
    "price_aud": 3.95,
@@ -1000,18 +920,6 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shin Toomba Stir Fry",
-   "checked": "2026-12-08"
-  }
- ],
- "samyang-buldak-3x-spicy": [
-  {
-   "store": "KMall09",
-   "price_aud": 9.45,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/kmall-8801073141896",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "2x Spicy Buldak Hot Chicken Ramen 5 pack",
    "checked": "2026-12-08"
   }
  ],
@@ -1350,10 +1258,10 @@
  "nongshim-shin-ramyun-cheese-stir-fried-4-pack": [
   {
    "store": "KMall09",
-   "price_aud": 7.1,
+   "price_aud": 8.6,
    "count": 4,
    "url": "https://kmall09.com.au/products/kmall-8801043068765",
-   "on_special": true,
+   "on_special": false,
    "in_stock": true,
    "listing": "Shin Ramyun Cheese Stir Fried 4 pack",
    "checked": "2026-12-11"
@@ -1726,7 +1634,7 @@
    "count": 1,
    "url": "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g",
    "on_special": true,
-   "in_stock": true,
+   "in_stock": false,
    "listing": "Instant Rice Vermicelli Clear Soup",
    "checked": "2026-12-11"
   }
@@ -2206,7 +2114,7 @@
    "count": 4,
    "url": "https://kmall09.com.au/products/kmall-8801045457529",
    "on_special": true,
-   "in_stock": true,
+   "in_stock": false,
    "listing": "Cream Jin Jjamppong 4 pack",
    "checked": "2026-12-11"
   }
@@ -2218,7 +2126,7 @@
    "count": 1,
    "url": "https://kmall09.com.au/products/kmall-8801045571867",
    "on_special": false,
-   "in_stock": true,
+   "in_stock": false,
    "listing": "Cup Noodle Udon (small)",
    "checked": "2026-12-11"
   }

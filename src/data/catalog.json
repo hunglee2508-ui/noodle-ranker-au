@@ -793,28 +793,6 @@
   "ranked_id": null
  },
  {
-  "id": "bai-jia-sichuan-king-spicy-tantan-noodles-small-cup-63g",
-  "brand": "Bai Jia",
-  "name": "Sichuan King Spicy Tantan Noodles Small Cup",
-  "flavour": "spicy tantan",
-  "origin": "China",
-  "format": "cup",
-  "net_weight_g": 63,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/8805684011623_L_07708598-9b7c-4365-bd79-be573aa5cacb.jpg?v=1786803996",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 2.9,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall09-item-011623",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "bai-jia-soup-soup-instant-vermicelli",
   "brand": "Bai Jia",
   "name": "Soup Soup Instant Vermicelli",
@@ -1294,50 +1272,6 @@
     "url": "https://www.umall.com.au/products/baixiang-xian-mian-zhuan-xinjiang-chilli-instant-noodle-bowl-120-8g",
     "on_special": false,
     "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "baro-dimibang-instant-rice-noodles-anchovy-92g",
-  "brand": "Baro Dimibang",
-  "name": "Instant Rice Noodles Anchovy",
-  "flavour": "anchovy",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 92,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/oyh1zmlwmpll500wj5cqg7qy.png?v=1782218230",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.6,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8809694321024",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "baro-dimibang-instant-rice-noodles-kimchi-92g",
-  "brand": "Baro Dimibang",
-  "name": "Instant Rice Noodles Kimchi",
-  "flavour": "kimchi",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 92,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/ld9ncw2700sp51h8o8mmumhy.png?v=1782218227",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.6,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8809694321017",
-    "on_special": false,
-    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -2757,72 +2691,6 @@
   "ranked_id": null
  },
  {
-  "id": "gonghwachun-jjajangmyeon-bowl-160g",
-  "brand": "Gonghwachun",
-  "name": "Jjajangmyeon Bowl",
-  "flavour": "black bean",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 160,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/jdkv2ardzr4g7byznxxvntwi.webp?v=1782205911",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.5,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8809296880912",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "gonghwachun-samseon-jjamppong-bowl-110g",
-  "brand": "Gonghwachun",
-  "name": "Samseon Jjamppong Bowl",
-  "flavour": "seafood spicy",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 110,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/a460juu9pmpp2213x9lbh177.webp?v=1783772775",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.95,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8809296884972",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "gonghwachun-very-spicy-jjamppong-bowl-gs-110g",
-  "brand": "Gonghwachun",
-  "name": "Very Spicy Jjamppong Bowl (GS)",
-  "flavour": "very spicy seafood",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 110,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/135026_noodle-007_8a36df3c-4204-4530-a8b7-b21fd2d66c44.png?v=1786516806",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.9,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/gs-gonghwachun-jjambbong-110g",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "haidilao-sichuan-hot-sour-glass-noodle-bowl-300g",
   "brand": "Haidilao",
   "name": "Sichuan Hot & Sour Glass Noodle Bowl",
@@ -3219,7 +3087,7 @@
   "offers": [
    {
     "store": "Aldi",
-    "price_aud": 3.99,
+    "price_aud": 2.99,
     "checked": "2026-12-11",
     "count": 4,
     "url": "https://www.aldi.com.au/product/house-of-yum-spicy-chicken-noodles-4-pack-000000000000549879",
@@ -3864,28 +3732,6 @@
   "ranked_id": null
  },
  {
-  "id": "indomie-hot-spicy-mi-goreng-5-pack",
-  "brand": "Indomie",
-  "name": "Hot & Spicy Mi Goreng 5 pack",
-  "flavour": "hot spicy fried noodle",
-  "origin": "Indonesia",
-  "format": "packet",
-  "net_weight_g": null,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/iihvbmgtn5pcg7flw0vyq245.jpg?v=1781855526",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 4.15,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-0089686171686",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "indomie-hot-jeletot-75g",
   "brand": "Indomie",
   "name": "Hot Jeletot",
@@ -3938,17 +3784,8 @@
   "origin": "Indonesia",
   "format": "packet",
   "net_weight_g": 85,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/d330fwswu1g4n9ujqu93lydf.jpg?v=1782355295",
+  "image": "https://cdn.shopify.com/s/files/1/0296/5654/7427/files/10286055883068-1c8a100bb4aee62bab54dea18db397ea916ea38f.webp",
   "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 6.4,
-    "checked": "2026-12-08",
-    "count": 10,
-    "url": "https://kmall09.com.au/products/indomi-migoraeng-85g-x-10gaeip",
-    "on_special": false,
-    "in_stock": false
-   },
    {
     "store": "Asian Pantry",
     "price_aud": 7.99,
@@ -6424,28 +6261,6 @@
   "ranked_id": null
  },
  {
-  "id": "mama-chicken-noodles-5-pack-90g",
-  "brand": "Mama",
-  "name": "Chicken Noodles 5 pack",
-  "flavour": "chicken",
-  "origin": "Thailand",
-  "format": "packet",
-  "net_weight_g": 90,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/kw5ps13ivyyfmicv8bd83xhj.jpg?v=1782266870",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 5.25,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-8850987151422",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "mama-coriander-instant-rice-noodles-cup-60g",
   "brand": "Mama",
   "name": "Coriander Instant Rice Noodles Cup",
@@ -6466,28 +6281,6 @@
    }
   ],
   "ranked_id": "mama-coriander-instant-rice-noodles-cup"
- },
- {
-  "id": "mama-cup-noodles-chicken-70g",
-  "brand": "Mama",
-  "name": "Cup Noodles Chicken",
-  "flavour": "chicken",
-  "origin": "Thailand",
-  "format": "cup",
-  "net_weight_g": 70,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/qoz8cpmoax8yp1d9cwqjtd2p.webp?v=1782268247",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 1.7,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8850987123412",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
  },
  {
   "id": "mama-cup-noodles-pork-70g",
@@ -6682,7 +6475,7 @@
     "count": 1,
     "url": "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g",
     "on_special": true,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": "mama-instant-rice-vermicelli-clear-soup"
@@ -7106,28 +6899,6 @@
   "ranked_id": null
  },
  {
-  "id": "mama-pork-noodles-5-pack",
-  "brand": "Mama",
-  "name": "Pork Noodles 5 pack",
-  "flavour": "pork",
-  "origin": "Thailand",
-  "format": "packet",
-  "net_weight_g": null,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/g0z1qyk4xc8f02k14v2e3iv6.jpg?v=1782267013",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 4.2,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-8850987149320",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "mama-pork-tom-yum-noodle-box-60g",
   "brand": "Mama",
   "name": "Pork Tom Yum Noodle Box",
@@ -7421,28 +7192,6 @@
    }
   ],
   "ranked_id": "mama-thai-hot-spicy"
- },
- {
-  "id": "mama-tom-yum-goong-noodles-5-pack",
-  "brand": "Mama",
-  "name": "Tom Yum Goong Noodles 5 pack",
-  "flavour": "tom yum goong",
-  "origin": "Thailand",
-  "format": "packet",
-  "net_weight_g": null,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/lfuqkt21ggme561fhlxsugv9.jpg?v=1782267016",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 5.25,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-8850987149344",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
  },
  {
   "id": "mama-vegetable-noodles-60g",
@@ -8160,7 +7909,7 @@
     "count": 1,
     "url": "https://www.arcasiangrocer.com.au/products/marutai-kumamoto-black-maru-oil-tonkotsu-ramen-186g",
     "on_special": false,
-    "in_stock": false,
+    "in_stock": true,
     "multi_unknown": true
    }
   ],
@@ -10115,46 +9864,15 @@
   "ranked_id": null
  },
  {
-  "id": "nissin-cup-noodles-laksa-75g",
-  "brand": "Nissin",
-  "name": "Cup Noodles Laksa",
-  "flavour": "laksa",
-  "origin": "Singapore",
-  "format": "cup",
-  "net_weight_g": 75,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/f3b497wcq4u1hgdwalmt4p31.jpg?v=1782268008",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 2.8,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8888279102081",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": "nissin-cup-noodles-laksa"
- },
- {
   "id": "nissin-cup-noodles-seafood-72g",
   "brand": "Nissin",
   "name": "Cup Noodles Seafood",
-  "flavour": "seafood",
-  "origin": "Hong Kong",
+  "flavour": "Seafood",
+  "origin": "Japan",
   "format": "cup",
   "net_weight_g": 72,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/taf8a5mmbzgbuikayd9jy0ek.webp?v=1781839576",
+  "image": "https://cdn.shopify.com/s/files/1/0864/3602/0511/files/1_ffca0dc7-00c1-465b-81e6-c87fca1c7be0.jpg",
   "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 2.8,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-4897878100057",
-    "on_special": false,
-    "in_stock": true
-   },
    {
     "store": "Umall",
     "price_aud": 2.99,
@@ -10471,28 +10189,6 @@
     "url": "https://ichibajunction.com.au/products/nisshin-no-sikyo-donbee-kitsune-udon-93g",
     "on_special": false,
     "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "nissin-donbei-cup-udon-82g",
-  "brand": "Nissin",
-  "name": "Donbei Cup Udon",
-  "flavour": "udon",
-  "origin": "Hong Kong",
-  "format": "cup",
-  "net_weight_g": 82,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/gfljhyzd7q4lyhw0nlh03l8d.jpg?v=1781950537",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.2,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-4897878470044",
-    "on_special": false,
-    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -12151,7 +11847,7 @@
     "count": 1,
     "url": "https://kmall09.com.au/products/kmall-8801043057387",
     "on_special": false,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -12195,7 +11891,7 @@
     "count": 1,
     "url": "https://kmall09.com.au/products/kmall-8801043057318",
     "on_special": false,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -12239,28 +11935,6 @@
     "count": 5,
     "url": "https://asianpantry.com.au/products/nongshim-shin-kimchi-ramyun",
     "on_special": true,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "nongshim-shin-kimchi-ramyun-5-pack-120g",
-  "brand": "Nongshim",
-  "name": "Shin Kimchi Ramyun 5 pack",
-  "flavour": "kimchi",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 120,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/dd9rwv0ivjjg5u3tbvz25sv5.jpg?v=1782034779",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 6.75,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/nongsim-sinramyeon-gimchi-meoltipaek-120g-5gaeip",
-    "on_special": false,
     "in_stock": true
    }
   ],
@@ -12483,28 +12157,6 @@
   "ranked_id": "nongshim-shin-ramyun-black"
  },
  {
-  "id": "nongshim-shin-ramyun-black-4-pack-130g",
-  "brand": "Nongshim",
-  "name": "Shin Ramyun Black 4 pack",
-  "flavour": "beef bone broth spicy",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 130,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/Thumbnail_website_6_9a7e0dad-f688-4c34-a87a-ad2ebf24a5ec.jpg?v=1764300744",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.8,
-    "checked": "2026-12-08",
-    "count": 4,
-    "url": "https://kmall09.com.au/products/50-off%F0%9F%94%A5-shin-ramyun-black-4packs-copy",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack-136g",
   "brand": "Nongshim",
   "name": "Shin Ramyun Cheese Stir Fried 4 pack",
@@ -12516,37 +12168,15 @@
   "offers": [
    {
     "store": "KMall09",
-    "price_aud": 7.1,
+    "price_aud": 8.6,
     "checked": "2026-12-11",
     "count": 4,
     "url": "https://kmall09.com.au/products/kmall-8801043068765",
-    "on_special": true,
+    "on_special": false,
     "in_stock": true
    }
   ],
   "ranked_id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack"
- },
- {
-  "id": "nongshim-shin-ramyun-chicken-cup-68g",
-  "brand": "Nongshim",
-  "name": "Shin Ramyun Chicken Cup",
-  "flavour": "chicken",
-  "origin": "South Korea",
-  "format": "cup",
-  "net_weight_g": 68,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/qmsquypc5kd0zdjqn2c5anyx.webp?v=1786092511",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 1.7,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/nongsim-sinramyeon-keop-68g-chikin-suchulhyeong-byeonhyeong",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
  },
  {
   "id": "nongshim-shin-ramyun-cup-6-pack-68g",
@@ -12610,28 +12240,6 @@
     "url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-jay-fai-stir-fry-tom-yum-4x130g",
     "on_special": false,
     "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "nongshim-shin-ramyun-kimchi-stir-fried-4-pack-137g",
-  "brand": "Nongshim",
-  "name": "Shin Ramyun Kimchi Stir Fried 4 pack",
-  "flavour": "kimchi stir fry",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 137,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/Thumbnail_website_44_0cb510bb-a255-4e6d-84e4-31807629f05d.jpg?v=1767151526",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 7.1,
-    "checked": "2026-12-08",
-    "count": 4,
-    "url": "https://kmall09.com.au/products/%EC%8B%A0-%EB%B3%B6%EC%9D%8C%EA%B9%80%EC%B9%98%EB%A9%B4",
-    "on_special": false,
-    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -12857,50 +12465,6 @@
   "ranked_id": null
  },
  {
-  "id": "nongshim-shin-ramyun-stir-fry-tom-yum-4-pack-130g",
-  "brand": "Nongshim",
-  "name": "Shin Ramyun Stir Fry Tom Yum 4 pack",
-  "flavour": "tom yum stir fry",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 130,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/bf23798bd77b0f4e5858dd581e005bdda6b69b20b6b0ca09e69869c75e34.jpg?v=1736831276",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 7.8,
-    "checked": "2026-12-08",
-    "count": 4,
-    "url": "https://kmall09.com.au/products/nongshim-shinramyun-stir-fry-tomyum-flavour-130gx4pack",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "nongshim-shin-ramyun-toomba-big-bowl-113g",
-  "brand": "Nongshim",
-  "name": "Shin Ramyun Toomba Big Bowl",
-  "flavour": "toomba creamy spicy",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 113,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/ok00ct3u3sjyhgtj4v4jkzup.webp?v=1783774165",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 1.95,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/nongsim-sinramyeon-tumba-keunsabal-113g",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "nongshim-shin-red-ramyun-super-spicy",
   "brand": "Nongshim",
   "name": "Shin Red Ramyun Super Spicy",
@@ -13042,28 +12606,6 @@
   "ranked_id": "nongshim-soon-veggie-ramyun"
  },
  {
-  "id": "nongshim-soon-veggie-ramyun-5-pack-112g",
-  "brand": "Nongshim",
-  "name": "Soon Veggie Ramyun 5 pack",
-  "flavour": "vegetable",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 112,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/112g5.png?v=1739843395",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 6.2,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%88%9C%EB%9D%BC%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-5%EA%B0%9C%EC%9E%85-nongshim-soon-ramen-multi-pack-5-packs",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "nongshim-spicy-creamy-toomba",
   "brand": "Nongshim",
   "name": "Spicy & Creamy Toomba",
@@ -13172,28 +12714,6 @@
    }
   ],
   "ranked_id": "nongshim-sweet-spicy-kimchi-stir-fry"
- },
- {
-  "id": "nongshim-tempura-udon-5-pack-118g",
-  "brand": "Nongshim",
-  "name": "Tempura Udon 5 pack",
-  "flavour": "tempura udon",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 118,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/products/2_1_13e77032-f06e-4bcf-a35a-f529d4ced978.jpg?v=1659508997",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.5,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/ns-tempura-udon-noodle-soup",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
  },
  {
   "id": "nongshim-tempura-udon-big-bowl-111g",
@@ -13526,28 +13046,6 @@
   "ranked_id": null
  },
  {
-  "id": "omori-kimchi-jjigae-ramen-4-pack-160g",
-  "brand": "Omori",
-  "name": "Kimchi Jjigae Ramen 4 pack",
-  "flavour": "kimchi stew",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 160,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/s9lpkiu0iiggg8uyuwd032up.jpg?v=1783774112",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 12.35,
-    "checked": "2026-12-08",
-    "count": 4,
-    "url": "https://kmall09.com.au/products/kmall-8809296880875",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "ottogi-bowl-jin-ramen-mild-110g",
   "brand": "Ottogi",
   "name": "Bowl Jin Ramen Mild",
@@ -13608,7 +13106,7 @@
     "count": 5,
     "url": "https://kmall09.com.au/products/sydney-only%F0%9F%9A%9B-br-%EC%B0%B8%EA%B8%B0%EB%A6%84%ED%96%A5%EC%9D%B4-%EC%86%94%EC%86%94-br-%EC%B0%B8%EA%B9%A8%EB%9D%BC%EB%A9%B4-115gx4%EA%B0%9C%EC%9E%85",
     "on_special": false,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -13683,7 +13181,7 @@
     "count": 4,
     "url": "https://kmall09.com.au/products/kmall-8801045457529",
     "on_special": true,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": "ottogi-cream-jin-jjamppong-4-pack"
@@ -13705,7 +13203,7 @@
     "count": 1,
     "url": "https://kmall09.com.au/products/kmall-8801045571867",
     "on_special": false,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": "ottogi-cup-noodle-udon-small"
@@ -13792,28 +13290,6 @@
     "checked": "2026-12-11",
     "count": 1,
     "url": "https://kmall09.com.au/products/kmall-8801045574585",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "ottogi-jin-jjolmyeon-4-pack-150g",
-  "brand": "Ottogi",
-  "name": "Jin Jjolmyeon 4 pack",
-  "flavour": "spicy chewy noodle",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 150,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/f404e2fb7adac05aef531c8c6d36ebd4_ddd96eb8-ba4d-4ae8-af65-2e1244fd67e5.jpg?v=1786516248",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.85,
-    "checked": "2026-12-08",
-    "count": 4,
-    "url": "https://kmall09.com.au/products/ottugi-jinjjajjolmen-4ea",
     "on_special": false,
     "in_stock": true
    }
@@ -14193,72 +13669,6 @@
     "checked": "2026-12-11",
     "count": 4,
     "url": "https://kmall09.com.au/products/kmall-8801045921990",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "ottogi-odongtong-myeon-cup-100g",
-  "brand": "Ottogi",
-  "name": "Odongtong Myeon Cup",
-  "flavour": "seafood",
-  "origin": "South Korea",
-  "format": "cup",
-  "net_weight_g": 100,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/kb64ykdahntwjp6t0gx58wan.jpg?v=1783774207",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.2,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8801045572826",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "ottogi-oyster-jin-jjamppong-bowl-110g",
-  "brand": "Ottogi",
-  "name": "Oyster Jin Jjamppong Bowl",
-  "flavour": "oyster spicy seafood",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 110,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/4121c48cef264a9c8ce06e690652337c.jpg?v=1785464953",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.7,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8801045575230",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "ottogi-snack-myeon-cup-90g",
-  "brand": "Ottogi",
-  "name": "Snack Myeon Cup",
-  "flavour": "chicken",
-  "origin": "South Korea",
-  "format": "cup",
-  "net_weight_g": 90,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/phc6eq45zy1f2t7z5s5mm2wk.jpg?v=1781838200",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.2,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8801045573090",
     "on_special": false,
     "in_stock": true
    }
@@ -14880,28 +14290,6 @@
    }
   ],
   "ranked_id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup"
- },
- {
-  "id": "paldo-seolleongtang-cup-large-105g",
-  "brand": "Paldo",
-  "name": "Seolleongtang Cup (Large)",
-  "flavour": "beef bone broth",
-  "origin": "South Korea",
-  "format": "cup",
-  "net_weight_g": 105,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/h51jv58hngzko5skpoiyysla.jpg?v=1781855578",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 2.25,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-0648436100293",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
  },
  {
   "id": "paldo-spicy-cold-ramen-130g",
@@ -15572,28 +14960,6 @@
   "ranked_id": null
  },
  {
-  "id": "samyang-2x-spicy-buldak-hot-chicken-ramen-5-pack-140g",
-  "brand": "Samyang",
-  "name": "2x Spicy Buldak Hot Chicken Ramen 5 pack",
-  "flavour": "extra hot chicken",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 140,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/bf4ev8ayb92yltfmys24ksx3.jpg?v=1782438174",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.45,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-8801073141896",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "samyang-2x-spicy-hot-chicken-ramen-140g",
   "brand": "Samyang",
   "name": "2x Spicy Hot Chicken Ramen",
@@ -15713,50 +15079,6 @@
   "ranked_id": null
  },
  {
-  "id": "samyang-buldak-cheese-hot-chicken-big-bowl-105g",
-  "brand": "Samyang",
-  "name": "Buldak Cheese Hot Chicken Big Bowl",
-  "flavour": "cheese",
-  "origin": "South Korea",
-  "format": "bowl",
-  "net_weight_g": 105,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/iet4pf75eigs63y4q3rlinif.webp?v=1781837849",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 3.1,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-8801073211056",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "samyang-buldak-cheese-hot-chicken-ramen-5-pack-140g",
-  "brand": "Samyang",
-  "name": "Buldak Cheese Hot Chicken Ramen 5 pack",
-  "flavour": "cheese",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 140,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/KMALL_15_41fa75cc-bbfe-460d-b01c-26ea4139c97c.png?v=1718264618",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.45,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EC%B9%98%EC%A6%88-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-samyang-cheese-buldak-ramyeon",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "samyang-buldak-cheese-hot-chicken-ramen-5-pack",
   "brand": "Samyang",
   "name": "Buldak Cheese Hot Chicken Ramen 5 pack",
@@ -15838,28 +15160,6 @@
     "checked": "2026-12-11",
     "count": 5,
     "url": "https://asianpantry.com.au/products/samyang-buldak-creamy-carbonara-ramen",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "samyang-buldak-habanero-lime-hot-chicken-ramen-5-pack-135g",
-  "brand": "Samyang",
-  "name": "Buldak Habanero Lime Hot Chicken Ramen 5 pack",
-  "flavour": "habanero lime",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 135,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/KMALL_16.png?v=1718265068",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.55,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%ED%95%98%EB%B0%94%EB%84%A4%EB%A1%9C%EB%9D%BC%EC%9E%84-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%EB%A9%80%ED%8B%B0%ED%8C%A9-smayang-habanero-lime-buldak-ramyeon-5ea",
     "on_special": false,
     "in_stock": true
    }
@@ -16426,28 +15726,6 @@
   "ranked_id": "samyang-buldak-swicy-sweet-spicy-cup"
  },
  {
-  "id": "samyang-buldak-taco-hot-chicken-ramen-5-pack-135g",
-  "brand": "Samyang",
-  "name": "Buldak Taco Hot Chicken Ramen 5 pack",
-  "flavour": "taco",
-  "origin": "South Korea",
-  "format": "packet",
-  "net_weight_g": 135,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/ju8jb90hz74e3sih4zl979xe.webp?v=1782060814",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 9.45,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-8801073145139",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "samyang-carbo-hot-chicken-ramen-130g",
   "brand": "Samyang",
   "name": "Carbo Hot Chicken Ramen",
@@ -16640,7 +15918,7 @@
     "count": 5,
     "url": "https://kmall09.com.au/products/samyang-ramen",
     "on_special": true,
-    "in_stock": true
+    "in_stock": false
    }
   ],
   "ranked_id": null
@@ -17637,7 +16915,7 @@
     "count": 1,
     "url": "https://leksasianmarket.com.au/srivalaii-instant-noodles-dried-khaosoi-flavour-105g/",
     "on_special": false,
-    "in_stock": false
+    "in_stock": true
    }
   ],
   "ranked_id": null
@@ -19688,28 +18966,6 @@
   "ranked_id": null
  },
  {
-  "id": "wei-lih-ichiban-beef-ramen-family-pack-5-pack",
-  "brand": "Wei Lih",
-  "name": "Ichiban Beef Ramen Family Pack 5 pack",
-  "flavour": "beef",
-  "origin": "Taiwan",
-  "format": "packet",
-  "net_weight_g": null,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/e6hilk66xt1fb37tpb76fjg1.webp?v=1781862025",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 4.85,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-4710199110195",
-    "on_special": false,
-    "in_stock": false
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "wei-lih-ichiban-delicious-instant-noodles-with-real-australian-roast-beef-200g",
   "brand": "Wei Lih",
   "name": "Ichiban Delicious Instant Noodles with Real Australian Roast Beef",
@@ -19800,75 +19056,6 @@
   "ranked_id": null
  },
  {
-  "id": "wei-lih-ichiban-samgyetang-ramen-185g",
-  "brand": "Wei Lih",
-  "name": "Ichiban Samgyetang Ramen",
-  "flavour": "ginseng chicken soup",
-  "origin": "Taiwan",
-  "format": "packet",
-  "net_weight_g": 185,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/nrlci4cxe782vf421urm2ybr.jpg?v=1781862044",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 5.25,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-4710199115237",
-    "on_special": false,
-    "in_stock": false,
-    "multi_unknown": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "wei-lih-ichiban-spicy-sichuan-beef-ramen-185g",
-  "brand": "Wei Lih",
-  "name": "Ichiban Spicy Sichuan Beef Ramen",
-  "flavour": "spicy sichuan beef",
-  "origin": "Taiwan",
-  "format": "packet",
-  "net_weight_g": 185,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/yowww5e4i7bf1oloxo44pch1.jpg?v=1781862039",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 5.25,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-4710199110911",
-    "on_special": false,
-    "in_stock": true,
-    "multi_unknown": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "wei-lih-ichiban-tonkotsu-ramen-185g",
-  "brand": "Wei Lih",
-  "name": "Ichiban Tonkotsu Ramen",
-  "flavour": "tonkotsu",
-  "origin": "Taiwan",
-  "format": "packet",
-  "net_weight_g": 185,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/r7x6ntb5mcjq9dcpte09i2si.jpg?v=1783771720",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 5.25,
-    "checked": "2026-12-08",
-    "count": 1,
-    "url": "https://kmall09.com.au/products/kmall-4710199114506",
-    "on_special": false,
-    "in_stock": false,
-    "multi_unknown": true
-   }
-  ],
-  "ranked_id": null
- },
- {
   "id": "wei-lih-jah-jan-mien",
   "brand": "Wei Lih",
   "name": "Jah Jan Mien",
@@ -19950,28 +19137,6 @@
     "checked": "2026-12-11",
     "count": 5,
     "url": "https://asianpantry.com.au/products/wei-lih-onion-flavour-noodles",
-    "on_special": false,
-    "in_stock": true
-   }
-  ],
-  "ranked_id": null
- },
- {
-  "id": "wei-lih-onion-noodles-5-pack",
-  "brand": "Wei Lih",
-  "name": "Onion Noodles 5 pack",
-  "flavour": "onion",
-  "origin": "Taiwan",
-  "format": "packet",
-  "net_weight_g": null,
-  "image": "https://cdn.shopify.com/s/files/1/0320/3632/3464/files/kxokm3lvljthqebjtdcj8a52.webp?v=1783774266",
-  "offers": [
-   {
-    "store": "KMall09",
-    "price_aud": 4.6,
-    "checked": "2026-12-08",
-    "count": 5,
-    "url": "https://kmall09.com.au/products/kmall-4710199110201",
     "on_special": false,
     "in_stock": true
    }

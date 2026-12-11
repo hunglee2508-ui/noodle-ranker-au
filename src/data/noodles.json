@@ -778,11 +778,11 @@
     "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/167342",
     "taste_rating": null,
     "rating_source": null,
-    "spice": 0,
+    "spice": 1,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution. No taste rating or heat level yet: the only Ramen Rater review found is of the non-spicy Classic Edition cup, a different product.",
+    "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution.",
     "confidence": "low",
     "brand_i18n": {
       "zh": "三养",
@@ -1139,7 +1139,7 @@
     "price_aud": null,
     "multipack": {
       "count": 4,
-      "price_aud": 8.29
+      "price_aud": 8.59
     },
     "stores": [
       "Asian grocers",
@@ -2287,7 +2287,7 @@
     "price_aud": 1,
     "multipack": {
       "count": 5,
-      "price_aud": 5
+      "price_aud": 3.5
     },
     "stores": [
       "Coles",
@@ -9570,11 +9570,11 @@
     "store_prices": [
       {
         "store": "KMall09",
-        "price_aud": 7.1,
+        "price_aud": 8.6,
         "count": 4,
         "url": "https://kmall09.com.au/products/kmall-8801043068765",
         "checked": "2026-12-11",
-        "on_special": true
+        "on_special": false
       },
       {
         "store": "Umall",
@@ -10901,22 +10901,22 @@
     ],
     "price_source": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g",
     "nutrition_per_pack": {
-      "energy_kj": 2176,
-      "protein_g": 11,
-      "fat_g": 18,
-      "sat_fat_g": 9,
-      "carbs_g": 79,
-      "sugars_g": 5,
-      "sodium_mg": 1400
+      "energy_kj": null,
+      "protein_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "sodium_mg": null
     },
-    "nutrition_source": "https://world.openfoodfacts.org/product/8801073114111",
+    "nutrition_source": null,
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2019/07/26/3237-samyang-cheese-ramen-south-korea/",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "cheese",
-    "notes": "Rating is Ramen Rater's Korean Samyang Cheese Ramen; contains fish and ham-flavour broth. Nutrition from Open Food Facts (120 g pack).",
+    "notes": "Rating is Ramen Rater's Korean Samyang Cheese Ramen; contains fish and ham-flavour broth. No nutrition found.",
     "confidence": "medium",
     "vegan": false,
     "halal": null,
