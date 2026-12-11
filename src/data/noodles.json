@@ -26,7 +26,7 @@
         "price_aud": 4.99,
         "count": 5,
         "url": "https://www.umall.com.au/products/nongshim-shin-ramyun-noodles-120g-pack-of-5-bags",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -112,8 +112,8 @@
         "price_aud": 10.59,
         "count": 4,
         "url": "https://www.umall.com.au/products/nongshim-shin-black-spicy-ramen-4-packs",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.woolworths.com.au/shop/productdetails/868308",
@@ -240,7 +240,7 @@
         "price_aud": 9.59,
         "count": 5,
         "url": "https://www.umall.com.au/products/nongshim-chapagetti-chajang-noodles-140g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -304,7 +304,7 @@
         "price_aud": 7.49,
         "count": 5,
         "url": "https://www.umall.com.au/products/nongshim-ansung-tangmyun-noodle-soup-125g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -429,10 +429,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 6.69,
+        "price_aud": 6.89,
         "count": 5,
         "url": "https://www.umall.com.au/products/nongshim-soon-veggie-noodle-soup-112g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -501,8 +501,8 @@
         "price_aud": 8.99,
         "count": 5,
         "url": "https://www.umall.com.au/products/samyang-super-spicy-hot-chicken-ramen-140g-x-5-packs",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.ozbargain.com.au/product/samyang-buldak-ramen",
@@ -569,8 +569,8 @@
         "price_aud": 9.99,
         "count": 5,
         "url": "https://www.umall.com.au/products/samyang-2x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/collections/samyang-buldak-hot-chicken-ramen-noodles/instant-food",
@@ -633,11 +633,11 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 2.29,
+        "price_aud": 2.39,
         "count": 1,
         "url": "https://www.umall.com.au/products/samyang-buldak-carbonara-hot-chicken-flavor-ramen-130g-korean-spicy-chicken-noodles",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://buywisely.com.au/product/samyang-hot-chicken-carbo-ramen-bowl-105g",
@@ -703,8 +703,8 @@
         "price_aud": 9.99,
         "count": 5,
         "url": "https://www.umall.com.au/products/samyang-cheese-spicy-chicken-ramen-140g-x-5-packs",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.woolworths.com.au/shop/productdetails/66969",
@@ -830,7 +830,7 @@
         "price_aud": 6.49,
         "count": 5,
         "url": "https://www.umall.com.au/products/ottogi-korean-jin-ramen-mild-flavor-120g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -899,7 +899,7 @@
         "price_aud": 6.49,
         "count": 5,
         "url": "https://www.umall.com.au/products/ottogi-korean-jin-ramen-spicy-120g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -963,7 +963,7 @@
         "price_aud": 6.49,
         "count": 5,
         "url": "https://www.umall.com.au/products/ottogi-yeol-spicy-ramen-korean-instant-noodles-5-pack-120g-x-5",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -1030,7 +1030,7 @@
         "price_aud": 6.19,
         "count": 4,
         "url": "https://www.umall.com.au/products/ottogi-cheese-ramen-111g-x-4-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -1151,8 +1151,8 @@
         "price_aud": 8.59,
         "count": 4,
         "url": "https://www.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://en.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs",
@@ -1222,7 +1222,7 @@
         "price_aud": 3.39,
         "count": 5,
         "url": "https://www.umall.com.au/products/indomie-mi-goreng-classic-fried-noodles-85g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -1289,7 +1289,7 @@
         "price_aud": 3.19,
         "count": 5,
         "url": "https://www.umall.com.au/products/indomie-mi-goreng-hot-spicy-instant-noodles-80g-x-5-packs",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -1576,7 +1576,7 @@
         "price_aud": 1.49,
         "count": 1,
         "url": "https://www.umall.com.au/products/mama-shrimp-creamy-tom-yum-flavour-instant-noodles-90g",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -1640,11 +1640,11 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 5.29,
+        "price_aud": 4.99,
         "count": 5,
         "url": "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       },
       {
         "store": "Woolworths",
@@ -1823,10 +1823,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 4.89,
+        "price_aud": 4.99,
         "count": 1,
         "url": "https://www.umall.com.au/products/prima-taste-singapore-laksa-la-mian-185g",
-        "checked": "2026-12-06",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -2121,19 +2121,9 @@
       "price_aud": 8.49
     },
     "stores": [
-      "Asian grocers",
-      "Umall"
+      "Asian grocers"
     ],
-    "store_prices": [
-      {
-        "store": "Umall",
-        "price_aud": 8.49,
-        "count": 5,
-        "url": "https://www.umall.com.au/products/nissin-raoh-tonkotsu-ramen-89g-x-5-japanese-pork-bone-instant-noodles",
-        "checked": "2026-12-06",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://www.umall.com.au/collections/global-instant-noodles",
     "nutrition_per_pack": {
       "energy_kj": 1389,
@@ -2944,8 +2934,8 @@
         "price_aud": 1.59,
         "count": 1,
         "url": "https://www.umall.com.au/products/nongshim-shin-cup-noodle-soup-68g",
-        "checked": "2026-12-06",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.ozbargain.com.au/product/nongshim-shin-ramyun",
@@ -3356,16 +3346,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 7.15,
-        "count": 5,
-        "url": "https://kmall09.com.au/products/nongsim-sunhanneoguri-meoltipaek-120g-5",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/nongsim-sunhanneoguri-meoltipaek-120g-5",
     "nutrition_per_pack": {
       "energy_kj": 2100,
@@ -3428,7 +3409,7 @@
         "price_aud": 5.65,
         "count": 4,
         "url": "https://kmall09.com.au/products/nongsim-gamjamyeon-100g-4gaeip-meoltipaek",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -3485,16 +3466,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 1.99,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-0031146017096",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-0031146017096",
     "nutrition_per_pack": {
       "energy_kj": 1172,
@@ -3557,7 +3529,7 @@
         "price_aud": 8.45,
         "count": 5,
         "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EA%B3%B0%ED%83%95-nongsim-sarigomtang-110g-5p",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -3680,16 +3652,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 11.7,
-        "count": 6,
-        "url": "https://kmall09.com.au/products/%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%8A%A4%EB%82%B5%EB%A9%B4-snack-ramen-62g-6",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%8A%A4%EB%82%B5%EB%A9%B4-snack-ramen-62g-6",
     "nutrition_per_pack": {
       "energy_kj": 1109,
@@ -3752,7 +3715,7 @@
         "price_aud": 7.1,
         "count": 4,
         "url": "https://kmall09.com.au/products/kmall-8801045921990",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -3812,16 +3775,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 7.4,
-        "count": 4,
-        "url": "https://kmall09.com.au/products/jin-bibimmen-4ea",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/jin-bibimmen-4ea",
     "nutrition_per_pack": {
       "energy_kj": 2615,
@@ -3878,16 +3832,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 7.25,
-        "count": 5,
-        "url": "https://kmall09.com.au/products/kmall-0648436100736",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-0648436100736",
     "nutrition_per_pack": {
       "energy_kj": 2017,
@@ -3950,8 +3895,8 @@
         "price_aud": 12.49,
         "count": 5,
         "url": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g",
@@ -4016,8 +3961,8 @@
         "price_aud": 9.45,
         "count": 5,
         "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EB%A9%B4-smayang-habanero-lime-buldak-ramyeon-5ea-copy",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EB%A9%B4-smayang-habanero-lime-buldak-ramyeon-5ea-copy",
@@ -4149,8 +4094,8 @@
         "price_aud": 12.49,
         "count": 5,
         "url": "https://asianpantry.com.au/products/samyang-potato-ramen-5-pack-600g",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://kmall09.com.au/products/samyang-gamjaramyeon-120g-5gaeip-meoltipaek",
@@ -4215,8 +4160,8 @@
         "price_aud": 4.59,
         "count": 5,
         "url": "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-100g-x-5-bags-per-pack",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-100g-x-5-bags-per-pack",
@@ -4281,7 +4226,7 @@
         "price_aud": 4.39,
         "count": 5,
         "url": "https://www.umall.com.au/products/kang-shi-fu-scallion-braised-rib-noodles-107g-x-5-packs",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -4347,7 +4292,7 @@
         "price_aud": 5.89,
         "count": 5,
         "url": "https://www.umall.com.au/products/white-elephant-spicy-beef-soup-flavoured-noodles-111g-pack-of-5-bags",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -4413,7 +4358,7 @@
         "price_aud": 5.89,
         "count": 5,
         "url": "https://www.umall.com.au/products/white-elephant-brand-old-hen-soup-flavoured-noodles-111g-pack-of-5-bags",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -4611,7 +4556,7 @@
         "price_aud": 6.39,
         "count": 5,
         "url": "https://www.umall.com.au/products/jinmailang-ramen-fan-chongqing-xiao-mian-instant-noodles-pea-minced-pork-flavor-118g-x-5-packs-authentic-chongqing-spicy-street-noodles",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -4677,7 +4622,7 @@
         "price_aud": 6.39,
         "count": 5,
         "url": "https://www.umall.com.au/products/wei-lih-instant-noodles-with-onion-flavour-85g-x-5-packs",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -4743,8 +4688,8 @@
         "price_aud": 6.19,
         "count": 5,
         "url": "https://www.umall.com.au/products/weilih-spicy-beef-flavour-instant-noodles-85g-x-5-packs",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/weilih-spicy-beef-flavour-instant-noodles-85g-x-5-packs",
@@ -5305,7 +5250,7 @@
     "price_aud": null,
     "multipack": {
       "count": 5,
-      "price_aud": 13.69
+      "price_aud": 14.09
     },
     "stores": [
       "Umall"
@@ -5313,11 +5258,11 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 13.69,
+        "price_aud": 14.09,
         "count": 5,
         "url": "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup",
@@ -5379,7 +5324,7 @@
         "price_aud": 5.69,
         "count": 1,
         "url": "https://www.umall.com.au/products/marutai-hakata-kumamoto-black-sesame-oil-tonkotsu-ramen-2-servings-186g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -5697,7 +5642,7 @@
         "price_aud": 1.1,
         "count": 1,
         "url": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -5760,7 +5705,7 @@
         "price_aud": 1.99,
         "count": 1,
         "url": "https://www.umall.com.au/products/mama-oriental-kitchen-stir-fried-salted-egg-yolk-instant-noodles-85g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -5886,8 +5831,8 @@
         "price_aud": 1.49,
         "count": 1,
         "url": "https://asianpantry.com.au/products/chin-su-omachi-noodles-beef-flavour-80g",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://asianpantry.com.au/products/chin-su-omachi-noodles-beef-flavour-80g",
@@ -5952,7 +5897,7 @@
         "price_aud": 4.39,
         "count": 5,
         "url": "https://www.umall.com.au/products/ibumie-penang-har-mee-prawn-flavour-instant-noodles-85g-x-5-malaysian-penang-prawn-mee-soup",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -6723,7 +6668,7 @@
         "price_aud": 2.39,
         "count": 5,
         "url": "https://www.aldi.com.au/product/simplee-mi-goreng-noodles-5-pack-425g-000000000000365320",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -6786,7 +6731,7 @@
         "price_aud": 0.99,
         "count": 1,
         "url": "https://www.aldi.com.au/product/urban-eats-teriyaki-noodle-bowl-95g-000000000000561251",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -6849,7 +6794,7 @@
         "price_aud": 1.99,
         "count": 1,
         "url": "https://www.aldi.com.au/product/urban-eats-red-curry-coconut-noodle-bowl-100g-000000000370648001",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -7105,14 +7050,6 @@
         "url": "https://www.coles.com.au/product/9955137",
         "checked": "2026-12-09",
         "on_special": false
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 7.1,
-        "count": 4,
-        "url": "https://kmall09.com.au/products/nongshim-shin-ramyun-stir-fry-toomba-flavour-137gx4pack",
-        "checked": "2026-12-09",
-        "on_special": false
       }
     ],
     "price_source": "https://www.coles.com.au/product/9955137",
@@ -7175,10 +7112,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 9.59,
+        "price_aud": 9.89,
         "count": 5,
         "url": "https://www.umall.com.au/products/samyang-buldak-3x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -7319,7 +7256,7 @@
         "price_aud": 10.79,
         "count": 4,
         "url": "https://www.umall.com.au/products/nongshim-zha-wang-jjajangmyeon-134g-x-4-packs",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -7386,16 +7323,8 @@
         "price_aud": 7.99,
         "count": 4,
         "url": "https://www.umall.com.au/products/paldo-lobster-ramen-original-120g-x-4-packs-korean-instant-noodle-soup",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 6.95,
-        "count": 4,
-        "url": "https://kmall09.com.au/products/kmall-0648436310081",
-        "checked": "2026-12-09",
-        "on_special": false
       }
     ],
     "price_source": "https://kmall09.com.au/products/kmall-0648436310081",
@@ -7461,15 +7390,15 @@
         "price_aud": 7.6,
         "count": 5,
         "url": "https://kmall09.com.au/products/kmall-0648436104239",
-        "checked": "2026-12-09",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       },
       {
         "store": "Umall",
         "price_aud": 9.19,
         "count": 5,
         "url": "https://www.umall.com.au/products/paldo-teumsae-spicy-ramen-5-x-120g",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -7854,10 +7783,10 @@
       },
       {
         "store": "Umall",
-        "price_aud": 5.39,
+        "price_aud": 5.79,
         "count": 5,
         "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g-x-5-packs-thai-spicy-shrimp-tom-yum-instant-ramen",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -7865,7 +7794,7 @@
         "price_aud": 1.49,
         "count": 1,
         "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -8299,7 +8228,7 @@
     "price_aud": null,
     "multipack": {
       "count": 5,
-      "price_aud": 11.79
+      "price_aud": 12.19
     },
     "stores": [
       "Umall"
@@ -8307,10 +8236,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 11.79,
+        "price_aud": 12.19,
         "count": 5,
         "url": "https://www.umall.com.au/products/sapporo-ichiban-shio-ramen-instant-noodles-5-pack-500g",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -8443,7 +8372,7 @@
         "price_aud": 2.59,
         "count": 5,
         "url": "https://www.umall.com.au/products/yumyum-grilled-chicken-flavour-stir-fry-style-instant-noodles-60g-x-5",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -8509,7 +8438,7 @@
         "price_aud": 3.09,
         "count": 5,
         "url": "https://www.umall.com.au/products/yumyum-thai-spicy-seafood-instant-noodles-5-x-70g",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -8576,8 +8505,8 @@
         "price_aud": 5.69,
         "count": 5,
         "url": "https://www.umall.com.au/products/master-kang-braised-beef-noodles-106g-5-bags-pack",
-        "checked": "2026-12-07",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/master-kang-braised-beef-noodles-106g-5-bags-pack",
@@ -8631,7 +8560,7 @@
     "price_aud": null,
     "multipack": {
       "count": 5,
-      "price_aud": 5.39
+      "price_aud": 5.59
     },
     "stores": [
       "Umall"
@@ -8639,10 +8568,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 5.39,
+        "price_aud": 5.59,
         "count": 5,
         "url": "https://www.umall.com.au/products/kang-shi-fu-hot-spicy-beef-flavour-instant-noodles-104g-x-5-packs",
-        "checked": "2026-12-07",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -8709,8 +8638,8 @@
         "price_aud": 4.39,
         "count": 5,
         "url": "https://www.umall.com.au/products/kang-shi-fu-seafood-flavor-instant-noodles-98g-x-5-packs",
-        "checked": "2026-12-07",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/kang-shi-fu-seafood-flavor-instant-noodles-98g-x-5-packs",
@@ -8764,7 +8693,7 @@
     "price_aud": null,
     "multipack": {
       "count": 30,
-      "price_aud": 28.29
+      "price_aud": 29.09
     },
     "stores": [
       "Umall"
@@ -8772,10 +8701,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 28.29,
+        "price_aud": 29.09,
         "count": 30,
         "url": "https://www.umall.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-117g-x-5-packs-x-6-sets-box",
-        "checked": "2026-12-07",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -8841,7 +8770,7 @@
         "price_aud": 8.59,
         "count": 5,
         "url": "https://www.umall.com.au/products/tang-daren-seafood-tonkotsu-ramen-113g-x-5-packs",
-        "checked": "2026-12-07",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -8907,7 +8836,7 @@
         "price_aud": 6.19,
         "count": 5,
         "url": "https://www.umall.com.au/products/jinmailang-ramen-fan-lanzhou-beef-noodle-soup-5-125g-pack-hand-pulled-style-instant-noodles",
-        "checked": "2026-12-07",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -8970,8 +8899,8 @@
         "price_aud": 2.09,
         "count": 1,
         "url": "https://www.umall.com.au/products/white-elephant-signature-pork-bone-soup-flavour-instant-noodles-108g",
-        "checked": "2026-12-07",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/white-elephant-signature-pork-bone-soup-flavour-instant-noodles-108g",
@@ -9102,8 +9031,8 @@
         "price_aud": 6.09,
         "count": 5,
         "url": "https://www.umall.com.au/products/wei-lih-jah-jan-mien-instant-noodles-5-packs",
-        "checked": "2026-12-07",
-        "on_special": true
+        "checked": "2026-12-11",
+        "on_special": false
       }
     ],
     "price_source": "https://www.umall.com.au/products/wei-lih-jah-jan-mien-instant-noodles-5-packs",
@@ -9354,20 +9283,12 @@
     ],
     "store_prices": [
       {
-        "store": "KMall09",
-        "price_aud": 3.2,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-4897878470051",
-        "checked": "2026-12-08",
-        "on_special": false
-      },
-      {
         "store": "Umall",
-        "price_aud": 3.49,
+        "price_aud": 3.69,
         "count": 1,
         "url": "https://www.umall.com.au/products/nissin-donbei-tempura-udon-cup-noodles-83g-japanese-instant-udon",
-        "checked": "2026-12-08",
-        "on_special": true
+        "checked": "2026-12-11",
+        "on_special": false
       }
     ],
     "price_source": "https://kmall09.com.au/products/kmall-4897878470051",
@@ -9402,16 +9323,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.4,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/chapaguri-big-bowl-114g",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/chapaguri-big-bowl-114g",
     "nutrition_per_pack": {
       "energy_kj": 2230,
@@ -9450,8 +9362,8 @@
         "price_aud": 10.8,
         "count": 6,
         "url": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EA%B9%80%EC%B9%98-%EC%82%AC%EB%B0%9C%EB%A9%B4-%EC%9C%A1%EA%B0%9C%EC%9E%A5-%EC%82%AC%EB%B0%9C%EB%A9%B4-6%EA%B0%9C%EC%9E%85-nongshim-bowl-noodle-soup-kimchi-flavour-hot-spicy-86g-6ea",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://kmall09.com.au/products/kmall-8801043055628",
@@ -9492,7 +9404,7 @@
         "price_aud": 1.99,
         "count": 1,
         "url": "https://kmall09.com.au/products/kmall-0031146017072",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       },
       {
@@ -9500,7 +9412,7 @@
         "price_aud": 10.65,
         "count": 6,
         "url": "https://kmall09.com.au/products/nongsim-neagoori-62g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -9539,19 +9451,11 @@
     ],
     "store_prices": [
       {
-        "store": "ARC Asian Grocer",
-        "price_aud": 12.95,
-        "count": 5,
-        "url": "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-stir-fry-noodles-spicy-seafood-flavour-5-packs-best-before-04-03-2027",
-        "checked": "2026-12-10",
-        "on_special": false
-      },
-      {
         "store": "KMall09",
         "price_aud": 9.1,
         "count": 4,
         "url": "https://kmall09.com.au/products/kmall-0031146039685",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -9593,7 +9497,7 @@
         "price_aud": 2.25,
         "count": 1,
         "url": "https://kmall09.com.au/products/nongsim-gimchi-keunsabalmyeon-112g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -9644,7 +9548,7 @@
         "price_aud": 8.39,
         "count": 4,
         "url": "https://www.umall.com.au/products/nongshim-spicy-cheese-stir-fried-noodles-4-pack-544g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -9687,7 +9591,7 @@
         "price_aud": 10.95,
         "count": 4,
         "url": "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-noodle-soup-spicy-chicken-4-120g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -9723,16 +9627,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.3,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/nonsim-seafood-ramen",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/nonsim-seafood-ramen",
     "nutrition_per_pack": {
       "energy_kj": 2004,
@@ -9771,7 +9666,7 @@
         "price_aud": 2.3,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/nong-shim-soon-veggie-cup-gourmet-mild-67g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -9822,7 +9717,7 @@
         "price_aud": 2.3,
         "count": 1,
         "url": "https://kmall09.com.au/products/nogsim-sinramen",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -9858,16 +9753,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 3.15,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C",
     "nutrition_per_pack": {
       "energy_kj": null,
@@ -9957,7 +9843,7 @@
         "price_aud": 4.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/nisshin-foods-light-curry-cup-noodle-70g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10000,7 +9886,7 @@
         "price_aud": 3.29,
         "count": 1,
         "url": "https://www.umall.com.au/products/nissin-easy-seafood-flavour-cup-noodles-60g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -10008,7 +9894,7 @@
         "price_aud": 4.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-foods-lightly-delicious-cup-noodle-seafood-60g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10176,7 +10062,7 @@
         "price_aud": 8.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-roast-beef-flavour-instant-noodles-5p",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10217,9 +10103,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 11.99,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/nissin-hakodate-ramen-instant-noodles-435g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       },
       {
@@ -10227,7 +10113,7 @@
         "price_aud": 14.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-hakodate-ramen-5p",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10268,17 +10154,17 @@
       {
         "store": "Asian Pantry",
         "price_aud": 13.99,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       },
       {
         "store": "ARC Asian Grocer",
         "price_aud": 13.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-mala-salted-egg-flavour-instant-dry-noodles-5x-113g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10320,7 +10206,7 @@
         "price_aud": 13.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-salted-egg-instant-dry-noodles-5x-113g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10406,7 +10292,7 @@
         "price_aud": 6.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/ottogi-jin-ramen-mild-5x120g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       },
       {
@@ -10414,7 +10300,7 @@
         "price_aud": 6.49,
         "count": 5,
         "url": "https://www.umall.com.au/products/ottogi-korean-jin-ramen-mild-flavor-120g-x-5-packs",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       },
       {
@@ -10472,7 +10358,7 @@
         "price_aud": 3.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-thai-style-crab-curry-cup-noodles-79g-best-before-16-08-2026",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10514,7 +10400,7 @@
         "price_aud": 6.59,
         "count": 1,
         "url": "https://www.umall.com.au/products/nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g-japanese-instant-cup-noodles",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -10553,19 +10439,11 @@
     ],
     "store_prices": [
       {
-        "store": "KMall09",
-        "price_aud": 3.3,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8801073211216",
-        "checked": "2026-12-08",
-        "on_special": false
-      },
-      {
         "store": "ARC Asian Grocer",
         "price_aud": 3.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-original-big-bowl-105g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10607,7 +10485,7 @@
         "price_aud": 2.45,
         "count": 1,
         "url": "https://kmall09.com.au/products/kmall-8801073211667",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10650,7 +10528,7 @@
         "price_aud": 3.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-cheese-hot-chicken-ramen-cup-105g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       },
       {
@@ -10658,7 +10536,7 @@
         "price_aud": 2.4,
         "count": 1,
         "url": "https://kmall09.com.au/products/kmall-8801073210776",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10701,15 +10579,7 @@
         "price_aud": 3.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-stew-type-soup-big-bowl-120g",
-        "checked": "2026-12-10",
-        "on_special": false
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 3.3,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8801073211063",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10751,7 +10621,7 @@
         "price_aud": 3.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/samyang-buldak-swicy-sweet-spicy-cup-105g-best-before-10-08-2027",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10794,15 +10664,7 @@
         "price_aud": 12.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g",
-        "checked": "2026-12-10",
-        "on_special": false
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 9.1,
-        "count": 5,
-        "url": "https://kmall09.com.au/products/kmall-8801073142510",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -10838,16 +10700,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 3.1,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8801073112278",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-8801073112278",
     "nutrition_per_pack": {
       "energy_kj": null,
@@ -10880,16 +10733,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 1.7,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8850987123429",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-8850987123429",
     "nutrition_per_pack": {
       "energy_kj": null,
@@ -10925,14 +10769,6 @@
       "Coles"
     ],
     "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 1.7,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8850987146084",
-        "checked": "2026-12-08",
-        "on_special": false
-      },
       {
         "store": "ARC Asian Grocer",
         "price_aud": 1.95,
@@ -10989,7 +10825,7 @@
         "price_aud": 1.7,
         "count": 1,
         "url": "https://kmall09.com.au/products/kmall-8850987123399",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       },
       {
@@ -11036,14 +10872,6 @@
     ],
     "store_prices": [
       {
-        "store": "KMall09",
-        "price_aud": 1.7,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8850987123405",
-        "checked": "2026-12-08",
-        "on_special": false
-      },
-      {
         "store": "ARC Asian Grocer",
         "price_aud": 1.95,
         "count": 1,
@@ -11084,16 +10912,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.75,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8851876001439",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-8851876001439",
     "nutrition_per_pack": {
       "energy_kj": null,
@@ -11174,7 +10993,7 @@
         "price_aud": 1.39,
         "count": 1,
         "url": "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -11227,7 +11046,7 @@
         "price_aud": 3.19,
         "count": 1,
         "url": "https://www.umall.com.au/products/mama-pho-bo-rice-noodles-with-artificial-beef-flavour-65g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -11236,14 +11055,6 @@
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/mama-instant-bowl-rice-noodles-with-artificial-beef-flavour-65g",
         "checked": "2026-12-11",
-        "on_special": false
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 2.75,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8851876001309",
-        "checked": "2026-12-08",
         "on_special": false
       }
     ],
@@ -11321,16 +11132,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.75,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-8851876001316",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-8851876001316",
     "nutrition_per_pack": {
       "energy_kj": 999,
@@ -11411,7 +11213,7 @@
         "price_aud": 10.95,
         "count": 4,
         "url": "https://www.arcasiangrocer.com.au/products/paldo-bulk-jjamppong-seafood-noodle-pack-139gx4",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -11454,15 +11256,7 @@
         "price_aud": 9.95,
         "count": 4,
         "url": "https://www.arcasiangrocer.com.au/products/paldo-cheese-ramyun-4-packs",
-        "checked": "2026-12-10",
-        "on_special": false
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 6.65,
-        "count": 4,
-        "url": "https://kmall09.com.au/products/kmall-0648436100941",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -11540,16 +11334,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 1.75,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4",
     "nutrition_per_pack": {
       "energy_kj": 1506,
@@ -11631,16 +11416,8 @@
         "price_aud": 8.19,
         "count": 5,
         "url": "https://www.umall.com.au/products/paldo-hwa-ramyun-hot-spicy-instant-noodles-120g-x-5-packs-korean-spicy-ramen",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 8.35,
-        "count": 5,
-        "url": "https://kmall09.com.au/products/kmall-0648436000029",
-        "checked": "2026-12-08",
-        "on_special": false
       }
     ],
     "price_source": "https://www.umall.com.au/products/paldo-hwa-ramyun-hot-spicy-instant-noodles-120g-x-5-packs-korean-spicy-ramen",
@@ -11675,16 +11452,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.25,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-0648436100620",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-0648436100620",
     "nutrition_per_pack": {
       "energy_kj": 2008,
@@ -11717,16 +11485,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.7,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-0648436100927",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-0648436100927",
     "nutrition_per_pack": {
       "energy_kj": 2168,
@@ -11759,16 +11518,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.7,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g",
     "nutrition_per_pack": {
       "energy_kj": 2029,
@@ -11804,19 +11554,11 @@
     ],
     "store_prices": [
       {
-        "store": "KMall09",
-        "price_aud": 2.3,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-0648436100279",
-        "checked": "2026-12-08",
-        "on_special": false
-      },
-      {
         "store": "Asian Pantry",
         "price_aud": 4.29,
         "count": 1,
         "url": "https://asianpantry.com.au/products/paldo-instant-noodle-lobster-bowl-110g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -11859,7 +11601,7 @@
         "price_aud": 7.99,
         "count": 4,
         "url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-kimchi-ramen-115g-x-4-packs",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -11909,7 +11651,7 @@
         "price_aud": 8.49,
         "count": 4,
         "url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g-x-4-packs",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -11960,7 +11702,7 @@
         "price_aud": 7.99,
         "count": 5,
         "url": "https://www.umall.com.au/products/paldo-gomtang-noodles-102g-x-5-packs",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -12038,16 +11780,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 7.75,
-        "count": 4,
-        "url": "https://kmall09.com.au/products/kmall-0648436101252",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-0648436101252",
     "nutrition_per_pack": {
       "energy_kj": 2008,
@@ -12085,18 +11818,10 @@
       {
         "store": "Asian Pantry",
         "price_aud": 10.5,
-        "count": 1,
-        "url": "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle",
-        "checked": "2026-12-08",
-        "on_special": false
-      },
-      {
-        "store": "KMall09",
-        "price_aud": 5.1,
         "count": 4,
-        "url": "https://kmall09.com.au/products/kmall-0648436101283",
-        "checked": "2026-12-08",
-        "on_special": false
+        "url": "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle",
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle",
@@ -12136,10 +11861,10 @@
     "store_prices": [
       {
         "store": "Umall",
-        "price_aud": 8.79,
+        "price_aud": 5.59,
         "count": 4,
         "url": "https://www.umall.com.au/products/paldo-volcano-carbonara-chicken-noodles-130g-x-4-pack-korean-spicy-carbonara-ramen",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       },
       {
@@ -12153,10 +11878,10 @@
       {
         "store": "Asian Pantry",
         "price_aud": 9.99,
-        "count": 1,
+        "count": 4,
         "url": "https://asianpantry.com.au/products/paldo-volcano-spicy-chicken-noodle",
-        "checked": "2026-12-08",
-        "on_special": false
+        "checked": "2026-12-11",
+        "on_special": true
       }
     ],
     "price_source": "https://www.umall.com.au/products/paldo-volcano-carbonara-chicken-noodles-130g-x-4-pack-korean-spicy-carbonara-ramen",
@@ -12191,16 +11916,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.7,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/paldo-jumbo-bowl-110g",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/paldo-jumbo-bowl-110g",
     "nutrition_per_pack": {
       "energy_kj": 1987,
@@ -12237,9 +11953,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 12.99,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/samyang-chacharoni-black-bean-noodles-140g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12279,9 +11995,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 11.99,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/samyang-ramen-mild-120g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12542,7 +12258,7 @@
         "price_aud": 7.7,
         "count": 4,
         "url": "https://kmall09.com.au/products/nongsim-nongsimramyeon-124g-4ip-meoltipaek",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12583,9 +12299,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 14.99,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/nongshim-chapagetti-spicy-instant-noodles-137g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12784,9 +12500,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 11.99,
-        "count": 1,
+        "count": 4,
         "url": "https://asianpantry.com.au/products/nongshim-sweet-spicy-kimchi-stir-fry-548g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12828,7 +12544,7 @@
         "price_aud": 14.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-chicken-ramen-5-packs",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12870,7 +12586,7 @@
         "price_aud": 8.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-chicken-flavour-instant-5p",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12912,7 +12628,7 @@
         "price_aud": 5.95,
         "count": 1,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-mug-noodles-94g",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -12954,7 +12670,7 @@
         "price_aud": 5.29,
         "count": 1,
         "url": "https://www.umall.com.au/products/nissin-original-flavor-cup-noodles-78g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -13038,7 +12754,7 @@
         "price_aud": 14.95,
         "count": 5,
         "url": "https://www.arcasiangrocer.com.au/products/nissin-yakisoba-fried-noodles-5p-exp-13-08-2025",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -13078,9 +12794,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 9.9,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/nissin-instant-noodles-garlic-chicken-82g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -13120,9 +12836,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 9.9,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/nissin-instant-noodles-spicy-sesame-82g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -13162,9 +12878,9 @@
       {
         "store": "Asian Pantry",
         "price_aud": 9.9,
-        "count": 1,
+        "count": 5,
         "url": "https://asianpantry.com.au/products/nissin-instant-noodles-tom-yam-85g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -13206,7 +12922,7 @@
         "price_aud": 3.09,
         "count": 1,
         "url": "https://www.umall.com.au/products/mama-coriander-instant-rice-noodles-cup-60g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": true
       }
     ],
@@ -13290,7 +13006,7 @@
         "price_aud": 2.85,
         "count": 1,
         "url": "https://kmall09.com.au/products/paldo-ilpum-jjajang-keop-190g",
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "on_special": false
       }
     ],
@@ -13368,16 +13084,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 3.25,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/ottugi-chamkkaeramyeon-yonggi-110g",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/ottugi-chamkkaeramyeon-yonggi-110g",
     "nutrition_per_pack": {
       "energy_kj": 2155,
@@ -13494,16 +13201,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 7.55,
-        "count": 4,
-        "url": "https://kmall09.com.au/products/kmall-8801045645421",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-8801045645421",
     "nutrition_per_pack": {
       "energy_kj": 2170,
@@ -13536,16 +13234,7 @@
     "stores": [
       "KMall09"
     ],
-    "store_prices": [
-      {
-        "store": "KMall09",
-        "price_aud": 2.65,
-        "count": 1,
-        "url": "https://kmall09.com.au/products/kmall-0648436100552",
-        "checked": "2026-12-08",
-        "on_special": false
-      }
-    ],
+    "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-0648436100552",
     "nutrition_per_pack": {
       "energy_kj": 2008,

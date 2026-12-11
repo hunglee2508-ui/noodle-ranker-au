@@ -450,13 +450,13 @@
   "in_stock": true
  },
  "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g": {
-  "price_aud": 8.0,
+  "price_aud": 8,
   "on_special": false,
   "checked": "2026-12-11",
   "in_stock": false
  },
  "https://ichibajunction.com.au/products/nisshin-rao-shoyu-soy-sauce-3-serve-pack-303g": {
-  "price_aud": 8.0,
+  "price_aud": 8,
   "on_special": false,
   "checked": "2026-12-11",
   "in_stock": true
@@ -468,13 +468,13 @@
   "in_stock": true
  },
  "https://ichibajunction.com.au/products/nissin-seabura-shoyu-ramen-by-kairikiya-309g-103gx3pc": {
-  "price_aud": 8.0,
+  "price_aud": 8,
   "on_special": false,
   "checked": "2026-12-11",
   "in_stock": true
  },
  "https://ichibajunction.com.au/products/sanyo-sapporo-ichiban-cup-star-miso-78g": {
-  "price_aud": 4.0,
+  "price_aud": 4,
   "on_special": false,
   "checked": "2026-12-11",
   "in_stock": true
@@ -2113,5 +2113,2638 @@
   "on_special": true,
   "checked": "2026-12-11",
   "in_stock": true
+ },
+ "https://www.umall.com.au/products/nongshim-shin-ramyun-noodles-120g-pack-of-5-bags": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-shin-black-spicy-ramen-4-packs": {
+  "price_aud": 10.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-chapagetti-chajang-noodles-140g-x-5-packs": {
+  "price_aud": 9.59,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-ansung-tangmyun-noodle-soup-125g-x-5-packs": {
+  "price_aud": 7.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-soon-veggie-noodle-soup-112g-x-5-packs": {
+  "price_aud": 6.89,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/samyang-super-spicy-hot-chicken-ramen-140g-x-5-packs": {
+  "price_aud": 8.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/samyang-2x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs": {
+  "price_aud": 9.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/samyang-buldak-carbonara-hot-chicken-flavor-ramen-130g-korean-spicy-chicken-noodles": {
+  "price_aud": 2.39,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/samyang-cheese-spicy-chicken-ramen-140g-x-5-packs": {
+  "price_aud": 9.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ottogi-korean-jin-ramen-mild-flavor-120g-x-5-packs": {
+  "price_aud": 6.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ottogi-korean-jin-ramen-spicy-120g-x-5-packs": {
+  "price_aud": 6.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ottogi-yeol-spicy-ramen-korean-instant-noodles-5-pack-120g-x-5": {
+  "price_aud": 6.49,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/ottogi-cheese-ramen-111g-x-4-packs": {
+  "price_aud": 6.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-jjajang-men-instant-noodles-with-black-bean-sauce-200g-x-4-packs": {
+  "price_aud": 8.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/indomie-mi-goreng-classic-fried-noodles-85g-x-5-packs": {
+  "price_aud": 3.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/indomie-mi-goreng-hot-spicy-instant-noodles-80g-x-5-packs": {
+  "price_aud": 3.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-shrimp-creamy-tom-yum-flavour-instant-noodles-90g": {
+  "price_aud": 1.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/prima-taste-singapore-laksa-la-mian-185g": {
+  "price_aud": 4.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/nissin-raoh-tonkotsu-ramen-89g-x-5-japanese-pork-bone-instant-noodles": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-shin-cup-noodle-soup-68g": {
+  "price_aud": 1.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-100g-x-5-bags-per-pack": {
+  "price_aud": 4.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/kang-shi-fu-scallion-braised-rib-noodles-107g-x-5-packs": {
+  "price_aud": 4.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/white-elephant-spicy-beef-soup-flavoured-noodles-111g-pack-of-5-bags": {
+  "price_aud": 5.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/white-elephant-brand-old-hen-soup-flavoured-noodles-111g-pack-of-5-bags": {
+  "price_aud": 5.89,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/jinmailang-ramen-fan-chongqing-xiao-mian-instant-noodles-pea-minced-pork-flavor-118g-x-5-packs-authentic-chongqing-spicy-street-noodles": {
+  "price_aud": 6.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wei-lih-instant-noodles-with-onion-flavour-85g-x-5-packs": {
+  "price_aud": 6.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/weilih-spicy-beef-flavour-instant-noodles-85g-x-5-packs": {
+  "price_aud": 6.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup": {
+  "price_aud": 14.09,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/marutai-hakata-kumamoto-black-sesame-oil-tonkotsu-ramen-2-servings-186g": {
+  "price_aud": 5.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-oriental-kitchen-stir-fried-salted-egg-yolk-instant-noodles-85g": {
+  "price_aud": 1.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ibumie-penang-har-mee-prawn-flavour-instant-noodles-85g-x-5-malaysian-penang-prawn-mee-soup": {
+  "price_aud": 4.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/samyang-buldak-3x-spicy-hot-chicken-flavor-ramen-140g-x-5-packs": {
+  "price_aud": 9.89,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/nongshim-zha-wang-jjajangmyeon-134g-x-4-packs": {
+  "price_aud": 10.79,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-lobster-ramen-original-120g-x-4-packs-korean-instant-noodle-soup": {
+  "price_aud": 7.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-teumsae-spicy-ramen-5-x-120g": {
+  "price_aud": 9.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g-x-5-packs-thai-spicy-shrimp-tom-yum-instant-ramen": {
+  "price_aud": 5.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g": {
+  "price_aud": 1.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-shio-ramen-instant-noodles-5-pack-500g": {
+  "price_aud": 12.19,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/yumyum-grilled-chicken-flavour-stir-fry-style-instant-noodles-60g-x-5": {
+  "price_aud": 2.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yumyum-thai-spicy-seafood-instant-noodles-5-x-70g": {
+  "price_aud": 3.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-braised-beef-noodles-106g-5-bags-pack": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/kang-shi-fu-hot-spicy-beef-flavour-instant-noodles-104g-x-5-packs": {
+  "price_aud": 5.59,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/kang-shi-fu-seafood-flavor-instant-noodles-98g-x-5-packs": {
+  "price_aud": 4.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-117g-x-5-packs-x-6-sets-box": {
+  "price_aud": 29.09,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/tang-daren-seafood-tonkotsu-ramen-113g-x-5-packs": {
+  "price_aud": 8.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/jinmailang-ramen-fan-lanzhou-beef-noodle-soup-5-125g-pack-hand-pulled-style-instant-noodles": {
+  "price_aud": 6.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/white-elephant-signature-pork-bone-soup-flavour-instant-noodles-108g": {
+  "price_aud": 2.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wei-lih-jah-jan-mien-instant-noodles-5-packs": {
+  "price_aud": 6.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nissin-donbei-tempura-udon-cup-noodles-83g-japanese-instant-udon": {
+  "price_aud": 3.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-spicy-cheese-stir-fried-noodles-4-pack-544g": {
+  "price_aud": 8.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nissin-easy-seafood-flavour-cup-noodles-60g": {
+  "price_aud": 3.29,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen-122g-japanese-instant-cup-noodles": {
+  "price_aud": 6.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-instant-rice-vermicelli-clear-soup-55g": {
+  "price_aud": 1.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-pho-bo-rice-noodles-with-artificial-beef-flavour-65g": {
+  "price_aud": 3.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-hwa-ramyun-hot-spicy-instant-noodles-120g-x-5-packs-korean-spicy-ramen": {
+  "price_aud": 8.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-kimchi-ramen-115g-x-4-packs": {
+  "price_aud": 7.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g-x-4-packs": {
+  "price_aud": 8.49,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/paldo-gomtang-noodles-102g-x-5-packs": {
+  "price_aud": 7.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-volcano-carbonara-chicken-noodles-130g-x-4-pack-korean-spicy-carbonara-ramen": {
+  "price_aud": 5.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nissin-original-flavor-cup-noodles-78g": {
+  "price_aud": 5.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-coriander-instant-rice-noodles-cup-60g": {
+  "price_aud": 3.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/white-elephant-signature-pork-bone-soup-flavoured-noodles-113g-5-bags-per-pack": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/white-elephant-spicy-beef-soup-flavour-instant-noodles-in-a-cup-107g": {
+  "price_aud": 2.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ichiban-delicious-instant-noodles-with-roast-pork-200g": {
+  "price_aud": 5.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ichiban-delicious-tonkotsu-ramen-with-real-pork-185g": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/isdg-yellow-tomato-malatang-instant-noodle-soup-87g": {
+  "price_aud": 3.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/jinmailang-ramen-fan-shanxi-knife-cut-instant-noodles-braised-pork-flavor-110g-x-5-pack": {
+  "price_aud": 7.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/li-ziqi-luosifen-335g": {
+  "price_aud": 5.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/li-ziqi-numbing-spicy-liuzhou-river-snail-rice-noodles-335g": {
+  "price_aud": 6.29,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/long-qi-ye-mild-smoky-chilli-wide-instant-noodles-290g": {
+  "price_aud": 6.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/luobawang-liuzhou-snail-rice-noodles-extra-smelly-and-spicy-400g": {
+  "price_aud": 4.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/luobawang-mushroom-luosifen-400g": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/luobawang-river-snail-rice-noodles-with-rich-snail-soup-280g-20g": {
+  "price_aud": 4.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/king-of-snails-spicy-hot-and-numbing-instant-river-snail-rice-noodles-315g": {
+  "price_aud": 4.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/king-of-snails-tomato-flavoured-instant-vermicelli-306g": {
+  "price_aud": 4.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/maluji-spicy-and-sour-vermicelli-256g": {
+  "price_aud": 5.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/mama-instant-clear-chicken-soup-noodles-cup-65g": {
+  "price_aud": 2.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiao-bao-guizhou-sour-soup-rice-noodles-371g-hot-sour-guizhou-style-rice-vermicelli": {
+  "price_aud": 5.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiaobao-matsutake-chicken-soup-rice-noodles-287-5g": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/manxiaobao-fat-juice-rice-noodles-with-fried-sauce-bone-soup-extra-sour-and-spicy-flavour-310g": {
+  "price_aud": 5.19,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiaobao-spicy-and-sour-rice-noodles-with-meat-sauce-273g": {
+  "price_aud": 4.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiao-bao-spicy-and-sour-potato-noodles-388g": {
+  "price_aud": 5.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiaobao-wuhan-black-duck-flavour-rice-noodles-294g": {
+  "price_aud": 4.89,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiaobao-xi-an-style-spicy-red-oil-rice-noodles-262g": {
+  "price_aud": 3.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiao-bao-yunnan-sauerkraut-hot-pot-rice-noodles-279g": {
+  "price_aud": 5.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/man-xiao-bao-yunnan-style-small-pot-rice-noodles-with-zhaotong-meat-sauce-287-4g-spicy-yunnan-rice-noodle-soup-kit": {
+  "price_aud": 4.89,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/maruchan-maji-mori-black-garlic-oil-chicken-paitan-instant-ramen-111g": {
+  "price_aud": 4.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-chicken-paitan-ramen-186g": {
+  "price_aud": 4.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-hakata-kagoshima-black-pork-bone-ramen-2-servings-185g": {
+  "price_aud": 5.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-hakata-soy-sauce-tonkotsu-ramen-2-servings-185g": {
+  "price_aud": 5.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-miyazaki-spicy-pork-ramen-2-servings-186g": {
+  "price_aud": 4.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-nagasaki-soy-sauce-ramen-2-servings-178g": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-onomichi-back-fat-soy-sauce-ramen-2-serves-191g": {
+  "price_aud": 6.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-rich-tonkotsu-ramen-194g": {
+  "price_aud": 5.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/marutai-saga-beef-shio-ramen-2-servings-185g": {
+  "price_aud": 5.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kong-braised-beef-instant-noodles-126g": {
+  "price_aud": 2.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-braised-beef-noodle-instant-cup-noodles-110g": {
+  "price_aud": 2.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kong-braised-beef-noodles-104g-x-5-packs": {
+  "price_aud": 4.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kong-braised-beef-noodles-bowl-pack-110g": {
+  "price_aud": 1.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-fresh-shrimp-and-fish-noodle-soup-101g-tub-main-barcode": {
+  "price_aud": 1.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-instant-noodles-in-a-tub-105g": {
+  "price_aud": 1.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-old-cask-pickled-vegetable-beef-instant-noodles-137g": {
+  "price_aud": 2.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-old-cask-pickled-vegetable-beef-noodles-117g-pack-of-5-main-barcode": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-old-altar-pickled-vegetable-beef-noodles-bucket-noodles-122g": {
+  "price_aud": 2.19,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kong-scallion-braised-ribs-noodle-with-shallot-flavor-106g": {
+  "price_aud": 1.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-spicy-beef-instant-noodles-127g": {
+  "price_aud": 2.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kang-spicy-beef-noodle-instant-cup-noodles-108g": {
+  "price_aud": 2.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/master-kong-spicy-beef-noodles-104g-pack-of-5-bags": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-shin-light-non-fried-low-fat-ramen-97g-x-4-packs-388g": {
+  "price_aud": 7.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-shin-ramyun-mini-cup-68g-x-2": {
+  "price_aud": 4.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-shin-ramyun-ros-creamy-tomato-stir-fry-noodles-548g-4-pack": {
+  "price_aud": 9.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ottogi-jin-ramen-cup-extra-spicy-flavor-65g": {
+  "price_aud": 2.19,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/ottogi-jin-ramen-cup-mild-flavor-65g": {
+  "price_aud": 2.19,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/paldo-gomtang-korean-seaweed-noodle-soup-110g-x-4-packs": {
+  "price_aud": 8.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/prima-taste-singapore-black-pepper-crab-lamian-140g-gourmet-instant-dry-noodles": {
+  "price_aud": 4.89,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/prima-taste-singapore-chilli-crab-lamian-160g-premium-instant-dry-noodles-with-real-crab-stock": {
+  "price_aud": 4.59,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/prima-taste-singapore-curry-lamian-noodles-142g": {
+  "price_aud": 5.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/prima-taste-singapore-fish-soup-lamian-140g-instant-noodle-soup": {
+  "price_aud": 5.29,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/qian-fen-xi-shi-xinjiang-fried-rice-noodles-extra-spicy-flavor-250g": {
+  "price_aud": 4.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/qian-fen-xi-shi-xinjiang-stir-fried-rice-noodles-medium-spicy-250g": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/qianfen-xishi-xinjiang-stir-fried-rice-noodles-mild-spicy-250g": {
+  "price_aud": 4.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/samyang-buldak-swicy-sweet-spicy-instant-noodles-bowl-105g": {
+  "price_aud": 3.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/samyang-creamy-spicy-chicken-ramen-130g-x-5-packs": {
+  "price_aud": 10.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-kuze-fuku-shoten-japanese-soy-sauce-ramen-black-cup-88g": {
+  "price_aud": 4.89,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-kuze-fuku-shoten-japanese-style-salt-ramen-cup-88g": {
+  "price_aud": 4.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-pok-mon-seafood-flavour-cup-noodles-37g": {
+  "price_aud": 3.99,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-rich-spicy-miso-cup-ramen-101g": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/sapporo-ichiban-yokohama-tonkotsu-shoyu-ramen-75g": {
+  "price_aud": 2.79,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/shi-zu-ren-pickled-cucumber-and-stinky-tofu-mixed-rice-noodles-228g": {
+  "price_aud": 4.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/shi-zu-ren-rich-broth-rice-noodles-298g": {
+  "price_aud": 4.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/soup-master-japanese-style-pork-bone-ramen-125g-pack-of-5-bags": {
+  "price_aud": 8.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/soup-master-japanese-style-pork-bone-ramen-bowl-130g": {
+  "price_aud": 3.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/soup-master-noodles-japanese-style-pork-bone-ramen-83g": {
+  "price_aud": 2.79,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/soup-master-ramen-spicy-pork-bone-soup-noodles-bowl-pack-135g": {
+  "price_aud": 3.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/soup-master-sour-and-spicy-pork-bone-ramen-130g-x-5-bags-per-pack": {
+  "price_aud": 8.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/soup-master-noodles-tangy-and-spicy-pork-bone-ramen-cup-noodles-90g": {
+  "price_aud": 2.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/surasang-88-seoul-rapokki-cup-182g-rice-cake-fried-noodles-in-hot-sauce": {
+  "price_aud": 6.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tang-daren-borscht-noodle-soup-cup-90g": {
+  "price_aud": 2.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/nongshim-shin-ramyun-korean-style-spicy-beef-instant-noodles-125g-x-5-packs-per-bag": {
+  "price_aud": 8.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tian-xiaohua-bagged-clay-pot-potato-starch-327g": {
+  "price_aud": 3.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tian-xiaohua-clay-pot-potato-noodles-with-sesame-sauce-flavor-322g": {
+  "price_aud": 2.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tian-xiaohua-instant-vermicelli-with-spicy-red-oil-sauce-271g": {
+  "price_aud": 4.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tian-xiaohua-juicy-broad-noodles-in-red-oil-flavour-271g": {
+  "price_aud": 3.19,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tian-xiao-hua-spicy-hotpot-potato-noodles-327g": {
+  "price_aud": 2.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/tian-xiaohua-juicy-broad-noodles-with-sesame-sauce-flavour-268g": {
+  "price_aud": 2.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wanhe-classic-sesame-paste-rice-noodles-243g": {
+  "price_aud": 5.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wang-k-spicy-cheese-flavour-stir-fried-ramen-123g-x-4-pack": {
+  "price_aud": 7.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wang-korean-cold-noodles-with-sauce-pack-624g": {
+  "price_aud": 7.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wang-korean-cold-noodles-with-seasoning-pack-624g": {
+  "price_aud": 7.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wang-pho-pork-ribs-vietnamese-style-rice-noodle-bowl-72g": {
+  "price_aud": 4.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wang-vietnamese-seafood-pho-rice-noodle-bowl-73g": {
+  "price_aud": 4.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wanguo-restaurant-nanning-laoyou-rice-noodles-200g": {
+  "price_aud": 5.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wei-lih-ichiban-delicious-instant-noodles-with-real-australian-roast-beef-200g": {
+  "price_aud": 5.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wei-li-ichiban-delicious-instant-noodles-with-spicy-sichuan-beef-185g": {
+  "price_aud": 5.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/wei-lih-su-piao-xiang-soy-milk-curry-instant-noodles-80g-x-5-packs": {
+  "price_aud": 7.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/xiluohui-classic-snail-noodles-310g": {
+  "price_aud": 4.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/xiluo-hui-green-sichuan-pepper-snail-rice-noodles-330g": {
+  "price_aud": 3.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/xiluohui-spicy-river-snail-rice-noodles-310g": {
+  "price_aud": 4.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yang-zhanggui-tang-yan-master-luosifen-3x-extra-spicy-284g": {
+  "price_aud": 5.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yang-guo-fu-tomato-broth-malatang-instant-rice-noodles-350g-street-style-hotpot-noodle-soup": {
+  "price_aud": 4.59,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yi-xiao-man-baoluo-rice-noodles-312g": {
+  "price_aud": 5.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yi-xiao-man-lingshui-sour-rice-noodles-348g": {
+  "price_aud": 5.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yichuanshi-hot-fried-rice-noodles-315g": {
+  "price_aud": 3.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yichuanshi-original-soup-potato-starch-noodles-338g": {
+  "price_aud": 4.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yopokki-cheese-flavored-ramen-tteokbokki-145g": {
+  "price_aud": 3.89,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yopokki-sweet-spicy-rapokki-145g": {
+  "price_aud": 4.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yuanxian-clay-pot-sesame-paste-potato-noodles-290g": {
+  "price_aud": 3.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yuanxian-dry-mixed-rice-noodles-249g": {
+  "price_aud": 3.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yuanxian-mushroom-pea-noodles-258g": {
+  "price_aud": 3.79,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.umall.com.au/products/yumyum-spicy-lobster-stir-fry-noodles-100g": {
+  "price_aud": 0.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yum-yum-teriyaki-flavour-stir-fry-noodles-5-x-60g": {
+  "price_aud": 2.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yun-pin-xian-chrysanthemum-chicken-flavor-crossing-the-bridge-rice-noodles-198g": {
+  "price_aud": 4.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yun-pin-xian-crossing-bridge-rice-noodles-with-sour-bamboo-shoot-flavor-198g": {
+  "price_aud": 4.29,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yun-pin-xian-spicy-beef-flavor-crossing-bridge-rice-noodles-198g": {
+  "price_aud": 4.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yun-pin-xian-spicy-chicken-mushroom-rice-noodles-223g": {
+  "price_aud": 5.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yun-pin-xian-spicy-yunnan-crossing-bridge-rice-noodles-198g": {
+  "price_aud": 4.09,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/yun-pin-xian-vegetarian-mushroom-soup-rice-noodles-220g": {
+  "price_aud": 5.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/zha-zha-hui-extra-hot-xinjiang-style-stir-fried-rice-noodles-216g": {
+  "price_aud": 4.79,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/zhazhahui-jiangxi-stir-fried-rice-noodles-200g": {
+  "price_aud": 4.19,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/zhazhahui-nanchang-mixed-rice-noodles-215g-jiangxi-style-chinese-rice-noodle-meal-kit": {
+  "price_aud": 3.79,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/zhazhahui-scallion-oil-pickled-long-beans-rice-noodles-181g": {
+  "price_aud": 4.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/zha-zha-hui-xinjiang-stir-fried-rice-noodles-medium-spicy-210g": {
+  "price_aud": 4.59,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.umall.com.au/products/zha-zha-hui-xuzhou-meat-sauce-rice-noodles-250g": {
+  "price_aud": 5.09,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-stir-fry-noodles-spicy-seafood-flavour-5-packs-best-before-04-03-2027": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-noodle-soup-spicy-chicken-4-120g": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nong-shim-soon-veggie-cup-gourmet-mild-67g": {
+  "price_aud": 2.3,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nisshin-foods-light-curry-cup-noodle-70g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-foods-lightly-delicious-cup-noodle-seafood-60g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-demae-roast-beef-flavour-instant-noodles-5p": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-hakodate-ramen-5p": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-mala-salted-egg-flavour-instant-dry-noodles-5x-113g": {
+  "price_aud": 13.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-salted-egg-instant-dry-noodles-5x-113g": {
+  "price_aud": 13.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ottogi-jin-ramen-mild-5x120g": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-thai-style-crab-curry-cup-noodles-79g-best-before-16-08-2026": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-original-big-bowl-105g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-cheese-hot-chicken-ramen-cup-105g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-stew-type-soup-big-bowl-120g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-swicy-sweet-spicy-cup-105g-best-before-10-08-2027": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g": {
+  "price_aud": 12.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/paldo-bulk-jjamppong-seafood-noodle-pack-139gx4": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/paldo-cheese-ramyun-4-packs": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-chicken-ramen-5-packs": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-demae-chicken-flavour-instant-5p": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-mug-noodles-94g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-yakisoba-fried-noodles-5p-exp-13-08-2025": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/haohuanluo-liuzhou-snail-rice-noodle-400g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/hao-huan-luo-liuzhou-river-snail-rice-noodles-300g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/hao-huan-luo-liuzhou-spicy-snail-rice-noodle-400g": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/haohuanluo-liuzhou-snail-crayfish-taste-rice-noodles-320g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/higashimaru-kagoshima-ramen-spicy-tonkotsu-flavour-5p": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/higashimaru-kagoshima-ramen-tonkotsu-flavour-5p": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/hot-pot-queen-spicy-sesame-dan-dan-noodles-140g": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/hot-pot-queen-spicy-thick-cut-style-noodles-146g": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.arcasiangrocer.com.au/products/hot-pot-queen-wide-chewy-roasted-chili-noodles-160g": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ibumie-always-mi-goreng-sambal-udang-instant-noodles-5-80g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ibumie-migoreng-original-flavor-instant-noodles-5p": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ibumie-penang-harmee-instant-noodles-5p": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ibumie-white-curry-mee-instant-noodles-4p-105g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ichiban-delicious-instant-noodles-real-australian-roast-beef-200g": {
+  "price_aud": 6.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ichiban-delicious-instant-noodles-with-ginseng-chicken-185g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.arcasiangrocer.com.au/products/ichiban-delicious-instant-noodles-roast-pork-185g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ichiban-delicious-instant-noodles-tonkotsu-with-real-pork-185g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ichiban-delicious-instant-noodles-spicy-sichuan-beef-185g": {
+  "price_aud": 6.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ina-pan-mee-assorted-flavours-noodles-5x90g": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ina-pan-mee-original-seafood-soup-instant-noodle-5-packs": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-goreng-aceh-flavour-instant-noodles-5-packs-best-before-13-11-2026": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-goreng-kaldu-ayam-flavour-instant-noodles-5-packs-best-before-06-11-2026": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-mi-goreng-barbeque-chicken-flavour-instant-noodle-5pcs": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-mi-goreng-noodles-5p": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-migoreng-satay-flavour-instant-noodles-5-packs": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-rasa-ayam-bawang-onion-chicken-flavour-instant-noodles-5p": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-rasa-soto-mie-beef-lime-flavour-instant-noodles-5p": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/indomie-vegetable-flavour-with-lime-5-75g": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/itsuki-yakisoba-noodle-with-sauce-4p": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/jml-chongqing-spicy-flavour-instant-noodles-5p": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/jml-lanzhou-beed-flavour-ramen-5p": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/jml-shanxi-daoxiao-flavour-instant-noodles-5p": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/jml-udon-noodles-with-chicken-flavour-5p": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/jml-udon-noodles-with-tonkotsu-5p": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kee-hiong-bak-kut-teh-instant-noodles-4-pack": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.arcasiangrocer.com.au/products/liu-quan-liuzhou-river-snails-rice-noodle-268g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/liuzhou-snail-rice-noodles-spicy-and-delicious-contains-quail-eggs-330g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/lucky-me-pancit-canton-calamansi-60g-6": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/lucky-me-pancit-canton-chilimansi-60g-6": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/lucky-me-pancit-canton-chilimansi-60g-7": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/lucky-me-pancit-canton-sweet-spicy-60g-6": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/luo-ba-wang-liu-zhou-snail-mushroom-flavour-noodle-400g": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/luobawang-liuzhou-river-snail-rice-noodle-luo-si-feng-perilla-flavour-360g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/luobawang-liuzhou-river-snail-flavour-rice-noodle-with-quail-egg-330g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/luobawang-liuzhou-river-snail-rice-noodle-luo-si-feng-tomato-flavour-306g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/luobawang-liuzhou-river-snails-hot-spicy-rice-noodles-315g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/maggi-kari-curry-flavour-instant-noodles-5p": {
+  "price_aud": 4.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/maggi-sup-ayam-berempah-instant-noodles-5-packs": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/mama-brand-oriental-style-instant-noodles-artificial-pork-flavour-60g": {
+  "price_aud": 1.2,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/mama-creamy-tom-yum-noodles-90g": {
+  "price_aud": 1.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-braised-beef-flavour-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-fried-shallot-with-pork-flavour-bowl-108g": {
+  "price_aud": 2.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-hot-spicy-beef-flavour-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-hot-spicy-beef-flavour-instant-noodles-bowl-108g": {
+  "price_aud": 2.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-mushroom-chicken-flavour-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-mushroom-chicken-flavour-instant-noodles-bowl-104g": {
+  "price_aud": 2.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-pickled-vegetables-beef-flavour-instant-noodles-bowl-122g": {
+  "price_aud": 2.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-pork-flavour-with-fried-shallots-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-roasted-beef-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-seafood-flavour-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-seafood-flavour-instant-noodles-bowl-101g": {
+  "price_aud": 2.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/kang-shi-fu-soyed-beef-flavour-instant-noodles-5p": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/wingsfood-mi-sedaap-perisa-soto-flavour-instant-noodles-75g-5": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/miliket-original-flavour-instant-noodles-65g": {
+  "price_aud": 0.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/myojo-teppanyaki-soba-flavour-ramen-5-packs": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-asahikawa-soy-sauce-flavour-ramen-5-packs": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-chicken-flavour-cup-noodles-73g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-demae-black-garlic-oil-tonkotsu-flavour-instant-5p": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-demae-ramen-five-spice-beef-flavour-noodles-100g-5": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-demae-sesame-oil-flavour-instant-5p": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-demae-tonkotsu-flavour-noodles-5p": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-donbei-cup-kitsune-cup-udon-82g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-laksa-flavour-cup-noodles-73g-best-before-17-01-2027": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nisshin-foods-lightly-delicious-cup-noodle-57g": {
+  "price_aud": 4.95,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-mug-udon-94g": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-ramen-hokkaido-miso-with-secret-spice-flavour-5p": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-ramen-kyshu-black-rich-creamy-broth-with-roasted-garlic-instant-noodels-5p": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-raoh-shoyu-flavour-instant-noodles-5-packs": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-raoh-tonkotsu-flavour-instant-noodles-5-packs-best-before-06-01-2027-copy": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-spicy-salted-egg-flavour-instant-dry-noodles-5x-113g": {
+  "price_aud": 13.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-cup-noodle-spicy-seafood-73g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-cup-noodles-seafood-74g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nissin-tom-yum-seafood-flavour-cup-noodles-73g-best-before-17-02-2027": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-ansungtangmyun-multi-instant-noodles-5-packs": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-chapagetti-olive-oil-original-noodles-5-140g": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-kimchi-ramuyn-instant-noodles-5p": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-seafood-mild-ramyun-5x120g": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-ramyun-seafood-spicy-5p": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-potato-ramyun-noodle-soup-4p": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-sarigomtang-noodles-110g-5": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nong-shim-shin-ramyun-5p": {
+  "price_aud": 7.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-black-4-pack": {
+  "price_aud": 11.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-jay-fai-stir-fry-tom-yum-4x130g": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-light-97g-4": {
+  "price_aud": 12.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-shin-ramyun-spicy-creamy-toomba-4x137g": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-shin-red-ramyun-super-spicy-5-packs": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-soon-veggie-ramyun-5p": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-spicy-chicken-shin-cup-noodle-soup-68g": {
+  "price_aud": 2.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/nongshim-zha-wang-noodles-with-roasted-blackbean-sauce-4p": {
+  "price_aud": 11.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/omachi-beef-flavour-instant-noodles-79g": {
+  "price_aud": 1.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/omachi-rib-soup-style-instant-noodles-79g": {
+  "price_aud": 1.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/omachi-shrimp-flavour-instant-noodles-79g": {
+  "price_aud": 1.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ottogi-cheese-ramen-bodul-bodul-ramyun-4-packs": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ottogi-jin-jjambbbong-spicy-seafood-4-130g": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/ottogi-kimchi-ramen-5-120g": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/paldo-bibimmen-spicy-cold-noodle-5x130g": {
+  "price_aud": 10.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-fish-soup-lamian-154g-copy": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-black-pepper-crab-lamian-140g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-chilli-crab-flavoured-la-mian-200g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-curry-lamian-180g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-fish-soup-lamian-140g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-laksa-lamian-144g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-singapore-prawn-soup-flavoured-la-mian-140g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/prima-taste-wholegrain-laksa-lamian-144g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-hot-chicken-flavour-ramen-cheese-flavour-5x140g": {
+  "price_aud": 12.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-jjajang-hot-chicken-noodles-5x140g-copy": {
+  "price_aud": 12.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-big-bowl-carbonara-105g": {
+  "price_aud": 3.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-carbonara-5-pack": {
+  "price_aud": 11.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-buldak-hot-chicken-ramen-cream-carbonara-5-pack": {
+  "price_aud": 12.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-kimchi-ramen-multi-pack-5-x-120g": {
+  "price_aud": 8.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-potato-ramen-multi-pack-5-120g": {
+  "price_aud": 12.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/samyang-ramen-5-120g": {
+  "price_aud": 9.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/sapporo-ichiban-miso-ramen-5p": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/sapporo-ichiban-shoyu-flavour-ramen-5p": {
+  "price_aud": 14.95,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://www.arcasiangrocer.com.au/products/tseng-scallion-sichuan-pepper-flavour-instant-noodles-4-packs-best-before-21-04-2027-copy": {
+  "price_aud": 16.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/tseng-noodles-sesame-oil-sichuan-pepper-flavour-instant-noodles-4-packs-best-before-19-04-2027": {
+  "price_aud": 16.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/vifon-beef-flavour-bun-bo-hue-instant-rice-vermicelli-65g": {
+  "price_aud": 1.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/vifon-beef-flavor-pho-bo-instant-rice-noodles-60g": {
+  "price_aud": 1.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/vifon-pho-ga-chicken-falvour-instant-rice-noodles-60g": {
+  "price_aud": 1.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/wai-wai-crab-flavour-instant-rice-vermicelli-55g": {
+  "price_aud": 0.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/wai-wai-oriental-style-instant-noodles-60g": {
+  "price_aud": 0.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/wai-wai-sour-soup-flavour-instant-rice-vermicelli-60g": {
+  "price_aud": 0.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/wai-wai-tomyum-shrimp-flavour-instant-noodles-60g": {
+  "price_aud": 0.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/wei-lih-onion-flavour-instant-noodle-5-packs-best-before-20-04-2027": {
+  "price_aud": 5.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.arcasiangrocer.com.au/products/you-ni-yi-mian-spicy-hot-pot-flavour-instant-noodles-265g": {
+  "price_aud": 6.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-sunhanneoguri-meoltipaek-120g-5": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-gamjamyeon-100g-4gaeip-meoltipaek": {
+  "price_aud": 5.65,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0031146017096": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EA%B3%B0%ED%83%95-nongsim-sarigomtang-110g-5p": {
+  "price_aud": 8.45,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%8A%A4%EB%82%B5%EB%A9%B4-snack-ramen-62g-6": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801045921990": {
+  "price_aud": 7.1,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/jin-bibimmen-4ea": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436100736": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EB%A9%B4-smayang-habanero-lime-buldak-ramyeon-5ea-copy": {
+  "price_aud": 9.45,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongshim-shin-ramyun-stir-fry-toomba-flavour-137gx4pack": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436310081": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436104239": {
+  "price_aud": 7.6,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-4897878470051": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/chapaguri-big-bowl-114g": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EA%B9%80%EC%B9%98-%EC%82%AC%EB%B0%9C%EB%A9%B4-%EC%9C%A1%EA%B0%9C%EC%9E%A5-%EC%82%AC%EB%B0%9C%EB%A9%B4-6%EA%B0%9C%EC%9E%85-nongshim-bowl-noodle-soup-kimchi-flavour-hot-spicy-86g-6ea": {
+  "price_aud": 10.8,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0031146017072": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-neagoori-62g": {
+  "price_aud": 10.65,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0031146039685": {
+  "price_aud": 9.1,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://kmall09.com.au/products/nongsim-gimchi-keunsabalmyeon-112g": {
+  "price_aud": 2.25,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nonsim-seafood-ramen": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nogsim-sinramen": {
+  "price_aud": 2.3,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801073211216": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801073211667": {
+  "price_aud": 2.45,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801073210776": {
+  "price_aud": 2.4,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801073211063": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801073142510": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801073112278": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8850987123429": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8850987146084": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8850987123399": {
+  "price_aud": 1.7,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8850987123405": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8851876001439": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8851876001309": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8851876001316": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436100941": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436000029": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436100620": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436100927": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436100279": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436101252": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436101283": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/paldo-jumbo-bowl-110g": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-nongsimramyeon-124g-4ip-meoltipaek": {
+  "price_aud": 7.7,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/paldo-ilpum-jjajang-keop-190g": {
+  "price_aud": 2.85,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/ottugi-chamkkaeramyeon-yonggi-110g": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801045645421": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0648436100552": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0081652081074": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0081652193890": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0081652081012": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall09-item-011616": {
+  "dead": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/jjapageti-multi": {
+  "price_aud": 7.65,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-jjapageti-keunsabal-123g": {
+  "price_aud": 2.45,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-jjawang-multi": {
+  "price_aud": 8.85,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-matjjamppong-130g-x-4gae-meoltipaek": {
+  "price_aud": 8.7,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/neagoori-multi": {
+  "price_aud": 7.15,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-sinramyeon-geonmyeon-meolti-97g-4ip": {
+  "price_aud": 7.7,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-sinramyeonkeop-65g-6gaeip": {
+  "price_aud": 9.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0031146030996": {
+  "price_aud": 1.55,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-0031146017119": {
+  "price_aud": 1.65,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-seafood-ramen-86g": {
+  "price_aud": 9.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongsim-woodong-62g": {
+  "price_aud": 10.3,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/nongshim-bowl-noodle-soup-86g-6ea-hot-spicy": {
+  "price_aud": 10.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-8801045574585": {
+  "price_aud": 3.7,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/lowest-price%F0%9F%8E%89-%EC%A7%84%EB%9D%BC%EB%A9%B4-%EC%88%9C%ED%95%9C%EB%A7%9B-%EB%A7%A4%EC%9A%B4%EB%A7%9B-mild-spicy-jin-ramen-120g-5pk": {
+  "price_aud": 5.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/ottugi-jinramyeon-maeunmat-meoltipaek-120g-5ip": {
+  "price_aud": 5.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-18801045578917": {
+  "price_aud": 10.9,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/ottogi-jjachelin-145g-5packs": {
+  "price_aud": 7.75,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/paldo-ilpum-jjajangmyeon-meolti-200g-x-4ip": {
+  "price_aud": 8.35,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/carbo-hot-chicken-ramen-cup-105g": {
+  "price_aud": 3.2,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EA%B9%8C%EB%A5%B4%EB%B3%B4-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-samyang-carbo-buldak-ramyeon-5pack-copy": {
+  "price_aud": 9.55,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/buldak-original": {
+  "price_aud": 9.55,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://kmall09.com.au/products/kmall-4710199013298": {
+  "price_aud": 5.25,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g": {
+  "price_aud": 12.49,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "in_stock": false
+ },
+ "https://asianpantry.com.au/products/samyang-potato-ramen-5-pack-600g": {
+  "price_aud": 12.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g": {
+  "price_aud": 1.1,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/chin-su-omachi-noodles-beef-flavour-80g": {
+  "price_aud": 1.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/nissin-hakodate-ramen-instant-noodles-435g": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1": {
+  "price_aud": 13.99,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/paldo-instant-noodle-lobster-bowl-110g": {
+  "price_aud": 4.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle": {
+  "price_aud": 10.5,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/paldo-volcano-spicy-chicken-noodle": {
+  "price_aud": 9.99,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/samyang-chacharoni-black-bean-noodles-140g": {
+  "price_aud": 12.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/samyang-ramen-mild-120g": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-chapagetti-spicy-instant-noodles-137g": {
+  "price_aud": 14.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-sweet-spicy-kimchi-stir-fry-548g": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/nissin-instant-noodles-garlic-chicken-82g": {
+  "price_aud": 9.9,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nissin-instant-noodles-spicy-sesame-82g": {
+  "price_aud": 9.9,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nissin-instant-noodles-tom-yam-85g": {
+  "price_aud": 9.9,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/chin-su-pho-story-instant-rice-noodles-beef-flavour-81g": {
+  "price_aud": 4.3,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/double-dragon-instant-bean-vermicelli-boat-noodle-flavour-55g": {
+  "price_aud": 2.39,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/ibumie-penang-harmee": {
+  "price_aud": 4.79,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/ibumie-penang-white-curry-mee-pack": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/indomie-instant-noodles-chicken-curry-flavour-soup-export-product-75g": {
+  "price_aud": 1.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/indomie-fried-noodle-hot-spicy-chicken-flavour": {
+  "price_aud": 5.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/indomie-hot-jeletot-75g": {
+  "price_aud": 5.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/indomie-kaldu-ayam-65g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/indo-mie-mi-goreng-noodles-box-3400g": {
+  "price_aud": 23.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/indomie-mi-goreng-asli-value-pack-80g": {
+  "price_aud": 7.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 10
+ },
+ "https://asianpantry.com.au/products/indomie-instant-noodles-special-chicken-flavour-soup-export-product-75g": {
+  "price_aud": 1.29,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/th-lucky-me-pancit-canton-instant-noodle-chilimansi-60g": {
+  "price_aud": 6.4,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 6
+ },
+ "https://asianpantry.com.au/products/th-lucky-me-pancit-canton-instant-noodle-hot-chilli-60g": {
+  "price_aud": 6.4,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 6
+ },
+ "https://asianpantry.com.au/products/mama-shrimp-tom-yum-noodles-60g": {
+  "price_aud": 1.19,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/mi-sedaap-mee-goreng-noodles-original": {
+  "price_aud": 4.6,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nissin-asahikawa-soy-sauce-ramen-445g": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nissin-irvins-hot-boom-spicy-salted-egg-flavour": {
+  "price_aud": 13.99,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nissin-irvins-salted-egg-flavour-instant-noodles": {
+  "price_aud": 14.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-champong-noodle-soup-spicy-seafood-flavour-130g": {
+  "price_aud": 12.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/nongshim-chapagetti-blackbean-noodles": {
+  "price_aud": 10.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-neoguri-seafood-mild-ramyun": {
+  "price_aud": 10.6,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-neoguri-seafood-spicy-ramyun": {
+  "price_aud": 10.6,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-potato-noodle-soup": {
+  "price_aud": 7.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/nongshim-shin-kimchi-ramyun": {
+  "price_aud": 8.99,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-shin-ramyun-5-pack-600g": {
+  "price_aud": 7.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/nongshim-shin-ramyun-black": {
+  "price_aud": 14.7,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/nongshim-shin-ramyun-light-non-fried-noodle-soup": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/nongshim-soon-veggie-ramyun-560g": {
+  "price_aud": 9.49,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/nongshim-spicy-creamy-toomba": {
+  "price_aud": 10.99,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/oh-ricey-phnom-penh-style-71g": {
+  "price_aud": 1.69,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/oh-ricey-pho-beef-flavour-70g": {
+  "price_aud": 1.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/oh-ricey-spareribs-flavour-70g": {
+  "price_aud": 1.69,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/chin-su-omachi-noodles-pork-flavour-80g": {
+  "price_aud": 1.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/chin-su-omachi-noodles-shrimp-flavour-78g": {
+  "price_aud": 1.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/ottogi-jin-ramen-mild": {
+  "price_aud": 6.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/ottogi-jin-ramen-spicy": {
+  "price_aud": 6.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/paldo-bibimmen-spicy-cold-noodles": {
+  "price_aud": 11,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "in_stock": false,
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/paldo-instant-noodles-with-black-bean-sauce-190g": {
+  "price_aud": 5.3,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/paldo-gomtang-seaweed-noodle": {
+  "price_aud": 9.5,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/paldo-hwa-ramyun-original": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/paldo-jjajangmen-instant-noodles-with-black-bean-sauce": {
+  "price_aud": 11.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/paldo-lobster-ramen-original": {
+  "price_aud": 10.5,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 4
+ },
+ "https://asianpantry.com.au/products/prima-taste-chilli-crab-noodles-160g": {
+  "price_aud": 5.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/prima-taste-fish-soup-lamian-140g": {
+  "price_aud": 5.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/prima-taste-prawn-soup-lamian-140g": {
+  "price_aud": 5.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/prima-taste-singapore-black-pepper-crab-lamian-180g": {
+  "price_aud": 5.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/prima-taste-singapore-curry-lamian-178g": {
+  "price_aud": 5.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/prima-taste-singapore-laksa-la-mian-185g": {
+  "price_aud": 5.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-2x-spicy-chicken-ramen-5-pack-700g": {
+  "price_aud": 12.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-carbonara-hot-chicken-ramen-5-pack-650g": {
+  "price_aud": 12.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-cheese-hot-chicken-ramen-5-pack": {
+  "price_aud": 12.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-buldak-creamy-carbonara-ramen": {
+  "price_aud": 13.99,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/samyang-hot-chicken-flavour-ramen-5-pack-700g": {
+  "price_aud": 12.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-buldak-hot-chicken-flavour-ramen-habanero-lime": {
+  "price_aud": 12.49,
+  "on_special": true,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/samyang-hot-chicken-ramen-stew-type-5-pack-725g": {
+  "price_aud": 12.49,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/samyang-buldak-taco-spicy-ramen": {
+  "price_aud": 12.49,
+  "on_special": false,
+  "checked": "2026-12-11",
+  "count": 5
+ },
+ "https://asianpantry.com.au/products/ichiban-delicious-instant-noodle-with-australian-beef-200g": {
+  "price_aud": 5.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/ichiban-delicious-instant-noodle-with-roast-pork-200g": {
+  "price_aud": 5.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/ichiban-delicious-instant-noodle-with-spicy-sichuan-beef-185g": {
+  "price_aud": 5.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://asianpantry.com.au/products/ichiban-delicious-instant-noodle-tonkatsu-ramen-with-real-pork-185g": {
+  "price_aud": 5.99,
+  "on_special": true,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/sanyo-sapporo-ichiban-cup-star-shoyu-71g": {
+  "price_aud": 4,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/sanyo-sapporo-ichiban-cup-star-tonkotsu-75g": {
+  "price_aud": 4,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/sanyo-sapporo-ichiban-cup-star-uma-shio-75g": {
+  "price_aud": 4,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/sanyo-sapporo-ichiban-hakata-tonkotsu-by-shin-shin-99g": {
+  "price_aud": 5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/sanyo-sapporo-ichiban-tabimen-sapporo-miso-ramen-400g-5pcx80g": {
+  "price_aud": 7.5,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/shimadaya-miso-ramen-21-170g-x-3-serves": {
+  "price_aud": 9.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/shimadaya-shoyu-soy-sauce-nama-ramen-163g-x-3-serves": {
+  "price_aud": 9.8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://ichibajunction.com.au/products/shimadaya-yakisoba-21-180g-x-3-serves": {
+  "price_aud": 8,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/simplee-mi-goreng-noodles-5-pack-425g-000000000000365320": {
+  "price_aud": 2.39,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-teriyaki-noodle-bowl-95g-000000000000561251": {
+  "price_aud": 0.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-red-curry-coconut-noodle-bowl-100g-000000000370648001": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/house-of-yum-spicy-chicken-noodles-4-pack-000000000000549879": {
+  "price_aud": 3.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/simplee-gluten-free-beef-cup-noodle-70g-000000000370624001": {
+  "price_aud": 1.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/simplee-gluten-free-chicken-cup-noodle-70g-000000000370624002": {
+  "price_aud": 1.95,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/simplee-instant-cup-beef-noodles-70g-000000000000370623": {
+  "price_aud": 0.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/simplee-instant-cup-chicken-noodles-70g-000000000000370622": {
+  "price_aud": 0.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/simplee-instant-cup-mi-goreng-noodles-75g-000000000000370621": {
+  "price_aud": 0.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/sprinters-bbq-flavoured-noodle-snacks-12-pack-300g-000000000527940001": {
+  "price_aud": 3.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/sprinters-chicken-flavoured-noodle-snacks-12-pack-300g-000000000527940002": {
+  "price_aud": 3.49,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-gluten-free-green-curry-cup-noodles-70g-000000000602443002": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-gluten-free-tom-yum-cup-noodles-70g-000000000602443001": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-hot-spicy-carbonara-cheese-noodles-4-pack-520g-000000000000692586": {
+  "price_aud": 4.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-peking-duck-noodle-bowl-90g-000000000370648002": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-thai-style-bbq-chicken-noodle-bowl-95g-000000000370649002": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-vietnamese-style-chicken-flavoured-pho-bowl-75g-000000000369512001": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-vietnamese-style-vegetable-flavoured-pho-bowl-75g-000000000369512002": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
+ },
+ "https://www.aldi.com.au/product/urban-eats-yakisoba-noodle-bowl-100g-000000000370649001": {
+  "price_aud": 1.99,
+  "on_special": false,
+  "checked": "2026-12-11"
  }
 }

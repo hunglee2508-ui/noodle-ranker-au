@@ -8,7 +8,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shin Ramyun",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "KMall09",
@@ -25,10 +25,10 @@
    "price_aud": 7.49,
    "count": 5,
    "url": "https://asianpantry.com.au/products/nongshim-shin-ramyun-5-pack-600g",
-   "on_special": false,
+   "on_special": true,
    "in_stock": true,
    "listing": "Shin Ramyun 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -60,7 +60,17 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shin Ramyun Black",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 14.7,
+   "count": 4,
+   "url": "https://asianpantry.com.au/products/nongshim-shin-ramyun-black",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Shin Ramyun Black",
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -92,7 +102,17 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Neoguri Seafood & Spicy",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 10.6,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nongshim-neoguri-seafood-spicy-ramyun",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Neoguri Seafood & Spicy",
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-ansungtangmyun": [
@@ -104,7 +124,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Ansung Tangmyun Noodle Soup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-kimchi-ramyun": [
@@ -116,7 +136,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Kimchi Ramyun",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -138,7 +158,17 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Soon Veggie Ramyun",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 9.49,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nongshim-soon-veggie-ramyun-560g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Soon Veggie Ramyun",
+   "checked": "2026-12-11"
   },
   {
    "store": "KMall09",
@@ -170,7 +200,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "2x Spicy Hot Chicken Ramen",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "Asian Pantry",
@@ -180,7 +210,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak 2x Spicy Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-cheese": [
@@ -199,10 +229,10 @@
    "price_aud": 12.49,
    "count": 5,
    "url": "https://asianpantry.com.au/products/samyang-cheese-hot-chicken-ramen-5-pack",
-   "on_special": false,
+   "on_special": true,
    "in_stock": true,
    "listing": "Buldak Cheese Hot Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "ARC Asian Grocer",
@@ -212,7 +242,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Hot Chicken Cheese",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "ottogi-yeul-ramen": [
@@ -236,7 +266,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Cheese Ramen",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -256,7 +286,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Cheese Ramen",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "indomie-mi-goreng-original": [
@@ -268,7 +298,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Mi Goreng Original",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Asian Pantry",
@@ -310,7 +340,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Mi Goreng Hot & Spicy",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -354,7 +384,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shrimp Creamy Tom Yum",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Umall",
@@ -364,7 +394,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shrimp Creamy Tom Yum Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-pork-flavour": [
@@ -380,13 +410,13 @@
   },
   {
    "store": "Umall",
-   "price_aud": 5.79,
+   "price_aud": 4.99,
    "count": 5,
    "url": "https://www.umall.com.au/products/mama-pork-flavour-instant-noodles-90g-x-5-packs",
    "on_special": true,
    "in_stock": true,
    "listing": "Pork Flavour Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "KMall09",
@@ -420,7 +450,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Demae Sesame Oil",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-cup-noodles-chicken": [
@@ -432,7 +462,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Chicken Cup Noodles",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -454,7 +484,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Raoh Tonkotsu",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "maggi-2-minute-chicken": [
@@ -612,7 +642,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Mi Goreng Satay",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Asian Pantry",
@@ -623,18 +653,6 @@
    "in_stock": true,
    "listing": "Mi Goreng Satay",
    "checked": "2026-12-11"
-  }
- ],
- "nongshim-tempura-udon-cup": [
-  {
-   "store": "KMall09",
-   "price_aud": 1.99,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-0031146017096",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Tempura Udon Cup Small",
-   "checked": "2026-12-08"
   }
  ],
  "nongshim-yukgaejang-bowl": [
@@ -656,7 +674,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Yukgaejang Bowl Noodle Soup 6 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-jjajang": [
@@ -665,10 +683,10 @@
    "price_aud": 12.49,
    "count": 5,
    "url": "https://asianpantry.com.au/products/samyang-jjajang-hot-chicken-ramen-5-pack-700g",
-   "on_special": false,
-   "in_stock": true,
+   "on_special": true,
+   "in_stock": false,
    "listing": "Buldak Jjajang Hot Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-stew": [
@@ -677,10 +695,10 @@
    "price_aud": 12.49,
    "count": 5,
    "url": "https://asianpantry.com.au/products/samyang-hot-chicken-ramen-stew-type-5-pack-725g",
-   "on_special": false,
+   "on_special": true,
    "in_stock": true,
    "listing": "Buldak Hot Chicken Stew Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-taco": [
@@ -693,6 +711,16 @@
    "in_stock": true,
    "listing": "Buldak Spicy Ramen Taco",
    "checked": "2026-12-08"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 12.49,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-buldak-taco-spicy-ramen",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Buldak Spicy Taco Ramen",
+   "checked": "2026-12-11"
   }
  ],
  "samyang-potato-ramen": [
@@ -701,10 +729,10 @@
    "price_aud": 12.49,
    "count": 5,
    "url": "https://asianpantry.com.au/products/samyang-potato-ramen-5-pack-600g",
-   "on_special": false,
+   "on_special": true,
    "in_stock": true,
    "listing": "Potato Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-cup-noodles-black-pepper-crab": [
@@ -722,13 +750,13 @@
  "sapporo-ichiban-spicy-miso": [
   {
    "store": "Umall",
-   "price_aud": 13.69,
+   "price_aud": 14.09,
    "count": 5,
    "url": "https://www.umall.com.au/products/sapporo-ichiban-spicy-miso-ramen-102g-x-5-pack-japanese-instant-noodle-soup",
-   "on_special": false,
-   "in_stock": true,
+   "on_special": true,
+   "in_stock": false,
    "listing": "Spicy Miso Ramen 5-Pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-cup-noodles-laksa": [
@@ -750,7 +778,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Laksa Cup Noodles",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -782,7 +810,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Chicken Curry Soup Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "indomie-special-chicken": [
@@ -804,7 +832,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Special Chicken Soup Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-vegetable": [
@@ -816,7 +844,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Vegetable Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-salted-egg-stir-fry": [
@@ -828,7 +856,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Oriental Kitchen Stir-Fried Salted Egg Yolk",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "ibumie-penang-har-mee": [
@@ -840,7 +868,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Penang Har Mee Prawn Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "maggi-2-minute-honey-soy-chicken": [
@@ -936,7 +964,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Mi Goreng Noodles 5 Pack",
-   "checked": "2026-12-09"
+   "checked": "2026-12-11"
   }
  ],
  "urban-eats-teriyaki-bowl": [
@@ -948,7 +976,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Teriyaki Noodle Bowl",
-   "checked": "2026-12-09"
+   "checked": "2026-12-11"
   }
  ],
  "urban-eats-red-curry-coconut-bowl": [
@@ -960,20 +988,10 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Red Curry Coconut Noodle Bowl",
-   "checked": "2026-12-09"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-shin-toomba-stir-fry": [
-  {
-   "store": "KMall09",
-   "price_aud": 7.1,
-   "count": 4,
-   "url": "https://kmall09.com.au/products/nongshim-shin-ramyun-stir-fry-toomba-flavour-137gx4pack",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Shin Ramyun Stir Fry Toomba 4 pack",
-   "checked": "2026-12-08"
-  },
   {
    "store": "Coles",
    "price_aud": 8,
@@ -1003,10 +1021,10 @@
    "price_aud": 9.55,
    "count": 5,
    "url": "https://kmall09.com.au/products/%EC%82%BC%EC%96%91-%EA%B9%8C%EB%A5%B4%EB%B3%B4-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-samyang-carbo-buldak-ramyeon-5pack-copy",
-   "on_special": false,
+   "on_special": true,
    "in_stock": true,
    "listing": "Buldak Carbonara Hot Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "Asian Pantry",
@@ -1016,7 +1034,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Carbonara Hot Chicken Ramen 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "KMall09",
@@ -1036,7 +1054,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Hot Chicken Ramen Carbonara",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "ARC Asian Grocer",
@@ -1046,7 +1064,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Hot Chicken Ramen Cream Carbonara",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-zha-wang": [
@@ -1058,7 +1076,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Zha Wang Jjajangmyeon",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "ottogi-kimchi-ramen": [
@@ -1070,7 +1088,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Kimchi Ramen",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -1092,7 +1110,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Jin Jjambbong Spicy Seafood",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -1138,13 +1156,13 @@
   },
   {
    "store": "Umall",
-   "price_aud": 5.39,
+   "price_aud": 5.79,
    "count": 5,
    "url": "https://www.umall.com.au/products/mama-shrimp-tom-yum-flavour-instant-noodles-90g-x-5-packs-thai-spicy-shrimp-tom-yum-instant-ramen",
    "on_special": true,
    "in_stock": true,
    "listing": "Shrimp Tom Yum Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "Umall",
@@ -1154,7 +1172,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shrimp Tom Yum Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-minced-pork": [
@@ -1178,7 +1196,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Tom Yum Shrimp",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Umall",
@@ -1210,7 +1228,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Oriental Style",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-demae-black-garlic-tonkotsu": [
@@ -1222,7 +1240,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Demae Black Garlic Oil Tonkotsu",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Umall",
@@ -1244,19 +1262,19 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Demae Five Spice Beef",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "sapporo-ichiban-shio": [
   {
    "store": "Umall",
-   "price_aud": 11.79,
+   "price_aud": 12.19,
    "count": 5,
    "url": "https://www.umall.com.au/products/sapporo-ichiban-shio-ramen-instant-noodles-5-pack-500g",
    "on_special": true,
-   "in_stock": true,
+   "in_stock": false,
    "listing": "Shio Ramen 5-Pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "yumyum-grilled-chicken-stir-fry": [
@@ -1268,7 +1286,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Grilled Chicken Stir-Fry Style Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "yumyum-thai-spicy-seafood": [
@@ -1280,41 +1298,19 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Thai Spicy Seafood Instant Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-donbei-tempura-udon": [
   {
-   "store": "KMall09",
-   "price_aud": 3.2,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-4897878470051",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Donbei Tempura Udon",
-   "checked": "2026-12-08"
-  },
-  {
    "store": "Umall",
-   "price_aud": 3.49,
+   "price_aud": 3.69,
    "count": 1,
    "url": "https://www.umall.com.au/products/nissin-donbei-tempura-udon-cup-noodles-83g-japanese-instant-udon",
-   "on_special": true,
+   "on_special": false,
    "in_stock": true,
    "listing": "Donbei Tempura Udon",
-   "checked": "2026-12-08"
-  }
- ],
- "nongshim-chapaguri-big-bowl": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.4,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/chapaguri-big-bowl-114g",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Chapaguri Big Bowl",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-neoguri-cup": [
@@ -1326,7 +1322,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Neoguri Cup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "KMall09",
@@ -1336,19 +1332,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Neoguri Cup 6 pack",
-   "checked": "2026-12-08"
-  }
- ],
- "nongshim-neoguri-stir-fry-spicy-seafood": [
-  {
-   "store": "ARC Asian Grocer",
-   "price_aud": 12.95,
-   "count": 5,
-   "url": "https://www.arcasiangrocer.com.au/products/nongshim-neoguri-stir-fry-noodles-spicy-seafood-flavour-5-packs-best-before-04-03-2027",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Neoguri Stir-Fry Spicy Seafood",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-shin-kimchi-big-bowl": [
@@ -1360,7 +1344,7 @@
    "on_special": false,
    "in_stock": false,
    "listing": "Shin Kimchi Big Bowl",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-shin-ramyun-cheese-stir-fried-4-pack": [
@@ -1375,18 +1359,6 @@
    "checked": "2026-12-11"
   }
  ],
- "nongshim-shrimp-tang-big-bowl": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.3,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/nonsim-seafood-ramen",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Shrimp Tang Big Bowl",
-   "checked": "2026-12-08"
-  }
- ],
  "nongshim-soon-veggie-cup-noodle-soup": [
   {
    "store": "ARC Asian Grocer",
@@ -1396,7 +1368,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Soon Veggie Cup Noodle Soup",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-shin-noodle-soup-big-bowl": [
@@ -1420,17 +1392,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Shin Ramyun Big Bowl",
-   "checked": "2026-12-08"
-  },
-  {
-   "store": "KMall09",
-   "price_aud": 3.15,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Shin Ramyun Black Big Bowl",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nongshim-tempura-udon-big-bowl": [
@@ -1466,7 +1428,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Easy Seafood Cup Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-cup-noodle-tantan": [
@@ -1514,7 +1476,31 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Demae Roast Beef",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
+  }
+ ],
+ "nissin-hakodate-shio-ramen": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 11.99,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nissin-hakodate-ramen-instant-noodles-435g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Hakodate Shio Ramen",
+   "checked": "2026-12-11"
+  }
+ ],
+ "nissin-irvins-mala-salted-egg-565g": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 13.99,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Irvins Mala Salted Egg 565g",
+   "checked": "2026-12-11"
   }
  ],
  "nissin-salted-egg-instant-dry-noodles": [
@@ -1526,7 +1512,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Salted Egg Instant Dry Noodles",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-raoh-miso-3-serve-pack": [
@@ -1550,7 +1536,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Jin Ramen Mild",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   {
    "store": "Umall",
@@ -1560,17 +1546,27 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Jin Ramen Mild",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
+  },
+  {
+   "store": "Asian Pantry",
+   "price_aud": 6.99,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/ottogi-jin-ramen-mild",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Jin Ramen Mild",
+   "checked": "2026-12-11"
   },
   {
    "store": "KMall09",
    "price_aud": 5.99,
    "count": 5,
    "url": "https://kmall09.com.au/products/lowest-price%F0%9F%8E%89-%EC%A7%84%EB%9D%BC%EB%A9%B4-%EC%88%9C%ED%95%9C%EB%A7%9B-%EB%A7%A4%EC%9A%B4%EB%A7%9B-mild-spicy-jin-ramen-120g-5pk",
-   "on_special": false,
+   "on_special": true,
    "in_stock": true,
    "listing": "Jin Ramen Mild 5 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "Coles",
@@ -1602,7 +1598,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Thai Style Crab Curry Cup Noodles",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen": [
@@ -1614,19 +1610,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "x Moko Tanmen Nakamoto Spicy Miso Cup Ramen",
-   "checked": "2026-12-08"
-  }
- ],
- "samyang-2x-spicy-buldak-hot-chicken-big-bowl": [
-  {
-   "store": "KMall09",
-   "price_aud": 3.3,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8801073211216",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "2x Spicy Buldak Hot Chicken Big Bowl",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-carbonara-cup": [
@@ -1638,7 +1622,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Carbonara Cup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-cheese-hot-chicken-ramen-cup": [
@@ -1650,7 +1634,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Cheese Hot Chicken Ramen Cup",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-hot-chicken-stew-type-soup-big-bowl": [
@@ -1662,7 +1646,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Hot Chicken Stew Type Soup Big Bowl",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-buldak-swicy-sweet-spicy-cup": [
@@ -1674,7 +1658,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Buldak Swicy Sweet & Spicy Cup",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "samyang-cheese-ramen": [
@@ -1686,53 +1670,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Cheese Ramen",
-   "checked": "2026-12-10"
-  },
-  {
-   "store": "KMall09",
-   "price_aud": 9.1,
-   "count": 5,
-   "url": "https://kmall09.com.au/products/kmall-8801073142510",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Cheese Ramen 5 pack",
-   "checked": "2026-12-08"
-  }
- ],
- "samyang-ramen-big-bowl": [
-  {
-   "store": "KMall09",
-   "price_aud": 3.1,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8801073112278",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Ramen Big Bowl",
-   "checked": "2026-12-08"
-  }
- ],
- "mama-cup-noodles-beef": [
-  {
-   "store": "KMall09",
-   "price_aud": 1.7,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8850987123429",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Cup Noodles Beef",
-   "checked": "2026-12-08"
-  }
- ],
- "mama-cup-noodles-creamy-tom-yum-shrimp": [
-  {
-   "store": "KMall09",
-   "price_aud": 1.7,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8850987146084",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Cup Noodles Creamy Tom Yum Shrimp",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-cup-noodles-pork": [
@@ -1744,7 +1682,7 @@
    "on_special": false,
    "in_stock": false,
    "listing": "Cup Noodles Pork",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   },
   {
    "store": "ARC Asian Grocer",
@@ -1759,16 +1697,6 @@
  ],
  "mama-cup-noodles-seafood": [
   {
-   "store": "KMall09",
-   "price_aud": 1.7,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8850987123405",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Cup Noodles Seafood",
-   "checked": "2026-12-08"
-  },
-  {
    "store": "ARC Asian Grocer",
    "price_aud": 1.95,
    "count": 1,
@@ -1777,18 +1705,6 @@
    "in_stock": true,
    "listing": "Instant Cup Noodles Seafood",
    "checked": "2026-12-11"
-  }
- ],
- "mama-cup-noodles-tom-yum-goong": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.75,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8851876001439",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Cup Noodles Tom Yum Goong",
-   "checked": "2026-12-08"
   }
  ],
  "mama-instant-bowl-rice-noodles-tom-yum-goong": [
@@ -1812,7 +1728,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Instant Rice Vermicelli Clear Soup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-noodles-bowl-pho-bo-beef": [
@@ -1839,18 +1755,6 @@
    "checked": "2026-12-11"
   }
  ],
- "mama-rice-noodles-chicken": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.75,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-8851876001316",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Rice Noodles Chicken",
-   "checked": "2026-12-08"
-  }
- ],
  "mama-thai-hot-spicy": [
   {
    "store": "ARC Asian Grocer",
@@ -1872,7 +1776,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Bulk Jjamppong Seafood",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "paldo-cheese-ramyun": [
@@ -1884,17 +1788,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Cheese Ramyun",
-   "checked": "2026-12-10"
-  },
-  {
-   "store": "KMall09",
-   "price_aud": 6.65,
-   "count": 4,
-   "url": "https://kmall09.com.au/products/kmall-0648436100941",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Cheese Ramyun 4 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "paldo-dosirac-chicken": [
@@ -1907,18 +1801,6 @@
    "in_stock": true,
    "listing": "Dosirac Chicken",
    "checked": "2026-12-11"
-  }
- ],
- "paldo-dosirak-beef-cup": [
-  {
-   "store": "KMall09",
-   "price_aud": 1.75,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/paldo-dosirak-instant-noodle-%EB%8F%84%EC%8B%9C%EB%9D%BD-%EB%9D%BC%EB%A9%B4",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Dosirak Beef Cup",
-   "checked": "2026-12-08"
   }
  ],
  "paldo-gompaghetti-korean-beef": [
@@ -1942,55 +1824,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Hwa Ramyun Hot & Spicy",
-   "checked": "2026-12-08"
-  }
- ],
- "paldo-hwa-ramyun-king-cup": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.25,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-0648436100620",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Hwa Ramyun King Cup",
-   "checked": "2026-12-08"
-  }
- ],
- "paldo-jjamppong-wangttukkeong": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.7,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-0648436100927",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Jjamppong Wangttukkeong",
-   "checked": "2026-12-08"
-  }
- ],
- "paldo-kimchi-wangttukkeong": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.7,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/paldo-jumbo-bowl-kimchi-110g",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Kimchi Wangttukkeong",
-   "checked": "2026-12-08"
-  }
- ],
- "paldo-lobster-king-cup": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.3,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-0648436100279",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Lobster King Cup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "paldo-mr-kimchi-handmade-kimchi-ramen": [
@@ -2002,7 +1836,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Mr. Kimchi Handmade Kimchi Ramen",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen": [
@@ -2012,9 +1846,9 @@
    "count": 4,
    "url": "https://www.umall.com.au/products/paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g-x-4-packs",
    "on_special": false,
-   "in_stock": true,
+   "in_stock": false,
    "listing": "Mr. Kimchi Handmade Stir-Fried Kimchi Ramen",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "paldo-premium-gomtang": [
@@ -2041,40 +1875,52 @@
    "checked": "2026-12-11"
   }
  ],
- "paldo-seolleongtang-ramyun-4-pack": [
+ "paldo-stir-fried-chicken-noodle": [
   {
-   "store": "KMall09",
-   "price_aud": 7.75,
+   "store": "Asian Pantry",
+   "price_aud": 10.5,
    "count": 4,
-   "url": "https://kmall09.com.au/products/kmall-0648436101252",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Seolleongtang Ramyun 4 pack",
-   "checked": "2026-12-08"
+   "url": "https://asianpantry.com.au/products/paldo-stir-fried-chicken-noodle",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Stir Fried Chicken Noodle",
+   "checked": "2026-12-11"
   }
  ],
  "paldo-volcano-carbonara-chicken-noodles": [
   {
    "store": "Umall",
-   "price_aud": 8.79,
+   "price_aud": 5.59,
    "count": 4,
    "url": "https://www.umall.com.au/products/paldo-volcano-carbonara-chicken-noodles-130g-x-4-pack-korean-spicy-carbonara-ramen",
    "on_special": true,
    "in_stock": true,
    "listing": "Volcano Carbonara Chicken Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
- "paldo-wangttukkeong": [
+ "samyang-chacharoni-black-bean-noodles": [
   {
-   "store": "KMall09",
-   "price_aud": 2.7,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/paldo-jumbo-bowl-110g",
+   "store": "Asian Pantry",
+   "price_aud": 12.99,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-chacharoni-black-bean-noodles-140g",
    "on_special": false,
    "in_stock": true,
-   "listing": "Wangttukkeong",
-   "checked": "2026-12-08"
+   "listing": "Chacharoni Black Bean Noodles",
+   "checked": "2026-12-11"
+  }
+ ],
+ "samyang-ramen-mild": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 11.99,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/samyang-ramen-mild-120g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Ramen Mild",
+   "checked": "2026-12-11"
   }
  ],
  "mama-noodle-duck-palo": [
@@ -2146,7 +1992,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Ramyun 4 pack",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-cup-noodle-karamen": [
@@ -2185,6 +2031,18 @@
    "checked": "2026-12-11"
   }
  ],
+ "nongshim-sweet-spicy-kimchi-stir-fry": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 11.99,
+   "count": 4,
+   "url": "https://asianpantry.com.au/products/nongshim-sweet-spicy-kimchi-stir-fry-548g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Sweet & Spicy Kimchi Stir Fry",
+   "checked": "2026-12-11"
+  }
+ ],
  "nissin-chicken-ramen": [
   {
    "store": "ARC Asian Grocer",
@@ -2194,7 +2052,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Chicken Ramen",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-demae-chicken": [
@@ -2206,7 +2064,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Demae Chicken",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-mug-noodles": [
@@ -2218,7 +2076,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Mug Noodles",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-original-flavor-cup-noodles": [
@@ -2230,7 +2088,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Original Flavor Cup Noodles",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "nissin-seabura-shoyu-ramen-by-kairikiya": [
@@ -2254,7 +2112,43 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Yakisoba Fried Flavour Ramen",
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
+  }
+ ],
+ "nissin-instant-noodles-garlic-chicken": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 9.9,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nissin-instant-noodles-garlic-chicken-82g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Instant Noodles Garlic Chicken",
+   "checked": "2026-12-11"
+  }
+ ],
+ "nissin-instant-noodles-spicy-sesame": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 9.9,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nissin-instant-noodles-spicy-sesame-82g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Instant Noodles Spicy Sesame",
+   "checked": "2026-12-11"
+  }
+ ],
+ "nissin-instant-noodles-tom-yam": [
+  {
+   "store": "Asian Pantry",
+   "price_aud": 9.9,
+   "count": 5,
+   "url": "https://asianpantry.com.au/products/nissin-instant-noodles-tom-yam-85g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Instant Noodles Tom Yam",
+   "checked": "2026-12-11"
   }
  ],
  "mama-coriander-instant-rice-noodles-cup": [
@@ -2266,7 +2160,7 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Coriander Instant Rice Noodles Cup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "mama-ramen-duck": [
@@ -2290,7 +2184,7 @@
    "on_special": false,
    "in_stock": true,
    "listing": "Ilpum Jjajang Cup",
-   "checked": "2026-12-08"
+   "checked": "2026-12-11"
   }
  ],
  "ottogi-bowl-jin-ramen-spicy": [
@@ -2302,18 +2196,6 @@
    "on_special": true,
    "in_stock": true,
    "listing": "Bowl Jin Ramen Spicy",
-   "checked": "2026-12-08"
-  }
- ],
- "ottogi-chamkkae-ramen-bowl": [
-  {
-   "store": "KMall09",
-   "price_aud": 3.25,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/ottugi-chamkkaeramyeon-yonggi-110g",
-   "on_special": false,
-   "in_stock": true,
-   "listing": "Chamkkae Ramen Bowl",
    "checked": "2026-12-08"
   }
  ],
@@ -2339,30 +2221,6 @@
    "in_stock": true,
    "listing": "Cup Noodle Udon (small)",
    "checked": "2026-12-11"
-  }
- ],
- "ottogi-cheese-stir-fried-noodles-4-pack": [
-  {
-   "store": "KMall09",
-   "price_aud": 7.55,
-   "count": 4,
-   "url": "https://kmall09.com.au/products/kmall-8801045645421",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Cheese Stir Fried Noodles 4 pack",
-   "checked": "2026-12-08"
-  }
- ],
- "paldo-seafood-king-cup": [
-  {
-   "store": "KMall09",
-   "price_aud": 2.65,
-   "count": 1,
-   "url": "https://kmall09.com.au/products/kmall-0648436100552",
-   "on_special": false,
-   "in_stock": false,
-   "listing": "Seafood King Cup",
-   "checked": "2026-12-08"
   }
  ]
 }
