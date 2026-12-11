@@ -1,0 +1,192 @@
+[
+ {
+  "catalog_id": "mama-oriental-style-pa-lo-duck-55g",
+  "brand": "Mama",
+  "name": "Oriental Style Pa-lo Duck",
+  "flavour": "pa-lo duck",
+  "format": "packet",
+  "net_weight_g": 55,
+  "origin": "Thailand",
+  "shop_url": "https://www.arcasiangrocer.com.au/products/mama-oriental-style-instant-noodles-pa-lo-duck-flavour-55g"
+ },
+ {
+  "catalog_id": "mama-ramen-duck-60g",
+  "brand": "Mama",
+  "name": "Ramen Duck",
+  "flavour": "duck",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-ramen-duck-flavour-60g"
+ },
+ {
+  "catalog_id": "mama-tom-yum-goong-noodles-5-pack",
+  "brand": "Mama",
+  "name": "Tom Yum Goong Noodles 5 pack",
+  "flavour": "tom yum goong",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "Thailand",
+  "shop_url": "https://kmall09.com.au/products/kmall-8850987149344"
+ },
+ {
+  "catalog_id": "mama-vegetable-noodles-60g",
+  "brand": "Mama",
+  "name": "Vegetable Noodles",
+  "flavour": "vegetable",
+  "format": "packet",
+  "net_weight_g": 60,
+  "origin": "Thailand",
+  "shop_url": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g"
+ },
+ {
+  "catalog_id": "paldo-gomtang-korean-seaweed-noodle-soup-110g",
+  "brand": "Paldo",
+  "name": "Gomtang Korean Seaweed Noodle Soup",
+  "flavour": "Seaweed Gomtang",
+  "format": "packet",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://www.umall.com.au/products/paldo-gomtang-korean-seaweed-noodle-soup-110g-x-4-packs"
+ },
+ {
+  "catalog_id": "paldo-ilpum-jjajang-cup-190g",
+  "brand": "Paldo",
+  "name": "Ilpum Jjajang Cup",
+  "flavour": "black bean",
+  "format": "cup",
+  "net_weight_g": 190,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/paldo-ilpum-jjajang-keop-190g"
+ },
+ {
+  "catalog_id": "paldo-lobster-ramen-original",
+  "brand": "Paldo",
+  "name": "Lobster Ramen Original",
+  "flavour": "lobster",
+  "format": "packet",
+  "net_weight_g": null,
+  "origin": "South Korea",
+  "shop_url": "https://asianpantry.com.au/products/paldo-lobster-ramen-original"
+ },
+ {
+  "catalog_id": "paldo-lobster-ramyun-4-pack-120g",
+  "brand": "Paldo",
+  "name": "Lobster Ramyun 4 pack",
+  "flavour": "lobster seafood",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-0648436310081"
+ },
+ {
+  "catalog_id": "mama-ok-instant-noodles-chilli-carbonara-85g",
+  "brand": "Mama",
+  "name": "OK Instant Noodles Chilli Carbonara",
+  "flavour": "chilli carbonara",
+  "format": "packet",
+  "net_weight_g": 85,
+  "origin": "Thailand",
+  "shop_url": "https://leksasianmarket.com.au/mama-ok-instant-noodles-chilli-carbonara-flavour-85g/"
+ },
+ {
+  "catalog_id": "mama-stew-pork-vermicelli-box-55g",
+  "brand": "Mama",
+  "name": "Stew Pork Vermicelli Box",
+  "flavour": "stew pork",
+  "format": "packet",
+  "net_weight_g": 55,
+  "origin": "Thailand",
+  "shop_url": "https://leksasianmarket.com.au/mama-stew-pork-vermicelli-55gx30-box/"
+ },
+ {
+  "catalog_id": "ottogi-bowl-jin-ramen-spicy-110g",
+  "brand": "Ottogi",
+  "name": "Bowl Jin Ramen Spicy",
+  "flavour": null,
+  "format": "bowl",
+  "net_weight_g": 110,
+  "origin": null,
+  "shop_url": "https://www.coles.com.au/product/1447711"
+ },
+ {
+  "catalog_id": "ottogi-buckwheat-bibim-noodle-4-pack-130g",
+  "brand": "Ottogi",
+  "name": "Buckwheat Bibim Noodle 4 pack",
+  "flavour": "buckwheat spicy cold mixed",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801045525709"
+ },
+ {
+  "catalog_id": "ottogi-chamkkae-ramen-5-pack-115g",
+  "brand": "Ottogi",
+  "name": "Chamkkae Ramen 5 pack",
+  "flavour": "sesame",
+  "format": "packet",
+  "net_weight_g": 115,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/sydney-only%F0%9F%9A%9B-br-%EC%B0%B8%EA%B8%B0%EB%A6%84%ED%96%A5%EC%9D%B4-%EC%86%94%EC%86%94-br-%EC%B0%B8%EA%B9%A8%EB%9D%BC%EB%A9%B4-115gx4%EA%B0%9C%EC%9E%85"
+ },
+ {
+  "catalog_id": "ottogi-chamkkae-ramen-bowl-110g",
+  "brand": "Ottogi",
+  "name": "Chamkkae Ramen Bowl",
+  "flavour": "sesame",
+  "format": "bowl",
+  "net_weight_g": 110,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/ottugi-chamkkaeramyeon-yonggi-110g"
+ },
+ {
+  "catalog_id": "ottogi-cheese-stir-fried-noodles-4-pack-120g",
+  "brand": "Ottogi",
+  "name": "Cheese Stir Fried Noodles 4 pack",
+  "flavour": "cheese stir fry",
+  "format": "packet",
+  "net_weight_g": 120,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801045645421"
+ },
+ {
+  "catalog_id": "ottogi-cream-jin-jjamppong-4-pack-130g",
+  "brand": "Ottogi",
+  "name": "Cream Jin Jjamppong 4 pack",
+  "flavour": "creamy seafood",
+  "format": "packet",
+  "net_weight_g": 130,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801045457529"
+ },
+ {
+  "catalog_id": "ottogi-cream-jin-jjamppong-cup-105g",
+  "brand": "Ottogi",
+  "name": "Cream Jin Jjamppong Cup",
+  "flavour": "creamy seafood",
+  "format": "cup",
+  "net_weight_g": 105,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801045576497"
+ },
+ {
+  "catalog_id": "ottogi-cup-noodle-udon-small-38g",
+  "brand": "Ottogi",
+  "name": "Cup Noodle Udon (small)",
+  "flavour": "udon",
+  "format": "cup",
+  "net_weight_g": 38.1,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/kmall-8801045571867"
+ },
+ {
+  "catalog_id": "ottogi-jin-bibimmyeon-4-pack-156g",
+  "brand": "Ottogi",
+  "name": "Jin Bibimmyeon 4 pack",
+  "flavour": "spicy cold mixed noodle",
+  "format": "packet",
+  "net_weight_g": 156,
+  "origin": "South Korea",
+  "shop_url": "https://kmall09.com.au/products/jin-bibimmen-4ea"
+ }
+]

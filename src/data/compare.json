@@ -2162,5 +2162,245 @@
    "listing": "Bowl Jin Ramen Mild",
    "checked": "2026-12-08"
   }
+ ],
+ "nongshim-ramyun-4-pack": [
+  {
+   "store": "KMall09",
+   "price_aud": 7.7,
+   "count": 4,
+   "url": "https://kmall09.com.au/products/nongsim-nongsimramyeon-124g-4ip-meoltipaek",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Ramyun 4 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nongshim-sichuan-chapagetti-5-pack": [
+  {
+   "store": "KMall09",
+   "price_aud": 10.35,
+   "count": 5,
+   "url": "https://kmall09.com.au/products/kmall-8801043044073",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Sichuan Chapagetti 5 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-cup-noodle-karamen": [
+  {
+   "store": "Ichiba Junction",
+   "price_aud": 5.5,
+   "count": 1,
+   "url": "https://ichibajunction.com.au/products/nisshin-cup-noodle-karamen-82g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Cup Noodle Karamen",
+   "checked": "2026-12-10"
+  }
+ ],
+ "nissin-big-cup-classic-cup-noodles": [
+  {
+   "store": "Umall",
+   "price_aud": 5.39,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/nissin-big-cup-classic-cup-noodles-99g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Big Cup Classic Cup Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-big-cup-noodles-classic-curry": [
+  {
+   "store": "Umall",
+   "price_aud": 5.39,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/nissin-big-cup-noodles-classic-curry-flavor-99g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Big Cup Noodles Classic Curry",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nongshim-shin-chicken-big-bowl": [
+  {
+   "store": "KMall09",
+   "price_aud": 1.65,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-8801043070867",
+   "on_special": false,
+   "in_stock": false,
+   "listing": "Shin Chicken Big Bowl",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-chicken-ramen": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 14.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-chicken-ramen-5-packs",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Chicken Ramen",
+   "checked": "2026-12-10"
+  }
+ ],
+ "nissin-demae-chicken": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 8.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-demae-chicken-flavour-instant-5p",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Demae Chicken",
+   "checked": "2026-12-10"
+  }
+ ],
+ "nissin-mug-noodles": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 5.95,
+   "count": 1,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-mug-noodles-94g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Mug Noodles",
+   "checked": "2026-12-10"
+  }
+ ],
+ "nissin-original-flavor-cup-noodles": [
+  {
+   "store": "Umall",
+   "price_aud": 5.29,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/nissin-original-flavor-cup-noodles-78g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Original Flavor Cup Noodles",
+   "checked": "2026-12-08"
+  }
+ ],
+ "nissin-seabura-shoyu-ramen-by-kairikiya": [
+  {
+   "store": "Ichiba Junction",
+   "price_aud": 8,
+   "count": 3,
+   "url": "https://ichibajunction.com.au/products/nissin-seabura-shoyu-ramen-by-kairikiya-309g-103gx3pc",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Seabura Shoyu Ramen by Kairikiya",
+   "checked": "2026-12-10"
+  }
+ ],
+ "nissin-yakisoba-fried-flavour-ramen": [
+  {
+   "store": "ARC Asian Grocer",
+   "price_aud": 14.95,
+   "count": 5,
+   "url": "https://www.arcasiangrocer.com.au/products/nissin-yakisoba-fried-noodles-5p-exp-13-08-2025",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Yakisoba Fried Flavour Ramen",
+   "checked": "2026-12-10"
+  }
+ ],
+ "mama-coriander-instant-rice-noodles-cup": [
+  {
+   "store": "Umall",
+   "price_aud": 3.09,
+   "count": 1,
+   "url": "https://www.umall.com.au/products/mama-coriander-instant-rice-noodles-cup-60g",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Coriander Instant Rice Noodles Cup",
+   "checked": "2026-12-08"
+  }
+ ],
+ "paldo-ilpum-jjajang-cup": [
+  {
+   "store": "KMall09",
+   "price_aud": 2.85,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/paldo-ilpum-jjajang-keop-190g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Ilpum Jjajang Cup",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-bowl-jin-ramen-spicy": [
+  {
+   "store": "Coles",
+   "price_aud": 2.8,
+   "count": 1,
+   "url": "https://www.coles.com.au/product/1447711",
+   "on_special": true,
+   "in_stock": true,
+   "listing": "Bowl Jin Ramen Spicy",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-chamkkae-ramen-bowl": [
+  {
+   "store": "KMall09",
+   "price_aud": 3.25,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/ottugi-chamkkaeramyeon-yonggi-110g",
+   "on_special": false,
+   "in_stock": true,
+   "listing": "Chamkkae Ramen Bowl",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-cream-jin-jjamppong-4-pack": [
+  {
+   "store": "KMall09",
+   "price_aud": 8.85,
+   "count": 4,
+   "url": "https://kmall09.com.au/products/kmall-8801045457529",
+   "on_special": false,
+   "in_stock": false,
+   "listing": "Cream Jin Jjamppong 4 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-cup-noodle-udon-small": [
+  {
+   "store": "KMall09",
+   "price_aud": 2.6,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-8801045571867",
+   "on_special": false,
+   "in_stock": false,
+   "listing": "Cup Noodle Udon (small)",
+   "checked": "2026-12-08"
+  }
+ ],
+ "ottogi-cheese-stir-fried-noodles-4-pack": [
+  {
+   "store": "KMall09",
+   "price_aud": 7.55,
+   "count": 4,
+   "url": "https://kmall09.com.au/products/kmall-8801045645421",
+   "on_special": false,
+   "in_stock": false,
+   "listing": "Cheese Stir Fried Noodles 4 pack",
+   "checked": "2026-12-08"
+  }
+ ],
+ "paldo-seafood-king-cup": [
+  {
+   "store": "KMall09",
+   "price_aud": 2.65,
+   "count": 1,
+   "url": "https://kmall09.com.au/products/kmall-0648436100552",
+   "on_special": false,
+   "in_stock": false,
+   "listing": "Seafood King Cup",
+   "checked": "2026-12-08"
+  }
  ]
 }

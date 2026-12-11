@@ -1,0 +1,402 @@
+[
+ {
+  "catalog_id": "nissin-demae-five-spice-beef-100g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2010/07/13/nissin-demae-ramen-five-spices-artificial-beef-flavor/",
+  "nutrition_per_pack": {
+   "energy_kj": 1883,
+   "protein_g": 10,
+   "fat_g": 18,
+   "sat_fat_g": 11,
+   "carbs_g": 63,
+   "sugars_g": 3,
+   "sodium_mg": 1660
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/4897878000029/demae-five-spices-beef-flavor-nissin",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #73 (2010) Demae Ramen Five Spices Artificial Beef, 3.5/5. Nutrition = OFF per-serving (1 pack 100g) label column: 450 kcal x4.184 = 1883 kJ; OFF per-100g column inconsistent so not used. Shop page lists barcode 4897878140046 (HK Demae Iccho line, HK site says 90g/419kcal/1251mg Na) - pack version may differ."
+ },
+ {
+  "catalog_id": "nissin-demae-itcho-chu-qian-yi-ding-braised-beef-100g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2016/06/24/meet-manufacturer-2088-nissin-demae-iccho-beef-flavour-instant-noodle/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Rating is Ramen Rater #2088 Demae Iccho Beef Flavour bowl (HK), described as braised-style spicy beef; different format from this packet, so low. No packet nutrition found (HK Nissin only lists braised beef as cup/bowl)."
+ },
+ {
+  "catalog_id": "nissin-demae-itcho-chu-qian-yi-ding-kyushu-pork-bone-thick-soup-100g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2025/03/01/5120-nissin-demae-iccho-tonkotsu-flavour-instant-ramen-noodles-hong-kong/",
+  "nutrition_per_pack": {
+   "energy_kj": 1820,
+   "protein_g": 8.0,
+   "fat_g": 18.2,
+   "sat_fat_g": 11.8,
+   "carbs_g": 59.8,
+   "sugars_g": 2.9,
+   "sodium_mg": 1539
+  },
+  "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/5pack-kyushu-tonkotsu-flavour-450ml",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Nutrition from Nissin HK 5-pack Kyushu Tonkotsu, per 98g pack (catalog says 100g): 435 kcal x4.184 = 1820 kJ. Rating is RR #5120 Demae Iccho Tonkotsu Flavour HK (2025) 4.0/5 - likely same pack but not confirmed as Kyushu, so low."
+ },
+ {
+  "catalog_id": "nissin-demae-itcho-chu-qian-yi-ding-sesame-oil-91g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2025/03/10/5128-nissin-demae-iccho-sesame-oil-flavor-instant-noodles-hong-kong/",
+  "nutrition_per_pack": {
+   "energy_kj": 1741,
+   "protein_g": 9.1,
+   "fat_g": 18.3,
+   "sat_fat_g": 11.9,
+   "carbs_g": 53.8,
+   "sugars_g": 2.3,
+   "sodium_mg": 1383
+  },
+  "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/5pack-sesame-oil-flavour-450ml",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Nissin HK 5-pack sesame oil, per 91g pack (matches catalog): 416 kcal x4.184 = 1741 kJ. RR #5128 Demae Iccho Sesame Oil HK 3.5/5 (its EAN 4897878150014 vs shop image 4897878140015, so medium)."
+ },
+ {
+  "catalog_id": "nissin-demae-tonkotsu",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2010/07/13/nissin-demae-ramen-tonkatsu-artificial-pork-flavor/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Shop gives no weight/label (made in HK). Rating is RR #72 Demae Ramen Tonkotsu Artificial Pork (2010) 3.5/5; exact SKU unconfirmed so low."
+ },
+ {
+  "catalog_id": "nissin-donbei-aburaage-udon-131g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2017/04/16/2415-nissin-kitsune-udon/",
+  "nutrition_per_pack": {
+   "energy_kj": 2364,
+   "protein_g": 13.2,
+   "fat_g": 22.9,
+   "sat_fat_g": null,
+   "carbs_g": 76.5,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://www.fatsecret.jp/カロリー-栄養/日清食品/どん兵衛-特盛きつねうどん/1人前",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "131g = Donbei Tokumori (extra-large) Kitsune Udon; fatsecret.jp per 131g serving 565 kcal/2364 kJ. fatsecret sodium figure (7500 mg) looks like a salt-entry error, left null. Rating is RR #2415 regular-size Donbei Kitsune Udon (West) 5.0/5 - different size, low."
+ },
+ {
+  "catalog_id": "nissin-donbei-cup-udon-82g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1423,
+   "protein_g": 7.1,
+   "fat_g": 11.4,
+   "sat_fat_g": 7.4,
+   "carbs_g": 52.4,
+   "sugars_g": 5.4,
+   "sodium_mg": 2062
+  },
+  "nutrition_source": "https://nissinfoods.com.hk/eng/products/nissin-donbei/Kitsune-Cup-Udon",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Nissin HK Kitsune Cup Udon page shows barcode 4897878470044 (matches shop) and 82g; 340 kcal x4.184 = 1423 kJ. No Ramen Rater review of HK version found."
+ },
+ {
+  "catalog_id": "nissin-lightly-delicious-cup-noodle-57g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1100,
+   "protein_g": 6.6,
+   "fat_g": 11.2,
+   "sat_fat_g": null,
+   "carbs_g": 34.0,
+   "sugars_g": null,
+   "sodium_mg": 1534
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105252489/details",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Japanese name Assari Oishii Cup Noodle (shop image barcode 4902105252482). Per 57g cup: 263 kcal x4.184=1100 kJ; salt 3.9g x393.4=1534 mg. No Ramen Rater review of this flavour (only Assari Oishii Curry)."
+ },
+ {
+  "catalog_id": "nissin-lightly-delicious-cup-noodle-seafood-60g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1155,
+   "protein_g": 6.5,
+   "fat_g": 11.5,
+   "sat_fat_g": null,
+   "carbs_g": 36.7,
+   "sugars_g": null,
+   "sodium_mg": 1495
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105252502/details",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Assari Oishii Cup Noodle Seafood (barcode 4902105252505). Per 60g cup: 276 kcal x4.184=1155 kJ; salt 3.8g x393.4=1495 mg. No Ramen Rater review."
+ },
+ {
+  "catalog_id": "nissin-mug-noodles-94g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2017/06/01/2459-nissin-mug-cup-noodles/",
+  "nutrition_per_pack": {
+   "energy_kj": 1774,
+   "protein_g": 9.6,
+   "fat_g": 17.8,
+   "sat_fat_g": null,
+   "carbs_g": 56.4,
+   "sugars_g": null,
+   "sodium_mg": 2832
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105114930/details",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "94g bag = 4 mini servings (2x consomme shoyu 24g + 2x seafood 23g). Whole bag summed: 424 kcal x4.184=1774 kJ; salt 7.2g x393.4=2832 mg. Per mini serving about 106 kcal / 670-750 mg Na. RR #2459 Cup Noodles MUG Shoyu & Seafood 3.5/5."
+ },
+ {
+  "catalog_id": "nissin-original-flavor-cup-noodles-78g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2020/11/05/3647-nissin-cup-noodle-original-ramen-noodle-soup-united-states/",
+  "nutrition_per_pack": {
+   "energy_kj": 1469,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": 1928
+  },
+  "nutrition_source": "https://biz-journal.jp/2021/10/post_257531.html",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Japan Cup Noodle 78g: 351 kcal x4.184=1469 kJ, salt 4.9g x393.4=1928 mg (biz-journal). fatsecret.jp lists older 364 kcal/10.7g protein/15.6g fat/45.1g carbs, not mixed in. Rating is RR #3647 US-market Cup Noodle Original 5.0/5 - different recipe, low."
+ },
+ {
+  "catalog_id": "nissin-seabura-shoyu-ramen-by-kairikiya-103g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1866,
+   "protein_g": 10.6,
+   "fat_g": 21.0,
+   "sat_fat_g": null,
+   "carbs_g": 53.7,
+   "sugars_g": null,
+   "sodium_mg": 2242
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105118563/details",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Nissin x Kairikiya seabura shoyu 3-pack bag noodle, per 103g serving: 446 kcal x4.184=1866 kJ; salt 5.7g x393.4=2242 mg. No Ramen Rater review."
+ },
+ {
+  "catalog_id": "nissin-hakodate-salt-ramen",
+  "taste_rating": 4.25,
+  "rating_source": "https://my-best.com/products/17067804",
+  "nutrition_per_pack": {
+   "energy_kj": 1443,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": 1770
+  },
+  "nutrition_source": "https://my-best.com/products/17067804",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Assumed = Nissin no Ramen-ya-san Hakodate Shio 5-pack (Japan); shop gives no weight. my-best.com test score 4.25/5 (not Ramen Rater). Per 79g serving: 345 kcal x4.184=1443 kJ; salt 4.5g x393.4=1770 mg. Protein/fat/carbs not listed there."
+ },
+ {
+  "catalog_id": "nissin-yakisoba-fried-flavour-ramen",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 9.7,
+   "fat_g": 22.8,
+   "sat_fat_g": null,
+   "carbs_g": 61.6,
+   "sugars_g": null,
+   "sodium_mg": 1495
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105051235/details",
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Shop image barcode 4902105051238 = Nissin Yakisoba 5-pack bag (Japan). Per 100g serving: 490 kcal x4.184=2050 kJ; salt 3.8g x393.4=1495 mg. No Ramen Rater review of this bag found."
+ },
+ {
+  "catalog_id": "nissin-instant-noodles-garlic-chicken-82g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2017/07/06/2490-nissin-demae-ramen-garlic-chicken/",
+  "nutrition_per_pack": {
+   "energy_kj": 1269,
+   "protein_g": 7.2,
+   "fat_g": 9.5,
+   "sat_fat_g": 4.3,
+   "carbs_g": 47.2,
+   "sugars_g": 2.3,
+   "sodium_mg": 1230
+  },
+  "nutrition_source": "https://www.fairprice.com.sg/product/nissin-instant-noodles-garlic-chicken-5s-x-86g-10616482",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Nutrition: FairPrice SG listing of same Indonesia-made Nissin Garlic Chicken (5x82g), per 100g scaled x0.82 (370 kcal/100g). Rating is RR #2490 Nissin Demae Ramen Garlic Chicken, Germany version, 3.5/5 - related overseas version, low."
+ },
+ {
+  "catalog_id": "nissin-instant-noodles-spicy-sesame-82g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2014/11/15/1524-nissin/",
+  "nutrition_per_pack": {
+   "energy_kj": 1242,
+   "protein_g": 7.3,
+   "fat_g": 9.6,
+   "sat_fat_g": 4.2,
+   "carbs_g": 45.3,
+   "sugars_g": null,
+   "sodium_mg": 1252
+  },
+  "nutrition_source": "https://www.fairprice.com.sg/product/nissin-instant-noodles-spicy-sesame-5s-x-86g-476350",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Nutrition: FairPrice SG listing (Indonesia-made, 5x82g), per 100g scaled x0.82 (362 kcal/100g); sugars not listed. RR #1524 Nissin Chu Qian Yi Ding Spicy Sesame (made by Nissin Singapore, 2014) 3.5/5, 'good little hit of spiciness'."
+ },
+ {
+  "catalog_id": "nissin-instant-noodles-tom-yam-85g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2017/07/04/2488-nissin-demae-ramen-thai-tom-yum/",
+  "nutrition_per_pack": {
+   "energy_kj": 1199,
+   "protein_g": 7.1,
+   "fat_g": 7.4,
+   "sat_fat_g": 3.1,
+   "carbs_g": 47.9,
+   "sugars_g": null,
+   "sodium_mg": 1794
+  },
+  "nutrition_source": "https://fairprice.com.sg/product/nissin-instant-noodles-tom-yam-5s-x-85g-11027962",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Nutrition: FairPrice SG listing (Indonesia-made, 5x85g), per 100g scaled x0.85 (337 kcal/100g); sugars not listed. Rating is RR #2488 Nissin Demae Ramen Thai Tom Yum, Germany version, 3.75/5 - related overseas version, low."
+ },
+ {
+  "catalog_id": "mama-coriander-instant-rice-noodles-cup-60g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 917,
+   "protein_g": 3.5,
+   "fat_g": 3.4,
+   "sat_fat_g": 1.4,
+   "carbs_g": 43.2,
+   "sugars_g": 2.5,
+   "sodium_mg": 1511
+  },
+  "nutrition_source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-bowl-rice-noodles-coriander-gluten-free",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Piccantino (EU) MAMA Instant Bowl Rice Noodles Coriander 60g, per 100g scaled x0.6: 1528 kJ, salt 6.4g/100g -> 3.84g x393.4=1511 mg. No meat in ingredients but E635/aroma origin unclear. No Ramen Rater review found."
+ },
+ {
+  "catalog_id": "mama-instant-clear-chicken-soup-noodles-cup-65g",
+  "taste_rating": 3.75,
+  "rating_source": "https://www.theramenrater.com/2016/02/12/1937-mama-chicken-soup-flavour-cup-noodles/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "RR #1937 MAMA Chicken Soup Flavour Cup Noodles 3.75/5 ('hint of spiciness'); not confirmed same SKU as this 65g clear chicken cup. No nutrition found."
+ },
+ {
+  "catalog_id": "mama-oriental-style-duck-60g",
+  "taste_rating": 0.1,
+  "rating_source": "https://www.theramenrater.com/2010/09/06/MAMA-oriental-style-instant-noodles-artificial-pa-lo-duck-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "RR #128 MAMA Oriental Style Artificial Pa-Lo Duck Flavour 0.1/5 (2010 review, could be reformulated since). OFF entry for barcode 8850987141171 has unusable prepared-basis data and no sodium; MAMA site lists 55g. No nutrition used."
+ }
+]

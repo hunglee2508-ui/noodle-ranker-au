@@ -55,6 +55,16 @@ SAME_AS_RANKED = {
     'samyang-buldak-habanero-lime-hot-chicken-ramen-5-pack-135g': 'samyang-buldak-habanero-lime',
     'samyang-buldak-carbonara-hot-chicken-cup-105g': 'samyang-buldak-carbonara',
     'nissin-ramen-kyushu-black-roasted-garlic': 'nissin-ramen-kyushu-black',
+    'paldo-ilpum-jjajangmyeon-4-pack-200g': 'paldo-jjajangmen',
+    'paldo-jjajang-men-black-bean-noodles-200g': 'paldo-jjajangmen',
+    'nissin-cup-noodles-artificial-chicken-73g': 'nissin-cup-noodles-chicken',
+    'nissin-demae-itcho-chu-qian-yi-ding-kyushu-pork-bone-thick-soup-100g': 'nissin-demae-kyushu-tonkotsu',
+    'nissin-demae-itcho-chu-qian-yi-ding-sesame-oil-91g': 'nissin-demae-ramen-sesame-oil',
+    'paldo-bibimmen-spicy-cold-130g': 'paldo-bibim-men',
+    'paldo-bibimmen-spicy-cold-noodles': 'paldo-bibim-men',
+    'paldo-spicy-cold-ramen-130g': 'paldo-bibim-men',
+    'paldo-jjajangmen-black-bean': 'paldo-jjajangmen',
+    'ottogi-jin-bibimmyeon-4-pack-156g': 'ottogi-jin-bibim-myeon',
     'nongshim-potato-noodle-soup': 'nongshim-potato-noodle',
     'nongshim-shin-kimchi-ramyun-5-pack-120g': 'nongshim-kimchi-ramyun',
     'nongshim-spicy-creamy-toomba': 'nongshim-shin-toomba-stir-fry',
@@ -70,7 +80,17 @@ SAME_NOODLE_GROUPS = [
     {'samyang-buldak-stew-ramen-bowl-120g', 'samyang-buldak-hot-chicken-stew-type-soup-big-bowl-120g'},
     {'mama-instant-bowl-rice-noodles-beef-65g', 'mama-noodles-bowl-pho-bo-beef-65g', 'mama-pho-bo-rice-noodle-cup-65g', 'mama-rice-noodles-beef-65g'},
     {'nongshim-neoguri-stir-fry-spicy-seafood', 'nongshim-stir-fried-neoguri-4-pack-137g'},
+    {'nongshim-chapagetti-spicy-137g', 'nongshim-sichuan-chapagetti-5-pack-137g'},
+    {'nissin-lightly-delicious-cup-noodle-57g', 'nissin-assari-oishii-cup-noodle-57g'},
+    {'nissin-hakodate-salt-ramen', 'nissin-hakodate-shio-ramen'},
+    {'paldo-instant-noodles-lobster-bowl-110g', 'paldo-lobster-king-cup-116g'},
+    {'paldo-hwa-ramyun-original-5-pack-120g', 'paldo-hwa-ramyun-hot-spicy-120g'},
+    {'nissin-lightly-delicious-cup-noodle-seafood-60g', 'nissin-easy-seafood-cup-noodles-60g', 'nissin-assari-oishii-cup-noodle-seafood-60g'},
 ]
+
+# Nutrition found for these doesn't fit the listing: the barcode led to another
+# product (Seolleongtang cup -> Gomtang), or the label covers a bag of 4 minis.
+BAD_NUTRITION = {'paldo-seolleongtang-cup-large-105g', 'nissin-mug-noodles-94g'}
 SAME_NOODLE = {cid: frozenset(g) for g in SAME_NOODLE_GROUPS for cid in g}
 NUT = ['energy_kj', 'protein_g', 'fat_g', 'sat_fat_g', 'carbs_g', 'sugars_g', 'sodium_mg']
 BOUNDS = {'sodium_mg': (150, 4000), 'energy_kj': (300, 4500)}
@@ -115,7 +135,7 @@ def already_ranked(p):
 
 
 rows = []
-for f in sorted(glob.glob(os.path.join(root, 'research-queue/q-batch-*.json'))):
+for f in sorted(glob.glob(os.path.join(root, 'research-queue/q-batch-*.json')), key=lambda f: int(re.search(r'(\d+)\.json$', f).group(1))):
     try:
         rows += json.load(open(f))
     except Exception as e:
@@ -125,9 +145,12 @@ out, used = [], set()
 stats = {'no_catalog': 0, 'already_ranked': 0, 'merged_twin': 0, 'no_data': 0, 'low_conf_rating': 0, 'out_of_bounds': 0}
 for r in rows:
     p = catalog.get(r.get('catalog_id'))
-    if not p or p.get('ranked_id'):
+    # A listing linked to a noodle this script promoted earlier is still fair game.
+    if not p or (p.get('ranked_id') and p['ranked_id'] not in promoted_ids):
         stats['no_catalog' if not p else 'already_ranked'] += 1; continue
     nut = {k: num((r.get('nutrition_per_pack') or {}).get(k)) for k in NUT}
+    if r['catalog_id'] in BAD_NUTRITION:
+        nut = {k: None for k in NUT}
     for k, (lo, hi) in BOUNDS.items():
         if nut[k] is not None and not (lo <= nut[k] <= hi):
             nut[k] = None; stats['out_of_bounds'] += 1

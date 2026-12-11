@@ -1,0 +1,512 @@
+[
+ {
+  "catalog_id": "paldo-bibimmen-spicy-cold-130g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2271,
+   "protein_g": 9.4,
+   "fat_g": 20.8,
+   "sat_fat_g": 9.4,
+   "carbs_g": 80.6,
+   "sugars_g": 14.3,
+   "sodium_mg": 1140
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/products/paldo-bibim-men-korean-style-spicy-cold-noodles-130g",
+  "confidence": "medium",
+  "notes": "UK retailer per-100g panel (1747 kJ, salt 2.23 g) scaled x1.3 to 130 g pack; salt x393.4 = sodium. FatSecret lists 1230 mg/130 g."
+ },
+ {
+  "catalog_id": "paldo-bibimmen-spicy-cold-noodles",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2271,
+   "protein_g": 9.4,
+   "fat_g": 20.8,
+   "sat_fat_g": 9.4,
+   "carbs_g": 80.6,
+   "sugars_g": 14.3,
+   "sodium_mg": 1140
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/products/paldo-bibim-men-korean-style-spicy-cold-noodles-130g",
+  "confidence": "medium",
+  "notes": "Same Bibimmen 130 g pack; UK per-100g panel scaled x1.3. Listing weight not given, assumed standard 130 g."
+ },
+ {
+  "catalog_id": "paldo-spicy-cold-ramen-130g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2271,
+   "protein_g": 9.4,
+   "fat_g": 20.8,
+   "sat_fat_g": 9.4,
+   "carbs_g": 80.6,
+   "sugars_g": 14.3,
+   "sodium_mg": 1140
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/products/paldo-bibim-men-korean-style-spicy-cold-noodles-130g",
+  "confidence": "low",
+  "notes": "Assumed to be Paldo Bibimmen (only Paldo spicy cold 130 g packet); shop page does not confirm. UK per-100g panel scaled x1.3."
+ },
+ {
+  "catalog_id": "paldo-bulk-jjamppong-seafood-139g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2218,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 8,
+   "carbs_g": 82,
+   "sugars_g": 6,
+   "sodium_mg": 2080
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/bul-jjamppong-1727047",
+  "confidence": "medium",
+  "notes": "Assumed 'Bulk Jjamppong' = Paldo Bul Jjamppong 139 g; EatThisMuch per 139 g pack (530 kcal x4.184)."
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-hot-spicy-120g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 9,
+   "fat_g": 18,
+   "sat_fat_g": 5,
+   "carbs_g": 78,
+   "sugars_g": 2,
+   "sodium_mg": 2300
+  },
+  "nutrition_source": "https://www.fredmeyer.com/p/paldo-hwa-ramyun/0064843610418",
+  "confidence": "high",
+  "notes": "US Kroger panel per 1/2 pack (255 kcal, 1150 mg Na) doubled for whole ~120 g pack."
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-original-5-pack-120g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 9,
+   "fat_g": 18,
+   "sat_fat_g": 5,
+   "carbs_g": 78,
+   "sugars_g": 2,
+   "sodium_mg": 2300
+  },
+  "nutrition_source": "https://www.fredmeyer.com/p/paldo-hwa-ramyun/0064843610418",
+  "confidence": "high",
+  "notes": "Same Hwa Ramyun 120 g packet; US panel per 1/2 pack doubled."
+ },
+ {
+  "catalog_id": "paldo-seafood-king-cup-110g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2008,
+   "protein_g": 10,
+   "fat_g": 18,
+   "sat_fat_g": 9,
+   "carbs_g": 71,
+   "sugars_g": 4,
+   "sodium_mg": 1590
+  },
+  "nutrition_source": "https://giantfood.com/groceries/product/paldo-seafood-instant-noodle-soup-bowl-3-88-oz-bwl/407923",
+  "confidence": "high",
+  "notes": "US panel, 1 serving = whole 3.88 oz (110 g) bowl; 480 kcal x4.184. Macros match Open Food Facts 0648436100552."
+ },
+ {
+  "catalog_id": "paldo-gomtang-noodles-102g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 9,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 67,
+   "sugars_g": 2,
+   "sodium_mg": 2300
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-gomtang-korean-noodles-with-soup-base-3-6-oz-bag/308433",
+  "confidence": "high",
+  "notes": "US panel, serving = 102 g = one pack; 430 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-lobster-king-cup-116g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 10,
+   "fat_g": 17,
+   "sat_fat_g": 8,
+   "carbs_g": 75,
+   "sugars_g": 2,
+   "sodium_mg": 2520
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0648436100279",
+  "confidence": "medium",
+  "notes": "Open Food Facts, same barcode 0648436100279 (King Noodle lobster bowl, labelled 110 g); per-serving = whole bowl, 490 kcal x4.184. Listing says 116 g; not rescaled. EatThisMuch gives 460 kcal / 2840 mg."
+ },
+ {
+  "catalog_id": "paldo-instant-noodles-lobster-bowl-110g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 10,
+   "fat_g": 17,
+   "sat_fat_g": 8,
+   "carbs_g": 75,
+   "sugars_g": 2,
+   "sodium_mg": 2520
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0648436100279",
+  "confidence": "medium",
+  "notes": "Open Food Facts 0648436100279, 110 g King Noodle lobster bowl, per-serving = whole bowl (490 kcal x4.184)."
+ },
+ {
+  "catalog_id": "paldo-hwa-ramyun-king-cup-110g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2008,
+   "protein_g": 9,
+   "fat_g": 18,
+   "sat_fat_g": 8,
+   "carbs_g": 70,
+   "sugars_g": 2,
+   "sodium_mg": 2970
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0648436100620",
+  "confidence": "medium",
+  "notes": "Open Food Facts, same barcode 0648436100620 (King Cup Hot & Spicy 110 g); per-serving = whole bowl, 480 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-cheese-ramyun-4-pack-111g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1966,
+   "protein_g": 9,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 75,
+   "sugars_g": 1,
+   "sodium_mg": 2360
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/ramyun-noodle-cheese-1702181",
+  "confidence": "medium",
+  "notes": "US label data per 111 g pack (470 kcal x4.184), same on FatSecret. Open Food Facts 0648436100941 per-100g gives much lower sodium (820 mg/100g = 910 mg/pack); conflict unresolved."
+ },
+ {
+  "catalog_id": "paldo-cheese-ramyun-115g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1966,
+   "protein_g": 9,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 75,
+   "sugars_g": 1,
+   "sodium_mg": 2360
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/ramyun-noodle-cheese-1702181",
+  "confidence": "low",
+  "notes": "Same Paldo Cheese Ramyun; US label per 111 g pack, not rescaled to listing's 115 g. Open Food Facts per-100g sodium conflicts (910 mg/pack)."
+ },
+ {
+  "catalog_id": "paldo-ilpum-jjajangmyeon-4-pack-200g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2427,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 5,
+   "carbs_g": 88,
+   "sugars_g": 8,
+   "sodium_mg": 1630
+  },
+  "nutrition_source": "https://www.frysfood.com/p/paldo-jjajangmen-chajang-noodles/0064843610422",
+  "confidence": "high",
+  "notes": "US Kroger-family panel, serving = 1 pack (7.05 oz / 200 g); 580 kcal x4.184. Same on Giant panel."
+ },
+ {
+  "catalog_id": "paldo-jjajang-men-black-bean-noodles-200g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2427,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 5,
+   "carbs_g": 88,
+   "sugars_g": 8,
+   "sodium_mg": 1630
+  },
+  "nutrition_source": "https://www.frysfood.com/p/paldo-jjajangmen-chajang-noodles/0064843610422",
+  "confidence": "high",
+  "notes": "US panel, serving = 1 pack 200 g; 580 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-jjajangmen-black-bean",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2427,
+   "protein_g": 13,
+   "fat_g": 19,
+   "sat_fat_g": 5,
+   "carbs_g": 88,
+   "sugars_g": 8,
+   "sodium_mg": 1630
+  },
+  "nutrition_source": "https://www.frysfood.com/p/paldo-jjajangmen-chajang-noodles/0064843610422",
+  "confidence": "medium",
+  "notes": "Assumed standard 200 g Jjajangmen pack (weight not on listing); US panel per pack, 580 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-handmade-kimchi-ramen-115g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 9,
+   "fat_g": 18,
+   "sat_fat_g": 8,
+   "carbs_g": 73,
+   "sugars_g": 2,
+   "sodium_mg": 2100
+  },
+  "nutrition_source": "https://sameday.hmart.com/store/hmart/products/21059671-paldo-kimchi-ramen-16-2-oz",
+  "confidence": "medium",
+  "notes": "US H Mart panel for Paldo Kimchi Ramen 4 x 4.06 oz (115 g), serving = 1 pack; 490 kcal x4.184. Assumed same as Mr. Kimchi 115 g."
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen-134g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2259,
+   "protein_g": 10,
+   "fat_g": 17,
+   "sat_fat_g": 7,
+   "carbs_g": 87,
+   "sugars_g": 12,
+   "sodium_mg": 1630
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/stirfried-kimchi-ramen-4023738",
+  "confidence": "medium",
+  "notes": "EatThisMuch label data for Mr. Kimchi Stirfried Kimchi Ramen, serving 134 g = 1 pack; 540 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-mr-kimchi-stirfried-kimchi-ramen",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2259,
+   "protein_g": 10,
+   "fat_g": 17,
+   "sat_fat_g": 7,
+   "carbs_g": 87,
+   "sugars_g": 12,
+   "sodium_mg": 1630
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/stirfried-kimchi-ramen-4023738",
+  "confidence": "medium",
+  "notes": "Same Mr. Kimchi Stirfried 134 g pack (listing weight not given); 540 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-namja-ramyun-5-pack-115g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 9,
+   "fat_g": 18,
+   "sat_fat_g": 8,
+   "carbs_g": 74,
+   "sugars_g": null,
+   "sodium_mg": 1760
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0648436100736",
+  "confidence": "low",
+  "notes": "Open Food Facts, same barcode 0648436100736; per-serving (115 g = 1 pack) values, 490 kcal x4.184. OFF per-100g figures are inconsistent with per-serving (per-100g sodium 1609 mg = 1850 mg/pack); sugars conflict so left null."
+ },
+ {
+  "catalog_id": "paldo-namja-ramen-115g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2050,
+   "protein_g": 9,
+   "fat_g": 18,
+   "sat_fat_g": 8,
+   "carbs_g": 74,
+   "sugars_g": null,
+   "sodium_mg": 1760
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0648436100736",
+  "confidence": "low",
+  "notes": "Same Namja 115 g packet; Open Food Facts 0648436100736 per-serving values (inconsistent entry, sugars null)."
+ },
+ {
+  "catalog_id": "paldo-dosirac-chicken-86g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1715,
+   "protein_g": 8,
+   "fat_g": 16,
+   "sat_fat_g": 8,
+   "carbs_g": 58,
+   "sugars_g": 6,
+   "sodium_mg": 1330
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/dosirac-chicken-flavor-1973212",
+  "confidence": "medium",
+  "notes": "US Dosirac Chicken 3.04 oz (86 g), serving = 1 pkg; 410 kcal x4.184. H Mart panel agrees on kcal/fat/carbs/sodium. Product is a tray bowl, listing says packet."
+ },
+ {
+  "catalog_id": "paldo-dosirak-beef-cup-86g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1506,
+   "protein_g": 9,
+   "fat_g": 12,
+   "sat_fat_g": 6,
+   "carbs_g": 55,
+   "sugars_g": 1,
+   "sodium_mg": 2310
+  },
+  "nutrition_source": "https://www.fredmeyer.com/p/paldo-dosirac-beef-/0064843610011",
+  "confidence": "high",
+  "notes": "US Kroger panel, Dosirac Beef 3.04 oz, serving 86 g = whole tray; 360 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-seolleongtang-cup-large-105g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1841,
+   "protein_g": 9,
+   "fat_g": 14,
+   "sat_fat_g": 6,
+   "carbs_g": 70,
+   "sugars_g": 2,
+   "sodium_mg": 2210
+  },
+  "nutrition_source": "https://voila.ca//products/paldo-gomtang-instant-noodles-king-cup-beef-vegetable-105-g/338430EA",
+  "confidence": "medium",
+  "notes": "Listing barcode 0648436100293 is Paldo Gomtang beef & vegetable King Cup 105 g on Open Food Facts; Voila (Canada) panel per 105 g cup, 440 kcal x4.184. OFF per-100g x1.05 gives same sodium (2210 mg)."
+ },
+ {
+  "catalog_id": "paldo-premium-gomtang",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2008,
+   "protein_g": 12,
+   "fat_g": 15,
+   "sat_fat_g": 7,
+   "carbs_g": 74,
+   "sugars_g": 0,
+   "sodium_mg": 2100
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/premium-gomtang-noodles-1949142",
+  "confidence": "medium",
+  "notes": "Premium Gomtang 125 g pack (EatThisMuch, same on FatSecret); 480 kcal x4.184. Open Food Facts 0648436101252 per-100g energy (384 kcal) matches 125 g; its sodium entry is broken."
+ },
+ {
+  "catalog_id": "paldo-seolleongtang-ramyun-4-pack-125g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2008,
+   "protein_g": 12,
+   "fat_g": 15,
+   "sat_fat_g": 7,
+   "carbs_g": 74,
+   "sugars_g": 0,
+   "sodium_mg": 2100
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/premium-gomtang-noodles-1949142",
+  "confidence": "medium",
+  "notes": "Listing barcode 0648436101252 = Paldo Premium Gomtang on Open Food Facts; per 125 g pack from EatThisMuch/FatSecret, 480 kcal x4.184."
+ },
+ {
+  "catalog_id": "paldo-gompaghetti-korean-beef",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 1925,
+   "protein_g": 10,
+   "fat_g": 13,
+   "sat_fat_g": 6,
+   "carbs_g": 76,
+   "sugars_g": 4,
+   "sodium_mg": 1110
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-gompaghetti-korean-beef-flavored-noodles-4-ct-15-52-oz-bag/409745",
+  "confidence": "medium",
+  "notes": "US Giant panel, serving 3.88 oz (110 g) = 1 pack; 460 kcal x4.184. Listing weight not given, assumed 110 g. German retailer per-100g salt 1 g implies much lower sodium; conflict noted."
+ },
+ {
+  "catalog_id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup-135g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2179,
+   "protein_g": 8.4,
+   "fat_g": 13.1,
+   "sat_fat_g": 5.7,
+   "carbs_g": 91.3,
+   "sugars_g": 17.7,
+   "sodium_mg": 2012
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/apps/aeo/ai/md/default/products/14832778543477.md",
+  "confidence": "low",
+  "notes": "UK per-100g panel for 145 g Rabokki scaled x1.35 to listing's 135 g. Its 'salt 1490 mg' read as sodium: matches US label 2160 mg sodium per 145 g (EatThisMuch)."
+ },
+ {
+  "catalog_id": "paldo-kimchi-wangttukkeong-110g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2029,
+   "protein_g": 9,
+   "fat_g": 20,
+   "sat_fat_g": 11,
+   "carbs_g": 67,
+   "sugars_g": 4,
+   "sodium_mg": 1840
+  },
+  "nutrition_source": "https://m.danawa.com/product/product.html?code=2177411",
+  "confidence": "medium",
+  "notes": "Korean domestic Kimchi Wangttukkeong 110 g label via Danawa; 485 kcal x4.184. Export version may differ slightly."
+ },
+ {
+  "catalog_id": "paldo-jjamppong-wangttukkeong-120g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2168,
+   "protein_g": null,
+   "fat_g": 18.5,
+   "sat_fat_g": 9.8,
+   "carbs_g": 77.5,
+   "sugars_g": 4.4,
+   "sodium_mg": 1898
+  },
+  "nutrition_source": "https://www.ssg.com/item/itemView.ssg?itemId=0000006611054",
+  "confidence": "low",
+  "notes": "Korean domestic Jjamppong Wangttukkeong label is per 110 g (475 kcal, 1740 mg Na); scaled x120/110 to listing's 120 g export bowl. Protein not shown."
+ }
+]

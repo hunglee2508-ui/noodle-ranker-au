@@ -1,0 +1,302 @@
+[
+ {
+  "catalog_id": "mama-oriental-style-pa-lo-duck-55g",
+  "taste_rating": 0.1,
+  "rating_source": "https://www.theramenrater.com/2010/09/06/MAMA-oriental-style-instant-noodles-artificial-pa-lo-duck-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": 1088,
+   "protein_g": 4,
+   "fat_g": 11,
+   "sat_fat_g": 6,
+   "carbs_g": 35,
+   "sugars_g": 3,
+   "sodium_mg": 1350
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/pa-lo-duck-flavor-1645656",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Ramen Rater #128 (2010) gave 0.1/5. Nutrition per 55g pack from EatThisMuch label entry (260 kcal x4.184). EU listings show prepared per-100g values only. Includes chilli flake sachet."
+ },
+ {
+  "catalog_id": "mama-ramen-duck-60g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 879,
+   "protein_g": 6,
+   "fat_g": 2,
+   "sat_fat_g": 1,
+   "carbs_g": 43,
+   "sugars_g": 1,
+   "sodium_mg": 1480
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/duck-flavor-oriental-style-non-fried-instant-noodl-3348243",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Non-fried MAMA Ramen Duck 60g; per-bag label values from EatThisMuch (210 kcal). Piccantino lists chilli powder and garlic; no Ramen Rater review found."
+ },
+ {
+  "catalog_id": "mama-tom-yum-goong-noodles-5-pack",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2024/12/13/5045-mama-oriental-style-instant-noodles-shrimp-flavor-tom-yum-thailand/",
+  "nutrition_per_pack": {
+   "energy_kj": 1172,
+   "protein_g": 7,
+   "fat_g": 12,
+   "sat_fat_g": 7,
+   "carbs_g": 36,
+   "sugars_g": 3,
+   "sodium_mg": 1280
+  },
+  "nutrition_source": "https://www.eatthismuch.com/food/nutrition/instant-noodles-oriental-style-shrimp-flavour,1817425",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "low",
+  "notes": "Pack weight not given in input; assumed standard 60g MAMA Shrimp (Tom Yum) packet. Rating is latest Ramen Rater review #5045 (2024, 5.0/5) of Shrimp Flavor (Tom Yum) packet; older #937 gave 3.75. Not labelled 'Tom Yum Goong' in review, so low confidence. Nutrition = one 60g packet (280 kcal) from EatThisMuch US label."
+ },
+ {
+  "catalog_id": "mama-vegetable-noodles-60g",
+  "taste_rating": 3.25,
+  "rating_source": "https://www.theramenrater.com/2011/08/01/464-MAMA-oriental-style-instant-noodles-vegetable-flavour/",
+  "nutrition_per_pack": {
+   "energy_kj": null,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": null,
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": true,
+  "confidence": "medium",
+  "notes": "Ramen Rater #464 3.25/5, mildly spicy chilli powder sachet. Asian Pantry and Piccantino label it vegetarian. Only prepared-basis per-100g figures found (272 kJ, salt 0.9g), so pack nutrition left null."
+ },
+ {
+  "catalog_id": "paldo-ilpum-jjajang-cup-190g",
+  "taste_rating": 5.0,
+  "rating_source": "https://www.theramenrater.com/2015/01/31/1575-jjajangmen/",
+  "nutrition_per_pack": {
+   "energy_kj": 2469,
+   "protein_g": 11,
+   "fat_g": 26,
+   "sat_fat_g": 8,
+   "carbs_g": 77,
+   "sugars_g": 6,
+   "sodium_mg": 1700
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/instant-noodle-jjajangmen-king-bowl-1797462",
+  "spice": 0,
+  "style": "dry",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ilpum (Ilpoom) Jjajangmen 190g = Paldo Jjajangmen King Bowl export name. Ramen Rater #1575 5.0/5. Nutrition per 190g bowl (590 kcal) from EatThisMuch US label."
+ },
+ {
+  "catalog_id": "paldo-lobster-ramen-original",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 11,
+   "fat_g": 17,
+   "sat_fat_g": 8,
+   "carbs_g": 78,
+   "sugars_g": 2,
+   "sodium_mg": 1820
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-lobster-ramen-noodle-soup-4-ct-16-92-oz-pkg/411664",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Pack weight not in input; US label for Paldo Lobster Ramen 4.23oz (120g) packet: 510 kcal, 1820mg sodium. Soup base has shrimp/crab/lobster/squid powders, paprika. No Ramen Rater review of this packet found (only King Cup lobster)."
+ },
+ {
+  "catalog_id": "paldo-lobster-ramyun-4-pack-120g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 11,
+   "fat_g": 17,
+   "sat_fat_g": 8,
+   "carbs_g": 78,
+   "sugars_g": 2,
+   "sodium_mg": 1820
+  },
+  "nutrition_source": "https://giantfoodstores.com/groceries/product/paldo-lobster-ramen-noodle-soup-4-ct-16-92-oz-pkg/411664",
+  "spice": 1,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Same product as Paldo Lobster Ramen 4ct (UPC prefix 0648436, US import); per 120g packet from Giant Food label: 510 kcal, 1820mg sodium. No Ramen Rater review of packet."
+ },
+ {
+  "catalog_id": "ottogi-bowl-jin-ramen-spicy-110g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2012/01/02/621-ottogi-jin-ramen-hot-asian-style-instant-noodle-big-bowl/",
+  "nutrition_per_pack": {
+   "energy_kj": 2092,
+   "protein_g": 10,
+   "fat_g": 18,
+   "sat_fat_g": 10,
+   "carbs_g": 74,
+   "sugars_g": 6,
+   "sodium_mg": 1490
+  },
+  "nutrition_source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Jin-Ramen-Spicy-Bowl-110g-x-12/p/687110",
+  "spice": 3,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #621 (2012) Jin Ramen Hot big bowl 3.5/5. Nutrition per 110g bowl from Costco Korea label (500 kcal)."
+ },
+ {
+  "catalog_id": "ottogi-chamkkae-ramen-5-pack-115g",
+  "taste_rating": 4.25,
+  "rating_source": "https://www.theramenrater.com/2015/04/24/1650-ottogi-sesame-ramen/",
+  "nutrition_per_pack": {
+   "energy_kj": 2092,
+   "protein_g": 11,
+   "fat_g": 18,
+   "sat_fat_g": 8,
+   "carbs_g": 73,
+   "sugars_g": 4,
+   "sodium_mg": 1750
+  },
+  "nutrition_source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Sesame-Ramen-115g-x-32/p/687101",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "high",
+  "notes": "Ramen Rater #1650 Sesame Ramen packet 4.25/5. Nutrition per 115g pack from Costco Korea (500 kcal). Beefy broth with sesame oil and egg block, moderately spicy."
+ },
+ {
+  "catalog_id": "ottogi-chamkkae-ramen-bowl-110g",
+  "taste_rating": 3.5,
+  "rating_source": "https://www.theramenrater.com/2013/03/25/1008-ottogi-sesame-flavor-noodle-bowl/",
+  "nutrition_per_pack": {
+   "energy_kj": 2155,
+   "protein_g": 10,
+   "fat_g": 22,
+   "sat_fat_g": 10,
+   "carbs_g": 68,
+   "sugars_g": 4,
+   "sodium_mg": 1580
+  },
+  "nutrition_source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Sesame-Ramen-Bowl-110g-x-12/p/687109",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Ramen Rater #1008 (2013) Sesame Flavor Noodle Bowl 3.5/5. Nutrition per 110g bowl from Costco Korea (515 kcal)."
+ },
+ {
+  "catalog_id": "ottogi-cream-jin-jjamppong-4-pack-130g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2280,
+   "protein_g": 9,
+   "fat_g": 21,
+   "sat_fat_g": 9,
+   "carbs_g": 82,
+   "sugars_g": 6,
+   "sodium_mg": 1140
+  },
+  "nutrition_source": "https://m.ssg.com/item/itemView.ssg?itemId=1000055883881",
+  "spice": 2,
+  "style": "soup",
+  "vegetarian": false,
+  "confidence": "medium",
+  "notes": "Per 130g packet from SSG (Korea) label: 545 kcal, 1140mg sodium. Creamy spicy seafood broth. No Ramen Rater review found."
+ },
+ {
+  "catalog_id": "ottogi-cup-noodle-udon-small-38g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 502,
+   "protein_g": 2,
+   "fat_g": 0.5,
+   "sat_fat_g": 0,
+   "carbs_g": 27,
+   "sugars_g": 3,
+   "sodium_mg": 890
+  },
+  "nutrition_source": "https://www.ssg.com/item/itemView.ssg?itemId=0000008783909",
+  "spice": 0,
+  "style": "soup",
+  "vegetarian": null,
+  "confidence": "medium",
+  "notes": "Per 38.1g cup from SSG (Korea) label: 120 kcal, 890mg sodium. Non-fried starch noodle (Cup Noodle line). No rating found."
+ },
+ {
+  "catalog_id": "ottogi-jin-bibimmyeon-4-pack-156g",
+  "taste_rating": null,
+  "rating_source": null,
+  "nutrition_per_pack": {
+   "energy_kj": 2615,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": 1400
+  },
+  "nutrition_source": "https://bebeyam.com/ottogi-jinbibimyeon-review/",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Blog quoting pack label: 156g, 625 kcal, 1400mg sodium; other macros not given. Cold spicy-sweet bibim noodle, moderately spicy. No numeric review score found."
+ },
+ {
+  "catalog_id": "ottogi-buckwheat-bibim-noodle-4-pack-130g",
+  "taste_rating": 1.1,
+  "rating_source": "https://www.theramenrater.com/2012/01/15/635-ottogi-buckwheat-bibim-ramyon/",
+  "nutrition_per_pack": {
+   "energy_kj": 2238,
+   "protein_g": null,
+   "fat_g": null,
+   "sat_fat_g": null,
+   "carbs_g": null,
+   "sugars_g": null,
+   "sodium_mg": null
+  },
+  "nutrition_source": "https://geniet.co.kr/review/679690",
+  "spice": 2,
+  "style": "dry",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Ramen Rater #635 (2012) Buckwheat Bibim Ramyon 1.1/5; may be an older formula of current 130g pack. Energy only (535 kcal per 130g) from Geniet; sodium not found."
+ },
+ {
+  "catalog_id": "ottogi-cheese-stir-fried-noodles-4-pack-120g",
+  "taste_rating": 4.0,
+  "rating_source": "https://www.theramenrater.com/2014/07/08/1426-ottogi-cheese-bokki/",
+  "nutrition_per_pack": {
+   "energy_kj": 2170,
+   "protein_g": 11.0,
+   "fat_g": 17.0,
+   "sat_fat_g": 10.0,
+   "carbs_g": 80.0,
+   "sugars_g": 5.0,
+   "sodium_mg": 1220
+  },
+  "nutrition_source": "https://www.woolworths.co.nz/shop/productdetails?stockcode=6037725",
+  "spice": 0,
+  "style": "soupless",
+  "vegetarian": null,
+  "confidence": "low",
+  "notes": "Nutrition per 120g serve from Woolworths NZ (Otoki Stir-Fry Cheese Ramen 4x120g) NIP. Rating is Ramen Rater #1426 Cheese Bokki cup (drained, soupless) 4.0/5, a different format, so low confidence."
+ }
+]
