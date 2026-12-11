@@ -54,16 +54,16 @@
         #splash .word i { display: block; font-style: normal; }
         #splash small { font: 500 15px/1.3 'Bricolage Grotesque', system-ui, sans-serif; color: rgba(251,243,226,.72); }
         /* the build */
-        #splash .bowl { transform-origin: 80px 80px; animation: sp-bowl .45s cubic-bezier(.3,1.5,.5,1) both; }
-        #splash .nd { fill: none; stroke: #F2B33D; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: sp-draw .5s .15s cubic-bezier(.5,0,.2,1) forwards; }
-        #splash .nd.b { animation-delay: .25s; } #splash .nd.c { animation-delay: .35s; }
-        #splash .egg { transform-origin: 104px 58px; animation: sp-egg .5s .55s cubic-bezier(.3,1.6,.5,1) both; }
-        #splash .oil { transform-box: fill-box; transform-origin: center; animation: sp-pop .3s .75s cubic-bezier(.3,1.8,.5,1) both; }
-        #splash .oil.b { animation-delay: .82s; } #splash .oil.c { animation-delay: .89s; }
-        #splash .sticks { animation: sp-sticks .45s .8s cubic-bezier(.2,1.3,.4,1) both; }
-        #splash .word i { animation: sp-rise .5s .6s cubic-bezier(.2,1,.3,1) both; }
-        #splash .word span + span i { animation-delay: .7s; }
-        #splash small { animation: sp-fade .4s .95s ease both; }
+        #splash .bowl { transform-origin: 80px 80px; animation: sp-bowl .55s cubic-bezier(.3,1.5,.5,1) both; }
+        #splash .nd { fill: none; stroke: #F2B33D; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: sp-draw .7s .3s cubic-bezier(.5,0,.2,1) forwards; }
+        #splash .nd.b { animation-delay: .45s; } #splash .nd.c { animation-delay: .6s; }
+        #splash .egg { transform-origin: 104px 58px; animation: sp-egg .6s 1s cubic-bezier(.3,1.6,.5,1) both; }
+        #splash .oil { transform-box: fill-box; transform-origin: center; animation: sp-pop .35s 1.35s cubic-bezier(.3,1.8,.5,1) both; }
+        #splash .oil.b { animation-delay: 1.43s; } #splash .oil.c { animation-delay: 1.51s; }
+        #splash .sticks { animation: sp-sticks .55s 1.45s cubic-bezier(.2,1.3,.4,1) both; }
+        #splash .word i { animation: sp-rise .55s 1.2s cubic-bezier(.2,1,.3,1) both; }
+        #splash .word span + span i { animation-delay: 1.32s; }
+        #splash small { animation: sp-fade .45s 1.6s ease both; }
         @keyframes sp-bowl { from { transform: scale(.7); opacity: 0; } }
         @keyframes sp-draw { to { stroke-dashoffset: 0; } }
         @keyframes sp-egg { 0% { transform: translateY(-46px) scale(1.25, .8); opacity: 0; } 55% { transform: translateY(0) scale(1.15, .85); opacity: 1; } 75% { transform: scale(.94, 1.06); } 100% { transform: none; } }
@@ -73,9 +73,11 @@
         @keyframes sp-fade { from { opacity: 0; transform: translateY(6px); } }
         @keyframes sp-safety { to { opacity: 0; visibility: hidden; } }
         /* Later visits: the bowl is already made, it just pops in. */
-        #splash.quick .nd { animation: none; stroke-dashoffset: 0; }
-        #splash.quick .egg, #splash.quick .oil, #splash.quick .sticks, #splash.quick .word i, #splash.quick small { animation: none; }
         #splash.quick .bowl { animation-duration: .35s; }
+        #splash.quick .nd { animation-duration: .35s; animation-delay: .05s; }
+        #splash.quick .egg { animation-duration: .4s; animation-delay: .2s; }
+        #splash.quick .oil { animation-delay: .3s; } #splash.quick .sticks { animation-duration: .35s; animation-delay: .25s; }
+        #splash.quick .word i, #splash.quick small { animation: none; }
         @media (prefers-reduced-motion: reduce) {
           #splash, #splash svg { transition: opacity .3s ease, visibility .3s; }
           #splash.gone { clip-path: none; -webkit-clip-path: none; opacity: 0; visibility: hidden; }
