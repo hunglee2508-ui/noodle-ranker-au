@@ -1383,6 +1383,7 @@ html[data-dark] .acct-tabs button.on { background: #F2B33D; color: #4A2C1A; }
 @media (prefers-reduced-motion: reduce) { .dle-photo img { transition: none; } }
 .open-tag { font-style: normal; font-size: 14px; font-weight: 800; color: #b23a2a; }
 .open-tag.on { color: #2e8b2e; }
+.open-tag.unknown { color: #8a7563; font-weight: 600; }
 /* Google's button iframe turns opaque white on dark pages unless it is told it's a light page. */
 .google-btn iframe { color-scheme: light; }
 .area-pick { display: block; margin: 8px 0; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--ink); background: var(--card); color: var(--ink); font: inherit; font-weight: 700; max-width: 100%; }

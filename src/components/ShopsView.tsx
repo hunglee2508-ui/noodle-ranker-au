@@ -57,7 +57,9 @@ export default function ShopsView() {
   const layer = useRef<L.LayerGroup | null>(null);
 
   const list = useMemo(() => {
-    const l = all.filter((s) => (kind === 'All' || s.kind === kind) && (!openOnly || openState(s)?.open));
+    // Open now keeps shops we know are open, then shops whose hours we don't know (never guessed), so a city with no hours isn't left empty.
+    let l = all.filter((s) => (kind === 'All' || s.kind === kind) && (!openOnly || openState(s)?.open !== false));
+    if (openOnly) l = [...l.filter((s) => openState(s)), ...l.filter((s) => !openState(s))];
     if (!spot) return l;
     return l.map((s) => ({ ...s, dist: s.lat != null ? km(spot, { lat: s.lat, lng: s.lng! }) : Infinity })).sort((a, b) => a.dist - b.dist);
   }, [all, kind, spot, openOnly]);
@@ -133,13 +135,15 @@ export default function ShopsView() {
       </div>
       <Tip id="shops" icon="📍">{t('Tap Nearest to me to sort by distance, or Open now only to hide shops that are closed. Tap a shop for directions.')}</Tip>
       {err && <><p className="small pc-err">{err}</p><AreaPicker withCity={false} onPick={(p) => { setSpot({ lat: p.lat, lng: p.lng }); setErr(null); }} /></>}
+      {openOnly && (() => { const known = list.filter((s) => openState(s)).length, unk = list.length - known; return <p className="chart-hint">{unk ? t('{a} open now, plus {b} with hours unknown. Check before you go.', { a: known, b: unk }) : t('{a} open now.', { a: known })}</p>; })()}
+      {list.length === 0 && <p className="chart-hint">{t('No grocers match. Try All, or turn off Open now only.')}</p>}
       <p className="chart-hint">{t("{n} grocers for instant noodles in {x}. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.", { n: list.length, x: t(city.name) })}</p>
       <ul className="shop-list">
         {list.map((s) => (
           <li key={s.name + s.area}>
             <a href={mapsUrl(s)} target="_blank" rel="noreferrer">
               <i className="kdot" style={{ background: KIND_COLOUR[s.kind] ?? '#4A2C1A' }} />
-              <span className="shop-main"><b>{label(s)}</b><span>{s.area} · {t(s.kind)}</span>{(() => { const o = openState(s); return o ? <em className={`open-tag ${o.open ? 'on' : ''}`}>{o.label}</em> : null; })()}{s.note && <small>{s.note}</small>}</span>
+              <span className="shop-main"><b>{label(s)}</b><span>{s.area} · {t(s.kind)}</span>{(() => { const o = openState(s); return o ? <em className={`open-tag ${o.open ? 'on' : ''}`}>{o.label}</em> : <em className="open-tag unknown">{t('Hours unknown')}</em>; })()}{s.note && <small>{s.note}</small>}</span>
               {'dist' in s && Number.isFinite((s as { dist: number }).dist) && <em>{(s as { dist: number }).dist < 10 ? (s as { dist: number }).dist.toFixed(1) : Math.round((s as { dist: number }).dist)} {t('km')}</em>}
             </a>
           </li>
