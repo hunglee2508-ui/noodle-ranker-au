@@ -182,7 +182,13 @@ export default function App() {
     const th = view === 'explore' ? mood : theme;
     if (themed && th) root.dataset.theme = th; else delete root.dataset.theme;
     if (themed && vibe) root.dataset.vibe = vibe; else delete root.dataset.vibe;
-  }, [view, mood, theme, vibe]);
+    // Browser bar (Android Chrome, older iPhone Safari) matches the header colour, not a fixed soy brown.
+    const bar = document.querySelector('meta[name="theme-color"]');
+    if (bar && !('dark' in root.dataset)) {
+      const hero = themed && th ? getComputedStyle(root).getPropertyValue('--hero').trim() : '';
+      bar.setAttribute('content', hero || '#4A2C1A');
+    }
+  }, [view, mood, theme, vibe, look]);
 
   // Tapping the tab you're already on glides back to the top, like Instagram.
   // The tab bar lights up at once; the new tab renders in the background so the tap never stalls.
@@ -366,10 +372,11 @@ export default function App() {
       {view !== 'home' && (
         <header className="hero slim">
           <span className="slim-brand"><HeaderNood say={t} size={38} className="small" /><button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button><StreakChip className="sm" /><Bell className="sm" /></span>
-          {(view === 'explore' || view === 'noodles') && (view === 'explore' || theme) && (
+          {/* Explore shows the picked mood in its own chip row, so the pill only shows on Noodles (with its clear button). */}
+          {view === 'noodles' && theme && (
             <span className="theme-pill">
-              {themeName(view === 'explore' ? mood : theme!)}
-              {view === 'noodles' && <button aria-label={t('Clear country theme')} onClick={() => pickCountry('All')}>×</button>}
+              {themeName(theme)}
+              <button aria-label={t('Clear country theme')} onClick={() => pickCountry('All')}>×</button>
             </span>
           )}
         </header>

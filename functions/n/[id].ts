@@ -23,7 +23,7 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env, params })
   return withPreview(env, request, {
     title: `${brand} ${name} – Noodle Ranker AU`,
     description: bits.join(' · '),
-    image: (photos as Record<string, string>)[id] ?? `${origin}/og.png`,
+    image: (photos as Record<string, string>)[id] ?? `${origin}/og-soy.png`,
     url: `${origin}/n/${id}`,
   });
 };

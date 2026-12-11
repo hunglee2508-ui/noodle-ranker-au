@@ -11,7 +11,7 @@ const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(pref
  * further if you flicked. Rolls on its own every few seconds while on screen; touching pauses it.
  */
 export default function CardDeck<T>({
-  items, render, keyOf, interval = 3400, label,
+  items, render, keyOf, interval = 5200, label,
 }: {
   items: T[];
   render: (item: T, i: number) => ReactNode;
@@ -42,14 +42,15 @@ export default function CardDeck<T>({
 
   useEffect(() => { cancelAnimationFrame(anim.current); posRef.current = 0; lastTick.current = 0; setPos(0); pausedUntil.current = 0; }, [items]);
 
-  /** Glide to a card position with an ease-out. */
-  const glideTo = (target: number, ms = 420) => {
+  /** Glide to a card position. A gentle ease-in-out for the auto roll, ease-out after a drag or tap. */
+  const glideTo = (target: number, ms = 560, soft = false) => {
     cancelAnimationFrame(anim.current);
     if (reduceMotion) { set(target); return; }
     const from = posRef.current, t0 = performance.now();
     const step = (now: number) => {
       const k = Math.min(1, (now - t0) / ms);
-      set(from + (target - from) * (1 - Math.pow(1 - k, 3)));
+      const e = soft ? (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2) : 1 - Math.pow(1 - k, 3);
+      set(from + (target - from) * e);
       if (k < 1) anim.current = requestAnimationFrame(step);
     };
     anim.current = requestAnimationFrame(step);
@@ -63,7 +64,7 @@ export default function CardDeck<T>({
     io.observe(el);
     if (reduceMotion || n < 2) return () => io.disconnect();
     const timer = window.setInterval(() => {
-      if (visible.current && !document.hidden && Date.now() > pausedUntil.current && !drag.current) glideTo(Math.round(posRef.current) + 1, 600);
+      if (visible.current && !document.hidden && Date.now() > pausedUntil.current && !drag.current) glideTo(Math.round(posRef.current) + 1, 1100, true);
     }, interval);
     return () => { io.disconnect(); window.clearInterval(timer); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -83,14 +84,14 @@ export default function CardDeck<T>({
     if (Math.abs(dx) > 8) moved.current = true;
     const now = performance.now();
     d.v = (e.clientX - d.lastX) / Math.max(1, now - d.lastT); d.lastX = e.clientX; d.lastT = now;
-    set(d.p - dx / (width() * 0.62));
+    set(d.p - dx / (width() * 0.9));
   };
   const onUp = () => {
     const d = drag.current; if (!d) return;
     drag.current = null;
     // A flick carries on a few cards; a slow drag settles on the nearest one.
-    const carry = Math.max(-4, Math.min(4, -d.v * 2.2));
-    glideTo(Math.round(posRef.current + carry), Math.abs(carry) > 1 ? 700 : 380);
+    const carry = Math.max(-2, Math.min(2, -d.v * 1.1));
+    glideTo(Math.round(posRef.current + carry), Math.abs(carry) > 1 ? 900 : 520);
   };
   // A drag shouldn't also count as a tap on the card.
   const onClickCapture = (e: React.MouseEvent) => { if (moved.current) { e.stopPropagation(); e.preventDefault(); moved.current = false; } };

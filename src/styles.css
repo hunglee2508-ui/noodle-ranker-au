@@ -2023,3 +2023,22 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 .explore > .coach { width: 100%; margin: 0; }
 /* Bottom sheets keep their scroll to themselves instead of dragging the page behind */
 .sheet { overscroll-behavior: contain; }
+
+/* ===== Phone sizes: nothing in the slim header overlaps on small phones or with bigger text ===== */
+.hero.slim { flex-wrap: wrap; row-gap: 8px; }
+.hero.slim .slim-brand { flex: 0 1 auto; max-width: 100%; }
+.hero.slim .slim-logo { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.hero.slim .theme-pill { flex: 0 0 auto; max-width: 100%; }
+/* Scrolled top bar: keep the streak chip clear of Search on small phones */
+.mini-bar .slim-brand { flex: 1 1 auto; min-width: 0; }
+.mini-bar .slim-logo { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.mini-bar .streak-chip { flex: 0 0 auto; }
+.mini-search { flex: 0 0 auto; }
+@media (max-width: 479px) { .mini-tab { display: none; } }
+@media (max-width: 399px) { .mini-search span { display: none; } .mini-search { padding: 7px 9px; } }
+/* Noodle page, scrolled: × lines up with the heart, and the section tabs use the full width (Similar was cut off on small phones) */
+.detail-sheet > .close { transition: transform .25s cubic-bezier(.2,.9,.3,1); }
+.detail-sheet:has(.detail-bar.on) > .close { transform: translateY(-15px); }
+.db-tabs { margin-right: -56px; }
+/* Home "Today" cards: the line under the title wraps to two lines instead of being cut ("Guess today's no…") */
+.today-card small { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.25; }

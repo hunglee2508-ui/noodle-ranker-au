@@ -12,7 +12,7 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env, params })
   return withPreview(env, request, {
     title: row.name ? `${row.name}'s noodle shopping list` : 'A noodle shopping list',
     description: `${count} noodle${count === 1 ? '' : 's'} to grab. Tap to add them all to your own list.`,
-    image: `${origin}/og.png`,
+    image: `${origin}/og-soy.png`,
     url: `${origin}/l/${id}`,
   });
 };
