@@ -1,4 +1,5 @@
 import { t } from '../i18n';
+import { GameIcon } from './GameIcons';
 import { haptic } from '../haptics';
 import { dayId, addDays } from '../daily';
 import { weekId } from '../week';
@@ -113,7 +114,7 @@ export function StreakPopup({ s, onClose, onPlay }: { s: Streak; onClose: () => 
           ))}
         </ul>
         {s.best > s.count && <small className="streak-best">{s.best === 1 ? t('Best: 1 day') : t('Best: {n} days', { n: s.best })}</small>}
-        <button className="fc-btn" onClick={() => close(onPlay)}>🎯 {t('Play today\'s Noodle-dle')}</button>
+        <button className="fc-btn" onClick={() => close(onPlay)}><GameIcon game="dle" />{t('Play today\'s Noodle-dle')}</button>
         <button className="linkish" onClick={() => close()}>{t('Later')}</button>
       </div>
     </div>

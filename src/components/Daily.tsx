@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { GameIcon, type Game } from './GameIcons';
 import { createPortal } from 'react-dom';
 import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
@@ -117,7 +118,7 @@ function NoodleDle({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRan
   const share = () => shareText(`Noodle-dle #${dayNumber(g.day)} ${g.won ? g.st.guesses.length : 'X'}/${MAX}\n${g.st.guesses.map(mark).join('')}\n${location.origin}`);
   return (
     <>
-      <h2>🎯 Noodle-dle <small className="dle-num">#{dayNumber(g.day)}</small></h2>
+      <h2 className="game-head"><GameIcon game="dle" /> Noodle-dle <small className="dle-num">#{dayNumber(g.day)}</small></h2>
       <p className="small">{t('Guess today\'s noodle in 6 tries. Each wrong guess unlocks a clue and un-blurs the pack.')}</p>
       {party && <Confetti />}
       <div className={`dle-photo ${g.done ? 'reveal' : ''}`}><img src={photoOf[a.id]} alt="" style={{ filter: `blur(${blur}px)` }} /></div>
@@ -231,11 +232,11 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
   };
   const total = pair.reduce((s, n) => s + (f?.counts[`r-${n.id}`] ?? 0), 0);
   const byId = new Map(scored.map((n) => [n.id, n]));
-  if (pair.length < 2) return <><h2>⚔️ {t('Daily face-off')}</h2><p className="small">{t('Loading…')}</p></>;
+  if (pair.length < 2) return <><h2 className="game-head"><GameIcon game="face" /> {t('Daily face-off')}</h2><p className="small">{t('Loading…')}</p></>;
   const myPick = !!f?.mine && pair.some((n) => f.mine === `r-${n.id}`);
   return (
     <>
-      <h2>⚔️ {t('Daily face-off')}</h2>
+      <h2 className="game-head"><GameIcon game="face" /> {t('Daily face-off')}</h2>
       <p className="small">{t('One vote a day. Which would you rather eat right now?')}</p>
       <div className="face">
         {pair.map((n, i) => {
@@ -314,7 +315,7 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
   };
   return (
     <>
-      <h2>💸 {t('Higher or lower')}</h2>
+      <h2 className="game-head"><GameIcon game="hl" /> {t('Higher or lower')}</h2>
       <p className="small">{t('Is the next noodle dearer or cheaper per pack? Keep the streak going.')}</p>
       <div className="hl-score"><b>{score}</b><small>{t('streak')}</small><b>{best}</b><small>{t('best')}</small></div>
       <div className="hl">
@@ -457,10 +458,10 @@ export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: Scor
   const notd = useNoodleOfDay(scored);
   const go = (id: string) => { setOpen(null); onOpenRanked(id); };
   const reel = useMemo(() => [...(feed as { url: string; published?: string; tags?: string[] }[])].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''))[0], []);
-  const cards: { k: Which | 'flash' | 'shops' | 'reel'; icon: string; title: string; sub: string; hot?: boolean }[] = [
-    { k: 'dle', icon: '🎯', title: 'Noodle-dle', sub: dleDone ? `✓ ${t('Done · streak {n}', { n: dleStats.streak })}` : t('Guess today\'s noodle'), hot: !dleDone },
-    { k: 'face', icon: '⚔️', title: t('Face-off'), sub: t('Vote today\'s battle') },
-    { k: 'hl', icon: '💸', title: t('Higher or lower'), sub: t('Guess the price') },
+  const cards: { k: Which | 'flash' | 'shops' | 'reel'; icon: string; game?: Game; title: string; sub: string; hot?: boolean }[] = [
+    { k: 'dle', icon: '', game: 'dle', title: 'Noodle-dle', sub: dleDone ? `✓ ${t('Done · streak {n}', { n: dleStats.streak })}` : t('Guess today\'s noodle'), hot: !dleDone },
+    { k: 'face', icon: '', game: 'face', title: t('Face-off'), sub: t('Vote today\'s battle') },
+    { k: 'hl', icon: '', game: 'hl', title: t('Higher or lower'), sub: t('Guess the price') },
     { k: 'notd', icon: '🍜', title: t('Noodle of the day'), sub: notd ? clean(notd.name) : '' },
     ...(flash ? [{ k: 'flash' as const, icon: '⚡', title: flash.deal ? t('Flash deal') : t('Cheapest today'), sub: `${money(flash.per)} · ${clean(flash.n.name)}` }] : []),
     { k: 'tonight', icon: '🍳', title: t('Tonight?'), sub: t('Use what\'s in the fridge') },
@@ -474,7 +475,9 @@ export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: Scor
         {cards.map((c) => (
           <button key={c.k} className={`today-card ${c.hot ? 'hot' : ''}`}
             onClick={() => (c.k === 'flash' ? onOpenRanked(flash!.n.id) : c.k === 'shops' ? onOpenShops() : c.k === 'reel' ? window.open(reel!.url, '_blank', 'noopener') : setOpen(c.k))}>
-            <span className="today-icon" aria-hidden="true">{c.icon}</span>
+            {c.game
+              ? <span className="today-icon drawn" aria-hidden="true"><GameIcon game={c.game} /></span>
+              : <span className="today-icon" aria-hidden="true">{c.icon}</span>}
             <b>{c.title}</b>
             <small>{c.sub}</small>
           </button>

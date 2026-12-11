@@ -2141,3 +2141,37 @@ html[data-dark] .hello-main.form .acct-form { box-shadow: 4px 4px 0 #F2B33D; }
 
 /* No signal: the app still works from the saved copy. */
 .offline-note { position: fixed; top: calc(10px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 69; padding: 8px 14px; border-radius: 99px; border: 2px solid #4A2C1A; background: #FBF3E2; color: #4A2C1A; font-weight: 700; font-size: 13px; box-shadow: 3px 3px 0 #4A2C1A; white-space: nowrap; pointer-events: none; animation: pop-in .35s ease; }
+
+/* ===== Game icons (Dec 2026): drawn in Nood's style instead of emojis ===== */
+.game-icon { --gi-ink: #4A2C1A; display: block; overflow: visible; filter: drop-shadow(1.5px 1.5px 0 rgba(74, 44, 26, .22)); }
+.game-icon * { stroke: var(--gi-ink); stroke-linecap: round; stroke-linejoin: round; }
+.gi-noodle { fill: none; stroke: #FFC93C !important; stroke-width: 3.4; }
+.gi-foot { fill: var(--gi-ink); opacity: .18; stroke: none !important; }
+.gi-bowl { fill: #FFF8EC; stroke-width: 2.6; }
+.gi-rim { fill: #fff; stroke-width: 2.6; }
+.gi-band { fill: none; stroke: #FF6B5E !important; stroke-width: 2.8; }
+.gi-q-edge { fill: none; stroke-width: 7.4; }
+.gi-q { fill: none; stroke: #C8401E !important; stroke-width: 3.8; }
+.gi-q-dot { fill: #C8401E; stroke-width: 1.8; }
+.gi-stick { fill: #D9A066; stroke-width: 2.3; }
+.gi-stick.b { fill: #B8794A; }
+.gi-stick-band { fill: #C8401E; stroke-width: 1.6; }
+.gi-burst { fill: #F2B33D; stroke-width: 2.2; }
+.gi-burst-dot { fill: #fff; stroke: none !important; }
+.gi-pack { fill: #F2B33D; stroke-width: 2.6; }
+.gi-crimp { fill: none; stroke-width: 1.4; opacity: .55; }
+.gi-pack-band { fill: #C8401E; stroke: none !important; }
+.gi-tag { fill: #fff; stroke-width: 2.2; }
+.gi-dollar { fill: none; stroke-width: 2.3; }
+.gi-up { fill: #3F7A2A; stroke-width: 2; }
+.gi-down { fill: #C8401E; stroke-width: 2; }
+html[data-dark] .game-icon { --gi-ink: #140E0A; filter: drop-shadow(1.5px 1.5px 0 #0C0907); }
+html[data-dark] .gi-up { fill: #5BAA3F; }
+html[data-dark] .gi-down, html[data-dark] .gi-q, html[data-dark] .gi-q-dot { fill: #E8684A; }
+html[data-dark] .gi-q { fill: none; stroke: #E8684A !important; }
+html[data-dark] .gi-pack-band, html[data-dark] .gi-stick-band { fill: #E8684A; }
+.today-icon.drawn { width: 36px; height: 36px; margin: -3px 0 2px -2px; }
+.today-card:active .today-icon.drawn .game-icon { transform: scale(.94); }
+.game-head { display: flex; align-items: center; gap: 8px; }
+.game-head .game-icon { flex: 0 0 auto; width: 1.45em; height: 1.45em; }
+.fc-btn .game-icon { display: inline-block; width: 1.4em; height: 1.4em; vertical-align: -.35em; margin-right: 6px; filter: none; }
