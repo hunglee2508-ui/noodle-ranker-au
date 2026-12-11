@@ -23,12 +23,17 @@ export function tidyName(brand: string, name: string): string {
   return out.trim() || name;
 }
 
+/** Brand as shown: "Ottogi (Otoki)" reads "Ottogi". The bracketed alias stays on brand_en for search. */
+export function shownBrand(brand: string): string {
+  return brand.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim() || brand;
+}
+
 export function localizeNoodles(lang: L) {
   for (const n of raw as Named[]) {
     n.brand_en ??= n.brand;
     n.name_en ??= n.name;
     const ja = lang === 'ja' ? JA[n.id] : undefined;
-    n.brand = ja?.brand || (lang !== 'en' && lang !== 'ja' && n.brand_i18n?.[lang]) || n.brand_en;
+    n.brand = ja?.brand || (lang !== 'en' && lang !== 'ja' && n.brand_i18n?.[lang]) || shownBrand(n.brand_en);
     n.name = ja?.name || (lang !== 'en' && lang !== 'ja' && n.name_i18n?.[lang]) || tidyName(n.brand_en, n.name_en);
   }
 }

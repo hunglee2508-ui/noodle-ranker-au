@@ -2185,3 +2185,20 @@ html[data-dark] .gi-pack-band, html[data-dark] .gi-stick-band { fill: #E8684A; }
 .row-mini { flex-wrap: wrap; row-gap: 4px; }
 .mini { flex: 1 1 44px; min-width: 0; white-space: nowrap; }
 .row > .sbadge { align-self: center; }
+
+/* ===== Dec 2026: whole cards in the Today and For you rows, with a thin bar that shows there's more ===== */
+.today-rail.fit > .today-card, .fy-rail.fit > .fy-card { flex: 0 0 var(--fit-w, 132px); width: var(--fit-w, 132px); }
+/* Safari drops the right padding of a sideways flex row, so the last card would end flush with the edge. */
+.home .today-rail.fit, .home .fy-rail.fit { padding-right: 0; }
+.home .today-rail.fit::after, .home .fy-rail.fit::after { content: ''; flex: 0 0 6px; }
+.railbar { position: relative; height: 4px; border-radius: 99px; background: var(--line); margin-top: 2px; margin-bottom: 6px; overflow: hidden; }
+.railbar i { position: absolute; top: 0; bottom: 0; border-radius: 99px; background: var(--muted); transition: left .08s linear; }
+.today .railbar { margin-left: 16px; margin-right: 16px; }
+
+/* ===== Dec 2026: the scrolled top bar keeps "Noodle Ranker" whole; the tab name goes first ===== */
+.mini-bar .slim-logo { flex: 0 0 auto; overflow: visible; }
+.mini-bar .slim-brand { flex: 0 1 auto; }
+.mini-tab { flex: 0 1 auto; min-width: 0; }
+@media (max-width: 599px) { .mini-tab { display: none; } }
+@media (max-width: 459px) { .mini-search span { display: none; } .mini-search { padding: 7px 9px; } }
+@media (max-width: 359px) { .mini-bar .streak-chip { display: none; } }

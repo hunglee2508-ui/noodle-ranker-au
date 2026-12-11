@@ -6,6 +6,7 @@ import { play } from '../sound';
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge, HEAT_LABELS } from './ui';
 import { Mascot } from './Mascot';
+import { useFitRail, RailBar } from './RailBar';
 import photosData from '../data/photos.json';
 
 const photoOf = photosData as Record<string, string>;
@@ -49,6 +50,7 @@ export function ForYou({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpe
       .sort((a, b) => Number(tried.has(`r-${a.id}`)) - Number(tried.has(`r-${b.id}`)) || (b.scores.overall ?? 0) - (a.scores.overall ?? 0))
       .slice(0, 10);
   }, [scored, me.taste, me.tried]);
+  const fit = useFitRail<HTMLDivElement>(140, 10, picks.length);
   return (
     <section className="for-you">
       {!me.taste ? (
@@ -64,7 +66,7 @@ export function ForYou({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpe
             <button className="linkish" onClick={() => setEditing(true)}>{t('Change')}</button>
           </div>
           {picks.length ? (
-            <div className="rail fy-rail">
+            <><div className="rail fy-rail fit" ref={fit.ref}>
               {picks.map((n) => (
                 <button key={n.id} className="fy-card" data-peek={`r-${n.id}`} onClick={() => onOpenRanked(n.id)}>
                   <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="fy-img" vt={n.id} />
@@ -74,7 +76,7 @@ export function ForYou({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpe
                   <em>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : ''} · {'🌶️'.repeat(n.spice) || t('No heat')}</em>
                 </button>
               ))}
-            </div>
+            </div><RailBar bar={fit.bar} /></>
           ) : <p className="small">{t('Nothing matches yet. Try another country or heat level.')}</p>}
         </>
       )}

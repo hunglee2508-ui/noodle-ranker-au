@@ -10,10 +10,19 @@ import { recipeFor } from '../recipes';
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge, HEAT_LABELS } from './ui';
 import { Mascot } from './Mascot';
+import { useFitRail, RailBar } from './RailBar';
 import { play } from '../sound';
 import { enablePush, disablePush } from '../push';
 import photosData from '../data/photos.json';
 import feed from '../data/feed.json';
+
+/** "Friday 11 Dec 2026": the app's own day (Sydney), so it always matches the streak, with the year. */
+function todayLabel() {
+  const [y, m, d] = dayId().split('-').map(Number);
+  const l = (typeof document !== 'undefined' && document.documentElement.lang) || 'en-AU';
+  try { return new Date(y, m - 1, d, 12).toLocaleDateString(l === 'en' ? 'en-AU' : l, { weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' }); }
+  catch { return `${d}/${m}/${y}`; }
+}
 
 const photoOf = photosData as Record<string, string>;
 const clean = (s: string) => s.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '');
@@ -468,10 +477,11 @@ export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: Scor
     { k: 'shops', icon: '🌙', title: t('Open now'), sub: t('Grocers near you') },
     ...(reel ? [{ k: 'reel' as const, icon: '📺', title: t('Newest reel'), sub: reel.tags?.slice(0, 2).map((x) => `#${x}`).join(' ') ?? '' }] : []),
   ];
+  const fit = useFitRail<HTMLDivElement>(124, 10, cards.length);
   return (
     <section className="today">
-      <h2 className="home-title">{t('Today')} <small>{new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'short' })}</small></h2>
-      <div className="today-rail">
+      <h2 className="home-title">{t('Today')} <small>{todayLabel()}</small></h2>
+      <div className="today-rail fit" ref={fit.ref}>
         {cards.map((c) => (
           <button key={c.k} className={`today-card ${c.hot ? 'hot' : ''}`}
             onClick={() => (c.k === 'flash' ? onOpenRanked(flash!.n.id) : c.k === 'shops' ? onOpenShops() : c.k === 'reel' ? window.open(reel!.url, '_blank', 'noopener') : setOpen(c.k))}>
@@ -483,6 +493,7 @@ export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: Scor
           </button>
         ))}
       </div>
+      <RailBar bar={fit.bar} />
       {open === 'dle' && <Sheet label="Noodle-dle" onClose={() => setOpen(null)}><NoodleDle scored={scored} onOpenRanked={go} /></Sheet>}
       {open === 'face' && <Sheet label={t('Daily face-off')} onClose={() => setOpen(null)}><FaceOff scored={scored} onOpenRanked={go} /></Sheet>}
       {open === 'hl' && <Sheet label={t('Higher or lower')} onClose={() => setOpen(null)}><HigherLower scored={scored} /></Sheet>}

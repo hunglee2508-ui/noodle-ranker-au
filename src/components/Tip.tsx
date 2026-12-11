@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { t } from '../i18n';
+import { FIRST_OPEN } from '../popslot';
 
 const KEY = 'noodle-tips-seen';
 const seen = (): string[] => { try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; } };
@@ -16,6 +17,7 @@ export function Tip({ id, icon = '💡', after, children }: { id: string; icon?:
   // `after`: only once that tip has been seen, so they come in a sensible order.
   // At most one tip per visit, and each tip shows once: it counts as seen the moment it appears.
   const [show, setShow] = useState(() => {
+    if (FIRST_OPEN) return false; // the first open is the welcome screen's alone
     if (seen().includes(id) || (after && !seen().includes(after))) return false;
     if (thisVisit && thisVisit !== id) return false;
     thisVisit = id;

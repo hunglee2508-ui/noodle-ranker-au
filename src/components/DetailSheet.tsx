@@ -149,7 +149,8 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         )}
         {rateFirst && <CheckinSheet p={pick} onClose={() => setRateFirst(false)} />}
 
-        {/* Score first, then the buttons. */}
+        {/* Score, then where to buy and for how much, then the buttons. */}
+        <div id="d-prices"><PriceCompare n={n} /></div>
         <ActionBar p={pick} />
         <Tip id="detail" icon="👇" after="actions">{t('Scroll down and a bar sticks to the top with tabs for prices, cooking and nutrition. Swipe down from the top to close.')}</Tip>
 
@@ -167,8 +168,6 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         </details>
 
         <CommunityRating k={`r-${n.id}`} />
-
-        <div id="d-prices"><PriceCompare n={n} /></div>
 
         <div id="d-cook"><CookCard n={n} /></div>
 

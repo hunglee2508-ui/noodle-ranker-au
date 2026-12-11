@@ -37,7 +37,8 @@ function Legal() {
 
 /**
  * First open: a welcome screen to create an account or carry on as a guest,
- * then pick what you like. Guests get the whole app; an account adds sync.
+ * then straight into the app. Guests get the whole app; an account adds sync. Taste picks wait
+ * on Home's "Get picks made for you" card, so nothing else pops up on the first open.
  */
 export default function Welcome() {
   const me = useMe();
@@ -46,7 +47,7 @@ export default function Welcome() {
   const done = () => { try { localStorage.setItem(SEEN, '1'); } catch { /* ignore */ } setStep('off'); };
 
   // Already signed in on this device (a cookie from before): skip the account choice.
-  useEffect(() => { if (me.user && (step === 'hello' || step === 'signup' || step === 'signin')) setStep('taste'); }, [me.user]);
+  useEffect(() => { if (me.user && (step === 'hello' || step === 'signup' || step === 'signin')) done(); }, [me.user]);
   // Keep the page behind still while the full-screen welcome is up.
   useEffect(() => {
     if (step === 'off' || step === 'taste') return;
@@ -79,7 +80,7 @@ export default function Welcome() {
           </div>
           <div className="hello-main form">
             <h1 id="hello-h">{step === 'signup' ? t('Create your account') : t('Welcome back')}</h1>
-            <AccountForm key={step} initialMode={step} onDone={() => setStep('taste')} />
+            <AccountForm key={step} initialMode={step} onDone={done} />
           </div>
           <Legal />
         </div>
@@ -103,7 +104,7 @@ export default function Welcome() {
         </div>
         <div className="hello-actions">
           <button className="hello-btn main" onClick={() => setStep('signup')}>{t('Create account')}</button>
-          <button className="hello-btn" onClick={() => setStep('taste')}>{t('Continue as guest')}</button>
+          <button className="hello-btn" onClick={done}>{t('Continue as guest')}</button>
           <button className="hello-signin" onClick={() => setStep('signin')}>{t('I already have an account')}</button>
           <p className="hello-why">{t('An account keeps your streak, favourites and ratings, and syncs them across your devices. You can browse everything without one.')}</p>
           <Legal />

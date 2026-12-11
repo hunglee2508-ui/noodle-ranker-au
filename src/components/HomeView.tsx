@@ -75,7 +75,7 @@ export default function HomeView({ scored, specials, deals, onSeeDeals, onMood, 
             </button>
           ))}
         </div>
-        {rail.length > 0 && <PriceNote />}
+        {rail.length > 0 && <PriceNote dates={deals.slice(0, 15).map((d) => d.row.checked)} />}
       </section>
 
       <section>

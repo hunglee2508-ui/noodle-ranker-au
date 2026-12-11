@@ -26,7 +26,7 @@ export const STORES: { name: string; icon: string; kind: string }[] = [
   { name: 'IGA', icon: '🟠', kind: 'Supermarket' },
 ];
 
-interface StoreItem { n: ScoredNoodle; perPack: number | null; deal: boolean; url: string | null }
+interface StoreItem { n: ScoredNoodle; perPack: number | null; deal: boolean; url: string | null; checked?: string | null }
 
 function useStoreItems(store: string, scored: ScoredNoodle[], specials: Specials | null) {
   const me = useMe();
@@ -37,7 +37,7 @@ function useStoreItems(store: string, scored: ScoredNoodle[], specials: Specials
       const b = priceBoard(n, me.prices);
       const row = b.rows.find((r) => r.store === store);
       const f = flyer.get(n.id);
-      if (row || f) priced.push({ n, perPack: f ? f.price_aud / f.count : row!.perPack, deal: !!f || !!row?.deal, url: row?.url ?? f?.url ?? storeSearchUrl(store, n) });
+      if (row || f) priced.push({ n, perPack: f ? f.price_aud / f.count : row!.perPack, deal: !!f || !!row?.deal, url: row?.url ?? f?.url ?? storeSearchUrl(store, n), checked: row?.checked ?? null });
       else if (b.instore.includes(store) || n.stores.includes(store)) shelf.push({ n, perPack: null, deal: false, url: null });
     }
     const byScore = (a: StoreItem, b: StoreItem) => (b.n.scores.overall ?? 0) - (a.n.scores.overall ?? 0);
@@ -99,7 +99,7 @@ export function StoreSheet({ store, scored, specials, onClose, onOpenRanked }: {
           <span className="store-icon lg" aria-hidden="true">{meta?.icon ?? '🛒'}</span>
           <div><h2>{store}</h2><small>{meta ? t(meta.kind) : ''} · {t('{n} noodles', { n: priced.length + shelf.length })}</small></div>
         </div>
-        {priced.length > 0 && <PriceNote />}
+        {priced.length > 0 && <PriceNote dates={priced.map((x) => x.checked)} />}
         {deals.length > 0 && (<>
           <h4>🔥 {t('Deals here this week')}</h4>
           <ul className="top-picks store-list">{deals.map((x) => <Row key={x.n.id} x={x} />)}</ul>

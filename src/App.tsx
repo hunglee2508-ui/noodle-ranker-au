@@ -417,7 +417,7 @@ export default function App() {
                     <button key={c} className={`chip sm ${country === c ? 'on' : ''}`} onClick={() => pickCountry(c)}>{t(c)} {k}</button>
                   ))}
                 </div>
-                {specialsOnly && <PriceNote />}
+                {specialsOnly && <PriceNote dates={deals.map((d) => d.row.checked)} />}
                 <div className="search-row">
                   <input className="search" type="search" placeholder={t('Search brand or flavour')} value={query} onChange={(e) => setQuery(e.target.value)} />
                   <button className={`filters-btn ${activeFilters ? 'on' : ''}`} onClick={() => setFiltersOpen(true)}>
