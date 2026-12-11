@@ -1,10 +1,11 @@
+import { dayId, addDays } from './daily';
+
 /** Sydney-time week id like "2026-12-07" (the Monday). Shared by the app and the API. */
 export function weekId(at = Date.now()) {
-  const d = new Date(new Date(at).toLocaleString('en-US', { timeZone: 'Australia/Sydney' }));
-  const day = (d.getDay() + 6) % 7; // Monday = 0
-  d.setDate(d.getDate() - day);
-  const p = (n: number) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+  const day = dayId(at);
+  const [y, m, d] = day.split('-').map(Number);
+  const weekday = (new Date(Date.UTC(y, m - 1, d)).getUTCDay() + 6) % 7; // Monday = 0
+  return addDays(day, -weekday);
 }
 export const lastWeekId = (at = Date.now()) => weekId(at - 7 * 86400_000);
 

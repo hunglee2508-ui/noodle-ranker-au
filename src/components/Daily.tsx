@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
 import { useMe } from '../me';
-import { dayId, dayNumber, dailyPick } from '../daily';
+import { dayId, dayNumber, dailyPick, addDays } from '../daily';
 import { priceBoard } from '../prices';
 import { recipeFor } from '../recipes';
 import type { ScoredNoodle } from '../types';
@@ -65,7 +65,7 @@ function useDle(scored: ScoredNoodle[]) {
     setSt(next); write(DLE, next);
     const nowWon = id === answer?.id, nowDone = nowWon || next.guesses.length >= MAX;
     if (nowDone) {
-      const yesterday = dayId(Date.now() - 86400_000);
+      const yesterday = addDays(day, -1);
       const streak = nowWon ? (stats.last === yesterday ? stats.streak + 1 : 1) : 0;
       const s2 = { played: stats.played + 1, won: stats.won + (nowWon ? 1 : 0), streak, best: Math.max(stats.best, streak), last: nowWon ? day : stats.last };
       setStats(s2); write(DLE_STATS, s2);

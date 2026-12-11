@@ -1,57 +1,45 @@
 import { t } from '../i18n';
 import { haptic } from '../haptics';
-import { dayId } from '../daily';
+import { dayId, addDays } from '../daily';
+import { weekId } from '../week';
+import { normalize, bump, alive, mergeStreaks, type Streak } from '../streak';
 import { Mascot } from './Mascot';
 import { play } from '../sound';
 import { useEffect, useState } from 'react';
 
 const KEY = 'noodle-open-streak-v1';
-export interface Streak { last: string | null; count: number; best: number; days: string[] }
+export type { Streak };
 
-export const readStreak = (): Streak => { try { return { last: null, count: 0, best: 0, days: [], ...JSON.parse(localStorage.getItem(KEY) ?? '{}') }; } catch { return { last: null, count: 0, best: 0, days: [] }; } };
+export const readStreak = (): Streak => { try { return normalize(JSON.parse(localStorage.getItem(KEY) ?? '{}')); } catch { return normalize(null); } };
 
 export const writeStreak = (s: Streak) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* private mode */ } };
 
-/** Of two copies (this phone, the account), keep the most recent; on the same day, the longer run. */
-export function betterStreak(a: Streak | null | undefined, b: Streak | null | undefined): Streak | null {
-  if (!a?.last) return b?.last ? b : null;
-  if (!b?.last) return a;
-  const win = a.last > b.last || (a.last === b.last && a.count >= b.count) ? a : b;
-  return { ...win, best: Math.max(a.best, b.best, win.count), days: [...new Set([...a.days, ...b.days])].sort().slice(-14) };
-}
+/** Of two copies (this phone, the account), join them into one streak. */
+export const betterStreak = mergeStreaks;
 
 /**
  * Record today's visit once. Returns the streak and whether this is the first open today
  * (so the popup shows once a day, not on every reload).
  */
 export function recordOpen(): { s: Streak; firstToday: boolean } {
-  const s = readStreak();
-  const today = dayId();
-  if (s.last === today) return { s, firstToday: false };
-  const yesterday = dayId(Date.now() - 86400_000);
-  const count = s.last === yesterday ? s.count + 1 : 1;
-  const next: Streak = { last: today, count, best: Math.max(s.best, count), days: [...s.days.filter((d) => d >= dayId(Date.now() - 13 * 86400_000)), today] };
-  try { localStorage.setItem(KEY, JSON.stringify(next)); } catch { /* private mode */ }
-  return { s: next, firstToday: true };
+  const r = bump(readStreak());
+  if (r.firstToday) writeStreak(r.s);
+  return r;
 }
 
 /** This week, Monday to Sunday, in Sydney time. */
 function thisWeek() {
-  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Australia/Sydney' }));
-  const monday = new Date(now); monday.setDate(now.getDate() - ((now.getDay() + 6) % 7));
   const today = dayId();
+  const monday = weekId();
   return [...Array(7)].map((_, i) => {
-    const d = new Date(monday); d.setDate(monday.getDate() + i);
-    const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-    return { iso, label: d.toLocaleDateString(undefined, { weekday: 'narrow' }), today: iso === today };
+    const iso = addDays(monday, i);
+    const label = new Date(`${iso}T12:00:00Z`).toLocaleDateString(undefined, { weekday: 'narrow', timeZone: 'UTC' });
+    return { iso, label, today: iso === today };
   });
 }
 
 /** Streak as it stands now: still alive if you opened today or yesterday. */
-export function currentStreak(s = readStreak()) {
-  const alive = s.last === dayId() || s.last === dayId(Date.now() - 86400_000);
-  return { ...s, count: alive ? s.count : 0 };
-}
+export const currentStreak = (s = readStreak()) => alive(s);
 
 const GOALS = [3, 7, 14, 30, 50, 100];
 

@@ -39,6 +39,7 @@ import { priceAlerts } from './priceAlerts';
 import { Tip } from './components/Tip';
 import { useMe } from './me';
 import { StreakPopup, recordOpen, readStreak, writeStreak, betterStreak, currentStreak, StreakChip } from './components/Streak';
+import { sameStreak } from './streak';
 import { products, type Pick } from './picks';
 import { storeName } from './stores';
 import { MOODS } from './moods';
@@ -109,9 +110,25 @@ export default function App() {
     const b = betterStreak(readStreak(), meForStreak.streak);
     if (!b) return;
     writeStreak(b);
-    if (JSON.stringify(b) !== JSON.stringify(meForStreak.streak)) meForStreak.setStreak(b);
+    if (!sameStreak(b, meForStreak.streak)) meForStreak.setStreak(b);
+    // The account knew about earlier days than this phone: show the joined count in the open popup.
+    setStreakPop((p) => (p && p.last === b.last && !sameStreak(p, b) ? b : p));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [meForStreak.streak, meForStreak.user?.id]);
+  // An installed app can sit open in the background overnight: count the new day when it comes back.
+  useEffect(() => {
+    const back = () => {
+      if (document.visibilityState !== 'visible') return;
+      const r = recordOpen();
+      if (!r.firstToday) return;
+      const b = betterStreak(r.s, meForStreak.streak) ?? r.s;
+      writeStreak(b);
+      if (!sameStreak(b, meForStreak.streak)) meForStreak.setStreak(b);
+      if (claimPop('streak')) setStreakPop(b);
+    };
+    document.addEventListener('visibilitychange', back);
+    return () => document.removeEventListener('visibilitychange', back);
+  }, [meForStreak]);
   const [sharedList, setSharedList] = useState<string | null>(deep.list);
   const [profile, setProfile] = useState<string | null>(deep.user);
   useReveal(appRef);

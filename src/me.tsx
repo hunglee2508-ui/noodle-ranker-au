@@ -4,6 +4,7 @@ import { products, pickFromProduct, pickFromRanked, type Pick } from './picks';
 import type { Product } from './components/CatalogView';
 import { shareSeen } from './seen';
 import type { LoggedPrice } from './prices';
+import { mergeStreaks } from './streak';
 
 /** Everything the person saves lives on their phone (localStorage). Signing in also syncs it to their account. */
 export interface Checkin { key: string; rating: number; note: string; photo: string | null; date: string }
@@ -70,7 +71,7 @@ function merge(a: MeData, b: MeData): MeData {
     qty: { ...(a.qty ?? {}), ...(b.qty ?? {}) },
     got: [],
     taste: b.taste ?? a.taste ?? null,
-    streak: !a.streak?.last ? b.streak : !b.streak?.last ? a.streak : (a.streak.last > b.streak.last || (a.streak.last === b.streak.last && a.streak.count >= b.streak.count) ? a.streak : b.streak),
+    streak: mergeStreaks(a.streak, b.streak),
     compare: a.compare,
   };
 }

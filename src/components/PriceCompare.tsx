@@ -4,6 +4,7 @@ import { useState } from 'react';
 import type { Noodle } from '../types';
 import { priceBoard, LOG_STORES, storeSearchUrl } from '../prices';
 import { useMe } from '../me';
+import { dayId, daysBetween } from '../daily';
 import shops from '../data/shops.json';
 import historyData from '../data/history.json';
 import type { Shop } from '../types';
@@ -31,7 +32,7 @@ const mapsFor = (store: string) => {
 /** Every store's price for one noodle, side by side, with the gap to the cheapest. */
 /** "checked today", "checked 3 days ago" ... older than a month is flagged. */
 function seenAgo(date: string) {
-  const days = Math.max(0, Math.floor((Date.now() - new Date(`${date}T12:00:00+11:00`).getTime()) / 86400_000));
+  const days = Math.max(0, daysBetween(date.slice(0, 10), dayId()) || 0);
   const text = days === 0 ? t('checked today') : days === 1 ? t('checked yesterday') : days < 60 ? t('checked {n} days ago', { n: days }) : t('checked {n} months ago', { n: Math.floor(days / 30) });
   return { text, old: days > 30 };
 }
@@ -84,7 +85,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
   const save = () => {
     const p = Number(price), c = Math.max(1, Number(count) || 1);
     if (!(p > 0)) return;
-    me.logPrice({ key, store, price: p, count: c, date: new Date().toISOString().slice(0, 10) });
+    me.logPrice({ key, store, price: p, count: c, date: dayId() });
     setPrice(''); setOpen(false);
   };
 

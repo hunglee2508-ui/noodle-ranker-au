@@ -1,11 +1,24 @@
 // Things that change once a day, picked the same way on every phone (and on the server).
 
-/** Sydney date like "2026-12-10". */
+const sydneyDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit' });
+
+/**
+ * Sydney date like "2026-12-10". Built from the date parts, not by re-parsing a locale string,
+ * which some browsers read as the wrong day or as no date at all.
+ */
 export function dayId(at = Date.now()) {
-  const d = new Date(new Date(at).toLocaleString('en-US', { timeZone: 'Australia/Sydney' }));
-  const p = (n: number) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+  const parts = Object.fromEntries(sydneyDate.formatToParts(new Date(at)).map((p) => [p.type, p.value]));
+  return `${parts.year}-${parts.month}-${parts.day}`;
 }
+
+/** The day id n days after (or before, if n < 0) a day id. Counts calendar days, so daylight saving can't skip one. */
+export function addDays(day: string, n: number) {
+  const [y, m, d] = day.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+}
+
+/** Calendar days from day a to day b (b - a). */
+export const daysBetween = (a: string, b: string) => Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86400_000);
 
 /** Day number since launch, for "Noodle-dle #12". */
 export const dayNumber = (day = dayId()) => Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse('2026-12-10T00:00:00Z')) / 86400_000) + 1;
