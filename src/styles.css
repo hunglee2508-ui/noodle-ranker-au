@@ -2176,3 +2176,12 @@ html[data-dark] .gi-pack-band, html[data-dark] .gi-stick-band { fill: #E8684A; }
 .game-head { display: flex; align-items: center; gap: 8px; }
 .game-head .game-icon { flex: 0 0 auto; width: 1.45em; height: 1.45em; }
 .fc-btn .game-icon { display: inline-block; width: 1.4em; height: 1.4em; vertical-align: -.35em; margin-right: 6px; filter: none; }
+
+/* Ranked rows: the score badge keeps its own column at any text size (Android big font / Instagram browser pushed the text under it) */
+.row { grid-template-columns: minmax(18px, max-content) clamp(56px, 17vw, 72px) minmax(0, 1fr) auto; }
+.row-thumb { width: 100%; height: auto; aspect-ratio: 1; }
+.row-body { grid-template-columns: minmax(0, 1fr); }
+.row-body > * { min-width: 0; }
+.row-mini { flex-wrap: wrap; row-gap: 4px; }
+.mini { flex: 1 1 44px; min-width: 0; white-space: nowrap; }
+.row > .sbadge { align-self: center; }
