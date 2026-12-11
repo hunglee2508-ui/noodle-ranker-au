@@ -878,5 +878,15 @@
  "We haven't found a nutrition label for this one yet, so it has no health score.": "この商品の栄養成分表示がまだ見つからないため、健康スコアはありません。",
  "My ratings": "自分の評価",
  "Online price, checked {d}. In-store may differ.": "オンライン価格、{d}確認。店頭価格は異なる場合があります。",
- "Online price. In-store may differ.": "オンライン価格。店頭価格は異なる場合があります。"
+ "Online price. In-store may differ.": "オンライン価格。店頭価格は異なる場合があります。",
+ "Know the noodle before you buy it.": "買う前に、その麺を知ろう。",
+ "One score for taste, price and health on every instant noodle in Australia, with prices from shops near you.": "オーストラリアのすべてのインスタント麺に、味・価格・健康をまとめたスコアを。近くのお店の価格も見られます。",
+ "Continue as guest": "ゲストとして続ける",
+ "I already have an account": "アカウントを持っています",
+ "An account keeps your streak, favourites and ratings, and syncs them across your devices. You can browse everything without one.": "アカウントがあると、連続記録・お気に入り・評価が保存され、すべての端末で同期されます。アカウントなしでもすべて見られます。",
+ "Privacy policy": "プライバシーポリシー",
+ "Terms of use": "利用規約",
+ "Create your account": "アカウントを作成",
+ "Welcome back": "おかえりなさい",
+ "Back": "戻る"
 }

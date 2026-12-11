@@ -4,9 +4,9 @@ import { t } from '../i18n';
 import { shareProfile } from './Social';
 
 /** Sign up / sign in form. Used in the Me tab and wherever an action needs an account. */
-export function AccountForm({ reason, onDone }: { reason?: string; onDone?: () => void }) {
+export function AccountForm({ reason, onDone, initialMode = 'signup' }: { reason?: string; onDone?: () => void; initialMode?: 'signup' | 'signin' }) {
   const me = useMe();
-  const [mode, setMode] = useState<'signup' | 'signin'>('signup');
+  const [mode, setMode] = useState<'signup' | 'signin'>(initialMode);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [name, setName] = useState('');

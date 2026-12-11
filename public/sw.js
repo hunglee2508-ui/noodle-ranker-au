@@ -63,7 +63,8 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(fetch(req).catch(() => caches.match('/index.html')));
     return;
   }
-  // Other pages (like /haptic-test.html) load straight from the network.
+  // Other pages (like /haptic-test.html, /privacy and /terms) load straight from the network.
+  if (req.mode === 'navigate' && /^\/(privacy|terms)(\.html)?\/?$/.test(url.pathname)) return;
   if (req.mode === 'navigate' && /\.[a-z0-9]+$/i.test(url.pathname) && url.pathname !== '/index.html') return;
   if (req.mode === 'navigate') {
     // Network first so a new version shows on the next open; the cached app if offline or slow (0.9 s).

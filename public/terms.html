@@ -1,18 +1,61 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- STARTING DRAFT (11 Dec 2026), written from what the app's code does. Walley to review before app store submission.
+     Not checked by a lawyer; it makes no claim to meet any particular privacy law. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Terms of use – Noodle Ranker AU</title>
-<style>body{font:16px/1.6 system-ui,-apple-system,sans-serif;max-width:680px;margin:0 auto;padding:28px 20px 60px;color:#23180f;background:#fbf6ee}h1{color:#d9381e;line-height:1.15}h2{margin-top:28px;font-size:19px}a{color:#d9381e}small{color:#7a6a58}</style></head>
-<body><p><a href="/">← Noodle Ranker AU</a></p><h1>Terms of use</h1><small>Last updated 9 December 2026</small>
-<p>By using Noodle Ranker AU you agree to these simple terms.</p>
-<h2>Info is a guide</h2>
-<p>Prices, specials, nutrition, heat levels and diet labels (vegan, halal, no MSG, gluten-free) come from shops, packs and public sources and can be wrong or out of date. Always check the pack and the shop, especially for allergies or dietary needs. The app is provided as is, with no guarantees.</p>
-<h2>Be decent</h2>
-<p>Only post noodles, prices and photos that are real and yours to share. No spam, nothing rude or offensive, no photos of other people without their OK. We can hide or remove posts and close accounts that break this.</p>
-<h2>Your posts</h2>
-<p>You keep ownership of photos and text you post. You let us show them in the app. Delete your account to remove them.</p>
-<h2>Links to shops</h2>
-<p>Store links go to other websites we don't control.</p>
-<h2>Changes</h2>
-<p>We may update these terms; the date above will change when we do.</p>
+<meta name="description" content="The terms for using Noodle Ranker AU.">
+<meta name="theme-color" content="#4A2C1A">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+:root{--bg:#FBF3E2;--ink:#4A2C1A;--muted:#7A5A44;--card:#fff;--line:rgba(74,44,26,.16);--red:#C8401E;--yolk:#F2B33D;color-scheme:light}
+html[data-dark]{--bg:#1A1411;--ink:#FBF3E4;--muted:#CDBBA6;--card:#2A201B;--line:#4A392D;--red:#FF8A7F;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,-apple-system,sans-serif}
+main{max-width:640px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 22px calc(48px + env(safe-area-inset-bottom))}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:99px;background:var(--card);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none}
+.back:focus-visible,a:focus-visible{outline:3px solid #2B5FA8;outline-offset:3px}
+h1{margin:28px 0 6px;font:700 clamp(38px,10vw,52px)/1 'Fredoka',system-ui,sans-serif;text-shadow:3px 3px 0 var(--yolk)}
+html[data-dark] h1{text-shadow:3px 3px 0 #C8401E}
+.date{margin:0 0 26px;font-size:15px;color:var(--muted)}
+h2{margin:34px 0 8px;font:700 22px/1.2 'Fredoka',system-ui,sans-serif}
+p,li{max-width:62ch}
+ul{padding-left:22px}
+li{margin:6px 0}
+a{color:var(--red);text-underline-offset:3px}
+.lead{font-size:18px}
+.box{margin:28px 0;padding:14px 18px;border:2px solid var(--ink);border-radius:18px;background:var(--card);box-shadow:4px 4px 0 var(--ink)}
+.box p{margin:0}
+footer{margin-top:40px;padding-top:18px;border-top:2px solid var(--line);font-size:15px;color:var(--muted)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<script>try{var l=localStorage.getItem('noodle-look')||'auto',h=new Date().getHours();if(l==='dark'||(l==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)||(l==='night'&&(h>=21||h<6)))document.documentElement.dataset.dark=''}catch(e){}</script>
+</head>
+<body><main>
+<a class="back" href="/">&larr; Back to Noodle Ranker</a>
+<h1>Terms of use</h1>
+<p class="date">Last updated 11 December 2026</p>
+<p class="lead">Noodle Ranker AU is a free hobby app run by one person in Sydney. By using it, you agree to these terms.</p>
 
-<p>Questions: <a href="mailto:noodleranker2026@gmail.com">noodleranker2026@gmail.com</a></p></body></html>
+<h2>The info is a guide</h2>
+<p>Scores, prices, specials, nutrition, heat levels and diet labels (vegan, halal, no added MSG, gluten-free) come from shops, packs and public sources, and can be wrong or out of date. Always check the pack and the shop, especially for allergies or dietary needs. The health score is a rough guide, not medical or diet advice.</p>
+
+<h2>Accounts</h2>
+<p>An account is optional. Keep your password to yourself, and use your own email. You can delete your account at any time from the Me tab.</p>
+
+<h2>Be decent</h2>
+<p>Only post noodles, prices and photos that are real and yours to share. No spam, nothing rude or offensive, and no photos of other people without their OK. Posts and accounts that break this can be hidden or removed.</p>
+
+<h2>Your posts</h2>
+<p>You keep ownership of the photos and text you post. You let Noodle Ranker show them in the app. Deleting your account removes them.</p>
+
+<h2>Other websites</h2>
+<p>Shop and map links go to other websites that Noodle Ranker doesn't control.</p>
+
+<h2>The app itself</h2>
+<p>The app is provided as it is. Features can change, and the app may go offline or stop. Nothing in these terms takes away rights you have under Australian Consumer Law.</p>
+
+<h2>Changes</h2>
+<p>These terms may be updated. The date at the top changes when they are.</p>
+<footer>Questions or a request about your data: <a href="mailto:noodleranker2026@gmail.com">noodleranker2026@gmail.com</a><br><a href="/privacy.html">Privacy policy</a> &nbsp; <a href="/terms.html">Terms of use</a></footer>
+</main></body></html>

@@ -17,22 +17,34 @@ autoTilt();
 installTapHaptics();
 startIosHaptics();
 
-loadLang(startLang()).finally(() => createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <LangProvider>
-      <MeProvider>
-        <Root />
-      </MeProvider>
-    </LangProvider>
-  </StrictMode>,
-));
+loadLang(startLang()).finally(() => {
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <LangProvider>
+        <MeProvider>
+          <Root />
+        </MeProvider>
+      </LangProvider>
+    </StrictMode>,
+  );
+  closeSplash();
+});
 
-// Fade out the opening animation once the app has drawn, after a short beat so it doesn't flash.
-{
+// Close the opening animation once the app has drawn: the screen shrinks into the bowl.
+// Waits for the animation to finish its build (about 1.4 s the first time, 0.55 s after), never longer than the app needs.
+function closeSplash() {
   const splash = document.getElementById('splash');
-  const hide = () => { splash?.classList.add('gone'); window.setTimeout(() => splash?.remove(), 450); };
-  // performance.now() counts from when the page started opening.
-  requestAnimationFrame(() => window.setTimeout(hide, Math.max(120, 650 - performance.now())));
+  if (splash) {
+    const quick = splash.classList.contains('quick');
+    const hide = () => {
+      const r = splash.querySelector('svg')?.getBoundingClientRect();
+      if (r && r.width) { splash.style.setProperty('--ix', `${r.left + r.width / 2}px`); splash.style.setProperty('--iy', `${r.top + r.height / 2}px`); }
+      splash.classList.add('gone');
+      window.setTimeout(() => splash.remove(), 650);
+    };
+    // performance.now() counts from when the page started opening.
+    requestAnimationFrame(() => window.setTimeout(hide, Math.max(60, (quick ? 550 : 1400) - performance.now())));
+  }
 }
 
 // After an update, an old copy of the app can ask for a file the new one no longer has. Reload once to get the new copy.

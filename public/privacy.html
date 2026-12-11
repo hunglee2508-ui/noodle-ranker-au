@@ -1,23 +1,81 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- STARTING DRAFT (11 Dec 2026), written from what the app's code does. Walley to review before app store submission.
+     Not checked by a lawyer; it makes no claim to meet any particular privacy law. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy policy – Noodle Ranker AU</title>
-<style>body{font:16px/1.6 system-ui,-apple-system,sans-serif;max-width:680px;margin:0 auto;padding:28px 20px 60px;color:#23180f;background:#fbf6ee}h1{color:#d9381e;line-height:1.15}h2{margin-top:28px;font-size:19px}a{color:#d9381e}small{color:#7a6a58}</style></head>
-<body><p><a href="/">← Noodle Ranker AU</a></p><h1>Privacy policy</h1><small>Last updated 9 December 2026</small>
-<p>Noodle Ranker AU is a hobby app run by one person in Sydney. You can use it without an account. This page says what it keeps if you make one.</p>
-<h2>Without an account</h2>
-<p>Your saved noodles, shopping list, check-ins and logged prices stay on your phone (browser storage). Nothing is sent to us, except: barcodes you scan (looked up in our community list and on Open Food Facts), shared shopping lists you choose to create, and anonymous crash reports (the error message, page and browser type) so we can fix bugs.</p>
+<meta name="description" content="What Noodle Ranker AU keeps, where it goes and how to delete it.">
+<meta name="theme-color" content="#4A2C1A">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+:root{--bg:#FBF3E2;--ink:#4A2C1A;--muted:#7A5A44;--card:#fff;--line:rgba(74,44,26,.16);--red:#C8401E;--yolk:#F2B33D;color-scheme:light}
+html[data-dark]{--bg:#1A1411;--ink:#FBF3E4;--muted:#CDBBA6;--card:#2A201B;--line:#4A392D;--red:#FF8A7F;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,-apple-system,sans-serif}
+main{max-width:640px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 22px calc(48px + env(safe-area-inset-bottom))}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:99px;background:var(--card);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none}
+.back:focus-visible,a:focus-visible{outline:3px solid #2B5FA8;outline-offset:3px}
+h1{margin:28px 0 6px;font:700 clamp(38px,10vw,52px)/1 'Fredoka',system-ui,sans-serif;text-shadow:3px 3px 0 var(--yolk)}
+html[data-dark] h1{text-shadow:3px 3px 0 #C8401E}
+.date{margin:0 0 26px;font-size:15px;color:var(--muted)}
+h2{margin:34px 0 8px;font:700 22px/1.2 'Fredoka',system-ui,sans-serif}
+p,li{max-width:62ch}
+ul{padding-left:22px}
+li{margin:6px 0}
+a{color:var(--red);text-underline-offset:3px}
+.lead{font-size:18px}
+.box{margin:28px 0;padding:14px 18px;border:2px solid var(--ink);border-radius:18px;background:var(--card);box-shadow:4px 4px 0 var(--ink)}
+.box p{margin:0}
+footer{margin-top:40px;padding-top:18px;border-top:2px solid var(--line);font-size:15px;color:var(--muted)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<script>try{var l=localStorage.getItem('noodle-look')||'auto',h=new Date().getHours();if(l==='dark'||(l==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)||(l==='night'&&(h>=21||h<6)))document.documentElement.dataset.dark=''}catch(e){}</script>
+</head>
+<body><main>
+<a class="back" href="/">&larr; Back to Noodle Ranker</a>
+<h1>Privacy policy</h1>
+<p class="date">Last updated 11 December 2026</p>
+<p class="lead">Noodle Ranker AU is a hobby app run by one person in Sydney. You can use all of it without an account. This page says what the app keeps, where it goes and how to delete it.</p>
+<div class="box"><p><b>Short version:</b> no ads, no selling your data, no tracking cookies. Without an account, almost everything stays on your phone. With one, your saved stuff is stored so it can sync, and things you choose to post are public.</p></div>
+
+<h2>On your phone</h2>
+<p>Your saved noodles, shopping list, check-ins, streak, taste picks and settings are kept in your browser's storage on your device, along with a random device ID used for the daily face-off vote. Clearing the site's data in your browser removes them.</p>
+
+<h2>Sent to us without an account</h2>
+<ul>
+<li><b>Barcodes you scan</b> that the app doesn't know: checked against noodles people added, and sent to Open Food Facts to look up the name.</li>
+<li><b>Shopping lists you share:</b> saved so the share link works.</li>
+<li><b>Face-off votes:</b> saved with your random device ID, not your name.</li>
+<li><b>Deal alerts</b>, if you turn them on: your browser's push address, the noodles you saved and your alert settings. Alerts are delivered through your browser's own push service (for example Apple, Google or Mozilla).</li>
+<li><b>Crash reports:</b> the error message, the page, the app version and your browser type, so bugs can be fixed. Only the latest 500 are kept.</li>
+<li><b>Your IP address</b>, briefly, to limit spam and repeated sign-in attempts.</li>
+</ul>
+
 <h2>With an account</h2>
 <ul>
-<li><b>What we store:</b> your email, display name, and a scrambled (hashed) password, or your Google account ID if you sign in with Google. We only get your name, email and Google ID from Google, nothing else.</li>
-<li><b>Your app data:</b> saved noodles, list, check-ins, rankings and logged prices, so they sync between devices.</li>
-<li><b>Public on the app:</b> your display name, star ratings, bowl photos and captions you choose to share, noodles you add, and your weekly vote count. You can hide yourself from Top tasters and profiles in the Me tab.</li>
-<li><b>Deal alerts:</b> if you turn them on, your browser's push address and the names of your saved noodles, so we can notify you.</li>
+<li><b>Your details:</b> email, display name, profile handle if you set one, and a scrambled (hashed) password. If you use Google sign-in, we get your name, email and Google account ID from Google, nothing else.</li>
+<li><b>Your app data:</b> saved noodles, list, check-ins and rankings, so they sync between devices.</li>
+<li><b>Public in the app:</b> your display name and profile, star ratings (they count toward the community score), bowl photos and captions you post, noodles you add, shelf prices you log, who you follow, emoji reactions and weekly votes. You can hide yourself from Top tasters and profiles in the Me tab.</li>
+<li><b>One cookie</b> keeps you signed in, for up to 60 days. The app sets no other cookies.</li>
 </ul>
-<h2>What we don't do</h2>
-<p>No ads, no selling or sharing your data, no tracking cookies. Visitor numbers come from Cloudflare Web Analytics, which doesn't use cookies or identify you.</p>
-<h2>Where it's kept</h2>
-<p>On Cloudflare (D1 database and Pages hosting). Data may be processed outside Australia.</p>
-<h2>Deleting it</h2>
-<p>Me tab → Delete account removes your account and everything tied to it straight away: data, ratings, photos, votes, follows and alerts. Turning off deal alerts removes your push address.</p>
 
-<p>Questions: <a href="mailto:noodleranker2026@gmail.com">noodleranker2026@gmail.com</a></p></body></html>
+<h2>Location and camera</h2>
+<p>If you tap to find shops near you, your phone asks first. Your location is used on your phone to sort nearby shops and isn't sent to our server. If you then open a "nearest shop" map link, Google Maps gets that spot. You can pick a suburb by hand instead.</p>
+<p>The barcode scanner reads the camera on your phone. The video isn't uploaded. Photos are only uploaded when you choose to post one.</p>
+
+<h2>Other services the app uses</h2>
+<ul>
+<li><b>Cloudflare</b> hosts the app and its database. Data may be stored or processed outside Australia.</li>
+<li><b>Google Fonts</b> for the lettering, <b>OpenStreetMap</b> for the shop map, and <b>shop websites</b> for pack photos.</li>
+<li><b>Google sign-in</b>, only if you use it, and <b>Open Food Facts</b> for unknown barcodes.</li>
+</ul>
+<p>When your browser loads something from these services, they see your IP address and browser type, like any website does.</p>
+
+<h2>Deleting your data</h2>
+<p>Me tab, then Delete account, removes your account straight away along with everything tied to it: synced data, ratings, photos, lists, noodles you added, logged prices, votes, follows, reactions, notifications and deal alerts. Turning off deal alerts removes your push address. Guest data lives on your phone, so clear the site's data in your browser to remove it.</p>
+<p>Face-off votes made as a guest and crash reports aren't linked to your name. To ask about anything else, email the address below.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes too.</p>
+<footer>Questions or a request about your data: <a href="mailto:noodleranker2026@gmail.com">noodleranker2026@gmail.com</a><br><a href="/privacy.html">Privacy policy</a> &nbsp; <a href="/terms.html">Terms of use</a></footer>
+</main></body></html>

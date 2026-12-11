@@ -2093,3 +2093,48 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 .price-note { margin: 6px 2px 0; font-size: 14px; line-height: 1.35; color: var(--muted); font-style: italic; }
 .rail + .price-note { margin: 4px 16px 0; }
 .controls > .price-note { margin: 0 8px 8px; }
+
+/* ================= Welcome: account or guest (Dec 2026) =================
+   Full-screen broth-cream page the opening animation shrinks away to.
+   Headline is the loud part (soy ink, yolk offset); everything else stays quiet. */
+html.hello-lock, html.hello-lock body { overflow: hidden; }
+.hello { position: fixed; inset: 0; z-index: 90; background: var(--bg); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.hello-in { min-height: 100%; max-width: 440px; margin: 0 auto; display: flex; flex-direction: column;
+  padding: calc(14px + env(safe-area-inset-top)) 22px calc(18px + env(safe-area-inset-bottom)); }
+.hello-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; }
+.hello-brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 20px; }
+.hello-brand .bowl-mark { flex: none; }
+.hello-lang { min-height: 40px; max-width: 46%; border: 2px solid var(--ink); border-radius: 99px; background: var(--card); color: var(--ink); padding: 0 12px; font-size: 16px; font-weight: 700; }
+.hello-main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 28px 0 24px; }
+.hello-main h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(40px, 11.5vw, 54px); line-height: 1; letter-spacing: -0.01em; text-wrap: balance; text-shadow: 3px 3px 0 #F2B33D; }
+.hello-main p { margin: 16px 0 22px; max-width: 32ch; font-size: 17px; line-height: 1.45; color: var(--muted); }
+.hello-badges { display: flex; gap: 8px; }
+.hello-main.form { justify-content: flex-start; padding-top: 12px; }
+.hello-main.form h1 { font-size: clamp(32px, 9vw, 40px); margin-bottom: 18px; }
+.hello-main.form .acct-form { box-shadow: 4px 4px 0 var(--ink); }
+.hello-actions { display: grid; gap: 12px; }
+.hello-btn { min-height: 56px; border: 2.5px solid var(--ink); border-radius: 18px; background: var(--card); color: var(--ink); font-size: 17px; font-weight: 800; cursor: pointer;
+  box-shadow: 4px 4px 0 var(--ink); transition: transform .08s ease, box-shadow .08s ease; }
+.hello-btn.main { background: #C8401E; color: #FFF8EE; }
+.hello-btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.hello-btn:focus-visible, .hello-signin:focus-visible, .hello-back:focus-visible, .hello-legal a:focus-visible { outline: 3px solid #2B5FA8; outline-offset: 3px; }
+.hello-signin { min-height: 44px; border: 0; background: none; color: var(--ink); font-size: 16px; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.hello-why { margin: 2px 0 0; font-size: 14px; line-height: 1.45; color: var(--muted); text-align: center; }
+.hello-legal { display: flex; justify-content: center; gap: 20px; margin: 6px 0 0; font-size: 14px; }
+.hello-legal a { color: var(--muted); text-underline-offset: 3px; min-height: 32px; display: inline-flex; align-items: center; }
+.hello-back { width: 44px; height: 44px; display: grid; place-items: center; border: 2px solid var(--ink); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; }
+.hello-back svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.wel-actions.one { grid-template-columns: 1fr; }
+html[data-dark] .hello-main h1 { text-shadow: 3px 3px 0 #C8401E; }
+html[data-dark] .hello-btn { background: #2A201B; box-shadow: 4px 4px 0 #F2B33D; }
+html[data-dark] .hello-btn.main { background: #C8401E; color: #FFF8EE; }
+html[data-dark] .hello-btn:active { box-shadow: 1px 1px 0 #F2B33D; }
+html[data-dark] .hello-lang, html[data-dark] .hello-back { background: #2A201B; }
+html[data-dark] .hello-main.form .acct-form { box-shadow: 4px 4px 0 #F2B33D; }
+@media (max-height: 700px) {
+  .hello-main { padding: 14px 0 16px; }
+  .hello-main h1 { font-size: clamp(34px, 10vw, 44px); }
+  .hello-main p { margin: 12px 0 16px; font-size: 16px; }
+  .hello-btn { min-height: 52px; }
+}
+@media (prefers-reduced-motion: reduce) { .hello-btn { transition: none; } }
