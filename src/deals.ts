@@ -10,7 +10,12 @@ export interface Deal { n: ScoredNoodle; row: PriceRow }
  * numbers always match. Flyer specials are already merged into store_prices as on_special.
  */
 export function dealRow(n: ScoredNoodle, logged: LoggedPrice[] = []): PriceRow | null {
-  return priceBoard(n, logged).rows.filter((r) => r.deal && r.inStock).sort((a, b) => a.perPack - b.perPack)[0] ?? null;
+  const board = priceBoard(n, logged);
+  const low = board.cheapest;
+  if (!low || !low.inStock) return null;
+  // Only a real deal: the special has to be the cheapest price we know (ties allowed), so the
+  // price on the deal card is the same price every list shows for that noodle.
+  return board.rows.find((r) => r.deal && r.inStock && r.perPack <= low.perPack + 0.005) ?? null;
 }
 
 /** Every ranked noodle on a deal, best score first. */

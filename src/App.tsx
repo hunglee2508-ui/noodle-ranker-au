@@ -246,7 +246,7 @@ export default function App() {
   }, [specials, withCommunity]);
   const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
   // One deal list for every screen: Home rail + count, Noodles Deals chip, badges, pop-up, alerts.
-  const deals = useMemo(() => weekDeals(scored, meWatch.prices), [scored, meWatch.prices]);
+  const deals = useMemo(() => weekDeals(scored), [scored]);
   const specialIds = useMemo(() => new Set(deals.map((d) => d.n.id)), [deals]);
   // Deals, price moves and price targets on saved or listed noodles go to the bell (and a banner the first time).
   useEffect(() => {
