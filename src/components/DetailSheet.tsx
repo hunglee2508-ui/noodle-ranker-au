@@ -4,7 +4,7 @@ import { CommunityRating } from './Community';
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
-import { ActionBar } from './Actions';
+import { ActionBar, CheckinSheet } from './Actions';
 import { pickFromRanked } from '../picks';
 import { Thumb, ScoreBadge, HeatMeter } from './ui';
 import { CookCard } from './Cook';
@@ -46,6 +46,7 @@ function alternatives(n: ScoredNoodle, all: ScoredNoodle[]) {
 }
 
 export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: ScoredNoodle; onClose: () => void; all?: ScoredNoodle[]; onOpen?: (n: ScoredNoodle) => void }) {
+  const [rateFirst, setRateFirst] = useState(false);
   const alt = alternatives(n, all);
   const altList = [...alt.better.map((x) => ({ x, why: 'Scores higher' })), ...(alt.cheaper ? [{ x: alt.cheaper, why: 'Cheaper, as good' }] : [])];
   const sodium = n.nutrition_per_pack.sodium_mg;
@@ -119,7 +120,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
 
         <div className="kpis">
           <div><ScoreBadge score={n.scores.overall} size="lg" animate /><span>{t('Overall')}</span></div>
-          <div><b className={n.taste_rating == null ? 'kpi-none' : ''}>{n.taste_rating != null ? `${n.taste_rating}/5` : t('No review yet')}</b><span>{n.taste_from_community ? t('Taste · {n} people', { n: n.taste_from_community }) : t('Taste')}</span></div>
+          <div><b>{n.taste_rating != null ? `${n.taste_rating}/5` : '–'}</b><span>{n.taste_from_community ? t('Taste · {n} people', { n: n.taste_from_community }) : t('Taste')}</span></div>
           <div><b>{n.scores.unitPrice != null ? `$${n.scores.unitPrice.toFixed(2)}` : '–'}</b><span>{t('Per pack')}</span></div>
           <div><b>{n.scores.health ?? '–'}</b><span>{t('Health')}</span></div>
         </div>
@@ -129,6 +130,15 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
             <div key={l} className="bk"><span>{t(l)}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ ['--w' as string]: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
           ))}
         </div>
+
+        {/* No review anywhere yet: leave taste blank (never guessed) and ask people to rate it. */}
+        {n.taste_rating == null && (
+          <button className="rate-first" onClick={() => setRateFirst(true)}>
+            <span aria-hidden="true">⭐</span>
+            <span><b>{t('Be the first to rate')}</b><small>{t('Nobody has rated how this one tastes yet.')}</small></span>
+          </button>
+        )}
+        {rateFirst && <CheckinSheet p={pickFromRanked(n)} onClose={() => setRateFirst(false)} />}
 
         {/* Score first, then the buttons. */}
         <ActionBar p={pickFromRanked(n)} />

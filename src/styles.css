@@ -2073,3 +2073,7 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 .home > .today { margin-bottom: 0; }
 .wel-card .taste p { min-height: 0; }
 .scan-missing { display: grid; gap: 8px; margin: 8px 0; }
+.rate-first { display: flex; align-items: center; gap: 10px; width: 100%; margin: 10px 0 2px; padding: 10px 14px; text-align: left; border: 2px dashed currentColor; border-radius: 16px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.rate-first > span:first-child { font-size: 22px; }
+.rate-first b { display: block; font-size: 15px; }
+.rate-first small { display: block; font-size: 13px; opacity: .75; }
