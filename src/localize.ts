@@ -8,12 +8,22 @@ const JA = namesJa as Record<string, { brand: string; name: string }>;
 type L = 'en' | 'zh' | 'vi' | 'ko' | 'ja';
 interface Named { id: string; brand: string; name: string; brand_en?: string; name_en?: string; brand_i18n?: Partial<Record<L, string>>; name_i18n?: Partial<Record<L, string>> }
 
+/** Shown English name: the brand is already printed above it and the pack count is in the price, so drop both from the name. */
+export function tidyName(brand: string, name: string): string {
+  const b = brand.replace(/\s*\(.*\)\s*/, '').trim();
+  let out = name;
+  // "Fantastic Noodles ..." is the range name, so it stays whole.
+  if (b && out.toLowerCase().startsWith(b.toLowerCase() + ' ') && !/^noodles\s/i.test(out.slice(b.length + 1))) out = out.slice(b.length + 1);
+  out = out.replace(/\s+\d+\s*(?:-\s*)?(?:pack|pk)$/i, '');
+  return out.trim() || name;
+}
+
 export function localizeNoodles(lang: L) {
   for (const n of raw as Named[]) {
     n.brand_en ??= n.brand;
     n.name_en ??= n.name;
     const ja = lang === 'ja' ? JA[n.id] : undefined;
     n.brand = ja?.brand || (lang !== 'en' && lang !== 'ja' && n.brand_i18n?.[lang]) || n.brand_en;
-    n.name = ja?.name || (lang !== 'en' && lang !== 'ja' && n.name_i18n?.[lang]) || n.name_en;
+    n.name = ja?.name || (lang !== 'en' && lang !== 'ja' && n.name_i18n?.[lang]) || tidyName(n.brand_en, n.name_en);
   }
 }

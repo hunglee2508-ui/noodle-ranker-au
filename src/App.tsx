@@ -278,7 +278,8 @@ export default function App() {
     for (const n of noodles) for (const s of n.stores) seen.add(s);
     return [...chains, ...[...seen].filter((s) => !chains.some((c) => s.toLowerCase().includes(c.toLowerCase()))).sort()];
   }, [noodles]);
-  const countByCountry = useMemo(() => countBy(baseNoodles.map((n) => n.origin)), []);
+  // A country we don't know isn't a country to filter by; that noodle still shows under All.
+  const countByCountry = useMemo(() => countBy(baseNoodles.map((n) => n.origin)).filter(([c]) => c !== 'Unknown'), []);
   const countByFlavour = useMemo(() => countBy(baseNoodles.map((n) => n.flavour ?? 'Other')), []);
 
   const shown = useMemo(() => {

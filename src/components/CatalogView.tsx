@@ -15,7 +15,19 @@ export interface Product {
   format: string; net_weight_g: number | null; image: string | null; offers: Offer[]; ranked_id: string | null;
 }
 
-const products = catalog as Product[];
+// One chip per brand: shop sub-ranges (Coles Simply, Coles I'M Free From) join their shop, and
+// spellings that differ only by spaces or case (Hao Huan Luo / Haohuanluo) join the commonest spelling.
+const brandKey = (b: string) => (/^coles\b/i.test(b) ? 'coles' : b.toLowerCase().replace(/[^a-z0-9]/g, ''));
+const products: Product[] = (() => {
+  const raw = catalog as Product[];
+  const counts = new Map<string, Map<string, number>>();
+  for (const p of raw) {
+    const k = brandKey(p.brand), m = counts.get(k) ?? new Map<string, number>();
+    m.set(p.brand, (m.get(p.brand) ?? 0) + 1); counts.set(k, m);
+  }
+  const canon = new Map([...counts].map(([k, m]) => [k, k === 'coles' ? 'Coles' : [...m].sort((a, b) => b[1] - a[1])[0][0]]));
+  return raw.map((p) => ({ ...p, brand: canon.get(brandKey(p.brand)) ?? p.brand }));
+})();
 
 // Other names people search by (Chinese/Korean names, nicknames).
 const ALSO_KNOWN: Record<string, string> = {
