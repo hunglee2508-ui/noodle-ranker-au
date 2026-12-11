@@ -35,6 +35,7 @@ export default function CardDeck<T>({
   const pausedUntil = useRef(0);
   const drag = useRef<{ x: number; p: number; t: number; lastX: number; lastT: number; v: number } | null>(null);
   const moved = useRef(false);
+  const dragEndAt = useRef(0); // when the last real drag let go; only the click straight after it is swallowed
   const anim = useRef(0);
   const lastTick = useRef(0);
 
@@ -94,12 +95,18 @@ export default function CardDeck<T>({
   const onUp = () => {
     const d = drag.current; if (!d) return;
     drag.current = null;
+    if (moved.current) { dragEndAt.current = performance.now(); moved.current = false; }
     // A flick carries on a few cards; a slow drag settles on the nearest one.
     const carry = Math.max(-2, Math.min(2, -d.v * 1.1));
     glideTo(Math.round(posRef.current + carry), Math.abs(carry) > 1 ? 900 : 520);
   };
-  // A drag shouldn't also count as a tap on the card.
-  const onClickCapture = (e: React.MouseEvent) => { if (moved.current) { e.stopPropagation(); e.preventDefault(); moved.current = false; } };
+  // A drag shouldn't also count as a tap on the card. Only the click that comes right as the drag
+  // lets go is dropped: a stale flag used to eat the next tap on a card's button (double tap on iPhone).
+  const onClickCapture = (e: React.MouseEvent) => {
+    if (moved.current || performance.now() - dragEndAt.current < 350) { e.stopPropagation(); e.preventDefault(); }
+  };
+  // Any touch on the cards, buttons included, holds the auto roll so the card doesn't slide away under the finger.
+  const onDownCapture = () => pause();
 
   const front = Math.round(pos);
   const idx = ((front % n) + n) % n;
@@ -126,7 +133,7 @@ export default function CardDeck<T>({
       <div
         className="deck drum"
         ref={box}
-        onPointerDown={onDown} onClickCapture={onClickCapture}
+        onPointerDown={onDown} onPointerDownCapture={onDownCapture} onClickCapture={onClickCapture}
         onPointerMove={onMove}
         onPointerUp={onUp}
         onPointerCancel={onUp}

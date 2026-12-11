@@ -66,7 +66,7 @@ self.addEventListener('fetch', (e) => {
   // Other pages (like /haptic-test.html) load straight from the network.
   if (req.mode === 'navigate' && /\.[a-z0-9]+$/i.test(url.pathname) && url.pathname !== '/index.html') return;
   if (req.mode === 'navigate') {
-    // Network first so a new version shows on the next open; the cached app if offline or slow (2.5 s).
+    // Network first so a new version shows on the next open; the cached app if offline or slow (0.9 s).
     e.respondWith((async () => {
       const cached = await caches.match('/index.html').catch(() => undefined);
       const fresh = fetch(req).then((r) => { if (r.ok) put('/index.html', r.clone()); return r; });
@@ -74,7 +74,7 @@ self.addEventListener('fetch', (e) => {
       // requests, so fall back to the cached app, then a plain network load, then an offline page.
       const safe = fresh.catch(() => cached || fetch(url.origin + '/', { cache: 'reload' }).catch(() => offline()));
       if (!cached) return safe;
-      const timeout = new Promise((res) => setTimeout(() => res(cached), 2500));
+      const timeout = new Promise((res) => setTimeout(() => res(cached), 900));
       return Promise.race([safe, timeout]);
     })());
     return;

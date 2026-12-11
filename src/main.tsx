@@ -27,13 +27,23 @@ loadLang(startLang()).finally(() => createRoot(document.getElementById('root')!)
   </StrictMode>,
 ));
 
-// Fade out the opening animation once the app has drawn, but show it for at least ~1s.
+// Fade out the opening animation once the app has drawn, after a short beat so it doesn't flash.
 {
   const splash = document.getElementById('splash');
   const hide = () => { splash?.classList.add('gone'); window.setTimeout(() => splash?.remove(), 450); };
   // performance.now() counts from when the page started opening.
-  requestAnimationFrame(() => window.setTimeout(hide, Math.max(150, 1100 - performance.now())));
+  requestAnimationFrame(() => window.setTimeout(hide, Math.max(120, 650 - performance.now())));
 }
+
+// After an update, an old copy of the app can ask for a file the new one no longer has. Reload once to get the new copy.
+window.addEventListener('vite:preloadError', (e) => {
+  try {
+    if (sessionStorage.getItem('noodle-reloaded')) return;
+    sessionStorage.setItem('noodle-reloaded', '1');
+  } catch { return; }
+  e.preventDefault();
+  location.reload();
+});
 
 // Offline/installable support. Fails quietly where service workers aren't allowed (e.g. sandboxed previews).
 if ('serviceWorker' in navigator && location.protocol === 'https:') {

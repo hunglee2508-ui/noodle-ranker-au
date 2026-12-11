@@ -150,7 +150,7 @@ function installDragScroll() {
     drag = null;
     if (!d.axis) return; // a tap: the switch ticks and the button's click goes through
     if (e.cancelable) e.preventDefault();
-    swallowUntil = performance.now() + 400;
+    swallowUntil = performance.now() + 150; // just the swipe's own lift, not the next real tap
     window.setTimeout(() => d.sw.classList.remove('hx-off'), 60);
     if (!d.box) return;
     const box = d.box, ax = d.axis, snap = d.snap;
