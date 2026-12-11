@@ -132,7 +132,7 @@ export default function ShopsView() {
         </div>
       </div>
       <Tip id="shops" icon="📍">{t('Tap Nearest to me to sort by distance, or Open now only to hide shops that are closed. Tap a shop for directions.')}</Tip>
-      {err && <><p className="small pc-err">{err}</p><AreaPicker onPick={(p) => { setSpot(p); setErr(null); }} /></>}
+      {err && <><p className="small pc-err">{err}</p><AreaPicker withCity={false} onPick={(p) => { setSpot({ lat: p.lat, lng: p.lng }); setErr(null); }} /></>}
       <p className="chart-hint">{t("{n} grocers for instant noodles in {x}. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.", { n: list.length, x: t(city.name) })}</p>
       <ul className="shop-list">
         {list.map((s) => (

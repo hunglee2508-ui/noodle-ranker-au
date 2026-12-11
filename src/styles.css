@@ -1372,6 +1372,12 @@ html[data-dark] .acct-tabs button.on { background: #F2B33D; color: #4A2C1A; }
 /* Google's button iframe turns opaque white on dark pages unless it is told it's a light page. */
 .google-btn iframe { color-scheme: light; }
 .area-pick { display: block; margin: 8px 0; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--ink); background: var(--card); color: var(--ink); font: inherit; font-weight: 700; max-width: 100%; }
+.area-picker { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.area-picker .area-pick { margin: 0; font-size: 16px; flex: 1 1 170px; min-width: 0; }
+.area-picker .area-pick.city { flex: 0 1 auto; }
+.pc-near-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.pc-change { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 14px; font-weight: 800; color: var(--ink); text-decoration: underline; cursor: pointer; }
+.pc-near .pc-note { font-weight: 600; }
 
 /* ===== v11: visible sticky close, where-to-buy, basket ===== */
 .sheet > .close { position: sticky; top: 6px; float: right; z-index: 6; margin: -2px -4px -36px 0; color: var(--ink); background: var(--card); border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); display: grid; place-items: center; line-height: 1; font-weight: 800; }

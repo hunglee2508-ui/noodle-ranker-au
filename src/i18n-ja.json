@@ -858,5 +858,9 @@
  "Newcastle": "ニューカッスル",
  "Wollongong": "ウロンゴン",
  "Sydney": "シドニー",
- "Geelong": "ジーロング"
+ "Geelong": "ジーロング",
+ "Near {x}": "{x}周辺",
+ "Change area": "エリアを変更",
+ "Only one grocer we know near here so far.": "この近くで分かっているお店はまだ1軒だけです。",
+ "Nothing we know within {n} km, this is the closest.": "{n}km以内にお店がありません。一番近いのはこちらです。"
 }

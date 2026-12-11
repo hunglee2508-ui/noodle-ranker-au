@@ -858,5 +858,9 @@
  "Newcastle": "Newcastle",
  "Wollongong": "Wollongong",
  "Sydney": "Sydney",
- "Geelong": "Geelong"
+ "Geelong": "Geelong",
+ "Near {x}": "Gần {x}",
+ "Change area": "Đổi khu vực",
+ "Only one grocer we know near here so far.": "Hiện mình mới biết một tiệm gần đây.",
+ "Nothing we know within {n} km, this is the closest.": "Không có tiệm nào trong {n} km, đây là tiệm gần nhất."
 }

@@ -858,5 +858,9 @@
  "Newcastle": "纽卡斯尔",
  "Wollongong": "卧龙岗",
  "Sydney": "悉尼",
- "Geelong": "吉朗"
+ "Geelong": "吉朗",
+ "Near {x}": "{x}附近",
+ "Change area": "换区域",
+ "Only one grocer we know near here so far.": "这附近我们目前只知道一家超市。",
+ "Nothing we know within {n} km, this is the closest.": "{n} 公里内没有我们知道的店，这是最近的一家。"
 }

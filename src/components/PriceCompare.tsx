@@ -1,4 +1,5 @@
-import { locErrorText, AreaPicker } from '../geo';
+import { locErrorText, AreaPicker, savedArea } from '../geo';
+import { getCity } from '../city';
 import { t } from '../i18n';
 import { useState } from 'react';
 import type { Noodle } from '../types';
@@ -20,12 +21,15 @@ function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
   return 2 * R * Math.asin(Math.sqrt(x));
 }
 const CHAINS = ['Coles', 'Woolworths', 'Aldi', 'IGA'];
-let lastSpot: { lat: number; lng: number } | null = null;
+type Spot = { lat: number; lng: number; area?: string };
+let lastSpot: Spot | null = null;
+/** Shops this close count as near; past it we only show the single closest one. */
+const NEAR_KM = 60;
 
 const money = (x: number) => `$${x.toFixed(2)}`;
 const mapsFor = (store: string) => {
   const s = (shops as { name: string; area: string }[]).find((x) => x.name.toLowerCase().startsWith(store.toLowerCase()));
-  const q = s ? `${s.name} ${s.area}` : `${store} Sydney`;
+  const q = s ? `${s.name} ${s.area}` : `${store} ${getCity()}`;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 };
 
@@ -61,25 +65,34 @@ export default function PriceCompare({ n }: { n: Noodle }) {
     return { up: d > 0, text: `${d > 0 ? '▲' : '▼'} ${money(Math.abs(d))} ${t('since {x}', { x: dm(prev[0]) })}` };
   };
 
-  const [spot, setSpot] = useState(lastSpot);
+  const [spot, setSpot] = useState<Spot | null>(() => {
+    if (lastSpot) return lastSpot;
+    const a = savedArea();
+    return a ? { lat: a.lat, lng: a.lng, area: a.name } : null;
+  });
+  const [changing, setChanging] = useState(false);
   const [locErr, setLocErr] = useState<string | null>(null);
   const [locating, setLocating] = useState(false);
   const findNear = () => {
     if (!navigator.geolocation) { setLocErr(t('Location is not available on this device.')); return; }
     setLocating(true); setLocErr(null);
     navigator.geolocation.getCurrentPosition(
-      (p) => { lastSpot = { lat: p.coords.latitude, lng: p.coords.longitude }; setSpot(lastSpot); setLocating(false); },
+      (p) => { lastSpot = { lat: p.coords.latitude, lng: p.coords.longitude }; setSpot(lastSpot); setLocating(false); setChanging(false); },
       (e) => { setLocErr(locErrorText(e)); setLocating(false); },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
     );
   };
   const asianStockist = board.instore.some((x) => ['Thai Kee', 'Gong Grocer', 'Tong Li', 'KMall09'].includes(x))
     || board.rows.some((r) => ['KMall09', 'Umall', 'Asian Pantry', 'Asian Grocer Online'].includes(r.store));
-  const near = spot
+  const byDist = spot
     ? SHOPS.filter((x) => x.lat != null && (asianStockist || x.kind !== 'Online'))
         .map((x) => ({ ...x, dist: km(spot, { lat: x.lat!, lng: x.lng! }) }))
-        .sort((a, b) => a.dist - b.dist).slice(0, 3)
+        .sort((a, b) => a.dist - b.dist)
     : [];
+  // Only shops in reach of the picked spot, so Darwin doesn't list Brisbane. None in reach: show the one closest.
+  const inReach = byDist.filter((x) => x.dist <= NEAR_KM);
+  const near = (inReach.length ? inReach : byDist).slice(0, inReach.length ? 3 : 1);
+  const pickArea = (a: { lat: number; lng: number; name: string }) => { lastSpot = { lat: a.lat, lng: a.lng, area: a.name }; setSpot(lastSpot); setLocErr(null); setChanging(false); };
   const chainsHere = CHAINS.filter((c) => board.rows.some((r) => r.store === c) || board.instore.includes(c));
 
   const save = () => {
@@ -159,19 +172,28 @@ export default function PriceCompare({ n }: { n: Noodle }) {
       )}
 
       <div className="pc-near">
-        {!spot ? (
-          <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? t('Finding you…') : `📍 ${t('Shops near me')}`}</button>
+        {!spot || changing ? (
+          <>
+            <button className="chip sm" onClick={findNear} disabled={locating}>{locating ? t('Finding you…') : `📍 ${t('Shops near me')}`}</button>
+            {locErr && <small className="pc-err">{locErr}</small>}
+            <AreaPicker onPick={pickArea} />
+          </>
         ) : (
           <>
-            <small>{asianStockist ? t('Closest Asian grocers (approx. distance):') : t('Closest grocers (approx. distance):')}</small>
+            <div className="pc-near-head">
+              <small>{spot.area ? t('Near {x}', { x: spot.area }) : (asianStockist ? t('Closest Asian grocers (approx. distance):') : t('Closest grocers (approx. distance):'))}</small>
+              <button className="pc-change" onClick={() => setChanging(true)}>{t('Change area')}</button>
+            </div>
             <ul>
               {near.map((x) => (
                 <li key={x.name + x.area}>
-                  <a href={mapsFor(x.name === 'KMALL09' ? `KMall09 ${x.area}` : x.name)} target="_blank" rel="noreferrer">{x.name === 'KMALL09' ? 'KMall09' : x.name}</a>
+                  <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${x.name === 'KMALL09' ? 'KMall09' : x.name} ${x.area}`)}`} target="_blank" rel="noreferrer">{x.name === 'KMALL09' ? 'KMall09' : x.name}</a>
                   <span>{x.area}</span><b>{x.dist < 10 ? x.dist.toFixed(1) : Math.round(x.dist)} {t('km')}</b>
                 </li>
               ))}
             </ul>
+            {inReach.length === 1 && <small className="pc-note">{t('Only one grocer we know near here so far.')}</small>}
+            {!inReach.length && near.length > 0 && <small className="pc-note">{t('Nothing we know within {n} km, this is the closest.', { n: NEAR_KM })}</small>}
             {chainsHere.length > 0 && (
               <div className="pc-chips">
                 {chainsHere.map((c) => (
@@ -181,7 +203,6 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             )}
           </>
         )}
-        {locErr && <><small className="pc-err">{locErr}</small><AreaPicker onPick={(p) => { lastSpot = p; setSpot(p); setLocErr(null); }} /></>}
       </div>
 
       {board.instore.length > 0 && (
@@ -191,7 +212,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             {board.instore.map((s) => {
               const web = storeSearchUrl(s, n);
               return (
-                <a key={s} className="chip sm" href={web ?? mapsFor(s)} target="_blank" rel="noreferrer">
+                <a key={s} className="chip sm" href={web ?? (spot ? `https://www.google.com/maps/search/${encodeURIComponent(s)}/@${spot.lat},${spot.lng},13z` : mapsFor(s))} target="_blank" rel="noreferrer">
                   {web ? '🛒' : '📍'} {s}
                 </a>
               );
