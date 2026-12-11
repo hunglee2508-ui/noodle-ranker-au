@@ -113,6 +113,13 @@ for (const f of files) {
 // Every store with a listed price counts as a place to buy it.
 for (const n of byId.values()) {
   n.store_prices = applyChecks(n.store_prices);
+  // The headline price comes from price_source; take the recheck of that same listing too.
+  const pc = n.price_source ? CHECKS[n.price_source] : null;
+  if (pc && !pc.dead && num(pc.price_aud) > 0) {
+    const cnt = num(pc.count) > 0 ? pc.count : null;
+    if (n.multipack && (cnt == null || cnt === n.multipack.count)) n.multipack.price_aud = pc.price_aud;
+    else if (!n.multipack && n.price_aud != null && (cnt == null || cnt === 1)) n.price_aud = pc.price_aud;
+  }
   for (const sp of n.store_prices) if (!n.stores.includes(sp.store)) n.stores.push(sp.store);
 }
 
