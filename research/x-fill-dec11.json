@@ -1,0 +1,455 @@
+[
+ {
+  "id": "nissin-chicken-ramen",
+  "net_weight_g": 85
+ },
+ {
+  "id": "nissin-instant-noodles-tom-yam",
+  "origin": "Indonesia"
+ },
+ {
+  "id": "mama-noodles-bowl-pho-bo-beef",
+  "origin": "Thailand",
+  "flavour": "Pho bo (beef)"
+ },
+ {
+  "id": "mama-cup-noodles-pork",
+  "nutrition_per_pack": {
+   "energy_kj": 1310,
+   "protein_g": 6.4,
+   "fat_g": 12.8,
+   "sat_fat_g": 6.4,
+   "carbs_g": 42.8,
+   "sugars_g": 2.6,
+   "sodium_mg": 1800
+  },
+  "nutrition_source": "https://baldivis.spudshed.com.au/lines/mama-cup-pork-70g",
+  "notes": "Nutrition: AU NIP per serve = 1 cup (70g dry, 375g prepared)."
+ },
+ {
+  "id": "mama-rice-vermicelli-clear-soup",
+  "nutrition_per_pack": {
+   "energy_kj": 840,
+   "protein_g": 3.7,
+   "fat_g": 2.7,
+   "sat_fat_g": 1.1,
+   "carbs_g": 40.2,
+   "sugars_g": 1.7,
+   "sodium_mg": 1364
+  },
+  "nutrition_source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-rice-vermicelli-noodles-clear-soup",
+  "notes": "Nutrition: EU label per 100g (dry) x 55g; sodium from salt 6.2g/100g x400."
+ },
+ {
+  "id": "nongshim-shin-tom-yum",
+  "nutrition_per_pack": {
+   "protein_g": 10.8,
+   "sugars_g": 3.7
+  },
+  "notes": "Nutrition: EU (German shop) label per 100g x 123g; sodium on that page (3600mg/100g) fails sanity check so not used."
+ },
+ {
+  "id": "baixiang-old-hen-soup",
+  "nutrition_per_pack": {
+   "energy_kj": 2209,
+   "protein_g": 9.8,
+   "fat_g": 27.3,
+   "carbs_g": 60.6,
+   "sodium_mg": 2554
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/6935270641988",
+  "notes": "Nutrition: Open Food Facts (barcode 6935270641988, matches Umall label) per serving 111g = whole pack; 528 kcal x4.184; sat fat and sugars not listed."
+ },
+ {
+  "id": "ibumie-penang-har-mee",
+  "nutrition_per_pack": {
+   "energy_kj": 1771,
+   "protein_g": 7.7,
+   "fat_g": 20.1,
+   "sat_fat_g": 8.5,
+   "carbs_g": 52.6,
+   "sugars_g": 6.8,
+   "sodium_mg": 1632
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/9555050305540",
+  "notes": "Nutrition: Open Food Facts per 100g x 0.85 for 85g pack; barcode 9555050305540 matches Umall listing (OFF entry name is mislabelled)."
+ },
+ {
+  "id": "nongshim-neoguri-cup",
+  "nutrition_per_pack": {
+   "energy_kj": 1201,
+   "protein_g": 4.7,
+   "fat_g": 12,
+   "sat_fat_g": 6.1,
+   "carbs_g": 40,
+   "sugars_g": 2.3,
+   "sodium_mg": 1200
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0031146017072",
+  "notes": "Nutrition: Open Food Facts US label per serving 62g = whole cup (barcode 0031146017072 matches kmall listing); 287 kcal x4.184."
+ },
+ {
+  "id": "paldo-gompaghetti-korean-beef",
+  "net_weight_g": 110
+ },
+ {
+  "id": "nissin-cup-noodles-black-pepper-crab",
+  "nutrition_per_pack": {
+   "energy_kj": 1322,
+   "protein_g": 7.7,
+   "fat_g": 11.9,
+   "sat_fat_g": 4.7,
+   "carbs_g": 44.6,
+   "sugars_g": 3.8,
+   "sodium_mg": 1703
+  },
+  "nutrition_source": "https://nissinfoods.com.hk/eng/products/cup-noodles/black-pepper-crab-flavour",
+  "notes": "Nutrition: Nissin Hong Kong label per serving = whole cup (HK site lists 75g net); 316 kcal x4.184."
+ },
+ {
+  "id": "nissin-thai-style-crab-curry-cup-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": 1377,
+   "protein_g": 6.8,
+   "fat_g": 13.4,
+   "sat_fat_g": 5.6,
+   "carbs_g": 45.3,
+   "sugars_g": 3.0,
+   "sodium_mg": 1436
+  },
+  "nutrition_source": "https://nissinfoods.com.hk/eng/products/cup-noodles/thai-crab-curry-flavour",
+  "notes": "Nutrition: Nissin Hong Kong label per serving = whole cup; HK site lists 75g net vs 79g AU listing; 329 kcal x4.184."
+ },
+ {
+  "id": "nissin-irvins-mala-salted-egg-565g",
+  "nutrition_per_pack": {
+   "energy_kj": 2310,
+   "protein_g": 10.6,
+   "fat_g": 30.8,
+   "sat_fat_g": 14.4,
+   "carbs_g": 57.3,
+   "sugars_g": 5.5,
+   "sodium_mg": 1430
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8888279640132",
+  "notes": "Nutrition: Open Food Facts per serving 113g = one packet (barcode 8888279640132 matches AU listings); 552 kcal x4.184.",
+  "net_weight_g": 113
+ },
+ {
+  "id": "nissin-cup-noodle-chili-tomato",
+  "nutrition_per_pack": {
+   "energy_kj": 2230,
+   "protein_g": 12.0,
+   "fat_g": 26.6,
+   "carbs_g": 61.3,
+   "sodium_mg": 2200
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902105242428/details",
+  "notes": "Nutrition: Japanese label per 1 serving = whole 109g Big cup (JAN 4902105242421 matches Umall; Umall lists 107g); 533 kcal x4.184; salt 5.5g x400; sat fat and sugars not on JP label."
+ },
+ {
+  "id": "wei-lih-onion",
+  "nutrition_per_pack": {
+   "energy_kj": 1728,
+   "protein_g": 8.0,
+   "fat_g": 20.4,
+   "sat_fat_g": 9.9,
+   "carbs_g": 50.2,
+   "sugars_g": 0.8,
+   "sodium_mg": 1411
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/4710199110201",
+  "notes": "Nutrition: Open Food Facts per 100g x 0.85 for 85g pack (barcode 4710199110201 matches Umall listing)."
+ },
+ {
+  "id": "mama-salted-egg-stir-fry",
+  "nutrition_per_pack": {
+   "energy_kj": 1644,
+   "protein_g": 8.0,
+   "fat_g": 16.0,
+   "sat_fat_g": 7.0,
+   "carbs_g": 53.9,
+   "sugars_g": 5.9,
+   "sodium_mg": 1230
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8850987148651",
+  "notes": "Nutrition: EU label per 100g prepared x 2.05 (label serving 205g = one 85g pack prepared); salt 1.5g/100g x2.05 x400; same values on tuktukmart.co.uk listing, barcode 8850987148651."
+ },
+ {
+  "id": "nongshim-shin-kimchi-big-bowl",
+  "nutrition_per_pack": {
+   "energy_kj": 2029,
+   "protein_g": 9.1,
+   "fat_g": 15.7,
+   "sat_fat_g": 7.7,
+   "carbs_g": 76.2,
+   "sugars_g": 4.6,
+   "sodium_mg": 2330
+  },
+  "nutrition_source": "https://groceries.morrisons.com/products/nong-shim-kimchi-noodles-big-bowl/106047544",
+  "notes": "Nutrition: UK (Morrisons) label per 100g x 1.12 for 112g bowl; salt x400 for sodium."
+ },
+ {
+  "id": "nissin-cup-noodles-laksa",
+  "nutrition_per_pack": {
+   "energy_kj": 1464,
+   "protein_g": 7.3,
+   "fat_g": 13.6,
+   "sat_fat_g": 7.2,
+   "carbs_g": 42.5,
+   "sugars_g": 4.7,
+   "sodium_mg": 2250
+  },
+  "nutrition_source": "https://www.fairprice.com.sg/product/nissin-cup-noodles-laksa-75g-17865",
+  "notes": "Nutrition: Singapore FairPrice listing per 75g cup (Thailand-made version); 350 kcal x4.184."
+ },
+ {
+  "id": "mama-cup-noodles-tom-yum-goong",
+  "nutrition_per_pack": {
+   "energy_kj": 1336,
+   "protein_g": 6.4,
+   "fat_g": 12.8,
+   "sat_fat_g": 6.4,
+   "carbs_g": 44.3,
+   "sugars_g": 4.9,
+   "sodium_mg": 1350
+  },
+  "nutrition_source": "https://kelmscott.spudshed.com.au/lines/mama-cup-shrimp-tom-yum-70g",
+  "notes": "Nutrition: AU label (Spudshed, Mama Cup Shrimp Tom Yum 70g) per serve = 1 cup."
+ },
+ {
+  "id": "nongshim-neoguri-stir-fry-spicy-seafood",
+  "net_weight_g": 137
+ },
+ {
+  "id": "nongshim-shin-noodle-soup-big-bowl",
+  "origin": "South Korea",
+  "flavour": "Spicy"
+ },
+ {
+  "id": "indomie-chicken-curry",
+  "nutrition_per_pack": {
+   "sugars_g": 2
+  },
+  "notes": "Nutrition: North American label (UPC 089686140101) per 80g pack = 1 serving; sugars 2 g."
+ },
+ {
+  "id": "nongshim-zha-wang",
+  "nutrition_per_pack": {
+   "protein_g": 9,
+   "carbs_g": 90,
+   "sugars_g": 8
+  },
+  "notes": "Nutrition: US label data (Eat This Much, Nongshim Noodles with Roasted Chajang Sauce) per 1 bag 134g; 610 kcal matches existing."
+ },
+ {
+  "id": "nissin-demae-chicken",
+  "net_weight_g": 90
+ },
+ {
+  "id": "nissin-yakisoba-fried-flavour-ramen",
+  "net_weight_g": 100
+ },
+ {
+  "id": "mama-pork-tom-yum-noodle-box",
+  "nutrition_per_pack": {
+   "energy_kj": 1030,
+   "protein_g": 4.7,
+   "fat_g": 9.6,
+   "sat_fat_g": 4.7,
+   "carbs_g": 34.8,
+   "sugars_g": 4.7,
+   "sodium_mg": 2016
+  },
+  "nutrition_source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-noodles-tom-yum-pork",
+  "notes": "Nutrition: EU/UK label per 100g x 60g; salt 5.04g x400."
+ },
+ {
+  "id": "mama-vegetable",
+  "nutrition_per_pack": {
+   "energy_kj": 1130,
+   "protein_g": 5,
+   "fat_g": 11,
+   "sat_fat_g": 6,
+   "carbs_g": 37,
+   "sugars_g": 2,
+   "sodium_mg": 1390
+  },
+  "nutrition_source": "https://www.eatthismuch.com/calories/instant-noodles-vegetable-2223183",
+  "notes": "Nutrition: US-style label per 1 pack (60g); 270 kcal x4.184."
+ },
+ {
+  "id": "nongshim-shin-ramyun-black-big-bowl",
+  "nutrition_per_pack": {
+   "energy_kj": 1799,
+   "protein_g": 10,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 65,
+   "sugars_g": 2,
+   "sodium_mg": 1480
+  },
+  "nutrition_source": "https://www.kroger.com/p/nongshim-shin-black-premiuim-noodle-soup-cup/0003114601440",
+  "notes": "Nutrition: US label per 1 bowl (101g); 430 kcal x4.184."
+ },
+ {
+  "id": "nissin-raoh-miso-3-serve-pack",
+  "nutrition_per_pack": {
+   "energy_kj": 1272,
+   "protein_g": 7.9,
+   "fat_g": 4.1,
+   "carbs_g": 58.8,
+   "sodium_mg": 2080
+  },
+  "nutrition_source": "https://www.seims.co.jp/shop/g/g4902105119051",
+  "notes": "Nutrition: Japan label per 1 serve (92 g as labelled; AU shop lists 303g/3 = 101g); 304 kcal x4.184; salt 5.2g x400."
+ },
+ {
+  "id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack",
+  "nutrition_per_pack": {
+   "protein_g": 11,
+   "fat_g": 18.2,
+   "sat_fat_g": 9,
+   "carbs_g": 88,
+   "sugars_g": 8.5
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/8801043068765",
+  "notes": "Nutrition: Open Food Facts per-serving column (564 kcal, one pack); same barcode as kmall listing."
+ },
+ {
+  "id": "nongshim-ramyun-4-pack",
+  "nutrition_per_pack": {
+   "energy_kj": 2134,
+   "protein_g": 11,
+   "fat_g": 14,
+   "sat_fat_g": 6,
+   "carbs_g": 87,
+   "sugars_g": 5,
+   "sodium_mg": 1850
+  },
+  "nutrition_source": "https://world.openfoodfacts.org/product/0031146045945",
+  "notes": "Nutrition: US label per pack (124 g, 1 serving = whole pack) via Open Food Facts, same barcode; 510 kcal x4.184."
+ },
+ {
+  "id": "marutai-kumamoto-black-garlic-tonkotsu",
+  "nutrition_per_pack": {
+   "energy_kj": 2828,
+   "protein_g": 26.4,
+   "fat_g": 13.0,
+   "carbs_g": 113.2
+  },
+  "nutrition_source": "https://greenbeans.com/products/14902702001220/details",
+  "notes": "Nutrition: Japan label per 1 serve (93 g) x2 for the 186 g 2-serve pack; 338 kcal x2 x4.184. Sodium omitted: salt 5.9 g per serve = 2360 mg per serve, 4720 mg per pack (above 4000 sanity cap)."
+ },
+ {
+  "id": "samyang-buldak-taco",
+  "nutrition_per_pack": {
+   "protein_g": 12,
+   "carbs_g": 87,
+   "sugars_g": 8
+  },
+  "notes": "Nutrition: US label per bag (1 serving = whole 135 g bag)."
+ },
+ {
+  "id": "nissin-instant-noodles-garlic-chicken",
+  "origin": "Indonesia"
+ },
+ {
+  "id": "ottogi-bowl-jin-ramen-mild",
+  "nutrition_per_pack": {
+   "energy_kj": 1966,
+   "protein_g": 10,
+   "fat_g": 17,
+   "sat_fat_g": 9,
+   "carbs_g": 70,
+   "sugars_g": 7
+  },
+  "nutrition_source": "https://voila.ca/products/ottogi-jin-mild-ramen-bowl-110-g/786017EA",
+  "notes": "Nutrition: Canadian label per 1 bowl (110 g); 470 kcal x4.184; sodium on page (2 mg) is a data error so omitted.",
+  "flavour": "Mild"
+ },
+ {
+  "id": "fantastic-oriental-cup",
+  "nutrition_per_pack": {
+   "energy_kj": 1480,
+   "protein_g": 6.8,
+   "fat_g": 14.1,
+   "sat_fat_g": 6.5
+  },
+  "notes": "Nutrition: AU label per serve (one 70 g cup; per-100 g column is as prepared)."
+ },
+ {
+  "id": "mama-cup-noodles-creamy-tom-yum-shrimp",
+  "nutrition_per_pack": {
+   "energy_kj": 1464,
+   "protein_g": 6,
+   "fat_g": 14,
+   "sat_fat_g": 7,
+   "carbs_g": 49,
+   "sugars_g": 4,
+   "sodium_mg": 1900
+  },
+  "nutrition_source": "https://www.target.com/p/family-foods-mama-cups-creamy-shrimp-noodles-2-47oz/-/A-82803439",
+  "notes": "Nutrition: US label per cup (70 g), 1 serving = whole cup; 350 kcal x4.184."
+ },
+ {
+  "id": "nissin-salted-egg-instant-dry-noodles",
+  "nutrition_per_pack": {
+   "energy_kj": 2159,
+   "protein_g": 11.3,
+   "fat_g": 24.0,
+   "sat_fat_g": 8.9,
+   "carbs_g": 63.8,
+   "sugars_g": 8.3,
+   "sodium_mg": 1969
+  },
+  "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/other-noodle-products/nissin-irvins-3pack-salted-egg-flavour-stir-instant-noodles",
+  "notes": "Nutrition: Hong Kong Nissin x Irvins salted egg stir noodle packet label, per 110 g pack (1 serving); AU-sold Singapore pack is 113 g; 516 kcal x4.184."
+ },
+ {
+  "id": "nissin-instant-noodles-spicy-sesame",
+  "origin": "Indonesia"
+ },
+ {
+  "id": "master-kong-mushroom-chicken",
+  "nutrition_per_pack": {
+   "energy_kj": 1947,
+   "protein_g": 9.1,
+   "fat_g": 18,
+   "sat_fat_g": 9.1,
+   "carbs_g": 65,
+   "sugars_g": 2.8,
+   "sodium_mg": 1960
+  },
+  "nutrition_source": "https://tuktukmart.co.uk/products/master-kong-instant-noodles-mushroom-stewed-chicken-flavour-%E5%BA%B7%E5%B8%AB%E5%82%85%E9%A6%99%E8%8F%87%E7%82%96%E9%9B%9E%E5%91%B3-100g-5pcs-500g",
+  "notes": "Nutrition: UK import label per 100 g x 100 g pack; salt 4.9 g x400."
+ },
+ {
+  "id": "nongshim-sari-gomtang",
+  "nutrition_per_pack": {
+   "energy_kj": 1987
+  },
+  "nutrition_source": "https://www.weee.com/en/product/Nongshim-Sarigomtang-Noodle-Soup-110g-x-5p/2106985",
+  "notes": "Nutrition: Only energy listed: 475 kcal per 110 g pack x4.184."
+ },
+ {
+  "id": "nissin-demae-roast-beef",
+  "nutrition_per_pack": {
+   "energy_kj": 1879,
+   "protein_g": 9.4,
+   "fat_g": 22.3,
+   "sat_fat_g": 14.5,
+   "carbs_g": 52.7,
+   "sugars_g": 2.9,
+   "sodium_mg": 1429
+  },
+  "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/pack-roast-beef-flavour",
+  "notes": "Nutrition: Nissin Hong Kong label per 95 g pack (1 serving); 449 kcal x4.184.",
+  "net_weight_g": 95
+ },
+ {
+  "id": "ottogi-bowl-jin-ramen-spicy",
+  "origin": "South Korea",
+  "flavour": "Spicy"
+ }
+]

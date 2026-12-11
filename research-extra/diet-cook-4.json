@@ -1,0 +1,558 @@
+{
+  "samyang-cheese-ramen": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "source": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g"
+  },
+  "samyang-buldak-hot-chicken-stew-type-soup-big-bowl": {
+    "msg": true,
+    "gluten_free": false,
+    "method": "pour",
+    "steps": "Open the lid fully, pour boiling water to the inner line and stir, then add the sauce and flakes and stir again (US pack directions).",
+    "source": "https://samyangamerica.com/buldak/stew-type-big-bowl"
+  },
+  "nissin-chicken-ramen": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 400,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Put the noodle block in a bowl, pour over about 400 ml of boiling water, cover and wait 3 minutes (or simmer 1 minute in a pot).",
+    "source": "https://www.nissin.com/jp/product/items/13426/"
+  },
+  "nissin-cup-noodle-tantan": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid halfway, pour boiling water to the inner line, close and wait 3 minutes, then stir well.",
+    "source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-tantan-87g"
+  },
+  "nissin-seabura-shoyu-ramen-by-kairikiya": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "source": "https://greenbeans.com/products/14902105118563/details"
+  },
+  "mama-noodles-bowl-pho-bo-beef": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Peel the lid part way, add the seasoning and garnish, pour boiling water to the inside line, cover 4 minutes and stir.",
+    "source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011"
+  },
+  "mama-cup-noodles-pork": {
+    "vegan": true,
+    "vegetarian": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Open the lid, add the seasoning, fill with boiling water to the line, close for 3 minutes and stir.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-cup-noodles-pork"
+  },
+  "mama-rice-vermicelli-clear-soup": {
+    "vegan": true,
+    "vegetarian": true,
+    "msg": true,
+    "water_ml": 350,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Put the vermicelli and seasoning in a bowl, add 350 ml boiling water, cover and stand 3 minutes, stirring now and then.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-rice-vermicelli-noodles-clear-soup"
+  },
+  "ottogi-jin-ramen-mild-120g": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 500,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Bring 500 ml water with the vegetable flakes to the boil, add the noodles and soup powder and boil 4 more minutes.",
+    "source": "https://www.ocado.com/products/ottogi-korean-jin-ramen-mild-instant-noodles/675668011"
+  },
+  "paldo-premium-gomtang": {
+    "vegan": false,
+    "vegetarian": false,
+    "water_ml": 550,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Add the noodles and sachet contents to 550 ml of boiling water and cook for 3 minutes.",
+    "source": "https://www.theramenrater.com/2017/09/24/2561-paldo-premium-gomtang/"
+  },
+  "paldo-volcano-carbonara-chicken-noodles": {
+    "vegan": false,
+    "vegetarian": true,
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 600,
+    "cook_min": 5,
+    "method": "boil",
+    "steps": "Boil the noodles in 600 ml water for 5 minutes, drain leaving about 50 ml, then stir in the sauce and creamy powder.",
+    "source": "https://www.ocado.com/products/paldo-volcano-carbonara-chicken-flavoured-instant-noodle-multipack/672217011"
+  },
+  "nongshim-shin-chicken-big-bowl": {
+    "gluten_free": false,
+    "source": "https://nz.milkrun.com/product/6010784/nongshim-shin-ramyun-spicy-chicken-bowl-114g"
+  },
+  "nongshim-kimchi-bowl-noodle-soup-big": {
+    "vegan": true,
+    "vegetarian": true,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid halfway, add the soup powder, pour boiling water to the inside line, close for 4 minutes and stir (UK 112g version; it can also be microwaved 5.5 min).",
+    "source": "https://groceries.morrisons.com/products/nong-shim-kimchi-noodles-big-bowl/106047544"
+  },
+  "ottogi-chamkkae-ramen-bowl": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Add the soup powder and egg block, pour boiling water to the inside line, cover 4 minutes, then stir in the sesame oil.",
+    "source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Sesame-Ramen-Bowl-110g-x-12/p/687109"
+  },
+  "paldo-dosirak-beef-cup": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Open the lid halfway, add all sachets, pour boiling water to the inside line, close for 3 minutes and stir.",
+    "source": "https://voila.ca/products/paldo-instant-noodle-bowl-beef-86-g/216963EA"
+  },
+  "paldo-jjamppong-wangttukkeong": {
+    "vegan": false,
+    "vegetarian": false,
+    "water_ml": 400,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid halfway, take out the sachets, add the soup, pour about 400 ml boiling water to the line, cover 4 minutes, stir and add the oil.",
+    "source": "https://theramenrater.com/2014/11/13/1523-paldo-jjamppong"
+  },
+  "paldo-gompaghetti-korean-beef": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 600,
+    "cook_min": 4.5,
+    "method": "boil",
+    "steps": "Boil the noodles and flakes in 600 ml water for 4.5 minutes, drain, keep about 50 ml water and stir through the soup base.",
+    "source": "https://giantfoodstores.com/groceries/product/paldo-gompaghetti-korean-beef-flavored-noodles-4-ct-15-52-oz-bag/409745"
+  },
+  "nissin-thai-style-crab-curry-cup-noodles": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid to the dotted line, fill with boiling water to the inside line, steep 3 minutes, then stir.",
+    "source": "https://nissinfoods.com.hk/eng/products/cup-noodles/thai-crab-curry-flavour"
+  },
+  "nissin-donbei-tempura-udon": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 5,
+    "method": "pour",
+    "steps": "Fill the cup to the inside line with boiling water, close the lid and steep for 5 minutes.",
+    "source": "https://www.nissinfoods.com.hk/eng/products/nissin-donbei/Tempura-Cup-Udon"
+  },
+  "nissin-irvins-mala-salted-egg-565g": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Boil the noodles for 2 to 3 minutes, drain, then toss with the seasoning powder and oil and top with the egg crumbs.",
+    "source": "https://www.theramenrater.com/2025/05/12/5192-nissin-x-irvins-salted-egg-mala-flavour-singapore"
+  },
+  "mama-cup-noodles-seafood": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Fill the cup to the inside line with boiling water, close the lid and wait 3 minutes.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-cup-noodles-seafood"
+  },
+  "nongshim-shrimp-tang-big-bowl": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 500,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Pour about 500 ml boiling water to the inside line, close the lid and steep for 4 minutes.",
+    "source": "https://www.nikankitchen.com/en/products/558/nongshim-shrimp-ramen-big-bowl-115g"
+  },
+  "mama-ok-dried-instant-noodles-carbonara-bacon": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 400,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Boil the noodles in 400 ml water for 4 minutes, drain leaving about 2 tablespoons of water, then mix in the seasoning.",
+    "source": "https://www.nikankitchen.com/en/Products/5461/mama-ok-carbonara-bacon-85g"
+  },
+  "nongshim-shin-kimchi-big-bowl": {
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid halfway, add the seasoning, pour boiling water to the inside line, close and wait 4 minutes, then stir.",
+    "source": "https://groceries.morrisons.com/products/nong-shim-kimchi-noodles-big-bowl/106047544"
+  },
+  "mama-cup-noodles-tom-yum-goong": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Open the lid, add the seasoning, fill with boiling water to the inner line, cover for 3 minutes, then stir.",
+    "source": "https://www.gurkerl.at/en-AT/40533-"
+  },
+  "mama-ok-instant-noodles-mala-beef": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 400,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Simmer the noodles and dried vegetables in 400 ml of boiling water for 4 minutes, drain, then toss with the seasoning oil.",
+    "source": "https://tuktukmart.co.uk/products/mama-oriental-kitchen-mala-beef-flavour-instant-noodle-85g"
+  },
+  "mama-thai-hot-spicy": {
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Put the noodles in a bowl, cover with boiling water, add the flavour sachet, cover for 3 minutes, then stir.",
+    "source": "https://www.arcasiangrocer.com.au/products/mama-thai-hot-spicy-instant-noodle-65g"
+  },
+  "samyang-ramen-mild": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 500,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Add the noodles, soup base and vegetable flakes to 500 ml of boiling water and cook for 4 minutes.",
+    "source": "https://baldivis.spudshed.com.au/lines/samyang-ramen-5x120g"
+  },
+  "nongshim-shin-noodle-soup-big-bowl": {
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Peel the lid halfway, add the soup base, pour boiling water to the inside line, close for 4 minutes and stir (or microwave with room-temperature water for 5.5 minutes at 1000W).",
+    "source": "https://groceries.morrisons.com/products/nongshim-big-bowl-spicy-shin-noodle-soup/105213096"
+  },
+  "nissin-assari-oishii-cup-noodle": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid halfway, fill with boiling water to the inner line, cover for 3 minutes, then stir.",
+    "source": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-57g"
+  },
+  "nissin-cup-noodle-karamen": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 300,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid halfway, add about 300 ml boiling water to the inner line, cover for 3 minutes, then stir.",
+    "source": "https://www.nissin.com/jp/product/items/12328/"
+  },
+  "nissin-demae-chicken": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Boil the noodles in 450 ml water for 3 minutes, dissolve the soup base in the bowl with the hot water, add noodles and finish with the sesame oil.",
+    "source": "https://nissinfoods.com.hk/eng/products/demae-iccho/5pack-chicken-flavour"
+  },
+  "nissin-hakodate-shio-ramen": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Boil the noodles in 450 ml water for 4 minutes, loosening them, then turn off the heat and stir in the soup powder and seasoning.",
+    "source": "https://int.japanesetaste.com/products/nissin-ramen-yasan-hakodate-shio-ramen-instant-noodles-5-servings"
+  },
+  "nissin-yakisoba-fried-flavour-ramen": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "source": "https://greenbeans.com/products/14902105051235/details"
+  },
+  "mama-pork-tom-yum-noodle-box": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 350,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Put the noodles and all sachets into 350 ml boiling water and cook for about 3 minutes, stirring now and then.",
+    "source": "https://tuktukmart.co.uk/products/mama-instant-noodles-tom-yum-pork-flavour-60g"
+  },
+  "mama-coriander-instant-rice-noodles-cup": {
+    "msg": true,
+    "gluten_free": true,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Peel the lid halfway, add the seasoning, fill with boiling water to the line, cover for 4 minutes and stir.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-bowl-rice-noodles-coriander-gluten-free"
+  },
+  "mama-instant-bowl-rice-noodles-tom-yum-goong": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid halfway, add the seasoning, fill with boiling water to the line, cover for 4 minutes and stir.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-bowl-rice-noodles-tom-yum-goong-spicy-shrimp-soup?sai=45874"
+  },
+  "nongshim-shin-ramyun-black-big-bowl": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid halfway, add all soup bases, pour hot water to the inside line, close for 4 minutes and stir (or microwave 3 minutes with the lid off).",
+    "source": "https://www.yami.com/ca/en/p/premium-shin-black-ramyun-ramen-with-beef-broth-instant-noodles-3-56-oz/1021195971"
+  },
+  "nongshim-soon-veggie-cup-noodle-soup": {
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Open the lid halfway, add the seasoning, pour boiling water to the inside line, close for 3 minutes and stir.",
+    "source": "https://sainsburys.co.uk/groceries/product/nongshim-soon-veggie-cup-noodle-67g"
+  },
+  "ottogi-cup-noodle-udon-small": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Add the soup, pour boiling water into the cup and wait 3 minutes before stirring.",
+    "source": "https://www.ssg.com/item/itemView.ssg?itemId=0000008783909"
+  },
+  "paldo-hwa-ramyun-hot-spicy": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 550,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Bring 550 ml water to the boil, add the noodles and all the soup, and cook 4 to 5 minutes.",
+    "source": "https://tuktukmart.co.uk/products/paldo-hwa-ramyun-hot-spicy-oriental-style-noodle-with-soup-base-120g"
+  },
+  "nissin-big-cup-classic-cup-noodles": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 400,
+    "method": "pour",
+    "steps": "Open the lid, fill with about 400 ml of boiling water, close and wait before stirring.",
+    "source": "https://www.nissin.com/jp/product/items/13229/"
+  },
+  "nissin-cup-noodle-miso": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid halfway, pour boiling water to the inner line, cover for 3 minutes then stir.",
+    "source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-miso-82g"
+  },
+  "nissin-raoh-miso-3-serve-pack": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Boil the noodles in 450 ml of water for about 4 minutes, mix the soup powder with the hot water in a bowl, then add the noodles.",
+    "source": "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g"
+  },
+  "nongshim-shin-ramyun-cheese-stir-fried-4-pack": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 500,
+    "cook_min": 2,
+    "method": "boil",
+    "steps": "Boil the noodles in 500 ml of water for 2 minutes, drain leaving about 4 tablespoons of water, then stir in the sauce and cheese powder.",
+    "source": "https://www.spinneys.com/en-ae/catalogue/nongshim-shin-ramyun-stir-fry-with-cheese-136g_69513"
+  },
+  "samyang-buldak-carbonara-cup": {
+    "vegan": false,
+    "vegetarian": false,
+    "halal": true,
+    "gluten_free": false,
+    "source": "https://world.openfoodfacts.org/product/8801073211667"
+  },
+  "mama-cup-noodles-beef": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "method": "pour",
+    "steps": "Add the seasoning, fill the cup with boiling water, cover and wait a couple of minutes.",
+    "source": "https://tuktukmart.co.uk/products/mama-oriental-style-instant-noodles-beef-flavour-70g"
+  },
+  "mama-ramen-duck": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 400,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Simmer the noodles in 400 ml of boiling water for 3 to 4 minutes, take off the heat, stir in the seasoning powder and pour over the seasoning oil in a bowl.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/ramen-instant-noodles-duck"
+  },
+  "nissin-instant-noodles-garlic-chicken": {
+    "halal": true,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Simmer the noodles in 450 ml of boiling water for 3 minutes, take off the heat and stir in the seasoning powder and oil.",
+    "source": "https://www.fairprice.com.sg/product/nissin-instant-noodles-garlic-chicken-5s-x-86g-10616482"
+  },
+  "paldo-mr-kimchi-handmade-kimchi-ramen": {
+    "water_ml": 500,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Put the noodles and all sachets into 500 ml of water and boil for 3 minutes, then stir.",
+    "source": "https://theramenrater.com/2019/12/23/3368-paldo-mr-kimchi-kimchi-ramen-south-korea"
+  },
+  "paldo-cheese-ramyun": {
+    "vegan": false,
+    "vegetarian": false,
+    "water_ml": 550,
+    "cook_min": 4,
+    "method": "boil",
+    "steps": "Cook the noodles, soup base and flakes in 550 ml of boiling water for 3 to 4 minutes, then stir in the cheese powder.",
+    "source": "https://www.theramenrater.com/2021/10/25/3985-paldo-cheese-ramyun-south-korea/"
+  },
+  "paldo-hwa-ramyun-king-cup": {
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid halfway, add the soup base, fill with boiling water to the inner line, close and wait 4 minutes, then stir.",
+    "source": "https://voila.ca/products/338432EA/details"
+  },
+  "ottogi-bowl-jin-ramen-mild": {
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Open the lid to the dotted line, add the soup powder and vegetables, fill with hot water to the inner line, close and wait 4 minutes.",
+    "source": "https://voila.ca/products/ottogi-jin-mild-ramen-bowl-110-g/786017EA"
+  },
+  "mama-cup-noodles-creamy-tom-yum-shrimp": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid halfway, add the seasoning, fill with boiling water to the inside line, cover for 3 minutes and stir.",
+    "source": "https://tuktukmart.co.uk/products/mama-oriental-style-instant-cup-noodles-shrimp-creamy-tom-yum-flavour-70g"
+  },
+  "nissin-salted-egg-instant-dry-noodles": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Boil the noodles in 450 ml of water for 2-3 minutes, drain, then toss with the seasoning powder and sauce and sprinkle on the topping.",
+    "source": "https://www.nissinfoods.com.hk/eng/products/other-noodle-products/nissin-irvins-3pack-salted-egg-flavour-stir-instant-noodles"
+  },
+  "nissin-instant-noodles-spicy-sesame": {
+    "vegan": false,
+    "vegetarian": false,
+    "halal": true,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Simmer the noodles in 450 ml of boiling water for 3 minutes, take off the heat, then stir in the seasoning powder and sesame oil.",
+    "source": "https://www.fairprice.com.sg/product/nissin-instant-noodles-spicy-sesame-5s-x-86g-476350"
+  },
+  "nissin-demae-roast-beef": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 450,
+    "cook_min": 3,
+    "method": "boil",
+    "steps": "Put the noodles, soup base and seasoning sauce into 450 ml of boiling water, cook for 3 minutes, stir and serve.",
+    "source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/pack-roast-beef-flavour"
+  },
+  "mama-noodle-duck-palo": {
+    "msg": true,
+    "gluten_free": false,
+    "water_ml": 350,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Put the noodles and all sachet contents in a bowl or pan, pour over 350 ml of boiling water, cover and leave 3 minutes, stirring now and then.",
+    "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-noodles-duck"
+  },
+  "mama-rice-noodles-chicken": {
+    "vegan": false,
+    "vegetarian": false,
+    "msg": true,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Partly open the lid, add the seasoning and garnish, fill with boiling water to the inside line, cover for 4 minutes and stir well.",
+    "source": "https://www.ocado.com/products/mama-vietnamese-pho-ga-chicken-rice-noodles/617099011"
+  },
+  "nissin-big-cup-noodles-classic-curry": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "water_ml": 380,
+    "method": "pour",
+    "steps": "Fill the cup with about 380 ml of boiling water to the inside line, cover until the noodles soften, then stir.",
+    "source": "https://www.nissin.com/jp/product/items/13227/"
+  },
+  "nissin-cup-noodle-oufu-cheese-curry": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 3,
+    "method": "pour",
+    "steps": "Peel the lid back halfway, pour boiling water to the inner line, cover for 3 minutes and stir well.",
+    "source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-ofu-cheese-curry-85g"
+  },
+  "ottogi-bowl-jin-ramen-spicy": {
+    "vegan": false,
+    "vegetarian": false,
+    "gluten_free": false,
+    "cook_min": 4,
+    "method": "pour",
+    "steps": "Pour boiling water up to the inside line, put the lid back on and eat after 4 minutes.",
+    "source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Jin-Ramen-Spicy-Bowl-110g-x-12/p/687110"
+  }
+}

@@ -185,5 +185,12 @@ const extraDir = join(root, 'research-extra');
 if (existsSync(extraDir)) for (const f of readdirSync(extraDir).filter((x) => /^photos.*\.json$/.test(x))) {
   for (const [id, url] of Object.entries(JSON.parse(readFileSync(join(extraDir, f), 'utf8')))) if (!photos[id] && typeof url === 'string' && url.startsWith('https://')) photos[id] = url;
 }
+// Hand-checked fixes: replace a wrongly matched photo, or drop it (null) when no right one was found.
+if (existsSync(extraDir)) for (const f of readdirSync(extraDir).filter((x) => /^photo-fix.*\.json$/.test(x)).sort()) {
+  for (const [id, url] of Object.entries(JSON.parse(readFileSync(join(extraDir, f), 'utf8')))) {
+    if (url === null) delete photos[id];
+    else if (typeof url === 'string' && url.startsWith('https://')) photos[id] = url;
+  }
+}
 writeFileSync(join(root, 'src/data/photos.json'), JSON.stringify(photos, null, 1) + '\n');
 console.log(`ranked noodles with a photo: ${Object.keys(photos).length}/${ranked.length}`);

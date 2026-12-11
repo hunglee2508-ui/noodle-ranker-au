@@ -3535,7 +3535,7 @@
     ],
     "price_source": "https://kmall09.com.au/products/%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EA%B3%B0%ED%83%95-nongsim-sarigomtang-110g-5p",
     "nutrition_per_pack": {
-      "energy_kj": null,
+      "energy_kj": 1987,
       "protein_g": null,
       "fat_g": null,
       "sat_fat_g": null,
@@ -3543,14 +3543,14 @@
       "sugars_g": null,
       "sodium_mg": null
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.weee.com/en/product/Nongshim-Sarigomtang-Noodle-Soup-110g-x-5p/2106985",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #5709)",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "Milky beef-bone (gomtang) broth, not spicy. Ramen Rater #5709 = 5 (US-market pack). Label nutrition not found.",
+    "notes": "Milky beef-bone (gomtang) broth, not spicy. Ramen Rater #5709 = 5 (US-market pack). Label nutrition not found. Nutrition: Only energy listed: 475 kcal per 110 g pack x4.184.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "农心",
@@ -4034,11 +4034,11 @@
     "price_source": "https://www.coles.com.au/product/1840619",
     "nutrition_per_pack": {
       "energy_kj": 2176,
-      "protein_g": null,
+      "protein_g": 12,
       "fat_g": 14,
       "sat_fat_g": 6,
-      "carbs_g": null,
-      "sugars_g": null,
+      "carbs_g": 87,
+      "sugars_g": 8,
       "sodium_mg": 1650
     },
     "nutrition_source": "https://www.heb.com/product-detail/samyang-taco-buldak-spicy-chicken-ramen-instant-soup-packs/15683520",
@@ -4048,7 +4048,7 @@
     "vegetarian": false,
     "style": "stir-fry",
     "flavour": "Spicy chilli",
-    "notes": "Buldak with cumin and chilli taco-style seasoning, milder than the original. Coles 5-pack. Nutrition from US label (520 kcal per 135g bag); protein, carbs, sugars not captured. Ramen Rater #5527 = 4.5 (#5463 = 5).",
+    "notes": "Buldak with cumin and chilli taco-style seasoning, milder than the original. Coles 5-pack. Nutrition from US label (520 kcal per 135g bag); protein, carbs, sugars not captured. Ramen Rater #5527 = 4.5 (#5463 = 5). Nutrition: US label per bag (1 serving = whole 135 g bag).",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "三养",
@@ -4166,22 +4166,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/master-kang-mushroom-chicken-noodle-soup-100g-x-5-bags-per-pack",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1947,
+      "protein_g": 9.1,
+      "fat_g": 18,
+      "sat_fat_g": 9.1,
+      "carbs_g": 65,
+      "sugars_g": 2.8,
+      "sodium_mg": 1960
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://tuktukmart.co.uk/products/master-kong-instant-noodles-mushroom-stewed-chicken-flavour-%E5%BA%B7%E5%B8%AB%E5%82%85%E9%A6%99%E8%8F%87%E7%82%96%E9%9B%9E%E5%91%B3-100g-5pcs-500g",
     "taste_rating": 3.75,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2157)",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Classic 香菇炖鸡 flavour, mild chicken and shiitake broth. Ramen Rater #2157 (Artificial Mushroom Chicken Flavor) = 3.75. Nutrition not found.",
+    "notes": "Classic 香菇炖鸡 flavour, mild chicken and shiitake broth. Ramen Rater #2157 (Artificial Mushroom Chicken Flavor) = 3.75. Nutrition not found. Nutrition: UK import label per 100 g x 100 g pack; salt 4.9 g x400.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "康师傅",
@@ -4364,22 +4364,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/white-elephant-brand-old-hen-soup-flavoured-noodles-111g-pack-of-5-bags",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 2209,
+      "protein_g": 9.8,
+      "fat_g": 27.3,
       "sat_fat_g": null,
-      "carbs_g": null,
+      "carbs_g": 60.6,
       "sugars_g": null,
-      "sodium_mg": null
+      "sodium_mg": 2554
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/6935270641988",
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Chicken",
-    "notes": "Rich hen-broth flavour noodle soup. No Ramen Rater review of this product.",
+    "notes": "Rich hen-broth flavour noodle soup. No Ramen Rater review of this product. Nutrition: Open Food Facts (barcode 6935270641988, matches Umall label) per serving 111g = whole pack; 528 kcal x4.184; sat fat and sugars not listed.",
     "confidence": "low",
     "brand_i18n": {
       "zh": "白象",
@@ -4628,22 +4628,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/wei-lih-instant-noodles-with-onion-flavour-85g-x-5-packs",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1728,
+      "protein_g": 8,
+      "fat_g": 20.4,
+      "sat_fat_g": 9.9,
+      "carbs_g": 50.2,
+      "sugars_g": 0.8,
+      "sodium_mg": 1411
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/4710199110201",
     "taste_rating": 4.25,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #1648)",
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Vegetable",
-    "notes": "Light scallion-onion broth. Ramen Rater #1648 = 4.25. Nutrition not found.",
+    "notes": "Light scallion-onion broth. Ramen Rater #1648 = 4.25. Nutrition not found. Nutrition: Open Food Facts per 100g x 0.85 for 85g pack (barcode 4710199110201 matches Umall listing).",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "维力",
@@ -4877,22 +4877,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/nissin-cup-noodles-chili-tomato-flavor-107g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 2230,
+      "protein_g": 12,
+      "fat_g": 26.6,
       "sat_fat_g": null,
-      "carbs_g": null,
+      "carbs_g": 61.3,
       "sugars_g": null,
-      "sodium_mg": null
+      "sodium_mg": 2200
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://greenbeans.com/products/14902105242428/details",
     "taste_rating": null,
     "rating_source": null,
     "spice": 1,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Sweet & sour chilli",
-    "notes": "Tangy tomato broth with a little chilli. 107g big size; Ramen Rater reviewed the regular cup (#4734 = 3.75), so no rating set.",
+    "notes": "Tangy tomato broth with a little chilli. 107g big size; Ramen Rater reviewed the regular cup (#4734 = 3.75), so no rating set. Nutrition: Japanese label per 1 serving = whole 109g Big cup (JAN 4902105242421 matches Umall; Umall lists 107g); 533 kcal x4.184; salt 5.5g x400; sat fat and sugars not on JP label.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "日清",
@@ -4940,22 +4940,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/nissin-cup-noodles-black-pepper-crab-flavor-74g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1322,
+      "protein_g": 7.7,
+      "fat_g": 11.9,
+      "sat_fat_g": 4.7,
+      "carbs_g": 44.6,
+      "sugars_g": 3.8,
+      "sodium_mg": 1703
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://nissinfoods.com.hk/eng/products/cup-noodles/black-pepper-crab-flavour",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2243)",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Seafood",
-    "notes": "Peppery crab broth, Hong Kong Cup Noodles range. Ramen Rater #2243 (Hong Kong) = 4. Nutrition not found.",
+    "notes": "Peppery crab broth, Hong Kong Cup Noodles range. Ramen Rater #2243 (Hong Kong) = 4. Nutrition not found. Nutrition: Nissin Hong Kong label per serving = whole cup (HK site lists 75g net); 316 kcal x4.184.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "日清",
@@ -5330,22 +5330,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/marutai-hakata-kumamoto-black-sesame-oil-tonkotsu-ramen-2-servings-186g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 2828,
+      "protein_g": 26.4,
+      "fat_g": 13,
       "sat_fat_g": null,
-      "carbs_g": null,
+      "carbs_g": 113.2,
       "sugars_g": null,
       "sodium_mg": null
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://greenbeans.com/products/14902702001220/details",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #2230)",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Pork",
-    "notes": "Straight stick noodles, 2 servings per 186g pack, tonkotsu with black mayu oil (sold as black sesame oil). Ramen Rater #2230 (Kuroma-yu Tonkotsu Kumamoto) = 4. Price is per 2-serve pack.",
+    "notes": "Straight stick noodles, 2 servings per 186g pack, tonkotsu with black mayu oil (sold as black sesame oil). Ramen Rater #2230 (Kuroma-yu Tonkotsu Kumamoto) = 4. Price is per 2-serve pack. Nutrition: Japan label per 1 serve (93 g) x2 for the 186 g 2-serve pack; 338 kcal x2 x4.184. Sodium omitted: salt 5.9 g per serve = 2360 mg per serve, 4720 mg per pack (above 4000 sanity cap).",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "丸太",
@@ -5393,22 +5393,22 @@
     ],
     "price_source": "https://www.coles.com.au/product/9315747",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1464,
+      "protein_g": 7.3,
+      "fat_g": 13.6,
+      "sat_fat_g": 7.2,
+      "carbs_g": 42.5,
+      "sugars_g": 4.7,
+      "sodium_mg": 2250
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.fairprice.com.sg/product/nissin-cup-noodles-laksa-75g-17865",
     "taste_rating": 4.75,
     "rating_source": "https://www.theramenrater.com/2024/05/15/4843-nissin-cup-noodles-laksa-flavour-singapore/",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Curry & laksa",
-    "notes": "Coconut-curry laksa Cup Noodles sold at Coles. No Ramen Rater review of this exact cup. Ramen Rater 4.75/5 (2024, #4843, Singapore-made Cup Noodles Laksa Flavour, EAN 8888279102081). Older #2617 = 5.0",
+    "notes": "Coconut-curry laksa Cup Noodles sold at Coles. No Ramen Rater review of this exact cup. Ramen Rater 4.75/5 (2024, #4843, Singapore-made Cup Noodles Laksa Flavour, EAN 8888279102081). Older #2617 = 5.0 Nutrition: Singapore FairPrice listing per 75g cup (Thailand-made version); 350 kcal x4.184.",
     "confidence": "low",
     "brand_i18n": {
       "zh": "日清",
@@ -5461,7 +5461,7 @@
       "fat_g": 17,
       "sat_fat_g": 8,
       "carbs_g": 50,
-      "sugars_g": null,
+      "sugars_g": 2,
       "sodium_mg": 1280
     },
     "nutrition_source": "https://voila.ca/products/indomie-instant-noodle-chicken-curry-5-pack-400-g/439877EA",
@@ -5471,7 +5471,7 @@
     "vegetarian": false,
     "style": "soup",
     "flavour": "Curry & laksa",
-    "notes": "Soup noodles with curry seasoning and chilli powder. Nutrition from North American label (380 kcal per 80g pack), sugars unknown. Ramen Rater #52 = 4 (old review).",
+    "notes": "Soup noodles with curry seasoning and chilli powder. Nutrition from North American label (380 kcal per 80g pack), sugars unknown. Ramen Rater #52 = 4 (old review). Nutrition: North American label (UPC 089686140101) per 80g pack = 1 serving; sugars 2 g.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "营多",
@@ -5648,22 +5648,22 @@
     ],
     "price_source": "https://asianpantry.com.au/products/mama-vegetable-flavour-instant-noodle-60g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1130,
+      "protein_g": 5,
+      "fat_g": 11,
+      "sat_fat_g": 6,
+      "carbs_g": 37,
+      "sugars_g": 2,
+      "sodium_mg": 1390
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.eatthismuch.com/calories/instant-noodles-vegetable-2223183",
     "taste_rating": 3.25,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #464)",
     "spice": 0,
     "vegetarian": null,
     "style": "soup",
     "flavour": "Vegetable",
-    "notes": "Light vegetable broth. Ramen Rater #464 = 3.25. Nutrition not found.",
+    "notes": "Light vegetable broth. Ramen Rater #464 = 3.25. Nutrition not found. Nutrition: US-style label per 1 pack (60g); 270 kcal x4.184.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "妈妈",
@@ -5711,22 +5711,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/mama-oriental-kitchen-stir-fried-salted-egg-yolk-instant-noodles-85g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1644,
+      "protein_g": 8,
+      "fat_g": 16,
+      "sat_fat_g": 7,
+      "carbs_g": 53.9,
+      "sugars_g": 5.9,
+      "sodium_mg": 1230
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/8850987148651",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #3144)",
     "spice": 1,
     "vegetarian": false,
     "style": "stir-fry",
     "flavour": "Cheese & creamy",
-    "notes": "Rich salted egg yolk sauce on stir-fried noodles. Ramen Rater #3144 = 5. Nutrition not found.",
+    "notes": "Rich salted egg yolk sauce on stir-fried noodles. Ramen Rater #3144 = 5. Nutrition not found. Nutrition: EU label per 100g prepared x 2.05 (label serving 205g = one 85g pack prepared); salt 1.5g/100g x2.05 x400; same values on tuktukmart.co.uk listing, barcode 8850987148651.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "妈妈",
@@ -5903,22 +5903,22 @@
     ],
     "price_source": "https://www.umall.com.au/products/ibumie-penang-har-mee-prawn-flavour-instant-noodles-85g-x-5-malaysian-penang-prawn-mee-soup",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1771,
+      "protein_g": 7.7,
+      "fat_g": 20.1,
+      "sat_fat_g": 8.5,
+      "carbs_g": 52.6,
+      "sugars_g": 6.8,
+      "sodium_mg": 1632
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/9555050305540",
     "taste_rating": 3.25,
     "rating_source": "https://www.theramenrater.com/resources-2/the-list/ (review #405)",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Seafood",
-    "notes": "Penang prawn mee soup, sweet-spicy prawn broth. Ramen Rater #405 (Harmee Prawn) = 3.25. Nutrition not found.",
+    "notes": "Penang prawn mee soup, sweet-spicy prawn broth. Ramen Rater #405 (Harmee Prawn) = 3.25. Nutrition not found. Nutrition: Open Food Facts per 100g x 0.85 for 85g pack; barcode 9555050305540 matches Umall listing (OFF entry name is mislabelled).",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "Ibumie",
@@ -6290,10 +6290,10 @@
     ],
     "price_source": "https://www.coles.com.au/product/6046730",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
+      "energy_kj": 1480,
+      "protein_g": 6.8,
+      "fat_g": 14.1,
+      "sat_fat_g": 6.5,
       "carbs_g": 48.3,
       "sugars_g": 2.7,
       "sodium_mg": 1370
@@ -6305,7 +6305,7 @@
     "vegetarian": null,
     "style": "soup",
     "flavour": "Savoury & soy",
-    "notes": "Soy-onion \"oriental\" broth. Only carbs, sugars and sodium captured. Contains 621. Ramen Rater #2034 = 3.25.",
+    "notes": "Soy-onion \"oriental\" broth. Only carbs, sugars and sodium captured. Contains 621. Ramen Rater #2034 = 3.25. Nutrition: AU label per serve (one 70 g cup; per-100 g column is as prepared).",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "Fantastic",
@@ -7263,11 +7263,11 @@
     "price_source": "https://www.umall.com.au/products/nongshim-zha-wang-jjajangmyeon-134g-x-4-packs",
     "nutrition_per_pack": {
       "energy_kj": 2552,
-      "protein_g": null,
+      "protein_g": 9,
       "fat_g": 23,
       "sat_fat_g": 10,
-      "carbs_g": null,
-      "sugars_g": null,
+      "carbs_g": 90,
+      "sugars_g": 8,
       "sodium_mg": 1240
     },
     "nutrition_source": "https://myfooddiary.com/foods/7299657/nongshim-zha-wang-noodles-roasted-chajang-sauce",
@@ -7277,7 +7277,7 @@
     "vegetarian": null,
     "style": "stir-fry",
     "flavour": "Black bean",
-    "notes": "Premium thick-noodle jjajang (black bean) with oyster-flavoured sauce. Partial US-label nutrition (610 kcal). Ramen Rater called it the best jjajang he had tried.",
+    "notes": "Premium thick-noodle jjajang (black bean) with oyster-flavoured sauce. Partial US-label nutrition (610 kcal). Ramen Rater called it the best jjajang he had tried. Nutrition: US label data (Eat This Much, Nongshim Noodles with Roasted Chajang Sauce) per 1 bag 134g; 610 kcal matches existing.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "农心",
@@ -7538,11 +7538,11 @@
     "price_source": "https://kmall09.com.au/products/kmall-8801043014090",
     "nutrition_per_pack": {
       "energy_kj": 2102,
-      "protein_g": null,
+      "protein_g": 10.8,
       "fat_g": 16,
       "sat_fat_g": 7.6,
       "carbs_g": 72.6,
-      "sugars_g": null,
+      "sugars_g": 3.7,
       "sodium_mg": null
     },
     "nutrition_source": "https://www.knuspr.de/en-DE/223729-",
@@ -7552,7 +7552,7 @@
     "vegetarian": false,
     "style": "soup",
     "flavour": "Tom yum",
-    "notes": "Shin soup with tom yum paste (lemongrass, lime, chilli; contains fish). Partial nutrition = EU per-100g x 123g. Ramen Rater 3.0/5 (2025, #5315, Shin Ramyun x Jayfai Tom Yum soup pack, Korea). US version #5551 = 4.0; Thai stir-fry #5288 is a different product",
+    "notes": "Shin soup with tom yum paste (lemongrass, lime, chilli; contains fish). Partial nutrition = EU per-100g x 123g. Ramen Rater 3.0/5 (2025, #5315, Shin Ramyun x Jayfai Tom Yum soup pack, Korea). US version #5551 = 4.0; Thai stir-fry #5288 is a different product Nutrition: EU (German shop) label per 100g x 123g; sodium on that page (3600mg/100g) fails sanity check so not used.",
     "confidence": "medium",
     "brand_i18n": {
       "zh": "农心",
@@ -9309,7 +9309,18 @@
     "style": "soup",
     "flavour": "tempura udon",
     "notes": "No rating found for the Hong Kong 83 g cup (Ramen Rater only has Japanese Donbei variants). Nutrition from Nissin HK per 83 g cup; 362 kcal converted to kJ. Contains fish and shrimp.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 5,
+      "method": "pour",
+      "steps": "Fill the cup to the inside line with boiling water, close the lid and steep for 5 minutes.",
+      "source": "https://www.nissinfoods.com.hk/eng/products/nissin-donbei/Tempura-Cup-Udon"
+    }
   },
   {
     "id": "nongshim-chapaguri-big-bowl",
@@ -9380,11 +9391,22 @@
     "taste_rating": null,
     "rating_source": null,
     "spice": 3,
-    "vegetarian": null,
+    "vegetarian": true,
     "style": "soup",
     "flavour": "kimchi",
     "notes": "No rating for this exact bowl. Open Food Facts entry for same barcode (8801043055628), 100 g serving = whole bowl.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": true,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid halfway, add the soup powder, pour boiling water to the inside line, close for 4 minutes and stir (UK 112g version; it can also be microwaved 5.5 min).",
+      "source": "https://groceries.morrisons.com/products/nong-shim-kimchi-noodles-big-bowl/106047544"
+    }
   },
   {
     "id": "nongshim-neoguri-cup",
@@ -9418,22 +9440,22 @@
     ],
     "price_source": "https://kmall09.com.au/products/kmall-0031146017072",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1201,
+      "protein_g": 4.7,
+      "fat_g": 12,
+      "sat_fat_g": 6.1,
+      "carbs_g": 40,
+      "sugars_g": 2.3,
+      "sodium_mg": 1200
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/0031146017072",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2018/01/20/2696-nongshim-neoguri-cup/",
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "spicy seafood",
-    "notes": "Ramen Rater #2696 is the US-made Neoguri cup; this listing's barcode (0031146...) is also US-made. No nutrition panel found.",
+    "notes": "Ramen Rater #2696 is the US-made Neoguri cup; this listing's barcode (0031146...) is also US-made. No nutrition panel found. Nutrition: Open Food Facts US label per serving 62g = whole cup (barcode 0031146017072 matches kmall listing); 287 kcal x4.184.",
     "confidence": "medium"
   },
   {
@@ -9442,7 +9464,7 @@
     "name": "Neoguri Stir-Fry Spicy Seafood",
     "origin": "South Korea",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 137,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -9503,23 +9525,34 @@
     ],
     "price_source": "https://kmall09.com.au/products/nongsim-gimchi-keunsabalmyeon-112g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2029,
+      "protein_g": 9.1,
+      "fat_g": 15.7,
+      "sat_fat_g": 7.7,
+      "carbs_g": 76.2,
+      "sugars_g": 4.6,
+      "sodium_mg": 2330
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://groceries.morrisons.com/products/nong-shim-kimchi-noodles-big-bowl/106047544",
     "taste_rating": 3.75,
     "rating_source": "https://www.theramenrater.com/2023/04/02/4430-nongshim-shin-kimchi-big-bowl/",
     "spice": 3,
     "vegetarian": null,
     "style": "soup",
     "flavour": "kimchi",
-    "notes": "Ramen Rater #4430 South Korean Shin Kimchi Big Bowl. No nutrition panel found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater #4430 South Korean Shin Kimchi Big Bowl. No nutrition panel found. Nutrition: UK (Morrisons) label per 100g x 1.12 for 112g bowl; salt x400 for sodium.",
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid halfway, add the seasoning, pour boiling water to the inside line, close and wait 4 minutes, then stir.",
+      "source": "https://groceries.morrisons.com/products/nong-shim-kimchi-noodles-big-bowl/106047544"
+    }
   },
   {
     "id": "nongshim-shin-ramyun-cheese-stir-fried-4-pack",
@@ -9555,22 +9588,33 @@
     "price_source": "https://kmall09.com.au/products/kmall-8801043068765",
     "nutrition_per_pack": {
       "energy_kj": 2280,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
+      "protein_g": 11,
+      "fat_g": 18.2,
+      "sat_fat_g": 9,
+      "carbs_g": 88,
+      "sugars_g": 8.5,
       "sodium_mg": 1450
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/8801043068765",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2025/09/19/5312-nongshim-shin-ramyun-stir-fry-with-cheese-south-korea",
     "spice": 3,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "dry",
     "flavour": "cheese stir fry",
-    "notes": "Rating from Ramen Rater #5312 Shin Ramyun Stir Fry With Cheese (South Korea). No nutrition panel found.",
-    "confidence": "high"
+    "notes": "Rating from Ramen Rater #5312 Shin Ramyun Stir Fry With Cheese (South Korea). No nutrition panel found. Nutrition: Open Food Facts per-serving column (564 kcal, one pack); same barcode as kmall listing.",
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 2,
+      "method": "boil",
+      "steps": "Boil the noodles in 500 ml of water for 2 minutes, drain leaving about 4 tablespoons of water, then stir in the sauce and cheese powder.",
+      "source": "https://www.spinneys.com/en-ae/catalogue/nongshim-shin-ramyun-stir-fry-with-cheese-136g_69513"
+    }
   },
   {
     "id": "nongshim-shin-ramyun-chicken-4-pack",
@@ -9646,7 +9690,18 @@
     "style": "soup",
     "flavour": "seafood shrimp",
     "notes": "Rating from Ramen Rater #2319 Saeutang Sabalmyeon (South Korea bowl). Nutrition from Nikan Kitchen per-100 g panel scaled x1.15 to the 115 g bowl; salt 4.26 g converted to sodium.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Pour about 500 ml boiling water to the inside line, close the lid and steep for 4 minutes.",
+      "source": "https://www.nikankitchen.com/en/products/558/nongshim-shrimp-ramen-big-bowl-115g"
+    }
   },
   {
     "id": "nongshim-soon-veggie-cup-noodle-soup",
@@ -9688,13 +9743,24 @@
     "style": "soup",
     "flavour": "vegetable",
     "notes": "Rating is Ramen Rater #1824 for the US-made Soon Veggie cup; Korean-made cup sold here. Nutrition from Sainsbury's UK per-100 g panel scaled x0.67 to the 67 g cup; salt 4.09 g converted to sodium; labelled vegan.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": true,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open the lid halfway, add the seasoning, pour boiling water to the inside line, close for 3 minutes and stir.",
+      "source": "https://sainsburys.co.uk/groceries/product/nongshim-soon-veggie-cup-noodle-67g"
+    }
   },
   {
     "id": "nongshim-shin-noodle-soup-big-bowl",
     "brand": "Nongshim",
     "name": "Shin Noodle Soup Big Bowl",
-    "origin": "Unknown",
+    "origin": "South Korea",
     "format": "bowl",
     "net_weight_g": 114,
     "price_aud": null,
@@ -9737,9 +9803,20 @@
     "spice": 3,
     "vegetarian": null,
     "style": "soup",
-    "flavour": null,
+    "flavour": "Spicy",
     "notes": "Rating from Ramen Rater #342 Shin Big Bowl (2011 review, Korean category). Nutrition from Morrisons UK per-100 g panel scaled x1.14 to the 114 g bowl; salt 3.76 g converted to sodium.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Peel the lid halfway, add the soup base, pour boiling water to the inside line, close for 4 minutes and stir (or microwave with room-temperature water for 5.5 minutes at 1000W).",
+      "source": "https://groceries.morrisons.com/products/nongshim-big-bowl-spicy-shin-noodle-soup/105213096"
+    }
   },
   {
     "id": "nongshim-shin-ramyun-black-big-bowl",
@@ -9756,23 +9833,34 @@
     "store_prices": [],
     "price_source": "https://kmall09.com.au/products/%EB%8D%94%EC%9A%B1-%EC%A7%84%ED%95%9C-%EA%B5%AD%EB%AC%BC%EC%9D%98-%EB%A7%9B-br-%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%B8%94%EB%9E%99-%ED%81%B0%EC%82%AC%EB%B0%9C",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1799,
+      "protein_g": 10,
+      "fat_g": 14,
+      "sat_fat_g": 7,
+      "carbs_g": 65,
+      "sugars_g": 2,
+      "sodium_mg": 1480
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.kroger.com/p/nongshim-shin-black-premiuim-noodle-soup-cup/0003114601440",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2018/12/06/3030-shin-black-bowl/",
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "beef bone broth spicy",
-    "notes": "Rating from Ramen Rater #3030 Shin Black bowl (South Korea); bowl size not confirmed. No nutrition found.",
-    "confidence": "medium"
+    "notes": "Rating from Ramen Rater #3030 Shin Black bowl (South Korea); bowl size not confirmed. No nutrition found. Nutrition: US label per 1 bowl (101g); 430 kcal x4.184.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid halfway, add all soup bases, pour hot water to the inside line, close for 4 minutes and stir (or microwave 3 minutes with the lid off).",
+      "source": "https://www.yami.com/ca/en/p/premium-shin-black-ramyun-ramen-with-beef-broth-instant-noodles-3-56-oz/1021195971"
+    }
   },
   {
     "id": "nongshim-tempura-udon-big-bowl",
@@ -9865,7 +9953,18 @@
     "style": "soup",
     "flavour": "original",
     "notes": "Japanese per-cup (57 g) panel: 263 kcal, salt 3.9 g converted. Contains pork, chicken and shrimp. No Ramen Rater score found.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid halfway, fill with boiling water to the inner line, cover for 3 minutes, then stir.",
+      "source": "https://ichibajunction.com.au/products/nisshin-assari-oishii-cup-noodle-57g"
+    }
   },
   {
     "id": "nissin-easy-seafood-cup-noodles",
@@ -9958,7 +10057,18 @@
     "style": "soup",
     "flavour": "tantanmen",
     "notes": "Japanese per-cup (87 g) panel: 432 kcal, salt 4.6 g converted. No Ramen Rater score found for this exact cup.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid halfway, pour boiling water to the inner line, close and wait 3 minutes, then stir well.",
+      "source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-tantan-87g"
+    }
   },
   {
     "id": "nissin-cup-noodle-miso",
@@ -10000,7 +10110,18 @@
     "style": "soup",
     "flavour": "miso",
     "notes": "Japanese per-cup (82 g) panel: 385 kcal, salt 4.9 g converted. No Ramen Rater score found.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid halfway, pour boiling water to the inner line, cover for 3 minutes then stir.",
+      "source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-miso-82g"
+    }
   },
   {
     "id": "nissin-cup-noodle-oufu-cheese-curry",
@@ -10042,7 +10163,18 @@
     "style": "soup",
     "flavour": "cheese curry",
     "notes": "Japanese per-cup (85 g) panel: 420 kcal, salt 4.4 g converted. No Ramen Rater score found.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid back halfway, pour boiling water to the inner line, cover for 3 minutes and stir well.",
+      "source": "https://ichibajunction.com.au/products/nisshin-cup-noodle-ofu-cheese-curry-85g"
+    }
   },
   {
     "id": "nissin-demae-roast-beef",
@@ -10050,7 +10182,7 @@
     "name": "Demae Roast Beef",
     "origin": "Japan",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 95,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -10068,23 +10200,34 @@
     ],
     "price_source": "https://www.arcasiangrocer.com.au/products/nissin-demae-roast-beef-flavour-instant-noodles-5p",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1879,
+      "protein_g": 9.4,
+      "fat_g": 22.3,
+      "sat_fat_g": 14.5,
+      "carbs_g": 52.7,
+      "sugars_g": 2.9,
+      "sodium_mg": 1429
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/pack-roast-beef-flavour",
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/wp-content/uploads/2025/11/11212025The-Ramen-Rater.pdf",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "roast beef",
-    "notes": "Big List entry #3864: Nissin Demae Ramen Roast Artificial Beef, Pack, Hong Kong, 3.5 stars.",
-    "confidence": "medium"
+    "notes": "Big List entry #3864: Nissin Demae Ramen Roast Artificial Beef, Pack, Hong Kong, 3.5 stars. Nutrition: Nissin Hong Kong label per 95 g pack (1 serving); 449 kcal x4.184.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Put the noodles, soup base and seasoning sauce into 450 ml of boiling water, cook for 3 minutes, stir and serve.",
+      "source": "https://www.nissinfoods.com.hk/eng/products/demae-iccho/pack-roast-beef-flavour"
+    }
   },
   {
     "id": "nissin-hakodate-shio-ramen",
@@ -10135,7 +10278,18 @@
     "style": "soup",
     "flavour": "shio",
     "notes": "Nissin Ramen-ya-san Hakodate Shio (5x87g). Japanese panel per 87g serving: 396 kcal, salt 4.4g converted to kJ and sodium. No numeric review found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil the noodles in 450 ml water for 4 minutes, loosening them, then turn off the heat and stir in the soup powder and seasoning.",
+      "source": "https://int.japanesetaste.com/products/nissin-ramen-yasan-hakodate-shio-ramen-instant-noodles-5-servings"
+    }
   },
   {
     "id": "nissin-irvins-mala-salted-egg-565g",
@@ -10143,7 +10297,7 @@
     "name": "Irvins Mala Salted Egg 565g",
     "origin": "Singapore",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 113,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -10170,23 +10324,34 @@
     ],
     "price_source": "https://asianpantry.com.au/products/nissin-irvins-mala-salted-egg-flavour-565g-1",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2310,
+      "protein_g": 10.6,
+      "fat_g": 30.8,
+      "sat_fat_g": 14.4,
+      "carbs_g": 57.3,
+      "sugars_g": 5.5,
+      "sodium_mg": 1430
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/8888279640132",
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/2025/05/12/5192-nissin-x-irvins-salted-egg-mala-flavour-singapore",
     "spice": 3,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "dry",
     "flavour": "mala salted egg",
-    "notes": "Ramen Rater 3.5 for Nissin x Irvins Salted Egg Mala packet. 565g = 5x113g; no panel found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater 3.5 for Nissin x Irvins Salted Egg Mala packet. 565g = 5x113g; no panel found. Nutrition: Open Food Facts per serving 113g = one packet (barcode 8888279640132 matches AU listings); 552 kcal x4.184.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil the noodles for 2 to 3 minutes, drain, then toss with the seasoning powder and oil and top with the egg crumbs.",
+      "source": "https://www.theramenrater.com/2025/05/12/5192-nissin-x-irvins-salted-egg-mala-flavour-singapore"
+    }
   },
   {
     "id": "nissin-salted-egg-instant-dry-noodles",
@@ -10212,23 +10377,34 @@
     ],
     "price_source": "https://www.arcasiangrocer.com.au/products/nissin-salted-egg-instant-dry-noodles-5x-113g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2159,
+      "protein_g": 11.3,
+      "fat_g": 24,
+      "sat_fat_g": 8.9,
+      "carbs_g": 63.8,
+      "sugars_g": 8.3,
+      "sodium_mg": 1969
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.nissinfoods.com.hk/eng/products/other-noodle-products/nissin-irvins-3pack-salted-egg-flavour-stir-instant-noodles",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2025/02/05/5096-irwins-salted-egg/",
     "spice": 1,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "dry",
     "flavour": "salted egg",
-    "notes": "Ramen Rater 5.0 for Nissin x Irvins Salted Egg packet. No panel found for 113g pack.",
-    "confidence": "medium"
+    "notes": "Ramen Rater 5.0 for Nissin x Irvins Salted Egg packet. No panel found for 113g pack. Nutrition: Hong Kong Nissin x Irvins salted egg stir noodle packet label, per 110 g pack (1 serving); AU-sold Singapore pack is 113 g; 516 kcal x4.184.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil the noodles in 450 ml of water for 2-3 minutes, drain, then toss with the seasoning powder and sauce and sprinkle on the topping.",
+      "source": "https://www.nissinfoods.com.hk/eng/products/other-noodle-products/nissin-irvins-3pack-salted-egg-flavour-stir-instant-noodles"
+    }
   },
   {
     "id": "nissin-raoh-miso-3-serve-pack",
@@ -10254,23 +10430,34 @@
     ],
     "price_source": "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
+      "energy_kj": 1272,
+      "protein_g": 7.9,
+      "fat_g": 4.1,
       "sat_fat_g": null,
-      "carbs_g": null,
+      "carbs_g": 58.8,
       "sugars_g": null,
-      "sodium_mg": null
+      "sodium_mg": 2080
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.seims.co.jp/shop/g/g4902105119051",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2021/09/07/3941-nissin-raoh-rich-miso-ramen-japan/",
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "miso",
-    "notes": "Ramen Rater 5.0 for Nissin Raoh Rich Miso (Japan) packet. No nutrition panel found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater 5.0 for Nissin Raoh Rich Miso (Japan) packet. No nutrition panel found. Nutrition: Japan label per 1 serve (92 g as labelled; AU shop lists 303g/3 = 101g); 304 kcal x4.184; salt 5.2g x400.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil the noodles in 450 ml of water for about 4 minutes, mix the soup powder with the hot water in a bowl, then add the noodles.",
+      "source": "https://ichibajunction.com.au/products/nisshin-rao-miso-3-serve-pack-303g"
+    }
   },
   {
     "id": "ottogi-jin-ramen-mild-120g",
@@ -10338,7 +10525,18 @@
     "style": "soup",
     "flavour": "mild",
     "notes": "Ramen Rater 3.5 for Korean-version Jin Ramen Mild packet (2012 review). No panel found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Bring 500 ml water with the vegetable flakes to the boil, add the noodles and soup powder and boil 4 more minutes.",
+      "source": "https://www.ocado.com/products/ottogi-korean-jin-ramen-mild-instant-noodles/675668011"
+    }
   },
   {
     "id": "nissin-thai-style-crab-curry-cup-noodles",
@@ -10364,23 +10562,34 @@
     ],
     "price_source": "https://www.arcasiangrocer.com.au/products/nissin-thai-style-crab-curry-cup-noodles-79g-best-before-16-08-2026",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1377,
+      "protein_g": 6.8,
+      "fat_g": 13.4,
+      "sat_fat_g": 5.6,
+      "carbs_g": 45.3,
+      "sugars_g": 3,
+      "sodium_mg": 1436
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://nissinfoods.com.hk/eng/products/cup-noodles/thai-crab-curry-flavour",
     "taste_rating": 3.75,
     "rating_source": "https://www.theramenrater.com/2023/12/16/4675-nissin-cup-noodles-thai-style-crab-curry-flavour-hong-kong/",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "crab curry",
-    "notes": "Ramen Rater 3.75 for Nissin Hong Kong Thai Style Crab Curry cup; AU stock listed as made in China (HK line). No panel found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater 3.75 for Nissin Hong Kong Thai Style Crab Curry cup; AU stock listed as made in China (HK line). No panel found. Nutrition: Nissin Hong Kong label per serving = whole cup; HK site lists 75g net vs 79g AU listing; 329 kcal x4.184.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid to the dotted line, fill with boiling water to the inside line, steep 3 minutes, then stir.",
+      "source": "https://nissinfoods.com.hk/eng/products/cup-noodles/thai-crab-curry-flavour"
+    }
   },
   {
     "id": "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen",
@@ -10503,11 +10712,22 @@
     "taste_rating": null,
     "rating_source": null,
     "spice": 3,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "dry",
     "flavour": "carbonara",
     "notes": "Rating is for the Carbo Buldak packet, not the 80 g cup. Open Food Facts per-100 g values scaled to 80 g; OFF salt figures inconsistent, so sodium is approximate.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "none",
+      "steps": "",
+      "source": "https://world.openfoodfacts.org/product/8801073211667"
+    }
   },
   {
     "id": "samyang-buldak-cheese-hot-chicken-ramen-cup",
@@ -10601,7 +10821,18 @@
     "style": "soup",
     "flavour": "hot chicken stew",
     "notes": "Rating is for the stew packet, not the bowl. Open Food Facts per 120 g bowl; 460 kcal converted to kJ.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "pour",
+      "steps": "Open the lid fully, pour boiling water to the inner line and stir, then add the sauce and flakes and stir again (US pack directions).",
+      "source": "https://samyangamerica.com/buldak/stew-type-big-bowl"
+    }
   },
   {
     "id": "samyang-buldak-swicy-sweet-spicy-cup",
@@ -10686,7 +10917,18 @@
     "style": "soup",
     "flavour": "cheese",
     "notes": "Rating is Ramen Rater's Korean Samyang Cheese Ramen; contains fish and ham-flavour broth. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "none",
+      "steps": "",
+      "source": "https://www.arcasiangrocer.com.au/products/samyang-cheese-ramen-5-120g"
+    }
   },
   {
     "id": "samyang-ramen-big-bowl",
@@ -10752,7 +10994,18 @@
     "style": "soup",
     "flavour": "beef",
     "notes": "Ramen Rater #1568 MAMA Cup Beef Flavour 3.5 stars. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "pour",
+      "steps": "Add the seasoning, fill the cup with boiling water, cover and wait a couple of minutes.",
+      "source": "https://tuktukmart.co.uk/products/mama-oriental-style-instant-noodles-beef-flavour-70g"
+    }
   },
   {
     "id": "mama-cup-noodles-creamy-tom-yum-shrimp",
@@ -10788,23 +11041,34 @@
     ],
     "price_source": "https://kmall09.com.au/products/kmall-8850987146084",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1464,
+      "protein_g": 6,
+      "fat_g": 14,
+      "sat_fat_g": 7,
+      "carbs_g": 49,
+      "sugars_g": 4,
+      "sodium_mg": 1900
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.target.com/p/family-foods-mama-cups-creamy-shrimp-noodles-2-47oz/-/A-82803439",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2015/06/11/1695-MAMA-cup-shrimp-creamy-tom-yum/",
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "creamy tom yum shrimp",
-    "notes": "Ramen Rater #1695 MAMA Cup Shrimp Creamy Tom Yum 5.0 stars. No nutrition found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater #1695 MAMA Cup Shrimp Creamy Tom Yum 5.0 stars. No nutrition found. Nutrition: US label per cup (70 g), 1 serving = whole cup; 350 kcal x4.184.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid halfway, add the seasoning, fill with boiling water to the inside line, cover for 3 minutes and stir.",
+      "source": "https://tuktukmart.co.uk/products/mama-oriental-style-instant-cup-noodles-shrimp-creamy-tom-yum-flavour-70g"
+    }
   },
   {
     "id": "mama-cup-noodles-pork",
@@ -10839,23 +11103,34 @@
     ],
     "price_source": "https://kmall09.com.au/products/kmall-8850987123399",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1310,
+      "protein_g": 6.4,
+      "fat_g": 12.8,
+      "sat_fat_g": 6.4,
+      "carbs_g": 42.8,
+      "sugars_g": 2.6,
+      "sodium_mg": 1800
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://baldivis.spudshed.com.au/lines/mama-cup-pork-70g",
     "taste_rating": 2,
     "rating_source": "https://theramenrater.com/2011/01/15/267-MAMA-cup-pork-flavour",
     "spice": 1,
     "vegetarian": false,
     "style": "soup",
     "flavour": "pork",
-    "notes": "Ramen Rater #267 MAMA Cup Pork Flavour 2.0 stars (2011 review). No nutrition found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater #267 MAMA Cup Pork Flavour 2.0 stars (2011 review). No nutrition found. Nutrition: AU NIP per serve = 1 cup (70g dry, 375g prepared).",
+    "confidence": "medium",
+    "vegan": true,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open the lid, add the seasoning, fill with boiling water to the line, close for 3 minutes and stir.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-cup-noodles-pork"
+    }
   },
   {
     "id": "mama-cup-noodles-seafood",
@@ -10898,7 +11173,18 @@
     "style": "soup",
     "flavour": "seafood",
     "notes": "Ramen Rater #1320 MAMA Cup Seafood Flavour 3.75 stars. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Fill the cup to the inside line with boiling water, close the lid and wait 3 minutes.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-cup-noodles-seafood"
+    }
   },
   {
     "id": "mama-cup-noodles-tom-yum-goong",
@@ -10915,23 +11201,34 @@
     "store_prices": [],
     "price_source": "https://kmall09.com.au/products/kmall-8851876001439",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1336,
+      "protein_g": 6.4,
+      "fat_g": 12.8,
+      "sat_fat_g": 6.4,
+      "carbs_g": 44.3,
+      "sugars_g": 4.9,
+      "sodium_mg": 1350
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://kelmscott.spudshed.com.au/lines/mama-cup-shrimp-tom-yum-70g",
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/2015/12/16/1865-MAMA-shrimp-tom-yum-flavour-cup-noodles",
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "tom yum goong",
-    "notes": "Ramen Rater #1865 MAMA Shrimp Tom Yum Flavour Cup 3.5 stars. No nutrition found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater #1865 MAMA Shrimp Tom Yum Flavour Cup 3.5 stars. No nutrition found. Nutrition: AU label (Spudshed, Mama Cup Shrimp Tom Yum 70g) per serve = 1 cup.",
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open the lid, add the seasoning, fill with boiling water to the inner line, cover for 3 minutes, then stir.",
+      "source": "https://www.gurkerl.at/en-AT/40533-"
+    }
   },
   {
     "id": "mama-instant-bowl-rice-noodles-tom-yum-goong",
@@ -10973,7 +11270,18 @@
     "style": "soup",
     "flavour": "tom yum shrimp",
     "notes": "Nutrition per 70 g bowl from Woolworths AU 'Mama Pho Tom Yum Noodle Bowl 70g' (rice noodles), assumed same product; Woolworths values approximate. No rating found.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid halfway, add the seasoning, fill with boiling water to the line, cover for 4 minutes and stir.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-bowl-rice-noodles-tom-yum-goong-spicy-shrimp-soup?sai=45874"
+    }
   },
   {
     "id": "mama-instant-rice-vermicelli-clear-soup",
@@ -11021,7 +11329,7 @@
     "id": "mama-noodles-bowl-pho-bo-beef",
     "brand": "Mama",
     "name": "Noodles Bowl Pho Bo Beef",
-    "origin": "Unknown",
+    "origin": "Thailand",
     "format": "bowl",
     "net_weight_g": 65,
     "price_aud": null,
@@ -11074,9 +11382,20 @@
     "spice": 0,
     "vegetarian": false,
     "style": "soup",
-    "flavour": null,
+    "flavour": "Pho bo (beef)",
     "notes": "Ramen Rater #304 MAMA Pho Bo rice noodles bowl 3.5 stars (2011 review). Nutrition from Ocado UK per-100 g (dry) values scaled to 65 g; salt 4.9 g converted to sodium (UK pack, may differ from AU).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Peel the lid part way, add the seasoning and garnish, pour boiling water to the inside line, cover 4 minutes and stir.",
+      "source": "https://www.ocado.com/products/mama-vietnamese-pho-bo-beef-rice-noodles/617096011"
+    }
   },
   {
     "id": "mama-rice-vermicelli-clear-soup",
@@ -11102,23 +11421,34 @@
     ],
     "price_source": "https://www.arcasiangrocer.com.au/products/mama-rice-vermicelli-clear-soup-55g",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 840,
+      "protein_g": 3.7,
+      "fat_g": 2.7,
+      "sat_fat_g": 1.1,
+      "carbs_g": 40.2,
+      "sugars_g": 1.7,
+      "sodium_mg": 1364
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-rice-vermicelli-noodles-clear-soup",
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/2016/09/24/meet-manufacturer-2182/",
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": true,
     "style": "soup",
     "flavour": "clear soup",
-    "notes": "Ramen Rater #2182 MAMA Instant Rice Vermicelli Clear Soup packet 3.5 stars.",
-    "confidence": "high"
+    "notes": "Ramen Rater #2182 MAMA Instant Rice Vermicelli Clear Soup packet 3.5 stars. Nutrition: EU label per 100g (dry) x 55g; sodium from salt 6.2g/100g x400.",
+    "confidence": "high",
+    "vegan": true,
+    "halal": null,
+    "msg": true,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": 350,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put the vermicelli and seasoning in a bowl, add 350 ml boiling water, cover and stand 3 minutes, stirring now and then.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-rice-vermicelli-noodles-clear-soup"
+    }
   },
   {
     "id": "mama-rice-noodles-chicken",
@@ -11151,7 +11481,18 @@
     "style": "soup",
     "flavour": "chicken",
     "notes": "Assumed to be MAMA Pho Ga 65 g chicken rice-noodle bowl. Ocado UK per-bowl values (485 g prepared = one bowl); salt 5.0 g converted to sodium. No rating found.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Partly open the lid, add the seasoning and garnish, fill with boiling water to the inside line, cover for 4 minutes and stir well.",
+      "source": "https://www.ocado.com/products/mama-vietnamese-pho-ga-chicken-rice-noodles/617099011"
+    }
   },
   {
     "id": "mama-thai-hot-spicy",
@@ -11193,7 +11534,18 @@
     "style": "soup",
     "flavour": "hot spicy",
     "notes": "Ramen Rater 2016 re-review of MAMA Hot & Spicy packet (pack size not stated). No per-pack nutrition found (Tesco gives prepared per-100g only).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put the noodles in a bowl, cover with boiling water, add the flavour sachet, cover for 3 minutes, then stir.",
+      "source": "https://www.arcasiangrocer.com.au/products/mama-thai-hot-spicy-instant-noodle-65g"
+    }
   },
   {
     "id": "paldo-bulk-jjamppong-seafood",
@@ -11274,11 +11626,22 @@
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2021/10/25/3985-paldo-cheese-ramyun-south-korea/",
     "spice": 2,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "soup",
     "flavour": "cheese",
     "notes": "Ramen Rater #3985 Paldo Cheese Ramyun (South Korea). No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Cook the noodles, soup base and flakes in 550 ml of boiling water for 3 to 4 minutes, then stir in the cheese powder.",
+      "source": "https://www.theramenrater.com/2021/10/25/3985-paldo-cheese-ramyun-south-korea/"
+    }
   },
   {
     "id": "paldo-dosirac-chicken",
@@ -11353,7 +11716,18 @@
     "style": "soup",
     "flavour": "beef",
     "notes": "Ramen Rater #309 (2011) Paldo Dosirac Beef. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Open the lid halfway, add all sachets, pour boiling water to the inside line, close for 3 minutes and stir.",
+      "source": "https://voila.ca/products/paldo-instant-noodle-bowl-beef-86-g/216963EA"
+    }
   },
   {
     "id": "paldo-gompaghetti-korean-beef",
@@ -11361,7 +11735,7 @@
     "name": "Gompaghetti Korean Beef",
     "origin": "South Korea",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 110,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -11395,7 +11769,18 @@
     "style": "dry",
     "flavour": "beef",
     "notes": "Ramen Rater #4859, US-market pack. Dry creamy beef gomtang-style noodle. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 4.5,
+      "method": "boil",
+      "steps": "Boil the noodles and flakes in 600 ml water for 4.5 minutes, drain, keep about 50 ml water and stir through the soup base.",
+      "source": "https://giantfoodstores.com/groceries/product/paldo-gompaghetti-korean-beef-flavored-noodles-4-ct-15-52-oz-bag/409745"
+    }
   },
   {
     "id": "paldo-hwa-ramyun-hot-spicy",
@@ -11434,11 +11819,22 @@
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2012/08/16/re-review-meet-the-manufacturer-paldo-hwa-ramyun-with-soy-peptide/",
     "spice": 4,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "soup",
     "flavour": "Hot & Spicy",
     "notes": "Ramen Rater 2012 re-review of Hwa Ramyun packet. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Bring 550 ml water to the boil, add the noodles and all the soup, and cook 4 to 5 minutes.",
+      "source": "https://tuktukmart.co.uk/products/paldo-hwa-ramyun-hot-spicy-oriental-style-noodle-with-soup-base-120g"
+    }
   },
   {
     "id": "paldo-hwa-ramyun-king-cup",
@@ -11471,7 +11867,18 @@
     "style": "soup",
     "flavour": "extra spicy",
     "notes": "Ramen Rater 2012 re-review of Hwa King Cup. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid halfway, add the soup base, fill with boiling water to the inner line, close and wait 4 minutes, then stir.",
+      "source": "https://voila.ca/products/338432EA/details"
+    }
   },
   {
     "id": "paldo-jjamppong-wangttukkeong",
@@ -11504,7 +11911,18 @@
     "style": "soup",
     "flavour": "spicy seafood",
     "notes": "Ramen Rater #1523 Paldo Jjamppong Seafood King Bowl (Wangttukkeong = king bowl). No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid halfway, take out the sachets, add the soup, pour about 400 ml boiling water to the line, cover 4 minutes, stir and add the oil.",
+      "source": "https://theramenrater.com/2014/11/13/1523-paldo-jjamppong"
+    }
   },
   {
     "id": "paldo-kimchi-wangttukkeong",
@@ -11631,7 +12049,18 @@
     "style": "soup",
     "flavour": "Kimchi",
     "notes": "Ramen Rater #3368. Reviewer says it looks meat free but did not confirm. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Put the noodles and all sachets into 500 ml of water and boil for 3 minutes, then stir.",
+      "source": "https://theramenrater.com/2019/12/23/3368-paldo-mr-kimchi-kimchi-ramen-south-korea"
+    }
   },
   {
     "id": "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen",
@@ -11724,7 +12153,18 @@
     "style": "soup",
     "flavour": "beef bone broth",
     "notes": "Ramen Rater #2561. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": 550,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Add the noodles and sachet contents to 550 ml of boiling water and cook for 3 minutes.",
+      "source": "https://www.theramenrater.com/2017/09/24/2561-paldo-premium-gomtang/"
+    }
   },
   {
     "id": "paldo-rabokki-stir-fried-noodle-hot-spicy-soup",
@@ -11902,7 +12342,18 @@
     "style": "dry",
     "flavour": "Spicy Carbonara Chicken",
     "notes": "Ramen Rater #5436 (US packet; the bowl version #5457 got 4.25). Nutrition per 100 g (EU label) scaled x1.3 to 130 g; sodium from salt 2.8 g/100 g.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 600,
+      "minutes": 5,
+      "method": "boil",
+      "steps": "Boil the noodles in 600 ml water for 5 minutes, drain leaving about 50 ml, then stir in the sauce and creamy powder.",
+      "source": "https://www.ocado.com/products/paldo-volcano-carbonara-chicken-flavoured-instant-noodle-multipack/672217011"
+    }
   },
   {
     "id": "paldo-wangttukkeong",
@@ -12019,7 +12470,18 @@
     "style": "soup",
     "flavour": "mild",
     "notes": "Ramen Rater #4646 (US, the original 1963 variety, 4.23 oz pack; mildly spicy). Open Food Facts per 100 g scaled x1.2 to 120 g; sodium from listed 1.7 g/100 g.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 500,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Add the noodles, soup base and vegetable flakes to 500 ml of boiling water and cook for 4 minutes.",
+      "source": "https://baldivis.spudshed.com.au/lines/samyang-ramen-5x120g"
+    }
   },
   {
     "id": "mama-noodle-duck-palo",
@@ -12070,7 +12532,18 @@
     "style": "soup",
     "flavour": "pa-lo duck",
     "notes": "Ramen Rater #128 (2010), 0.1/5, broth called too salty. Old review; recipe may have changed. No nutrition found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 350,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put the noodles and all sachet contents in a bowl or pan, pour over 350 ml of boiling water, cover and leave 3 minutes, stirring now and then.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-noodles-duck"
+    }
   },
   {
     "id": "mama-ok-dried-instant-noodles-carbonara-bacon",
@@ -12112,7 +12585,18 @@
     "style": "dry",
     "flavour": "carbonara bacon",
     "notes": "No numeric review found. Nutrition per 100 g (446 kcal, salt 2.6 g) scaled x0.85 to 85 g pack.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Boil the noodles in 400 ml water for 4 minutes, drain leaving about 2 tablespoons of water, then mix in the seasoning.",
+      "source": "https://www.nikankitchen.com/en/Products/5461/mama-ok-carbonara-bacon-85g"
+    }
   },
   {
     "id": "mama-ok-instant-noodles-mala-beef",
@@ -12154,7 +12638,18 @@
     "style": "soup",
     "flavour": "mala beef",
     "notes": "Ramen Rater #4724 (Thailand). No nutrition found.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Simmer the noodles and dried vegetables in 400 ml of boiling water for 4 minutes, drain, then toss with the seasoning oil.",
+      "source": "https://tuktukmart.co.uk/products/mama-oriental-kitchen-mala-beef-flavour-instant-noodle-85g"
+    }
   },
   {
     "id": "mama-pork-tom-yum-noodle-box",
@@ -12180,23 +12675,34 @@
     ],
     "price_source": "https://leksasianmarket.com.au/mama-instant-noodle-pork-tom-yum-flavor-60g-x-30-box/",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 1030,
+      "protein_g": 4.7,
+      "fat_g": 9.6,
+      "sat_fat_g": 4.7,
+      "carbs_g": 34.8,
+      "sugars_g": 4.7,
+      "sodium_mg": 2016
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-noodles-tom-yum-pork",
     "taste_rating": 4,
     "rating_source": "https://www.theramenrater.com/2014/10/30/1513-MAMA/",
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
     "flavour": "pork tom yum",
-    "notes": "Ramen Rater #1513 MAMA Instant Noodles Tom Yum Pork Flavour pack. No nutrition found.",
-    "confidence": "medium"
+    "notes": "Ramen Rater #1513 MAMA Instant Noodles Tom Yum Pork Flavour pack. No nutrition found. Nutrition: EU/UK label per 100g x 60g; salt 5.04g x400.",
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 350,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Put the noodles and all sachets into 350 ml boiling water and cook for about 3 minutes, stirring now and then.",
+      "source": "https://tuktukmart.co.uk/products/mama-instant-noodles-tom-yum-pork-flavour-60g"
+    }
   },
   {
     "id": "ottogi-bowl-jin-ramen-mild",
@@ -12222,23 +12728,34 @@
     ],
     "price_source": "https://www.coles.com.au/product/1447697",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
+      "energy_kj": 1966,
+      "protein_g": 10,
+      "fat_g": 17,
+      "sat_fat_g": 9,
+      "carbs_g": 70,
+      "sugars_g": 7,
       "sodium_mg": null
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://voila.ca/products/ottogi-jin-mild-ramen-bowl-110-g/786017EA",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2025/10/08/5331-otoki-jin-ramen-mild-united-states/",
     "spice": 1,
     "vegetarian": false,
     "style": "soup",
-    "flavour": null,
-    "notes": "Ramen Rater #5331 (US); format inferred as bowl (lidded, microwavable); the cup #5639 got 3.75 and the pack #5409 is separate. Coles page blocked, no nutrition.",
-    "confidence": "medium"
+    "flavour": "Mild",
+    "notes": "Ramen Rater #5331 (US); format inferred as bowl (lidded, microwavable); the cup #5639 got 3.75 and the pack #5409 is separate. Coles page blocked, no nutrition. Nutrition: Canadian label per 1 bowl (110 g); 470 kcal x4.184; sodium on page (2 mg) is a data error so omitted.",
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": null,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Open the lid to the dotted line, add the soup powder and vegetables, fill with hot water to the inner line, close and wait 4 minutes.",
+      "source": "https://voila.ca/products/ottogi-jin-mild-ramen-bowl-110-g/786017EA"
+    }
   },
   {
     "id": "nongshim-ramyun-4-pack",
@@ -12264,22 +12781,22 @@
     ],
     "price_source": "https://kmall09.com.au/products/nongsim-nongsimramyeon-124g-4ip-meoltipaek",
     "nutrition_per_pack": {
-      "energy_kj": null,
-      "protein_g": null,
-      "fat_g": null,
-      "sat_fat_g": null,
-      "carbs_g": null,
-      "sugars_g": null,
-      "sodium_mg": null
+      "energy_kj": 2134,
+      "protein_g": 11,
+      "fat_g": 14,
+      "sat_fat_g": 6,
+      "carbs_g": 87,
+      "sugars_g": 5,
+      "sodium_mg": 1850
     },
-    "nutrition_source": null,
+    "nutrition_source": "https://world.openfoodfacts.org/product/0031146045945",
     "taste_rating": 5,
     "rating_source": "https://www.theramenrater.com/2026/08/20/5646-nongshim-ramyun-spicy-broth-vegetables-united-states/",
     "spice": 2,
     "vegetarian": false,
     "style": "soup",
     "flavour": "beef",
-    "notes": "Ramen Rater #5646 lists EAN 031146045945, same barcode as the kmall09 listing. Contains fish (anchovy) per review. No reliable nutrition found for the 124g US version.",
+    "notes": "Ramen Rater #5646 lists EAN 031146045945, same barcode as the kmall09 listing. Contains fish (anchovy) per review. No reliable nutrition found for the 124g US version. Nutrition: US label per pack (124 g, 1 serving = whole pack) via Open Food Facts, same barcode; 510 kcal x4.184.",
     "confidence": "high"
   },
   {
@@ -12365,7 +12882,18 @@
     "style": "soup",
     "flavour": "spicy",
     "notes": "Ramen Rater #5189 JAN 4902105267837 matches Nissin JP カップヌードル 辛麺 82g page. Per cup: 379 kcal x4.184; salt 5.7g x393.4 = sodium. Contains pork.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 300,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Peel the lid halfway, add about 300 ml boiling water to the inner line, cover for 3 minutes, then stir.",
+      "source": "https://www.nissin.com/jp/product/items/12328/"
+    }
   },
   {
     "id": "nissin-big-cup-classic-cup-noodles",
@@ -12407,7 +12935,18 @@
     "style": "soup",
     "flavour": "Original",
     "notes": "umall label image JAN 4902105003374 = Nissin JP カップヌードル ビッグ; Nissin JP lists 103g per cup (shop says 99g): 496 kcal, salt 6.1g x393.4. Rating is for the regular-size Japanese Cup Noodle (#1990, 77g), not the BIG, so low confidence. Contains pork/chicken.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": null,
+      "method": "pour",
+      "steps": "Open the lid, fill with about 400 ml of boiling water, close and wait before stirring.",
+      "source": "https://www.nissin.com/jp/product/items/13229/"
+    }
   },
   {
     "id": "nissin-big-cup-noodles-classic-curry",
@@ -12449,7 +12988,18 @@
     "style": "soup",
     "flavour": "Curry",
     "notes": "umall label image JAN 4902105003381 = Nissin JP カップヌードル カレー ビッグ; Nissin JP lists 121g per cup (shop says 99g): 598 kcal, salt 5.6g x393.4. Rating is for regular-size Japanese Cup Noodle Curry (#1263, 2013 Gundam edition), not the BIG. Contains pork/chicken.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 380,
+      "minutes": null,
+      "method": "pour",
+      "steps": "Fill the cup with about 380 ml of boiling water to the inside line, cover until the noodles soften, then stir.",
+      "source": "https://www.nissin.com/jp/product/items/13227/"
+    }
   },
   {
     "id": "nongshim-shin-chicken-big-bowl",
@@ -12482,7 +13032,18 @@
     "style": "soup",
     "flavour": "chicken",
     "notes": "Woolworths AU Shin Ramyun Spicy Chicken Bowl 114g, made in South Korea. Per-100g figures x1.14 (their 502g serve column is wrong). Ingredient list has no meat (textured vegetable protein; chicken is flavour only); may-contain fish/crustacean. No Ramen Rater review found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "none",
+      "steps": "",
+      "source": "https://nz.milkrun.com/product/6010784/nongshim-shin-ramyun-spicy-chicken-bowl-114g"
+    }
   },
   {
     "id": "nongshim-sweet-spicy-kimchi-stir-fry",
@@ -12532,7 +13093,7 @@
     "name": "Chicken Ramen",
     "origin": "Japan",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 85,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -12566,7 +13127,18 @@
     "style": "soup",
     "flavour": "chicken",
     "notes": "Japanese チキンラーメン 5食パック, 85g per pack: 387 kcal x4.184, salt 5.2g x393.4. Rating #700 Japanese Chikin Ramen single pack (JAN 4902105001103). Shop page does not state origin; if it is the Hong Kong 85g version, HK label is 373 kcal, sodium 2105 mg (nissinfoods.com.hk).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Put the noodle block in a bowl, pour over about 400 ml of boiling water, cover and wait 3 minutes (or simmer 1 minute in a pot).",
+      "source": "https://www.nissin.com/jp/product/items/13426/"
+    }
   },
   {
     "id": "nissin-demae-chicken",
@@ -12574,7 +13146,7 @@
     "name": "Demae Chicken",
     "origin": "Japan",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 90,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -12608,7 +13180,18 @@
     "style": "soup",
     "flavour": "chicken",
     "notes": "Shop says made in Hong Kong. Nissin HK 5-pack chicken flavour, 90g per pack: 414 kcal x4.184. HK ingredient list shows no meat but vegetarian status not stated. Rating: Ramen Rater re-review of HK Demae Artificial Chicken (2012, 3.5); a 2025 German-made Demae Chicken got 3.75.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Boil the noodles in 450 ml water for 3 minutes, dissolve the soup base in the bowl with the hot water, add noodles and finish with the sesame oil.",
+      "source": "https://nissinfoods.com.hk/eng/products/demae-iccho/5pack-chicken-flavour"
+    }
   },
   {
     "id": "nissin-mug-noodles",
@@ -12734,7 +13317,18 @@
     "style": "soup",
     "flavour": "soy sauce",
     "notes": "Nissin x Kairikiya seabura shoyu 3-pack bag noodle, per 103g serving: 446 kcal x4.184=1866 kJ; salt 5.7g x393.4=2242 mg. No Ramen Rater review.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "none",
+      "steps": "",
+      "source": "https://greenbeans.com/products/14902105118563/details"
+    }
   },
   {
     "id": "nissin-yakisoba-fried-flavour-ramen",
@@ -12742,7 +13336,7 @@
     "name": "Yakisoba Fried Flavour Ramen",
     "origin": "Japan",
     "format": "packet",
-    "net_weight_g": null,
+    "net_weight_g": 100,
     "price_aud": null,
     "multipack": null,
     "stores": [
@@ -12776,13 +13370,24 @@
     "style": "dry",
     "flavour": "yakisoba",
     "notes": "Shop image barcode 4902105051238 = Nissin Yakisoba 5-pack bag (Japan). Per 100g serving: 490 kcal x4.184=2050 kJ; salt 3.8g x393.4=1495 mg. No Ramen Rater review of this bag found.",
-    "confidence": "high"
+    "confidence": "high",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": null,
+      "method": "none",
+      "steps": "",
+      "source": "https://greenbeans.com/products/14902105051235/details"
+    }
   },
   {
     "id": "nissin-instant-noodles-garlic-chicken",
     "brand": "Nissin",
     "name": "Instant Noodles Garlic Chicken",
-    "origin": "Unknown",
+    "origin": "Indonesia",
     "format": "packet",
     "net_weight_g": 82,
     "price_aud": null,
@@ -12818,13 +13423,24 @@
     "style": "soup",
     "flavour": "garlic chicken",
     "notes": "Nutrition: FairPrice SG listing of same Indonesia-made Nissin Garlic Chicken (5x82g), per 100g scaled x0.82 (370 kcal/100g). Rating is RR #2490 Nissin Demae Ramen Garlic Chicken, Germany version, 3.5/5 - related overseas version, low.",
-    "confidence": "low"
+    "confidence": "low",
+    "vegan": null,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Simmer the noodles in 450 ml of boiling water for 3 minutes, take off the heat and stir in the seasoning powder and oil.",
+      "source": "https://www.fairprice.com.sg/product/nissin-instant-noodles-garlic-chicken-5s-x-86g-10616482"
+    }
   },
   {
     "id": "nissin-instant-noodles-spicy-sesame",
     "brand": "Nissin",
     "name": "Instant Noodles Spicy Sesame",
-    "origin": "Unknown",
+    "origin": "Indonesia",
     "format": "packet",
     "net_weight_g": 82,
     "price_aud": null,
@@ -12856,17 +13472,28 @@
     "taste_rating": 3.5,
     "rating_source": "https://www.theramenrater.com/2014/11/15/1524-nissin/",
     "spice": 2,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "soup",
     "flavour": "spicy sesame",
     "notes": "Nutrition: FairPrice SG listing (Indonesia-made, 5x82g), per 100g scaled x0.82 (362 kcal/100g); sugars not listed. RR #1524 Nissin Chu Qian Yi Ding Spicy Sesame (made by Nissin Singapore, 2014) 3.5/5, 'good little hit of spiciness'.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": true,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 450,
+      "minutes": 3,
+      "method": "boil",
+      "steps": "Simmer the noodles in 450 ml of boiling water for 3 minutes, take off the heat, then stir in the seasoning powder and sesame oil.",
+      "source": "https://www.fairprice.com.sg/product/nissin-instant-noodles-spicy-sesame-5s-x-86g-476350"
+    }
   },
   {
     "id": "nissin-instant-noodles-tom-yam",
     "brand": "Nissin",
     "name": "Instant Noodles Tom Yam",
-    "origin": "Unknown",
+    "origin": "Indonesia",
     "format": "packet",
     "net_weight_g": 85,
     "price_aud": null,
@@ -12944,7 +13571,18 @@
     "style": "soup",
     "flavour": "Coriander",
     "notes": "Piccantino (EU) MAMA Instant Bowl Rice Noodles Coriander 60g, per 100g scaled x0.6: 1528 kJ, salt 6.4g/100g -> 3.84g x393.4=1511 mg. No meat in ingredients but E635/aroma origin unclear. No Ramen Rater review found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": true,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Peel the lid halfway, add the seasoning, fill with boiling water to the line, cover for 4 minutes and stir.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/instant-bowl-rice-noodles-coriander-gluten-free"
+    }
   },
   {
     "id": "mama-ramen-duck",
@@ -12986,7 +13624,18 @@
     "style": "soup",
     "flavour": "duck",
     "notes": "Non-fried MAMA Ramen Duck 60g; per-bag label values from EatThisMuch (210 kcal). Piccantino lists chilli powder and garlic; no Ramen Rater review found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": null,
+    "halal": null,
+    "msg": true,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": 400,
+      "minutes": 4,
+      "method": "boil",
+      "steps": "Simmer the noodles in 400 ml of boiling water for 3 to 4 minutes, take off the heat, stir in the seasoning powder and pour over the seasoning oil in a bowl.",
+      "source": "https://www.piccantino.co.uk/mama-instant-asian-meals/ramen-instant-noodles-duck"
+    }
   },
   {
     "id": "paldo-ilpum-jjajang-cup",
@@ -13034,7 +13683,7 @@
     "id": "ottogi-bowl-jin-ramen-spicy",
     "brand": "Ottogi",
     "name": "Bowl Jin Ramen Spicy",
-    "origin": "Unknown",
+    "origin": "South Korea",
     "format": "bowl",
     "net_weight_g": 110,
     "price_aud": null,
@@ -13068,9 +13717,20 @@
     "spice": 3,
     "vegetarian": false,
     "style": "soup",
-    "flavour": null,
+    "flavour": "Spicy",
     "notes": "Ramen Rater #621 (2012) Jin Ramen Hot big bowl 3.5/5. Nutrition per 110g bowl from Costco Korea label (500 kcal).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Pour boiling water up to the inside line, put the lid back on and eat after 4 minutes.",
+      "source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Jin-Ramen-Spicy-Bowl-110g-x-12/p/687110"
+    }
   },
   {
     "id": "ottogi-chamkkae-ramen-bowl",
@@ -13103,7 +13763,18 @@
     "style": "soup",
     "flavour": "sesame",
     "notes": "Ramen Rater #1008 (2013) Sesame Flavor Noodle Bowl 3.5/5. Nutrition per 110g bowl from Costco Korea (515 kcal).",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 4,
+      "method": "pour",
+      "steps": "Add the soup powder and egg block, pour boiling water to the inside line, cover 4 minutes, then stir in the sesame oil.",
+      "source": "https://www.costco.co.kr/Foods/Processed-Food/PastaNoodles/Ottogi-Sesame-Ramen-Bowl-110g-x-12/p/687109"
+    }
   },
   {
     "id": "ottogi-cream-jin-jjamppong-4-pack",
@@ -13183,11 +13854,22 @@
     "taste_rating": null,
     "rating_source": null,
     "spice": 0,
-    "vegetarian": null,
+    "vegetarian": false,
     "style": "soup",
     "flavour": "udon",
     "notes": "Per 38.1g cup from SSG (Korea) label: 120 kcal, 890mg sodium. Non-fried starch noodle (Cup Noodle line). No rating found.",
-    "confidence": "medium"
+    "confidence": "medium",
+    "vegan": false,
+    "halal": null,
+    "msg": null,
+    "gluten_free": false,
+    "cook": {
+      "water_ml": null,
+      "minutes": 3,
+      "method": "pour",
+      "steps": "Add the soup, pour boiling water into the cup and wait 3 minutes before stirring.",
+      "source": "https://www.ssg.com/item/itemView.ssg?itemId=0000008783909"
+    }
   },
   {
     "id": "ottogi-cheese-stir-fried-noodles-4-pack",
