@@ -192,6 +192,10 @@ export default function App() {
   // The tab bar lights up at once; the new tab renders in the background so the tap never stalls.
   const [navView, setNavView] = useState<View>(view);
   useEffect(() => { setNavView(view); }, [view]);
+  // True when the last tab switch used the browser cross-fade, so the new tab skips its own
+  // slide-in. (Toggling the slide-in off with a CSS flag restarted it when the flag came off,
+  // which made the screen jump for half a second after every switch.)
+  const crossFaded = useRef(false);
   const go = (v: View, s?: Sub) => {
     haptic(8);
     if (v === view && (!s || s === sub)) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
@@ -200,12 +204,11 @@ export default function App() {
     // as the new one fades in. Elsewhere the new screen just fades and slides in (.view-in).
     const vt = (document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void> } }).startViewTransition;
     if (vt && v !== view && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const root = document.documentElement;
-      root.dataset.vt = '';
-      const tr = vt.call(document, () => { flushSync(() => { setView(v); if (s) setSub(s); }); window.scrollTo({ top: 0 }); });
-      tr.finished.finally(() => { delete root.dataset.vt; });
+      crossFaded.current = true;
+      vt.call(document, () => { flushSync(() => { setView(v); if (s) setSub(s); }); window.scrollTo({ top: 0 }); });
       return;
     }
+    crossFaded.current = false;
     startTransition(() => { setView(v); if (s) setSub(s); });
     window.scrollTo({ top: 0 });
   };
@@ -394,7 +397,7 @@ export default function App() {
       <UpdateBanner />
       <OfflineNote />
       <PullIndicator {...pull} />
-      <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
+      <main key={view === 'noodles' ? `noodles-${sub}` : view} className={crossFaded.current ? undefined : 'view-in'}>
         <Suspense fallback={<div className="pad"><SkeletonCards n={5} /></div>}>
         {view === 'home' && (
           <HomeView scored={scored} specials={specials} deals={deals} onSeeDeals={() => { go('noodles'); setSub('ranked'); setSpecialsOnly(true); }} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}

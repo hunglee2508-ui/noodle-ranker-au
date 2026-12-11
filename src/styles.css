@@ -2219,8 +2219,10 @@ html[data-vt-open] .detail-sheet { animation: none; view-transition-name: np-she
 ::view-transition-group(np-sheet) { animation-duration: .42s; }
 ::view-transition-group(np) { animation-duration: .38s; animation-timing-function: cubic-bezier(.32,.72,0,1); }
 @keyframes vt-sheet-up { from { transform: translateY(100%); } }
-/* Tabs cross-fade (browsers with View Transitions); the new tab's own slide-in is off meanwhile. */
-html[data-vt] .view-in { animation: none; }
+/* Tabs cross-fade (browsers with View Transitions); a cross-faded tab has no slide-in class at all.
+   The tab bar sits out of the fade so it stays dead still. */
+.bottom-nav { view-transition-name: tabbar; }
+::view-transition-group(tabbar), ::view-transition-old(tabbar), ::view-transition-new(tabbar) { animation: none; }
 ::view-transition-old(root) { animation: vt-fade-out .16s ease both; }
 ::view-transition-new(root) { animation: vt-fade-in .22s ease both; }
 @keyframes vt-fade-out { to { opacity: 0; } }
