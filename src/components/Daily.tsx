@@ -282,7 +282,7 @@ function HlCard({ n, hidden, reveal }: { n: ScoredNoodle; hidden?: boolean; reve
       <span className={`hl-price ${hidden && reveal == null ? 'q' : ''} ${hidden && reveal != null ? (reveal ? 'ok' : 'bad') : ''}`}>
         {hidden && reveal == null ? '?' : money(n.scores.unitPrice!)}
       </span>
-      {!hidden && <small>{t('a pack')} · {n.scores.cheapestAt ?? ''}</small>}
+      {(!hidden || reveal != null) && <small>{t('a pack')}{n.scores.cheapestAt ? ` · ${n.scores.cheapestAt}` : ''}</small>}
     </div>
   );
 }
