@@ -2000,3 +2000,19 @@ html[data-dark] .tag, html[data-dark] .row-deal, html[data-dark] .dcard-tag, htm
 .sbadge.ring small::before { content: none; }
 .kpis .sbadge.ring small { color: var(--ink); }
 html[data-dark]:not([data-theme]) { --hero: #2A160B; --hero-ink: #F2B33D; }
+
+/* ===== Phone fixes (Dec 2026): sideways rows never scroll up and down, cards sit on the 16px gutter ===== */
+/* A sideways row with overflow-x: auto also scrolls up and down when anything inside pokes out below it.
+   On iPhone that caught vertical swipes (page "stuck") and let the row rubber-band, pushing the cards down. */
+:is(.rail, .roll, .today-rail, .fy-rail, .store-rail, .bowl-rail, .mates-row, .chipscroll, .presets, .sachets, .subtabs, .vibes, .tabs, .db-tabs, .city-row) {
+  overflow-y: hidden; overscroll-behavior-x: contain;
+}
+/* Deals cards snap to the same left edge as the headings */
+.rail { scroll-padding: 0 16px; }
+/* Full-width cards on Home: width 100% plus the 16px gutters ran off the right edge; width auto made buttons shrink */
+.home > section > :is(.fy-invite, .mates-empty), .home > :is(.scan-cta, .vote-cta, button) { width: calc(100% - 32px); max-width: none; }
+/* Tips: on the 16px gutter like everything else */
+main > .coach { width: auto; margin: 10px 16px 0; }
+.explore > .coach { width: 100%; margin: 0; }
+/* Bottom sheets keep their scroll to themselves instead of dragging the page behind */
+.sheet { overscroll-behavior: contain; }

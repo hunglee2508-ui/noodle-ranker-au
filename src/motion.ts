@@ -16,6 +16,8 @@ export function useAutoRoll<T extends HTMLElement>(count: number, every = 2800) 
     el.addEventListener('pointerdown', pause);
     el.addEventListener('wheel', pause, { passive: true });
     el.addEventListener('touchstart', pause, { passive: true });
+    // Don't move the row while the page itself is being scrolled: iPhone can drop the page's swipe when it does.
+    window.addEventListener('scroll', pause, { passive: true });
     const tick = window.setInterval(() => {
       if (paused || !visible || document.hidden) return;
       const card = el.firstElementChild as HTMLElement | null;
@@ -30,12 +32,16 @@ export function useAutoRoll<T extends HTMLElement>(count: number, every = 2800) 
     return () => {
       io.disconnect(); window.clearInterval(tick); window.clearTimeout(resume);
       el.removeEventListener('pointerdown', pause); el.removeEventListener('wheel', pause); el.removeEventListener('touchstart', pause);
+      window.removeEventListener('scroll', pause);
     };
   }, [count, every]);
   return ref;
 }
 
 const REVEAL = '.row, .best, .shop-list li, .alts li, .me-row, .crave, .home .notw, .pc, .dcard, .pcard, .diary li, .badge, .reel, .breakdown, .kpis > div';
+/** Sideways rows: cards there are never revealed. A card off to the side never counts as on screen,
+ *  so it stayed nudged down, which made the row scroll up and down and catch the page's swipes on iPhone. */
+const SIDEWAYS = '.rail, .roll, .today-rail, .fy-rail, .store-rail, .bowl-rail, .mates-row, .sachets, .chipscroll';
 
 /** Cards slide up and fade in as they scroll into view, a few at a time. */
 export function useReveal(root: React.RefObject<HTMLElement>) {
@@ -54,7 +60,7 @@ export function useReveal(root: React.RefObject<HTMLElement>) {
     }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 });
     const scan = (node: ParentNode) => {
       node.querySelectorAll<HTMLElement>(REVEAL).forEach((el) => {
-        if (el.dataset.rv) return;
+        if (el.dataset.rv || el.closest(SIDEWAYS)) return;
         el.dataset.rv = '1';
         el.classList.add('rv');
         io.observe(el);
