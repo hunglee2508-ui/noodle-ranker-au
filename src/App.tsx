@@ -266,6 +266,10 @@ export default function App() {
     src.style.viewTransitionName = 'np';
     vt.call(document, () => { flushSync(() => setSelected(n)); src.style.viewTransitionName = ''; });
   };
+  // Same function every render, so the memoised list rows don't redraw.
+  const openRankedRef = useRef(openRanked);
+  openRankedRef.current = openRanked;
+  const [openRankedStable] = useState(() => (id: string) => openRankedRef.current(id));
   useEffect(() => {
     if (deep.noodle) openRanked(deep.noodle);
     if (deep.specials) { setView('noodles'); setSub('ranked'); setSpecialsOnly(true); }
@@ -425,7 +429,7 @@ export default function App() {
                 <Tip id="peek" icon="👆">{t('Press and hold any noodle for a quick look: save it, add it to your list or log it without opening the page.')}</Tip>
                 <ol className="list">
                   <Progressive items={shown}>{(n, i) => (
-                    <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={() => openRanked(n.id)} />
+                    <NoodleCard key={n.id} n={n} rank={i + 1} sort={sort} special={specialIds.has(n.id)} onOpen={openRankedStable} />
                   )}</Progressive>
                   {shown.length === 0 && (() => {
                     const vocab = [...new Set(baseNoodles.flatMap((n) => [n.brand.replace(/\s*\(.*\)/, ''), ...n.name.split(/\s+/)]).filter((w) => w.length > 3))];

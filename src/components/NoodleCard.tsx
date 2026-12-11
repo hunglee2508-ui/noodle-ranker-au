@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { t } from '../i18n';
 import type { ScoredNoodle } from '../types';
 import { Thumb, ScoreBadge, HeatMeter } from './ui';
@@ -10,9 +11,11 @@ const photoOf = photos as Record<string, string>;
 const money = (x: number | null) => (x == null ? '—' : `$${x.toFixed(2)}`);
 
 
-export default function NoodleCard({
-  n, rank, sort, special, onOpen,
-}: { n: ScoredNoodle; rank: number; sort: string; special?: boolean; onOpen: () => void }) {
+// Memo: opening or closing a noodle page doesn't redraw the whole ranked list.
+export default memo(function NoodleCard({
+  n, rank, sort, special, onOpen: openId,
+}: { n: ScoredNoodle; rank: number; sort: string; special?: boolean; onOpen: (id: string) => void }) {
+  const onOpen = () => openId(n.id);
   const headline =
     sort === 'taste' ? n.scores.taste
     : sort === 'value' ? n.scores.value
@@ -51,7 +54,7 @@ export default function NoodleCard({
       <ScoreBadge score={headline} />
     </li>
   );
-}
+});
 
 function Mini({ label, v }: { label: string; v: number | null }) {
   return <span className={`mini ${label.toLowerCase()}`}><i style={{ width: `${v ?? 0}%` }} />{t(label)}</span>;
