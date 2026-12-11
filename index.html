@@ -38,13 +38,13 @@
   <body>
     <!-- Opening animation: a top-down bowl of ramen builds itself (noodles, egg, chilli oil, chopsticks),
          the name rises in, then the whole screen is slurped into the bowl to reveal the app.
-         Full version on the very first open (about 5 s), a quick one on later visits, none when you switch back. -->
+         Full version on the very first open (about 7 s), a quick one on later visits, none when you switch back. -->
     <div id="splash" aria-hidden="true">
       <style>
         #splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: #4A2C1A; color: #FBF3E2;
           --ix: 50%; --iy: 45%; clip-path: circle(150% at var(--ix) var(--iy)); -webkit-clip-path: circle(150% at var(--ix) var(--iy));
           transition: clip-path .55s cubic-bezier(.7,0,.25,1), -webkit-clip-path .55s cubic-bezier(.7,0,.25,1);
-          animation: sp-safety .3s 8s forwards; }
+          animation: sp-safety .3s 10s forwards; }
         #splash.gone { clip-path: circle(0 at var(--ix) var(--iy)); -webkit-clip-path: circle(0 at var(--ix) var(--iy)); pointer-events: none; }
         #splash .sp { display: grid; justify-items: center; gap: 22px; padding-bottom: 6vh; }
         #splash svg { width: 168px; height: 168px; overflow: visible; transition: transform .55s cubic-bezier(.7,0,.25,1); }
@@ -61,11 +61,11 @@
         #splash .oil { transform-box: fill-box; transform-origin: center; animation: sp-pop .4s 2.3s cubic-bezier(.3,1.8,.5,1) both; }
         #splash .oil.b { animation-delay: 2.42s; } #splash .oil.c { animation-delay: 2.54s; }
         #splash .sticks { animation: sp-sticks .7s 2.6s cubic-bezier(.2,1.3,.4,1) both; }
-        #splash .word i { animation: sp-rise .6s 2.9s cubic-bezier(.2,1,.3,1) both; }
-        #splash .word span + span i { animation-delay: 3.05s; }
-        #splash small { animation: sp-fade .5s 3.4s ease both; }
-        #splash .steam path { fill: none; stroke: rgba(251,243,226,.6); stroke-width: 5; stroke-linecap: round; opacity: 0; animation: sp-steam 1.7s 2.2s ease-out infinite; }
-        #splash .steam path + path { animation-delay: 2.7s; } #splash .steam path + path + path { animation-delay: 3.15s; }
+        #splash .word i { animation: sp-rise .9s 3.6s cubic-bezier(.2,1,.3,1) both; }
+        #splash .word span + span i { animation-delay: 3.9s; }
+        #splash small { animation: sp-fade .7s 4.8s ease both; }
+        #splash .steam path { fill: none; stroke: rgba(251,243,226,.6); stroke-width: 5; stroke-linecap: round; opacity: 0; animation: sp-steam 2.2s 2.2s ease-out infinite; }
+        #splash .steam path + path { animation-delay: 2.9s; } #splash .steam path + path + path { animation-delay: 3.5s; }
         @keyframes sp-steam { 0% { opacity: 0; transform: translateY(12px); } 35% { opacity: .8; } 100% { opacity: 0; transform: translateY(-38px); } }
         @keyframes sp-settle { 35% { transform: scale(1.045, .96); } 70% { transform: scale(.985, 1.02); } }
         @keyframes sp-bowl { from { transform: scale(.7); opacity: 0; } }

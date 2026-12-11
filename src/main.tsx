@@ -43,7 +43,7 @@ function closeSplash() {
       window.setTimeout(() => splash.remove(), 650);
     };
     // performance.now() counts from when the page started opening.
-    requestAnimationFrame(() => window.setTimeout(hide, Math.max(60, (quick ? 500 : 4450) - performance.now())));
+    requestAnimationFrame(() => window.setTimeout(hide, Math.max(60, (quick ? 500 : 6450) - performance.now())));
   }
 }
 
