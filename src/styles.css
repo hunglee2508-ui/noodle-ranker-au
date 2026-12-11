@@ -795,7 +795,7 @@ html[data-dark] .kpis > div { background: #3A2D24; }
 html[data-dark] .fc-btn { color: #fff; }
 html[data-dark] .actions button.on { background: #F2B33D; color: #1A1411; }
 html[data-dark] .pc-you { background: #F2B33D; color: #1A1411; }
-html[data-dark]:not([data-theme]) { --hero: #B81D16; --hero-ink: #F2B33D; }
+html[data-dark]:not([data-theme]) { --hero: #2A160B; --hero-ink: #F2B33D; }
 html[data-dark][data-theme] .hero { filter: brightness(.85); }
 /* Body type: Plus Jakarta Sans; Chinese falls back to the phone's own CJK font. */
 body, button, input, select, textarea { font-family: var(--body); }
