@@ -2145,6 +2145,7 @@ html[data-dark] .hello-main.form .acct-form { box-shadow: 4px 4px 0 #F2B33D; }
 /* ===== Game icons (Dec 2026): drawn in Nood's style instead of emojis ===== */
 .game-icon { --gi-ink: #4A2C1A; display: block; overflow: visible; filter: drop-shadow(1.5px 1.5px 0 rgba(74, 44, 26, .22)); }
 .game-icon * { stroke: var(--gi-ink); stroke-linecap: round; stroke-linejoin: round; }
+.gi-noodle-edge { fill: none; stroke-width: 6; }
 .gi-noodle { fill: none; stroke: #FFC93C !important; stroke-width: 3.4; }
 .gi-foot { fill: var(--gi-ink); opacity: .18; stroke: none !important; }
 .gi-bowl { fill: #FFF8EC; stroke-width: 2.6; }
@@ -2153,7 +2154,7 @@ html[data-dark] .hello-main.form .acct-form { box-shadow: 4px 4px 0 #F2B33D; }
 .gi-q-edge { fill: none; stroke-width: 7.4; }
 .gi-q { fill: none; stroke: #C8401E !important; stroke-width: 3.8; }
 .gi-q-dot { fill: #C8401E; stroke-width: 1.8; }
-.gi-stick { fill: #D9A066; stroke-width: 2.3; }
+.gi-stick { fill: #E0AC70; stroke-width: 2.4; }
 .gi-stick.b { fill: #B8794A; }
 .gi-stick-band { fill: #C8401E; stroke-width: 1.6; }
 .gi-burst { fill: #F2B33D; stroke-width: 2.2; }

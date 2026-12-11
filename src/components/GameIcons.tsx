@@ -6,7 +6,8 @@ export type Game = 'dle' | 'face' | 'hl';
 function Dle() {
   return (
     <>
-      <path className="gi-noodle" d="M10 27q2.8-4.4 5.6 0t5.6 0t5.6 0t5.6 0t5.6 0" />
+      <path className="gi-noodle-edge" d="M9.5 26.5q2.9-5.6 5.8 0t5.8 0t5.8 0t5.8 0t5.8 0" />
+      <path className="gi-noodle" d="M9.5 26.5q2.9-5.6 5.8 0t5.8 0t5.8 0t5.8 0t5.8 0" />
       <ellipse className="gi-foot" cx="24" cy="45.6" rx="8" ry="1.8" />
       <path className="gi-bowl" d="M7.5 29h33a16.5 15 0 0 1-33 0z" />
       <rect className="gi-rim" x="5" y="25.6" width="38" height="5" rx="2.5" />
@@ -20,14 +21,14 @@ function Dle() {
 
 /** Face-off: two chopsticks crossed like swords, clashing in a yolk burst. */
 function Face() {
-  const stick = 'M21.2 2.5h5.6l-1.1 40.5a1.7 1.7 0 0 1-3.4 0z';
-  const band = 'M21.3 7.5h5.4v3.6h-5.4z';
+  const stick = 'M20 2.5h8l-1.7 40.3a2.3 2.3 0 0 1-4.6 0z';
+  const band = 'M20.2 7.5h7.6v4.4h-7.6z';
   return (
     <>
-      <g transform="rotate(-40 24 24)"><path className="gi-stick" d={stick} /><path className="gi-stick-band" d={band} /></g>
-      <g transform="rotate(40 24 24)"><path className="gi-stick b" d={stick} /><path className="gi-stick-band" d={band} /></g>
-      <path className="gi-burst" d="M24 14.6L25.9 19.5L30.6 17.4L28.5 22.1L33.4 24L28.5 25.9L30.6 30.6L25.9 28.5L24 33.4L22.1 28.5L17.4 30.6L19.5 25.9L14.6 24L19.5 22.1L17.4 17.4L22.1 19.5Z" />
-      <circle className="gi-burst-dot" cx="24" cy="24" r="2" />
+      <g transform="rotate(-38 24 24)"><path className="gi-stick" d={stick} /><path className="gi-stick-band" d={band} /></g>
+      <g transform="rotate(38 24 24)"><path className="gi-stick b" d={stick} /><path className="gi-stick-band" d={band} /></g>
+      <path className="gi-burst" d="M24.0 13.0L26.3 18.5L31.8 16.2L29.5 21.7L35.0 24.0L29.5 26.3L31.8 31.8L26.3 29.5L24.0 35.0L21.7 29.5L16.2 31.8L18.5 26.3L13.0 24.0L18.5 21.7L16.2 16.2L21.7 18.5Z" />
+      <circle className="gi-burst-dot" cx="24" cy="24" r="2.6" />
     </>
   );
 }
@@ -41,8 +42,8 @@ function HigherLower() {
       <rect className="gi-pack-band" x="5.5" y="14" width="26" height="5" />
       <circle className="gi-tag" cx="18.5" cy="27.6" r="6.6" />
       <path className="gi-dollar" d="M21.4 25.1c-.7-1.2-5-1.5-5 .8 0 2.4 5.2 1.5 5.2 4 0 2.4-4.4 2.2-5.4.8M18.6 22.5v10.3" />
-      <path className="gi-up" d="M39 5.5l6.6 7.7h-4v6.8h-5.2v-6.8h-4z" />
-      <path className="gi-down" d="M39 42.5l6.6-7.7h-4V28h-5.2v6.8h-4z" />
+      <path className="gi-up" d="M39.2 4.5l7.2 8.4h-4.3v7.6h-5.8v-7.6H32z" />
+      <path className="gi-down" d="M39.2 43.5l7.2-8.4h-4.3v-7.6h-5.8v7.6H32z" />
     </>
   );
 }
