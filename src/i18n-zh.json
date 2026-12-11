@@ -1,6 +1,6 @@
 {
  "Every noodle gets a score": "每款泡面都有评分",
- "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green is great, red is meh.": "口味来自上千条评测，性价比来自悉尼真实价格，健康分来自营养成分表。绿色很棒，红色一般。",
+ "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green ▲ is great, pale ▼ is meh.": "口味来自上千条评测，性价比来自悉尼真实价格，健康分来自营养成分表。绿色▲很棒，浅色▼一般。",
  "Scan any packet": "扫描任意包装",
  "Point at the barcode in the shop to see its score and where it is cheaper. Not in the app yet? Add it in a few taps.": "在店里对准条码，就能看到评分和哪里更便宜。还没收录？点几下就能添加。",
  "Never miss a deal": "不错过任何特价",
@@ -841,7 +841,7 @@
  "You will see it in the bell, and on your phone if phone alerts are on.": "会显示在铃铛里；开启手机提醒的话也会推送到手机。",
  "{n} ranked · {x} on Aussie shelves": "{n} 款排名 · 澳洲有售 {x} 款",
  "{n} instant noodles found at Aussie grocers and online shops. Rows roll on their own; swipe to browse, tap for prices.": "在澳洲超市和网店找到 {n} 款泡面。每行会自动滚动；滑动浏览，点开看价格。",
- "Taste from thousands of reviews, value from real Aussie prices, health from the nutrition panel. Green is great, red is meh.": "口味来自上千条评测，性价比来自澳洲真实价格，健康分来自营养成分表。绿色很棒，红色一般。",
+ "Taste from thousands of reviews, value from real Aussie prices, health from the nutrition panel. Green ▲ is great, pale ▼ is meh.": "口味来自上千条评测，性价比来自澳洲真实价格，健康分来自营养成分表。绿色▲很棒，浅色▼一般。",
  "City": "城市",
  "Map of Asian grocers in {x}": "{x} 亚洲超市地图",
  "{n} grocers for instant noodles in {x}. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.": "{x} 有 {n} 家卖泡面的超市。点一下看路线。大型超市（Coles、Woolworths、Aldi、IGA）的价格在每款泡面的价格栏里。",

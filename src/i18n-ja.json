@@ -1,6 +1,6 @@
 {
  "Every noodle gets a score": "すべての麺にスコア",
- "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green is great, red is meh.": "味は何千ものレビュー、コスパはシドニーの実際の価格、健康度は栄養成分表示から。緑は最高、赤はいまいちです。",
+ "Taste from thousands of reviews, value from real Sydney prices, health from the nutrition panel. Green ▲ is great, pale ▼ is meh.": "味は何千ものレビュー、コスパはシドニーの実際の価格、健康度は栄養成分表示から。緑▲は最高、淡い色▼はいまいちです。",
  "Scan any packet": "どのパッケージもスキャン",
  "Point at the barcode in the shop to see its score and where it is cheaper. Not in the app yet? Add it in a few taps.": "お店でバーコードにかざすと、スコアとより安いお店がわかります。アプリにない？数タップで追加できます。",
  "Never miss a deal": "お得情報を逃さない",
@@ -841,7 +841,7 @@
  "You will see it in the bell, and on your phone if phone alerts are on.": "ベルに表示され、スマホ通知がオンならスマホにも届きます。",
  "{n} ranked · {x} on Aussie shelves": "{n}品ランク入り · オーストラリアの店頭に{x}品",
  "{n} instant noodles found at Aussie grocers and online shops. Rows roll on their own; swipe to browse, tap for prices.": "オーストラリアの食料品店とオンラインショップで{n}品のインスタント麺が見つかりました。列は自動で流れます。スワイプで閲覧、タップで価格を表示。",
- "Taste from thousands of reviews, value from real Aussie prices, health from the nutrition panel. Green is great, red is meh.": "味は何千ものレビュー、コスパはオーストラリアの実際の価格、健康度は栄養成分表示から。緑は最高、赤はいまいちです。",
+ "Taste from thousands of reviews, value from real Aussie prices, health from the nutrition panel. Green ▲ is great, pale ▼ is meh.": "味は何千ものレビュー、コスパはオーストラリアの実際の価格、健康度は栄養成分表示から。緑▲は最高、淡い色▼はいまいちです。",
  "City": "都市",
  "Map of Asian grocers in {x}": "{x}のアジア食料品店マップ",
  "{n} grocers for instant noodles in {x}. Tap one for directions. Big supermarkets (Coles, Woolworths, Aldi, IGA) are in each noodle's price box.": "{x}でインスタント麺が買える店 {n}軒。タップで道案内。大手スーパー（Coles、Woolworths、Aldi、IGA）は各麺の価格欄にあります。",
