@@ -2072,3 +2072,4 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 .fc-name, .dcard-name, .fy-card b, .alt-body b, .row-name { line-height: 1.28; padding-bottom: 1px; }
 .home > .today { margin-bottom: 0; }
 .wel-card .taste p { min-height: 0; }
+.scan-missing { display: grid; gap: 8px; margin: 8px 0; }

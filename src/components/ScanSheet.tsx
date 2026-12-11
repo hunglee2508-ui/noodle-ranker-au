@@ -73,8 +73,16 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
       });
   }, [code, scored]);
 
-  const typed = q.trim().length > 1 ? searchPicks(q, scored, 6) : null;
+  // A barcode typed by hand (8 to 14 digits) is looked up just like a scanned one.
+  useEffect(() => {
+    const digits = q.replace(/\s/g, '');
+    if (/^\d{8,14}$/.test(digits) && digits !== code) { setFound(null); setResults(null); setAdding(false); setCode(digits); setQ(''); }
+  }, [q, code]);
+
+  const typed = q.trim().length > 1 && !/^\d+$/.test(q.trim()) ? searchPicks(q, scored, 6) : null;
   const list = typed ?? results;
+  // Nothing matched what was scanned or typed: offer to add it.
+  const notFound = typed ? typed.length === 0 : !!code && !!results && results.length === 0 && !(community && community.length);
 
   return (
     <div className="sheet-backdrop" onClick={onClose}>
@@ -84,16 +92,18 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
         {!code && <div className="viewfinder"><video ref={video} playsInline muted /><i /></div>}
         <p className="small">{status}</p>
         {found && <p className="small">{t('Open Food Facts says:')} <b>{found}</b></p>}
-        <input className="search" placeholder={t('Or type it: shin ramyun, kang shi fu beef…')} value={q} onChange={(e) => setQ(e.target.value)} />
+        <input className="search" placeholder={t('Or type a name or barcode number')} inputMode="search" value={q} onChange={(e) => setQ(e.target.value)} />
         {list && list.length > 0 && (
           <div className="scan-results">
             {list.map((p) => <div key={p.key} className="scan-card"><FlashCard p={p} onOpen={onOpen} /></div>)}
           </div>
         )}
         {community && community.length > 0 && community.map((s) => <SubmissionCard key={s.id} s={s} />)}
-        {code && results && !(community && community.length) && (
-          adding ? <AddNoodle barcode={code} guess={found ?? undefined} onDone={() => {}} />
-            : <button className="fc-btn wide" onClick={() => setAdding(true)}>➕ {t('Not right? Add this noodle')}</button>
+        {(notFound || (code && results && !(community && community.length))) && (
+          adding ? <AddNoodle barcode={code} guess={typed ? q.trim() : found ?? undefined} onDone={() => {}} />
+            : notFound
+              ? <div className="scan-missing"><p className="small"><b>{t('Not found.')}</b> {t('Add it so the next person who scans it sees it.')}</p><button className="fc-btn wide" onClick={() => setAdding(true)}>➕ {t('Add it')}</button></div>
+              : <button className="fc-btn wide" onClick={() => setAdding(true)}>➕ {t('Not right? Add this noodle')}</button>
         )}
         {code && <button className="chip" onClick={onRescan}>{t('Scan another')}</button>}
       </div>

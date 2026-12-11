@@ -15,6 +15,20 @@ interface Rule {
 
 const has = (s: string, ...words: string[]) => words.some((w) => s.toLowerCase().includes(w));
 
+const RAMEN_SHOP: Recipe = {
+  title: 'Ramen-shop style',
+  adds: ['1 egg', 'Corn', 'Butter', 'Nori', 'Spring onion'],
+  minutes: 8,
+  steps: [
+    'Boil an egg 6½ min, then into cold water and peel.',
+    'Cook the noodles as the pack says.',
+    'Top with corn, a knob of butter, nori, spring onion and the halved egg.',
+  ],
+};
+
+const CN_BRANDS = ['master kong', 'kang shi fu', 'uni-president', 'baixiang', 'jinmailang', 'tang daren', 'wei lih', 've wong', 'doll', 'a-sha', 'haidilao', 'haohuanluo'];
+const cn = (n: { brand: string; origin?: string | null }) => n.origin === 'China' || n.origin === 'Taiwan' || n.origin === 'Hong Kong' || has(n.brand, ...CN_BRANDS);
+
 const RULES: Rule[] = [
   {
     match: (n) => has(n.name, 'carbonara', 'cheese') && has(`${n.brand} ${n.name}`, 'buldak', 'samyang'),
@@ -43,7 +57,7 @@ const RULES: Rule[] = [
     },
   },
   {
-    match: (n) => has(`${n.brand} ${n.name}`, 'chapagetti', 'jjajang', 'chajang', 'zha jiang', 'black bean'),
+    match: (n) => has(`${n.brand} ${n.name}`, 'chapagetti', 'chapaguri', 'jjajang', 'chajang', 'zha jiang', 'black bean'),
     recipe: {
       title: 'Jjapaguri-style black bean noodles',
       adds: ['Steak or Spam, diced', 'Cucumber', '1 egg', '½ pack Neoguri or chilli flakes (optional)'],
@@ -65,6 +79,190 @@ const RULES: Rule[] = [
         'Bring 550 ml water to boil with the soup base, kimchi, sliced Spam and sausage.',
         'Add noodles, cook 4 min. Crack the egg in for the last minute.',
         'Cheese slice on top, spring onion, eat straight from the pot.',
+      ],
+    },
+  },
+  {
+    match: (n) => has(n.name, 'bibim'),
+    recipe: {
+      title: 'Cold bibim noodles, loaded',
+      adds: ['1 boiled egg', 'Cucumber', 'Kimchi', 'Sesame seeds'],
+      minutes: 7,
+      steps: [
+        'Cook noodles as the pack says, then rinse in cold water till chilled.',
+        'Drain well and toss with the sauce.',
+        'Top with cucumber matchsticks, kimchi, a halved boiled egg and sesame seeds.',
+      ],
+    },
+  },
+  {
+    match: (n) => n.origin === 'South Korea' && (n.style === 'dry' || n.style === 'stir-fry'),
+    recipe: {
+      title: 'Korean stir-fry noodles with cheese & egg',
+      adds: ['1 egg', 'Cheese slice', 'Spring onion', 'Sesame seeds'],
+      minutes: 8,
+      steps: [
+        'Boil noodles 4 min, drain leaving 3 tbsp water.',
+        'Stir in the sauce on low heat till glossy, melt the cheese slice through.',
+        'Fried egg on top, spring onion and sesame seeds.',
+      ],
+    },
+  },
+  {
+    match: (n) => has(n.name, 'yakisoba'),
+    recipe: {
+      title: 'Yakisoba, street-stall style',
+      adds: ['Cabbage', 'Bacon or pork belly', 'Kewpie mayo', 'Pickled ginger'],
+      minutes: 8,
+      steps: [
+        'Fry chopped cabbage and bacon 2 min.',
+        'Add the cooked, drained noodles and the sauce, toss on high heat 1 min.',
+        'Zig-zag of mayo and pickled ginger on top.',
+      ],
+    },
+  },
+  // Chinese, Taiwanese and Hong Kong noodles get a recipe matched to their flavour, not one recipe for all.
+  { match: (n) => has(n.name, 'tonkotsu', 'raoh') && !has(n.name, 'seafood'), recipe: RAMEN_SHOP },
+  {
+    match: (n) => has(n.name, 'udon'),
+    recipe: {
+      title: 'Udon with egg & tempura',
+      adds: ['1 egg', 'Spring onion', 'Shichimi chilli', 'Frozen tempura prawn (optional)'],
+      minutes: 7,
+      steps: [
+        'Cook the udon in the soup as the pack says.',
+        'Crack the egg in for the last minute and leave it to set.',
+        'Top with tempura, spring onion and a shake of shichimi.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && (n.flavour === 'Pickled & sour' || has(n.name, 'pickled', '酸菜')),
+    recipe: {
+      title: 'Sour pickled-veg beef noodles, extra tangy',
+      adds: ['100 g thin-sliced beef', 'Extra pickled mustard greens', 'Coriander', 'Chilli oil'],
+      minutes: 8,
+      steps: [
+        'Boil 500 ml water with the seasoning and the pickled veg pack.',
+        'Add noodles, cook 3 min, then drop in the beef slices for the last 30 sec.',
+        'Top with extra pickled greens, coriander and a spoon of chilli oil.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && has(n.name, 'tomato'),
+    recipe: {
+      title: 'Tomato, egg & beef noodles',
+      adds: ['1 tomato', '1 egg', '100 g thin-sliced beef', 'Spring onion'],
+      minutes: 10,
+      steps: [
+        'Scramble the egg soft and set aside. Fry the chopped tomato 2 min till it goes saucy.',
+        'Add 500 ml water and the seasoning, boil, then cook the noodles 3 min.',
+        'Drop in the beef for the last 30 sec, fold the egg back in, spring onion on top.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.style === 'stir-fry',
+    recipe: {
+      title: 'HK-style fried noodles with ham & egg',
+      adds: ['2 slices ham', '1 egg', 'Bean sprouts', 'Spring onion'],
+      minutes: 7,
+      steps: [
+        'Boil noodles 2 min and drain well.',
+        'Stir-fry ham strips and bean sprouts 1 min, add the noodles and sauce, toss on high heat.',
+        'Serve with a fried egg and spring onion.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.style === 'dry' && (n.flavour === 'Spicy chilli' || has(n.name, 'chilli', 'chili', 'chongqing', 'lao gan ma')),
+    recipe: {
+      title: 'Chilli oil noodles with a fried egg',
+      adds: ['1 egg', 'Cucumber', 'Crushed peanuts', 'Black vinegar'],
+      minutes: 7,
+      steps: [
+        'Cook noodles as the pack says and drain well.',
+        'Toss with the sauce and chilli oil, add a splash of black vinegar.',
+        'Top with a crispy fried egg, cucumber matchsticks and peanuts.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.style === 'dry',
+    recipe: {
+      title: 'Sesame & spring onion dry noodles',
+      adds: ['1 soft-boiled egg', 'Spring onion', 'Cucumber', 'Black vinegar', 'Sesame seeds'],
+      minutes: 8,
+      steps: [
+        'Boil an egg 6½ min, then into cold water and peel.',
+        'Cook noodles as the pack says, drain and toss with the sauce and a dash of black vinegar.',
+        'Top with cucumber, spring onion, sesame seeds and the halved egg.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && (n.flavour === 'Beef' || has(n.name, 'beef')),
+    recipe: {
+      title: 'Noodle-shop beef noodle soup',
+      adds: ['100 g thin-sliced beef', 'Bok choy', 'Pickled mustard greens', 'Coriander', 'Chilli oil'],
+      minutes: 8,
+      steps: [
+        'Boil 500 ml water with the seasoning, add noodles and cook 3 min.',
+        'Add bok choy for the last minute and the beef slices for the last 30 sec.',
+        'Top with pickled greens, coriander and chilli oil to taste.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.flavour === 'Spicy chilli' && !has(n.name, 'luosifen', 'snail'),
+    recipe: {
+      title: 'Hot pot style mala noodle soup',
+      adds: ['Fish balls', 'Enoki mushrooms', 'Bok choy', 'Tofu puffs'],
+      minutes: 10,
+      steps: [
+        'Simmer fish balls and tofu puffs in the seasoned broth 3 min.',
+        'Add noodles and enoki, cook 3 min, bok choy in for the last minute.',
+        'Eat it hot pot style, straight from the pot.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.flavour === 'Seafood',
+    recipe: {
+      title: 'Seafood noodle soup with prawns',
+      adds: ['6 prawns', 'Fish balls', 'Bok choy', 'White pepper'],
+      minutes: 8,
+      steps: [
+        'Boil 500 ml water with the seasoning, prawns and fish balls 2 min.',
+        'Add noodles and bok choy, cook 3 min.',
+        'Finish with a good pinch of white pepper.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.flavour === 'Chicken',
+    recipe: {
+      title: 'Chicken, ginger & greens noodle soup',
+      adds: ['Shredded cooked chicken', '3 slices ginger', 'Bok choy', '1 egg', 'Spring onion'],
+      minutes: 8,
+      steps: [
+        'Boil 500 ml water with the ginger and the seasoning 2 min.',
+        'Add noodles and bok choy, poach the egg in the broth, 3 min.',
+        'Pile on the chicken and spring onion.',
+      ],
+    },
+  },
+  {
+    match: (n) => cn(n) && n.flavour === 'Pork',
+    recipe: {
+      title: 'Pork & mushroom noodle soup',
+      adds: ['100 g pork mince', 'Mushrooms', 'Bok choy', 'White pepper'],
+      minutes: 9,
+      steps: [
+        'Brown the pork mince in the pot 2 min, add the mushrooms.',
+        'Add 500 ml water and the seasoning, boil, then noodles and bok choy for 3 min.',
+        'Finish with white pepper.',
       ],
     },
   },
@@ -135,16 +333,7 @@ const RULES: Rule[] = [
   },
   {
     match: (n) => n.origin === 'Japan' || has(n.brand, 'nissin', 'myojo', 'marutai', 'sapporo'),
-    recipe: {
-      title: 'Ramen-shop style',
-      adds: ['1 egg', 'Corn', 'Butter', 'Nori', 'Spring onion'],
-      minutes: 8,
-      steps: [
-        'Boil an egg 6½ min, then into cold water and peel.',
-        'Cook the noodles as the pack says.',
-        'Top with corn, a knob of butter, nori, spring onion and the halved egg.',
-      ],
-    },
+    recipe: RAMEN_SHOP,
   },
   {
     match: () => true,

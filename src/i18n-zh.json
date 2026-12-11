@@ -867,5 +867,9 @@
  "That vote didn't go through. Try again.": "投票没成功，再试一次。",
  "Best: 1 day": "最佳：1 天",
  "1 more day to a {m}-day streak": "再坚持 1 天就到 {m} 天连续",
- "Taste, price and health in one number. Scan a packet in the shop to see it, and save noodles to hear when they're on special.": "口味、价格和健康，一个分数全搞定。在店里扫一下包装就能看到，收藏的面打折时会提醒你。"
+ "Taste, price and health in one number. Scan a packet in the shop to see it, and save noodles to hear when they're on special.": "口味、价格和健康，一个分数全搞定。在店里扫一下包装就能看到，收藏的面打折时会提醒你。",
+ "Or type a name or barcode number": "或输入名称或条码数字",
+ "Not found.": "没找到。",
+ "Add it so the next person who scans it sees it.": "添加它，下一个扫码的人就能看到。",
+ "Add it": "添加"
 }
