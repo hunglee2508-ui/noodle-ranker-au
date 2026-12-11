@@ -13,7 +13,8 @@ export function useFitRail<T extends HTMLElement>(minCard: number, gap = 10, wat
     if (!el) return;
     const fit = () => {
       const cs = getComputedStyle(el);
-      const inner = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      // The right gutter matches the left one (the CSS moves it to an end spacer, so read the left).
+      const inner = el.clientWidth - 2 * parseFloat(cs.paddingLeft);
       if (inner <= 0) return;
       const k = Math.max(2, Math.floor((inner + gap) / (minCard + gap)));
       el.style.setProperty('--fit-w', `${Math.floor((inner - gap * (k - 1)) / k)}px`);
