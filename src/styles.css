@@ -2071,3 +2071,4 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 /* Fix pass: titles keep 2 full lines (no half-cut second line), Today row sits close to the next block. */
 .fc-name, .dcard-name, .fy-card b, .alt-body b, .row-name { line-height: 1.28; padding-bottom: 1px; }
 .home > .today { margin-bottom: 0; }
+.wel-card .taste p { min-height: 0; }
