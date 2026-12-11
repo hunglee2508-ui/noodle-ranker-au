@@ -856,6 +856,7 @@ html[data-dark] .shop-main b { color: #FBF3E4; }
 .thumb.skeleton { background: linear-gradient(100deg, #EEEBE2 30%, #F8F6F0 50%, #EEEBE2 70%) !important; background-size: 300% 100% !important; animation: shimmer 1.2s linear infinite; }
 .thumb.skeleton img { opacity: 0; }
 .thumb.loaded img { opacity: 1; transition: opacity .3s ease; }
+.thumb.loaded.instant img { transition: none; }
 @keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
 html[data-dark] .thumb.skeleton { background: linear-gradient(100deg, #3A2D24 30%, #4A392D 50%, #3A2D24 70%) !important; background-size: 300% 100% !important; }
 
@@ -878,8 +879,9 @@ html[data-dark] .rank-vs button { background: #2A201B; }
 
 /* Badge celebration */
 .celebrate { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; pointer-events: auto; overflow: hidden; background: rgba(74,44,26,.25); }
-.celebrate i { position: absolute; top: -12px; width: 9px; height: 14px; border-radius: 2px; animation: confetti linear forwards; }
-@keyframes confetti { to { top: 105%; transform: rotate(720deg) translateX(30px); } }
+.celebrate i { position: absolute; top: -12px; width: 9px; height: 14px; border-radius: 2px; animation: confetti linear forwards; will-change: transform; }
+/* Falls by transform, not top: moving top re-lays out the page every frame and stutters on phones. */
+@keyframes confetti { to { transform: translateY(calc(100vh + 30px)) rotate(720deg) translateX(30px); } }
 .celebrate-card { display: grid; justify-items: center; gap: 2px; background: #fff; color: #4A2C1A; border: 3px solid #4A2C1A; border-radius: 24px; padding: 20px 28px; box-shadow: 6px 6px 0 #C8401E; animation: pop-in .5s cubic-bezier(.3,1.6,.5,1); }
 .celebrate-card span { font-size: 54px; line-height: 1; }
 .celebrate-card small { font-weight: 800; color: #8A6E58; font-size: 14px; }
@@ -1318,13 +1320,19 @@ html[data-dark] .acct-tabs button.on { background: #F2B33D; color: #4A2C1A; }
 .dle-result.won { background: #D8F5C8; color: #1b3a10; }
 .dle-result .chip-wrap { justify-content: center; }
 .face { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 10px 0; }
-.face-side { position: relative; display: grid; gap: 4px; justify-items: center; min-width: 0; }
-.face-card { width: 100%; display: grid; gap: 2px; justify-items: center; text-align: center; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 16px; padding: 10px; cursor: pointer; min-width: 0; }
+.face-side { position: relative; display: grid; grid-template-rows: 1fr auto; gap: 4px; justify-items: center; min-width: 0; }
+/* Both cards the same height, the % on one line at the bottom, so nothing jumps when the result shows. */
+.face-card { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 16px; padding: 10px; cursor: pointer; min-width: 0; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 .face-card b { font-size: 14px; line-height: 1.2; }
 .face-card small { color: var(--muted); font-size: 14px; }
 .face-card.mine { border-color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
 .face-img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; background: #fff; }
-.face-pct { font-size: 22px; font-weight: 900; }
+.face-pct { font-size: 22px; font-weight: 900; margin-top: auto; line-height: 1.2; opacity: 0; transform: scale(.7); transition: opacity .25s ease, transform .3s cubic-bezier(.3,1.5,.5,1); }
+.face-pct.on { opacity: 1; transform: none; }
+.face-card .face-img { flex: 0 0 auto; }
+.face-note { min-height: 1.4em; visibility: hidden; }
+.face-note.on { visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .face-pct { transition: none; } }
 .face-vs { position: absolute; right: -16px; top: 38%; z-index: 2; background: var(--ink); color: var(--bg); font-weight: 900; font-size: 14px; border-radius: 99px; padding: 6px 7px; }
 .face-winners { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
 .face-winners li { display: grid; grid-template-columns: 40px 1fr auto; gap: 8px; align-items: center; font-size: 14px; }
@@ -1499,7 +1507,7 @@ html[data-dark] .recap div, html[data-dark] .challenges li:not(.done), html[data
 .ate-btn { position: relative; overflow: visible; }
 .hearts.flames i { color: inherit; font-size: 16px; }
 .confetti-layer { position: fixed; inset: 0; z-index: 95; pointer-events: none; overflow: hidden; }
-.confetti-layer i { position: absolute; top: -14px; width: 9px; height: 14px; border-radius: 2px; animation: confetti linear forwards; }
+.confetti-layer i { position: absolute; top: -14px; width: 9px; height: 14px; border-radius: 2px; animation: confetti linear forwards; will-change: transform; }
 .dle-photo.reveal { animation: dle-flip .7s cubic-bezier(.3,1.3,.5,1); }
 @keyframes dle-flip { 0% { transform: perspective(600px) rotateY(0); } 50% { transform: perspective(600px) rotateY(90deg); } 100% { transform: perspective(600px) rotateY(0); } }
 .dle-guesses li { animation: guess-in .35s cubic-bezier(.3,1.4,.5,1); }

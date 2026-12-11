@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
 import { useMe } from '../me';
@@ -170,19 +170,66 @@ function deviceId() {
 }
 interface Face { day: string; counts: Record<string, number>; mine: string | null; winners: { day: string; k: string; n: number }[] }
 
+const FACE_PAIR = 'noodle-face-pair';
+/** Today's two noodles, picked from photo and taste data only. Scores move with deals, your own
+ *  score weights and community stars, so picking by score swapped the pair under people's fingers
+ *  and gave different phones different battles. The pair is also kept for the day once shown. */
+function useFacePair(day: string, scored: ScoredNoodle[]) {
+  return useMemo(() => {
+    const byId = new Map(scored.map((n) => [n.id, n]));
+    const saved = read<{ day: string; ids: string[] }>(FACE_PAIR, { day: '', ids: [] });
+    if (saved.day === day && saved.ids.length === 2 && saved.ids.every((id) => byId.has(id))) return saved.ids.map((id) => byId.get(id)!);
+    const pool = day <= '2026-12-11'
+      // Today's battle was already running when this changed: keep it the same.
+      ? [...scored].filter((n) => photoOf[n.id]).sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 60)
+      : scored.filter((n) => photoOf[n.id] && n.taste_rating != null && !n.taste_from_community)
+        .sort((a, b) => (b.taste_rating ?? 0) - (a.taste_rating ?? 0) || a.id.localeCompare(b.id)).slice(0, 60);
+    const pair = dailyPick(day, 'face', pool, 2);
+    if (pair.length === 2) write(FACE_PAIR, { day, ids: pair.map((n) => n.id) });
+    return pair;
+  }, [day, scored]);
+}
+
 function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanked: (id: string) => void }) {
   const day = dayId();
-  const pool = useMemo(() => [...scored].filter((n) => photoOf[n.id]).sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 60), [scored]);
-  const pair = useMemo(() => dailyPick(day, 'face', pool, 2), [day, pool]);
+  const pair = useFacePair(day, scored);
   const [f, setF] = useState<Face | null>(null);
-  useEffect(() => { fetch(`/api/faceoff?device=${deviceId()}`, { credentials: 'same-origin' }).then((r) => r.json()).then(setF).catch(() => {}); }, []);
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const voted = useRef(false);
+  useEffect(() => {
+    let live = true;
+    fetch(`/api/faceoff?device=${deviceId()}`, { credentials: 'same-origin' }).then((r) => (r.ok ? r.json() : null))
+      // A vote made while this was loading is newer than this answer: keep the vote.
+      .then((j: Face | null) => { if (live && j?.counts) setF((s) => (voted.current && s ? { ...j, counts: s.counts, mine: s.mine } : j)); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, []);
   const vote = async (id: string) => {
+    const key = `r-${id}`;
+    if (busy || f?.mine === key) return;
     haptic(12); play('pop');
-    const r = await fetch('/api/faceoff', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key: `r-${id}`, device: deviceId() }) }).then((x) => x.json()).catch(() => null);
+    voted.current = true;
+    const before = f;
+    // Show the vote straight away; the server's count replaces it when it answers.
+    setF((s) => {
+      const base = s ?? { day, counts: {}, mine: null, winners: [] };
+      const counts = { ...base.counts };
+      if (base.mine) counts[base.mine] = Math.max(0, (counts[base.mine] ?? 1) - 1);
+      counts[key] = (counts[key] ?? 0) + 1;
+      return { ...base, counts, mine: key };
+    });
+    setFailed(false); setBusy(true);
+    const r = await fetch('/api/faceoff', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key, device: deviceId() }) })
+      .then((x) => (x.ok ? x.json() : null)).catch(() => null);
+    setBusy(false);
     if (r?.counts) setF((s) => ({ ...(s ?? { day, winners: [] }), counts: r.counts, mine: r.mine }));
+    else { setF(before); setFailed(true); }
   };
   const total = pair.reduce((s, n) => s + (f?.counts[`r-${n.id}`] ?? 0), 0);
   const byId = new Map(scored.map((n) => [n.id, n]));
+  if (pair.length < 2) return <><h2>⚔️ {t('Daily face-off')}</h2><p className="small">{t('Loading…')}</p></>;
+  const myPick = !!f?.mine && pair.some((n) => f.mine === `r-${n.id}`);
   return (
     <>
       <h2>⚔️ {t('Daily face-off')}</h2>
@@ -192,11 +239,12 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
           const c = f?.counts[`r-${n.id}`] ?? 0, pct = total ? Math.round((c / total) * 100) : 0, mine = f?.mine === `r-${n.id}`;
           return (
             <div key={n.id} className="face-side">
-              <button className={`face-card ${mine ? 'mine' : ''}`} onClick={() => vote(n.id)}>
+              <button className={`face-card ${mine ? 'mine' : ''}`} onClick={() => vote(n.id)} aria-pressed={mine}>
                 <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
                 <small>{cleanBrand(n.brand)}</small>
                 <b>{clean(n.name)}</b>
-                {f?.mine && <span className="face-pct">{pct}%</span>}
+                {/* Always takes its space, so the cards don't jump when the result shows. */}
+                <span className={`face-pct ${myPick ? 'on' : ''}`} aria-hidden={!myPick}>{pct}%</span>
               </button>
               <button className="linkish" onClick={() => onOpenRanked(n.id)}>{t('Details')}</button>
               {i === 0 && <span className="face-vs" aria-hidden="true">VS</span>}
@@ -204,7 +252,9 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
           );
         })}
       </div>
-      {f?.mine && <p className="small center">{t('{n} votes today. Change your mind any time before midnight.', { n: total })}</p>}
+      <p className={`small center face-note ${myPick || failed ? 'on' : ''}`} role="status">
+        {failed ? t('That vote didn\'t go through. Try again.') : total === 1 ? t('1 vote today. Change your mind any time before midnight.') : t('{n} votes today. Change your mind any time before midnight.', { n: total })}
+      </p>
       {f && f.winners.length > 0 && (
         <>
           <h4>{t('This week\'s winners')}</h4>
@@ -219,11 +269,26 @@ function FaceOff({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
 }
 
 /* ======================= Higher or lower ======================= */
+/** Lives outside the game so React keeps the same card (and its loaded photo) between rounds.
+ *  Defined inside, every tap made a new card type: photos dropped back to grey and flashed. */
+function HlCard({ n, hidden, reveal }: { n: ScoredNoodle; hidden?: boolean; reveal: null | boolean }) {
+  return (
+    <div className="hl-card">
+      <Thumb key={n.id} src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
+      <small>{cleanBrand(n.brand)}</small><b>{clean(n.name)}</b>
+      <span className={`hl-price ${hidden && reveal == null ? 'q' : ''} ${hidden && reveal != null ? (reveal ? 'ok' : 'bad') : ''}`}>
+        {hidden && reveal == null ? '?' : money(n.scores.unitPrice!)}
+      </span>
+      {!hidden && <small>{t('a pack')} · {n.scores.cheapestAt ?? ''}</small>}
+    </div>
+  );
+}
 function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
   const pool = useMemo(() => scored.filter((n) => n.scores.unitPrice != null && photoOf[n.id]), [scored]);
   const rnd = () => pool[Math.floor(Math.random() * pool.length)];
   const [cur, setCur] = useState(() => rnd());
-  const [next, setNext] = useState(() => rnd());
+  const other = (not?: ScoredNoodle) => { let nn = rnd(); for (let i = 0; i < 8 && not && nn?.id === not.id; i++) nn = rnd(); return nn; };
+  const [next, setNext] = useState(() => other(cur));
   const [score, setScore] = useState(0);
   const [reveal, setReveal] = useState<null | boolean>(null);
   const [best, setBest] = useState(() => read<{ best: number }>('noodle-hl', { best: 0 }).best);
@@ -239,29 +304,19 @@ function HigherLower({ scored }: { scored: ScoredNoodle[] }) {
       if (right) {
         const s = score + 1; setScore(s);
         if (s > best) { setBest(s); write('noodle-hl', { best: s }); }
-        setCur(next); let nn = rnd(); while (nn.id === next.id && pool.length > 1) nn = rnd(); setNext(nn);
-      } else { setScore(0); setCur(rnd()); setNext(rnd()); }
+        setCur(next); setNext(other(next));
+      } else { setScore(0); const c = rnd(); setCur(c); setNext(other(c)); }
       setReveal(null);
     }, 1300);
   };
-  const Card = ({ n, hidden }: { n: ScoredNoodle; hidden?: boolean }) => (
-    <div className="hl-card">
-      <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
-      <small>{cleanBrand(n.brand)}</small><b>{clean(n.name)}</b>
-      <span className={`hl-price ${hidden && reveal == null ? 'q' : ''} ${hidden && reveal != null ? (reveal ? 'ok' : 'bad') : ''}`}>
-        {hidden && reveal == null ? '?' : money(n.scores.unitPrice!)}
-      </span>
-      {!hidden && <small>{t('a pack')} · {n.scores.cheapestAt ?? ''}</small>}
-    </div>
-  );
   return (
     <>
       <h2>💸 {t('Higher or lower')}</h2>
       <p className="small">{t('Is the next noodle dearer or cheaper per pack? Keep the streak going.')}</p>
       <div className="hl-score"><b>{score}</b><small>{t('streak')}</small><b>{best}</b><small>{t('best')}</small></div>
       <div className="hl">
-        <Card n={cur} />
-        <Card n={next} hidden />
+        <HlCard n={cur} reveal={reveal} />
+        <HlCard n={next} hidden reveal={reveal} />
       </div>
       <div className="hl-btns">
         <button className="fc-btn" disabled={reveal != null} onClick={() => pick(true)}>⬆️ {t('Higher')}</button>

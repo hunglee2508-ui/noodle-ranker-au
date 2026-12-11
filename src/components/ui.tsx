@@ -1,6 +1,6 @@
 import { t, useLang } from '../i18n';
 import { Mascot, type Mood } from './Mascot';
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
 const HUES = ['#C8401E', '#4A2C1A', '#E86A10', '#3F7A2A', '#7B2CBF', '#0B6E99', '#B5179E', '#8C5A00'];
@@ -10,15 +10,27 @@ function hueFor(s: string) {
   return HUES[h % HUES.length];
 }
 
+/** Photos already loaded once this visit: they show at once, with no grey shimmer or fade. */
+const seenPhotos = new Set<string>();
+
 /** Product photo, or a mini packet with the brand on it when there is no photo. */
 export function Thumb({ src, brand, name, className = '', vt }: { src: string | null | undefined; brand: string; name?: string; className?: string; vt?: string }) {
-  const [broken, setBroken] = useState(false);
-  const [loaded, setLoaded] = useState(false);
-  if (src && !broken) {
+  // Kept per photo, so a reused card that gets a new photo starts fresh.
+  const [loadedSrc, setLoadedSrc] = useState<string | null>(() => (src && seenPhotos.has(src) ? src : null));
+  const [brokenSrc, setBrokenSrc] = useState<string | null>(null);
+  const [instant] = useState(() => !!src && seenPhotos.has(src));
+  const img = useRef<HTMLImageElement>(null);
+  // From the browser's cache the photo can be ready before React hears about it.
+  useLayoutEffect(() => {
+    const el = img.current;
+    if (src && el?.complete && el.naturalWidth > 0) { seenPhotos.add(src); setLoadedSrc(src); }
+  }, [src]);
+  if (src && brokenSrc !== src) {
+    const loaded = loadedSrc === src;
     return (
-      <div className={`thumb ${className} ${loaded ? 'loaded' : 'skeleton'}`} data-vt={vt}>
-        <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" draggable={false}
-          onLoad={() => setLoaded(true)} onError={() => setBroken(true)} />
+      <div className={`thumb ${className} ${loaded ? (instant ? 'loaded instant' : 'loaded') : 'skeleton'}`} data-vt={vt}>
+        <img ref={img} src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" draggable={false}
+          onLoad={() => { seenPhotos.add(src); setLoadedSrc(src); }} onError={() => setBrokenSrc(src)} />
       </div>
     );
   }

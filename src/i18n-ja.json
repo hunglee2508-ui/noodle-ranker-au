@@ -862,5 +862,7 @@
  "Near {x}": "{x}周辺",
  "Change area": "エリアを変更",
  "Only one grocer we know near here so far.": "この近くで分かっているお店はまだ1軒だけです。",
- "Nothing we know within {n} km, this is the closest.": "{n}km以内にお店がありません。一番近いのはこちらです。"
+ "Nothing we know within {n} km, this is the closest.": "{n}km以内にお店がありません。一番近いのはこちらです。",
+ "1 vote today. Change your mind any time before midnight.": "今日の投票数1。夜12時までなら変更できます。",
+ "That vote didn't go through. Try again.": "投票できませんでした。もう一度どうぞ。"
 }

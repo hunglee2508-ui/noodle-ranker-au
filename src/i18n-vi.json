@@ -862,5 +862,7 @@
  "Near {x}": "Gần {x}",
  "Change area": "Đổi khu vực",
  "Only one grocer we know near here so far.": "Hiện mình mới biết một tiệm gần đây.",
- "Nothing we know within {n} km, this is the closest.": "Không có tiệm nào trong {n} km, đây là tiệm gần nhất."
+ "Nothing we know within {n} km, this is the closest.": "Không có tiệm nào trong {n} km, đây là tiệm gần nhất.",
+ "1 vote today. Change your mind any time before midnight.": "Hôm nay 1 phiếu. Đổi ý trước nửa đêm vẫn được.",
+ "That vote didn't go through. Try again.": "Phiếu chưa gửi được. Thử lại nhé."
 }
