@@ -419,7 +419,7 @@ export default function App() {
 
             {sub === 'ranked' && (
               <>
-                <p className="list-meta">{t('{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${t(country)}` : ''}</p>
+                <p className="list-meta">{t(shown.length === 1 ? '{n} noodle · ranked by {x}' : '{n} noodles · ranked by {x}', { n: shown.length, x: custom ? t('your mix') : t(VIBES.find((v) => v.id === vibe)?.label ?? 'Balanced').toLowerCase() })}{country !== 'All' ? ` · ${t(country)}` : ''}</p>
                 <Tip id="peek" icon="👆">{t('Press and hold any noodle for a quick look: save it, add it to your list or log it without opening the page.')}</Tip>
                 <ol className="list">
                   <Progressive items={shown}>{(n, i) => (

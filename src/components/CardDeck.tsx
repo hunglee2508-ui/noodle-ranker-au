@@ -54,7 +54,7 @@ export default function CardDeck<T>({
     if (reduceMotion) { set(target); return; }
     const from = posRef.current, t0 = performance.now();
     const step = (now: number) => {
-      const k = Math.min(1, (now - t0) / ms);
+      const k = Math.min(1, Math.max(0, (now - t0) / ms));
       const e = soft ? (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2) : 1 - Math.pow(1 - k, 3);
       set(from + (target - from) * e);
       if (k < 1) anim.current = requestAnimationFrame(step);

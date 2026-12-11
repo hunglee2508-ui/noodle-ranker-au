@@ -15,7 +15,7 @@ export function PriceDrop({ now, was }: { now: number; was?: number | null }) {
       io.disconnect();
       const t0 = performance.now();
       const step = (tm: number) => {
-        const k = Math.min(1, (tm - t0) / 900);
+        const k = Math.min(1, Math.max(0, (tm - t0) / 900));
         setShown(drop - (drop - now) * (1 - Math.pow(1 - k, 3)));
         if (k < 1) raf = requestAnimationFrame(step); else setDone(true);
       };

@@ -61,7 +61,7 @@ export function useCountUp(to: number | null | undefined, run = true) {
     if (to == null || !run || matchMedia('(prefers-reduced-motion: reduce)').matches) { setV(to ?? null); return; }
     let raf = 0; const t0 = performance.now();
     const step = (now: number) => {
-      const k = Math.min(1, (now - t0) / 700);
+      const k = Math.min(1, Math.max(0, (now - t0) / 700));
       setV(Math.round(to * (1 - Math.pow(1 - k, 3))));
       if (k < 1) raf = requestAnimationFrame(step);
     };
