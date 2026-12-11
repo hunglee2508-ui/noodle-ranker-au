@@ -1,4 +1,5 @@
 import { Tip } from './Tip';
+import PriceNote from './PriceNote';
 import { t, rt } from '../i18n';
 import { useAutoRoll } from '../motion';
 import { useMemo, useState } from 'react';
@@ -74,6 +75,7 @@ export default function HomeView({ scored, specials, deals, onSeeDeals, onMood, 
             </button>
           ))}
         </div>
+        {rail.length > 0 && <PriceNote />}
       </section>
 
       <section>

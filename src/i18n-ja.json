@@ -876,5 +876,7 @@
  "Be the first to rate": "最初に評価しよう",
  "Nobody has rated how this one tastes yet.": "この麺の味はまだ誰も評価していません。",
  "We haven't found a nutrition label for this one yet, so it has no health score.": "この商品の栄養成分表示がまだ見つからないため、健康スコアはありません。",
- "My ratings": "自分の評価"
+ "My ratings": "自分の評価",
+ "Online price, checked {d}. In-store may differ.": "オンライン価格、{d}確認。店頭価格は異なる場合があります。",
+ "Online price. In-store may differ.": "オンライン価格。店頭価格は異なる場合があります。"
 }

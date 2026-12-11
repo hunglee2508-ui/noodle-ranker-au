@@ -1,4 +1,5 @@
 import { t } from './i18n';
+import PriceNote from './components/PriceNote';
 import { haptic } from './haptics';
 import { lazy, startTransition, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Progressive } from './components/Progressive';
@@ -414,6 +415,7 @@ export default function App() {
                     <button key={c} className={`chip sm ${country === c ? 'on' : ''}`} onClick={() => pickCountry(c)}>{t(c)} {k}</button>
                   ))}
                 </div>
+                {specialsOnly && <PriceNote />}
                 <div className="search-row">
                   <input className="search" type="search" placeholder={t('Search brand or flavour')} value={query} onChange={(e) => setQuery(e.target.value)} />
                   <button className={`filters-btn ${activeFilters ? 'on' : ''}`} onClick={() => setFiltersOpen(true)}>

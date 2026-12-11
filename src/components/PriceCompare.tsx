@@ -9,6 +9,7 @@ import { dayId, daysBetween } from '../daily';
 import shops from '../data/shops.json';
 import historyData from '../data/history.json';
 import type { Shop } from '../types';
+import PriceNote from './PriceNote';
 
 const history = historyData as unknown as Record<string, Record<string, [string, number][]>>;
 const SHOPS = shops as Shop[];
@@ -160,6 +161,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
           })}
         </ul>
       ) : <p className="small">{t('No online prices yet. Log one below if you see it in a shop.')}</p>}
+      {board.rows.some((r) => !r.mine) && <PriceNote dates={board.rows.filter((r) => !r.mine).map((r) => r.checked)} />}
 
       {dates.size > 1 && (() => {
         // Lowest per-pack price on each snapshot date, as a small line.

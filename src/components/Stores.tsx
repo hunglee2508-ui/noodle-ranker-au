@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import PriceNote from './PriceNote';
 import { t } from '../i18n';
 import { useMe } from '../me';
 import { priceBoard, storeSearchUrl } from '../prices';
@@ -98,6 +99,7 @@ export function StoreSheet({ store, scored, specials, onClose, onOpenRanked }: {
           <span className="store-icon lg" aria-hidden="true">{meta?.icon ?? '🛒'}</span>
           <div><h2>{store}</h2><small>{meta ? t(meta.kind) : ''} · {t('{n} noodles', { n: priced.length + shelf.length })}</small></div>
         </div>
+        {priced.length > 0 && <PriceNote />}
         {deals.length > 0 && (<>
           <h4>🔥 {t('Deals here this week')}</h4>
           <ul className="top-picks store-list">{deals.map((x) => <Row key={x.n.id} x={x} />)}</ul>

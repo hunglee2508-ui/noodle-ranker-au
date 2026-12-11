@@ -2088,3 +2088,8 @@ main > .coach { width: auto; margin: 10px 16px 0; }
 .chart-sweet small { grid-column: 1; font-size: 12px; opacity: .75; }
 .chart-sweet b { grid-column: 1; font-size: 14px; }
 .chart-sweet span { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-weight: 700; font-size: 13px; white-space: nowrap; }
+
+/* Online-price note under price lists: quiet soy-brown print, readable at 14px */
+.price-note { margin: 6px 2px 0; font-size: 14px; line-height: 1.35; color: var(--muted); font-style: italic; }
+.rail + .price-note { margin: 4px 16px 0; }
+.controls > .price-note { margin: 0 8px 8px; }
