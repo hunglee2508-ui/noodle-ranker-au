@@ -4,8 +4,8 @@ import { useAutoRoll } from '../motion';
 import { useMemo, useState } from 'react';
 import type { ScoredNoodle } from '../types';
 import { MOODS } from '../moods';
-import { products, pickFromProduct, pickFromRanked, type Pick } from '../picks';
-import { storeName } from '../stores';
+import { pickFromRanked, type Pick } from '../picks';
+import type { Deal } from '../deals';
 import { RecipeSheet } from './FlashCard';
 import { Thumb, ScoreBadge } from './ui';
 import { WeekVote, useVote } from './Social';
@@ -20,29 +20,20 @@ const photoOf = photosData as Record<string, string>;
 interface Specials { updated: string; items: { id: string; store: string; price_aud: number; count: number; url?: string; note?: string }[] }
 
 
-export default function HomeView({ scored, specials, onMood, onOpenRanked, onScan, onSeeAll, onOpenShops }: {
-  scored: ScoredNoodle[]; specials: Specials | null; onMood: (id: string) => void; onOpenRanked: (id: string) => void; onScan: () => void; onSeeAll: () => void; onOpenShops: () => void;
+export default function HomeView({ scored, specials, deals, onSeeDeals, onMood, onOpenRanked, onScan, onSeeAll, onOpenShops }: {
+  scored: ScoredNoodle[]; specials: Specials | null; deals: Deal[]; onSeeDeals: () => void; onMood: (id: string) => void; onOpenRanked: (id: string) => void; onScan: () => void; onSeeAll: () => void; onOpenShops: () => void;
 }) {
   const [open, setOpen] = useState<Pick | null>(null);
   const railRef = useAutoRoll<HTMLDivElement>(15, 2800);
   const byId = useMemo(() => new Map(scored.map((n) => [n.id, n])), [scored]);
 
-  // Deals: this week's flyer specials first, then store specials from the catalog.
-  const deals = useMemo(() => {
-    const flyer: Pick[] = (specials?.items ?? []).flatMap((s) => {
-      const n = byId.get(s.id);
-      if (!n) return [];
-      const p = pickFromRanked(n, true, `${s.count > 1 ? `${t('{n} for', { n: s.count })} ` : ''}$${s.price_aud.toFixed(2)} ${t('at {x}', { x: storeName(s.store) })}${s.note ? ` (${s.note})` : ''}`);
-      const wasTotal = Number((s.note ?? '').match(/was \$([\d.]+)/i)?.[1] ?? NaN);
-      return [{ ...p, price: s.price_aud / s.count, store: storeName(s.store), was: Number.isFinite(wasTotal) ? wasTotal / s.count : null }];
-    });
-    const shop = products
-      .filter((p) => p.image && p.offers.some((o) => o.on_special && o.in_stock !== false))
-      .sort((a, b) => Number(!!b.ranked_id) - Number(!!a.ranked_id) || b.offers.length - a.offers.length)
-      .slice(0, 14)
-      .map(pickFromProduct);
-    return [...flyer, ...shop];
-  }, [specials, byId]);
+  // Deals: the shared deal list (same one the Noodles Deals chip counts). Flyer notes give a real "was" price.
+  const rail = useMemo(() => deals.slice(0, 15).map(({ n, row }): Pick => {
+    const f = (specials?.items ?? []).find((s) => s.id === n.id && s.price_aud > 0);
+    const wasTotal = Number((f?.note ?? '').match(/was \$([\d.]+)/i)?.[1] ?? NaN);
+    const was = f && Number.isFinite(wasTotal) ? wasTotal / f.count : null;
+    return { ...pickFromRanked(n, true, row.label), price: row.perPack, store: row.store, was: was != null && was > row.perPack + 0.04 ? was : null };
+  }), [deals, specials]);
 
   const top = useMemo(() => [...scored].filter((n) => !n.scores.incomplete).sort((a, b) => (b.scores.overall ?? 0) - (a.scores.overall ?? 0)).slice(0, 5), [scored]);
   const vote = useVote();
@@ -70,9 +61,10 @@ export default function HomeView({ scored, specials, onMood, onOpenRanked, onSca
         <div className="sec-head">
           <h2 className="home-title">{t('Deals this week')}</h2>
           <span className="sec-count">{deals.length}</span>
+          {deals.length > 0 && <button className="linkish sec-link" onClick={onSeeDeals}>{t('See all')}</button>}
         </div>
         <div className="rail" role="list" ref={railRef}>
-          {deals.map((p) => (
+          {rail.map((p) => (
             <button key={p.key} role="listitem" className="dcard" data-peek={p.key} onClick={() => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p))}>
               <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" vt={p.rankedId ?? undefined} />
               {p.special && <i className="dcard-tag">{t('Deal')}</i>}

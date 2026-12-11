@@ -6,7 +6,7 @@ import { syncWatch } from '../push';
 import { claimPop } from '../popslot';
 import { useMe, resolvePick, badgesFor } from '../me';
 import { products, searchPicks, type Pick } from '../picks';
-import { priceBoard } from '../prices';
+import type { Deal } from '../deals';
 import { resolveQueue, queued, setQueue, type QueuedScan } from '../scancache';
 import { Thumb, ScoreBadge } from './ui';
 import { reduceMotion } from '../motion';
@@ -198,28 +198,21 @@ export function OfflineScans({ scored, onOpen }: { scored: ScoredNoodle[]; onOpe
 /* ---------- Once-a-week "this week's deals" pop-up for people who already know the app ---------- */
 interface WeekSpecials { updated: string; items: { id: string; store: string; price_aud: number; count: number }[] }
 
-export function DealsPopup({ specials, scored, onOpenRanked, onSeeAll }: {
-  specials: WeekSpecials | null; scored: ScoredNoodle[]; onOpenRanked: (id: string) => void; onSeeAll: () => void;
+export function DealsPopup({ specials, deals, onOpenRanked, onSeeAll }: {
+  specials: WeekSpecials | null; deals: Deal[]; onOpenRanked: (id: string) => void; onSeeAll: () => void;
 }) {
   const me = useMe();
   const [closed, setClosed] = useState(false);
   const seenKey = 'noodle-deals-popup-seen';
   const lastSeen = (() => { try { return localStorage.getItem(seenKey); } catch { return null; } })();
-  // This week's flyer specials plus shop listings marked on special, one entry per noodle.
+  // Same shared deal list as Home and the Noodles Deals chip, saved noodles first.
   const { picks, count } = useMemo(() => {
     if (!specials) return { picks: [], count: 0 };
     const mine = new Set([...me.favs, ...me.list].filter((k) => k.startsWith('r-')).map((k) => k.slice(2)));
-    const flyer = new Map(specials.items.filter((i) => i.price_aud > 0).map((i) => [i.id, { store: i.store, per: i.price_aud / i.count }]));
-    const all: { n: ScoredNoodle; store: string; per: number; saved: boolean }[] = [];
-    for (const n of scored) {
-      const f = flyer.get(n.id);
-      const row = f ? null : priceBoard(n, me.prices).rows.find((r) => r.deal);
-      if (f) all.push({ n, store: f.store, per: f.per, saved: mine.has(n.id) });
-      else if (row) all.push({ n, store: row.store, per: row.perPack, saved: mine.has(n.id) });
-    }
+    const all = deals.map(({ n, row }) => ({ n, store: row.store, per: row.perPack, saved: mine.has(n.id) }));
     all.sort((a, b) => Number(b.saved) - Number(a.saved) || (b.n.scores.overall ?? 0) - (a.n.scores.overall ?? 0));
     return { picks: all.slice(0, 3), count: all.length };
-  }, [specials, scored, me.favs, me.list, me.prices]);
+  }, [specials, deals, me.favs, me.list]);
   if (closed || !specials || lastSeen === specials.updated || picks.length === 0 || !claimPop('deals')) return null;
   const close = () => { setClosed(true); try { localStorage.setItem(seenKey, specials.updated); } catch { /* ignore */ } };
   return (

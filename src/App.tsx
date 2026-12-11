@@ -43,6 +43,7 @@ import { sameStreak } from './streak';
 import { products, type Pick } from './picks';
 import { storeName } from './stores';
 import { MOODS } from './moods';
+import { weekDeals } from './deals';
 
 const baseNoodles = raw as Noodle[];
 
@@ -243,8 +244,10 @@ export default function App() {
       return { ...n, stores, store_prices: [...n.store_prices, ...extra] };
     });
   }, [specials, withCommunity]);
-  const specialIds = useMemo(() => new Set(specials?.items.map((s) => s.id) ?? []), [specials]);
   const scored = useMemo(() => scoreAll(noodles, activeWeights), [noodles, activeWeights]);
+  // One deal list for every screen: Home rail + count, Noodles Deals chip, badges, pop-up, alerts.
+  const deals = useMemo(() => weekDeals(scored, meWatch.prices), [scored, meWatch.prices]);
+  const specialIds = useMemo(() => new Set(deals.map((d) => d.n.id)), [deals]);
   // Deals, price moves and price targets on saved or listed noodles go to the bell (and a banner the first time).
   useEffect(() => {
     const byId = new Map(scored.map((n) => [n.id, n]));
@@ -370,7 +373,7 @@ export default function App() {
       <main key={view === 'noodles' ? `noodles-${sub}` : view} className="view-in">
         <Suspense fallback={<div className="loading" aria-label={t('Loading')}><span className="steam-bowl">🍜<i /><i /><i /></span></div>}>
         {view === 'home' && (
-          <HomeView scored={scored} specials={specials} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}
+          <HomeView scored={scored} specials={specials} deals={deals} onSeeDeals={() => { go('noodles'); setSub('ranked'); setSpecialsOnly(true); }} onMood={(id) => { setTheme(id); go('explore'); }} onOpenRanked={openRanked}
             onScan={() => { setScanKey((k) => k + 1); setScanning(true); }} onSeeAll={() => { go('noodles'); setSub('ranked'); }}
             onOpenShops={() => { go('noodles'); setSub('shops'); }} />
         )}
@@ -456,7 +459,7 @@ export default function App() {
           onPlay={() => { go('home'); window.setTimeout(() => window.dispatchEvent(new CustomEvent('noodle-open-daily', { detail: 'dle' })), 60); }} />
       )}
       {!arrivedByLink && welcomeSeen && view === 'home' && !streakPop && (
-        <DealsPopup specials={specials} scored={scored} onOpenRanked={openRanked}
+        <DealsPopup specials={specials} deals={deals} onOpenRanked={openRanked}
           onSeeAll={() => { go('noodles'); setSub('ranked'); setSpecialsOnly(true); }} />
       )}
       <OfflineScans scored={scored} onOpen={(p) => (p.rankedId ? openRanked(p.rankedId) : setScanPick(p))} />
