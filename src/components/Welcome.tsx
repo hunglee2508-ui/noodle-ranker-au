@@ -6,16 +6,14 @@ import { TastePicker } from './ForYou';
 
 const SEEN = 'noodle-welcome-seen';
 
-/** Three quick cards on first open: the score, Scan, and Deals. */
+/** Two quick cards on first open: the score (with Scan and deals in one line), then taste. */
 export default function Welcome() {
   const [step, setStep] = useState(() => { try { return localStorage.getItem(SEEN) ? -1 : 0; } catch { return -1; } });
   if (step < 0) return null;
   const done = () => { try { localStorage.setItem(SEEN, '1'); } catch { /* ignore */ } setStep(-1); };
+  // Two slides only: what the score means, then pick what you like.
   const cards = [
-    { art: <span className="wel-badges"><ScoreBadge score={81} /><ScoreBadge score={66} /><ScoreBadge score={44} /></span>, title: t('Every noodle gets a score'), body: t('Taste from thousands of reviews, value from real Aussie prices, health from the nutrition panel. Green ▲ is great, pale ▼ is meh.') },
-    { art: <span className="wel-emoji">📷</span>, title: t('Scan any packet'), body: t('Point at the barcode in the shop to see its score and where it is cheaper. Not in the app yet? Add it in a few taps.') },
-    { art: <span className="wel-emoji">🏷</span>, title: t('Never miss a deal'), body: t('Specials from Coles, Aldi, KMall09 and Asian grocers every week. Save a noodle and get told when it is on special.') },
-    { art: <span className="wel-emoji">👆</span>, title: t('Tap, hold, swipe'), body: t('Tap a noodle for everything about it. Press and hold for a quick look. In Explore, swipe right to save and left to skip. Tilt your phone for a little 3D.') },
+    { art: <span className="wel-badges"><ScoreBadge score={81} /><ScoreBadge score={66} /><ScoreBadge score={44} /></span>, title: t('Every noodle gets a score'), body: t("Taste, price and health in one number. Scan a packet in the shop to see it, and save noodles to hear when they\'re on special.") },
     { art: <Mascot mood="party" size={96} />, title: t('What do you like?'), body: '', taste: true },
   ];
   const c = cards[step];

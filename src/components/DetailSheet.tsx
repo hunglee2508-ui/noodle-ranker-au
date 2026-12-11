@@ -117,9 +117,6 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
           {n.gluten_free && <span className="diet-tag">🌾 {t('Gluten-free')}</span>}
         </div>
 
-        <ActionBar p={pickFromRanked(n)} />
-        <Tip id="detail" icon="👇" after="actions">{t('Scroll down and a bar sticks to the top with tabs for prices, cooking and nutrition. Swipe down from the top to close.')}</Tip>
-
         <div className="kpis">
           <div><ScoreBadge score={n.scores.overall} size="lg" animate /><span>{t('Overall')}</span></div>
           <div><b className={n.taste_rating == null ? 'kpi-none' : ''}>{n.taste_rating != null ? `${n.taste_rating}/5` : t('No review yet')}</b><span>{n.taste_from_community ? t('Taste · {n} people', { n: n.taste_from_community }) : t('Taste')}</span></div>
@@ -132,6 +129,10 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
             <div key={l} className="bk"><span>{t(l)}</span><div className="track"><div className={`fill ${l.toLowerCase()}`} style={{ ['--w' as string]: `${v ?? 0}%` }} /></div><b>{v ?? '–'}</b></div>
           ))}
         </div>
+
+        {/* Score first, then the buttons. */}
+        <ActionBar p={pickFromRanked(n)} />
+        <Tip id="detail" icon="👇" after="actions">{t('Scroll down and a bar sticks to the top with tabs for prices, cooking and nutrition. Swipe down from the top to close.')}</Tip>
 
         {n.scores.incomplete && <p className="score-note">{t('Some data is missing for this one, so the gap counts as average (50). Treat the score as a rough guide.')}</p>}
 
