@@ -77,7 +77,7 @@ function useDle(scored: ScoredNoodle[]) {
 
 /** A burst of falling confetti over the whole screen, then gone. */
 export function Confetti() {
-  const colours = ['#D7261E', '#FFD23F', '#1B1A55', '#1E8E4E', '#E86A10', '#fff'];
+  const colours = ['#C8401E', '#F2B33D', '#4A2C1A', '#3F7A2A', '#E86A10', '#fff'];
   return (
     <div className="confetti-layer" aria-hidden="true">
       {Array.from({ length: 40 }, (_, i) => (

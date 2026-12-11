@@ -23,7 +23,7 @@ function QrSvg({ text }: { text: string }) {
   return (
     <svg className="qr-svg" viewBox={`-2 -2 ${n + 4} ${n + 4}`} role="img" aria-label={t('QR code')}>
       <rect x="-2" y="-2" width={n + 4} height={n + 4} fill="#fff" />
-      <path d={d} fill="#1B1A55" />
+      <path d={d} fill="#4A2C1A" />
     </svg>
   );
 }

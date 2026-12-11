@@ -36,7 +36,7 @@ function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
 }
 
 const KIND_COLOUR: Record<string, string> = {
-  'Pan-Asian': '#D7261E', Korean: '#0047A0', Japanese: '#7B2CBF', Thai: '#E86A10', Vietnamese: '#1E7F4F', Chinese: '#B5179E', Online: '#8A89A8',
+  'Pan-Asian': '#C8401E', Korean: '#0047A0', Japanese: '#7B2CBF', Thai: '#E86A10', Vietnamese: '#3F7A2A', Chinese: '#B5179E', Online: '#8A89A8',
 };
 
 /** Asian grocers in your city on a map, nearest first once you share your location. */
@@ -81,14 +81,14 @@ export default function ShopsView() {
     const pts: L.LatLngExpression[] = [];
     for (const s of list) {
       if (s.lat == null || s.lng == null) continue;
-      const c = KIND_COLOUR[s.kind] ?? '#1B1A55';
-      L.circleMarker([s.lat, s.lng], { radius: 8, color: '#1B1A55', weight: 2, fillColor: c, fillOpacity: 1 })
+      const c = KIND_COLOUR[s.kind] ?? '#4A2C1A';
+      L.circleMarker([s.lat, s.lng], { radius: 8, color: '#4A2C1A', weight: 2, fillColor: c, fillOpacity: 1 })
         .bindPopup(`<b>${label(s)}</b><br>${s.area}<br><a href="${mapsUrl(s)}" target="_blank" rel="noreferrer">${t('Directions')}</a>`)
         .addTo(g);
       pts.push([s.lat, s.lng]);
     }
     if (spot) {
-      L.circleMarker([spot.lat, spot.lng], { radius: 9, color: '#fff', weight: 3, fillColor: '#1E8E4E', fillOpacity: 1 }).bindPopup(t('You')).addTo(g);
+      L.circleMarker([spot.lat, spot.lng], { radius: 9, color: '#fff', weight: 3, fillColor: '#3F7A2A', fillOpacity: 1 }).bindPopup(t('You')).addTo(g);
       const near = list.slice(0, 3).filter((s) => s.lat != null).map((s) => [s.lat!, s.lng!] as L.LatLngTuple);
       m.fitBounds(L.latLngBounds([[spot.lat, spot.lng], ...near]).pad(0.25));
     } else if (pts.length) m.fitBounds(L.latLngBounds(pts).pad(0.1));
@@ -126,7 +126,7 @@ export default function ShopsView() {
           <button className={`chip sm ${openOnly ? 'on' : ''}`} onClick={() => setOpenOnly((v) => !v)}>🟢 {t('Open now only')}</button>
           {['All', ...kinds].map((k) => (
             <button key={k} className={`chip sm ${kind === k ? 'on' : ''}`} onClick={() => setKind(k)}>
-              {k !== 'All' && <i className="kdot" style={{ background: KIND_COLOUR[k] ?? '#1B1A55' }} />}{t(k)}
+              {k !== 'All' && <i className="kdot" style={{ background: KIND_COLOUR[k] ?? '#4A2C1A' }} />}{t(k)}
             </button>
           ))}
         </div>
@@ -138,7 +138,7 @@ export default function ShopsView() {
         {list.map((s) => (
           <li key={s.name + s.area}>
             <a href={mapsUrl(s)} target="_blank" rel="noreferrer">
-              <i className="kdot" style={{ background: KIND_COLOUR[s.kind] ?? '#1B1A55' }} />
+              <i className="kdot" style={{ background: KIND_COLOUR[s.kind] ?? '#4A2C1A' }} />
               <span className="shop-main"><b>{label(s)}</b><span>{s.area} · {t(s.kind)}</span>{(() => { const o = openState(s); return o ? <em className={`open-tag ${o.open ? 'on' : ''}`}>{o.label}</em> : null; })()}{s.note && <small>{s.note}</small>}</span>
               {'dist' in s && Number.isFinite((s as { dist: number }).dist) && <em>{(s as { dist: number }).dist < 10 ? (s as { dist: number }).dist.toFixed(1) : Math.round((s as { dist: number }).dist)} {t('km')}</em>}
             </a>

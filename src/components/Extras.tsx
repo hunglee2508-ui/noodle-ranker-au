@@ -34,7 +34,7 @@ export function BadgeCelebration({ scored }: { scored: ScoredNoodle[] }) {
     return () => window.clearTimeout(timer);
   }, [got]);
   if (!show) return null;
-  const colours = ['#D7261E', '#FFD23F', '#1E8E4E', '#0047A0', '#E86A10', '#B5179E'];
+  const colours = ['#C8401E', '#F2B33D', '#3F7A2A', '#0047A0', '#E86A10', '#B5179E'];
   return (
     <div className="celebrate" role="status" onClick={() => setShow(null)}>
       {!reduceMotion && Array.from({ length: 60 }, (_, i) => (

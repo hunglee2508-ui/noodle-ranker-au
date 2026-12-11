@@ -147,7 +147,7 @@ export default function PriceCompare({ n }: { n: Noodle }) {
             <figcaption>{t('Price history')}</figcaption>
             <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none">
               <path d={path} fill="none" stroke="#E59A12" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
-              {byDate.map((x, i) => <circle key={x.d} cx={X(i)} cy={Y(x.p)} r={x.p === lo ? 4 : 2.5} fill={x.p === lo ? '#1E8E4E' : '#E59A12'} />)}
+              {byDate.map((x, i) => <circle key={x.d} cx={X(i)} cy={Y(x.p)} r={x.p === lo ? 4 : 2.5} fill={x.p === lo ? '#3F7A2A' : '#E59A12'} />)}
             </svg>
             <div className="pc-hist-axis"><span>{dm(byDate[0].d)}</span><span>{money(hi)} – {money(lo)}</span><span>{dm(byDate[byDate.length - 1].d)}</span></div>
           </figure>

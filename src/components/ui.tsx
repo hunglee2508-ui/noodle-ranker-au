@@ -3,7 +3,7 @@ import { Mascot, type Mood } from './Mascot';
 import { useEffect, useState } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
-const HUES = ['#D7261E', '#1B1A55', '#E86A10', '#1E7F4F', '#7B2CBF', '#0B6E99', '#B5179E', '#8C5A00'];
+const HUES = ['#C8401E', '#4A2C1A', '#E86A10', '#3F7A2A', '#7B2CBF', '#0B6E99', '#B5179E', '#8C5A00'];
 function hueFor(s: string) {
   let h = 0;
   for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0;

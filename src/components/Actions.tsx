@@ -53,7 +53,7 @@ function drawQr(ctx: CanvasRenderingContext2D, url: string, x: number, y: number
   q.addData(url); q.make();
   const n = q.getModuleCount(), cell = size / n;
   ctx.fillStyle = '#fff'; ctx.fillRect(x - 14, y - 14, size + 28, size + 28);
-  ctx.fillStyle = '#1B1A55';
+  ctx.fillStyle = '#4A2C1A';
   for (let r = 0; r < n; r++) for (let c2 = 0; c2 < n; c2++) if (q.isDark(r, c2)) ctx.fillRect(x + c2 * cell, y + r * cell, Math.ceil(cell), Math.ceil(cell));
 }
 
@@ -67,19 +67,19 @@ export async function makeShareCard(p: Pick): Promise<Blob | null> {
   await document.fonts?.ready;
   const cjk = '"Noto Sans SC", "Noto Sans KR", "PingFang SC", "Apple SD Gothic Neo", sans-serif';
   // packet yellow + red top with a wavy noodle edge
-  ctx.fillStyle = '#FFD23F'; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = '#D7261E'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W, 0); ctx.lineTo(W, 390);
+  ctx.fillStyle = '#F2B33D'; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = '#C8401E'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W, 0); ctx.lineTo(W, 390);
   for (let x = W; x > -60; x -= 60) ctx.quadraticCurveTo(x - 15, 420, x - 30, 390), ctx.quadraticCurveTo(x - 45, 360, x - 60, 390);
   ctx.lineTo(0, 0); ctx.closePath(); ctx.fill();
-  ctx.fillStyle = '#FFD23F'; ctx.font = '120px "Dela Gothic One", sans-serif';
+  ctx.fillStyle = '#F2B33D'; ctx.font = '120px "Dela Gothic One", sans-serif';
   ctx.fillText('Noodle', 70, 170); ctx.fillText('Ranker', 70, 300);
   ctx.fillStyle = '#fff'; ctx.font = `700 40px "Plus Jakarta Sans", ${cjk}`;
   ctx.fillText(t("Tonight's noodle:"), 70, 360);
   // white sticker card
   const x0 = 70, y0 = 470, cw = W - 140, ch = 1100;
-  ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.roundRect(x0 + 16, y0 + 16, cw, ch, 48); ctx.fill();
+  ctx.fillStyle = '#4A2C1A'; ctx.beginPath(); ctx.roundRect(x0 + 16, y0 + 16, cw, ch, 48); ctx.fill();
   ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(x0, y0, cw, ch, 48); ctx.fill();
-  ctx.strokeStyle = '#1B1A55'; ctx.lineWidth = 8; ctx.stroke();
+  ctx.strokeStyle = '#4A2C1A'; ctx.lineWidth = 8; ctx.stroke();
   const img = p.image ? (await loadImg(viaProxy(p.image))) : null;
   if (img) {
     const box = 560, s = Math.min(box / img.width, box / img.height);
@@ -88,26 +88,26 @@ export async function makeShareCard(p: Pick): Promise<Blob | null> {
     ctx.font = '280px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('🍜', W / 2, y0 + 400); ctx.textAlign = 'left';
   }
   if (p.score != null) {
-    ctx.fillStyle = '#1B1A55'; ctx.beginPath(); ctx.arc(x0 + cw - 110, y0 + 110, 80, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = '#FFD23F'; ctx.font = '72px "Dela Gothic One", sans-serif'; ctx.textAlign = 'center';
+    ctx.fillStyle = '#4A2C1A'; ctx.beginPath(); ctx.arc(x0 + cw - 110, y0 + 110, 80, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#F2B33D'; ctx.font = '72px "Dela Gothic One", sans-serif'; ctx.textAlign = 'center';
     ctx.fillText(String(p.score), x0 + cw - 110, y0 + 135); ctx.textAlign = 'left';
   }
   const tx = x0 + 50, tw = cw - 100;
   let y = y0 + 680;
-  ctx.fillStyle = '#4b4a7a'; ctx.font = `700 38px "Plus Jakarta Sans", ${cjk}`;
+  ctx.fillStyle = '#7A5A44'; ctx.font = `700 38px "Plus Jakarta Sans", ${cjk}`;
   wrap(ctx, p.brand.replace(/\s*\(.*\)/, '').toUpperCase(), tx, y, tw, 46, 1);
-  ctx.fillStyle = '#1B1A55'; ctx.font = `62px "Dela Gothic One", ${cjk}`;
+  ctx.fillStyle = '#4A2C1A'; ctx.font = `62px "Dela Gothic One", ${cjk}`;
   const name = p.name.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '');
   const nameLines = wrap(ctx, name, tx, y + 84, tw, 74, 2);
   y = y + 84 + (nameLines - 1) * 74 + 88;
-  ctx.fillStyle = '#D7261E'; ctx.font = `800 54px "Plus Jakarta Sans", ${cjk}`;
+  ctx.fillStyle = '#C8401E'; ctx.font = `800 54px "Plus Jakarta Sans", ${cjk}`;
   if (p.price != null) { wrap(ctx, `$${p.price.toFixed(2)} ${t('a pack')}${p.store ? ` ${t('at {x}', { x: p.store })}` : ''}`, tx, y, tw, 62, 1); y += 84; }
-  ctx.fillStyle = '#1B1A55'; ctx.font = `700 40px "Plus Jakarta Sans", ${cjk}`;
+  ctx.fillStyle = '#4A2C1A'; ctx.font = `700 40px "Plus Jakarta Sans", ${cjk}`;
   wrap(ctx, `🍳 ${t('Make it:')} ${rt(p.recipe.title)}`, tx, y, tw, 52, 2);
   // Footer: QR code that opens this noodle, plus the address
   const qr = 210, qx = W - 70 - qr, qy = H - 70 - qr;
   drawQr(ctx, linkFor(p), qx, qy, qr);
-  ctx.fillStyle = '#1B1A55'; ctx.font = `800 44px "Plus Jakarta Sans", ${cjk}`;
+  ctx.fillStyle = '#4A2C1A'; ctx.font = `800 44px "Plus Jakarta Sans", ${cjk}`;
   wrap(ctx, t('Scan to see prices & where to buy'), 70, H - 190, qx - 110, 54, 2);
   ctx.font = '700 36px "Plus Jakarta Sans", sans-serif';
   ctx.fillText('noodle-ranker-au.pages.dev', 70, H - 74);
