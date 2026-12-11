@@ -59,6 +59,8 @@ function scroller(from: HTMLElement, axis: Axis): HTMLElement | null {
   for (let a = from.parentElement; a && a !== document.body && a !== document.documentElement; a = a.parentElement) {
     const cs = getComputedStyle(a);
     const ov = axis === 'x' ? cs.overflowX : cs.overflowY;
+    // A row that scrolls sideways never takes an up-down swipe: that goes to the page, or the page sticks.
+    if (axis === 'y' && a.scrollWidth > a.clientWidth + 1) continue;
     if ((ov === 'auto' || ov === 'scroll') && (axis === 'x' ? a.scrollWidth > a.clientWidth + 1 : a.scrollHeight > a.clientHeight + 1)) return a;
   }
   return axis === 'y' ? (document.scrollingElement as HTMLElement | null) : null;
