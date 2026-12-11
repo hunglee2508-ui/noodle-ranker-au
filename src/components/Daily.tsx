@@ -103,6 +103,7 @@ export function Confetti() {
 /** Win moment: a bowl pops up in the middle and broth splashes out of it. `big` adds confetti. */
 export function BowlSplash({ big = false }: { big?: boolean }) {
   const drops = ['#F2B33D', '#C8401E', '#E8A23A', '#4A2C1A', '#F2B33D', '#C8401E'];
+  const count = big ? 16 : 11;
   return createPortal(
     <div className={`splash ${big ? 'big' : ''}`} aria-hidden="true">
       {big && <Confetti />}
@@ -112,8 +113,8 @@ export function BowlSplash({ big = false }: { big?: boolean }) {
           <path className="sb-noodles" d="M13 30c4 4 7-4 11 0s7-4 11 0 7-4 11 0 6-4 9 0" />
           <path className="sb-rim" d="M7 26h50c0 14-11 25-25 25S7 40 7 26z" />
         </svg>
-        {Array.from({ length: big ? 16 : 11 }, (_, i, a) => (
-          <i key={i} style={{ ['--a' as string]: `${-160 + (i * 140) / (a.length - 1)}deg`, ['--d' as string]: `${48 + ((i * 29) % 5) * 12}px`, background: drops[i % drops.length], animationDelay: `${(i % 3) * 25}ms` }} />
+        {Array.from({ length: count }, (_, i) => (
+          <i key={i} style={{ ['--a' as string]: `${-160 + (i * 140) / (count - 1)}deg`, ['--d' as string]: `${48 + ((i * 29) % 5) * 12}px`, background: drops[i % drops.length], animationDelay: `${(i % 3) * 25}ms` }} />
         ))}
       </div>
     </div>,
