@@ -776,13 +776,13 @@
       "sodium_mg": 2900
     },
     "nutrition_source": "https://www.woolworths.com.au/shop/productdetails/167342",
-    "taste_rating": 5,
-    "rating_source": "https://www.theramenrater.com/2017/07/29/2511-samyang-ramen-classic-edition",
-    "spice": 1,
+    "taste_rating": null,
+    "rating_source": null,
+    "spice": 0,
     "vegetarian": false,
     "style": "soup",
     "flavour": "Beef",
-    "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution. Ramen Rater 5.0/5 (2017, #2511 Samyang Ramen Classic Edition cup)",
+    "notes": "3.95 5pk was a Coles clearance price (late 2025), not typical. Nutrition values look high; treat with caution. No taste rating or heat level yet: the only Ramen Rater review found is of the non-spicy Classic Edition cup, a different product.",
     "confidence": "low",
     "brand_i18n": {
       "zh": "三养",

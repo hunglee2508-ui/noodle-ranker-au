@@ -198,6 +198,9 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         )}
 
         <h4 id="d-nutri">{t('Nutrition')}</h4>
+        {ROWS.every(([k]) => n.nutrition_per_pack[k] == null) ? (
+          <p className="small">{t('We haven\'t found a nutrition label for this one yet, so it has no health score.')}</p>
+        ) : (
         <table>
           <thead><tr><th /><th>{t('Per pack')}</th><th>{t('Per 100 g')}</th></tr></thead>
           <tbody>
@@ -210,6 +213,7 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
             ))}
           </tbody>
         </table>
+        )}
 
 
         <h4>{t('Sources')}</h4>

@@ -371,14 +371,16 @@ export function useFlashDeal(scored: ScoredNoodle[]) {
   const me = useMe();
   return useMemo(() => {
     let best: { n: ScoredNoodle; per: number; store: string; deal: boolean } | null = null;
-    for (const n of scored) {
+    // Only feature a noodle we actually know: a real taste rating and real nutrition, not a low-confidence guess.
+    const known = scored.filter((n) => n.scores.taste != null && n.scores.health != null && n.confidence !== 'low');
+    for (const n of known) {
       if ((n.scores.overall ?? 0) < 55) continue;
       const row = priceBoard(n, me.prices).rows.find((r) => r.deal);
       if (row && (!best || row.perPack < best.per)) best = { n, per: row.perPack, store: row.store, deal: true };
     }
     if (best) return best;
     // No specials today: the cheapest good noodle per pack.
-    for (const n of scored) {
+    for (const n of known) {
       const c = n.scores.unitPrice;
       if (c != null && (n.scores.overall ?? 0) >= 60 && (!best || c < best.per)) best = { n, per: c, store: n.scores.cheapestAt ?? '', deal: false };
     }

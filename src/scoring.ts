@@ -32,6 +32,7 @@ const clamp =(x: number, lo = 0, hi = 100) => Math.max(lo, Math.min(hi, x));
  * Health score 0-100 (higher = better), from per-100g figures.
  * Penalties based loosely on UK FSA traffic-light thresholds:
  *   sodium  > 600 mg/100g = high, sat fat > 5 g/100g = high, sugars > 22.5 g = high.
+ * Sodium also counts per pack against the 2000 mg daily target, so a big salty pack can't score well.
  * Small bonus for protein.
  */
 export function healthScore(n: Noodle): number | null {
@@ -43,7 +44,10 @@ export function healthScore(n: Noodle): number | null {
   if (sodium == null) return null;
 
   let penalty = 0;
-  if (sodium != null) penalty += clamp((sodium / 2400) * 45, 0, 45); // 2400mg/100g = max penalty
+  // Salt counts twice: how salty it is (per 100g) and how much of a day's salt one pack is,
+  // because people eat the whole pack. 2000 mg is the daily sodium target.
+  penalty += clamp((sodium / 2400) * 15, 0, 15);
+  if (nut.sodium_mg != null) penalty += clamp((nut.sodium_mg / 2000) * 35, 0, 35);
   if (sat != null) penalty += clamp((sat / 12) * 25, 0, 25);
   if (energy != null) penalty += clamp(((energy - 1200) / 1200) * 15, 0, 15);
   const sugars = per100g(n, nut.sugars_g);
