@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useMe } from '../me';
 import { CommunityRating } from './Community';
 import { t } from '../i18n';
+import { tidyName } from '../localize';
 import type { ScoredNoodle } from '../types';
 import { per100g } from '../scoring';
 import { ActionBar, CheckinSheet } from './Actions';
@@ -108,9 +109,9 @@ export default function DetailSheet({ n, onClose, all = [], onOpen }: { n: Score
         <div className="detail-top">
           <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="detail-thumb" />
           <div>
-            <span className="brand">{n.brand}</span>
+            <span className="brand">{n.brand.replace(/\s*\(.*\)\s*/, '')}</span>
             <h2>{n.name}</h2>
-            {n.name_en && n.name_en !== n.name && <small className="name-en">{n.brand_en} {n.name_en}</small>}
+            {n.name_en && tidyName(n.brand_en ?? n.brand, n.name_en) !== n.name && <small className="name-en">{(n.brand_en ?? '').replace(/\s*\(.*\)\s*/, '')} {tidyName(n.brand_en ?? n.brand, n.name_en)}</small>}
           </div>
         </div>
         <p className="meta">
