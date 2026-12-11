@@ -210,7 +210,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
           <ul className="me-list">
             {favs.map((p) => (
               <Row key={p.key} p={p} onOpen={openPick}
-                right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('special')}</i>}</>} />
+                right={<>{p.price != null && <b className="red">{money(p.price)}</b>}{(p.special || (p.rankedId && specialIds.has(p.rankedId))) && <i className="tag inline">{t('Deal')}</i>}</>} />
             ))}
           </ul>
         ) : <EmptyState mood="happy" text={t("Tap ♡ on any noodle to save it. You'll see here when it goes on special.")} action={t('Find noodles')} onAction={onBrowse} />}
@@ -258,7 +258,7 @@ export default function MeView({ scored, specialIds, onOpenRanked, look, setLook
       </section>
 
       <section>
-        <h2 className="home-title" id="me-tried">{t('Noodle diary')}</h2>
+        <h2 className="home-title" id="me-tried">{t('My ratings')}</h2>
         {me.tried.length ? (
           <ul className="diary">
             {me.tried.map((c) => {

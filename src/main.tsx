@@ -63,3 +63,14 @@ if (location.protocol === 'https:') {
   window.addEventListener('error', (e) => report(String(e.message), `${e.filename ?? ''}:${e.lineno ?? ''}`));
   window.addEventListener('unhandledrejection', (e) => report(String((e.reason as Error)?.message ?? e.reason), 'promise'));
 }
+
+// Escape closes the sheet on top (keyboards, iPad, desktop): its × button if it has one, else a tap outside it.
+window.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || e.defaultPrevented) return;
+  const sheets = document.querySelectorAll<HTMLElement>('.sheet-backdrop');
+  const top = sheets[sheets.length - 1];
+  if (!top) return;
+  e.preventDefault();
+  const x = top.querySelector<HTMLElement>(':scope > * > button.close');
+  (x && x.closest('.sheet-backdrop') === top ? x : top).click();
+});

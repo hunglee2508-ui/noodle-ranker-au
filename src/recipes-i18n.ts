@@ -287,4 +287,10 @@ export const RECIPE_TR: Record<string, { zh: string; vi: string; ko: string }> =
   'Boil noodles 2 min and drain well.': { zh: '面煮2分钟，沥干水。', vi: 'Luộc mì 2 phút rồi để ráo thật kỹ.', ko: '면을 2분 삶아 물기를 잘 빼주세요.' },
   'Stir-fry ham strips and bean sprouts 1 min, add the noodles and sauce, toss on high heat.': { zh: '火腿丝和豆芽炒1分钟，加入面和酱料，大火翻炒。', vi: 'Xào giăm bông thái sợi và giá 1 phút, cho mì và sốt vào, đảo lửa lớn.', ko: '햄채와 숙주를 1분 볶다가 면과 소스를 넣고 센 불에 볶아주세요.' },
   'Serve with a fried egg and spring onion.': { zh: '配上煎蛋和葱花。', vi: 'Ăn kèm trứng chiên và hành lá.', ko: '계란 프라이와 대파를 곁들여 내주세요.' },
+  'Boil noodles as the pack says and drain, keeping the water it tells you to.': { zh: '按包装说明煮面，沥水时留下包装上说的那点面汤。', vi: 'Nấu mì theo hướng dẫn trên gói rồi chắt nước, chừa lại lượng nước gói ghi.', ko: '봉지에 적힌 대로 면을 삶고, 적힌 만큼 물을 남기고 따라 내세요.' },
+  'Stir in the sauce on low heat, toss the meat back in, top with cucumber matchsticks and a fried egg.': { zh: '小火拌入酱料，把肉放回去，再放上黄瓜丝和一个煎蛋。', vi: 'Trộn sốt ở lửa nhỏ, cho thịt vào lại, rồi thêm dưa leo thái sợi và một quả trứng chiên.', ko: '약불에서 소스를 섞고 고기를 다시 넣은 뒤 채 썬 오이와 달걀 프라이를 올리세요.' },
+  'Milky bone broth noodles': { zh: '浓白骨汤面', vi: 'Mì nước hầm xương trắng sữa', ko: '뽀얀 사골 국물 라면' },
+  'Cook the noodles in the broth as the pack says, adding bok choy for the last minute.': { zh: '按包装说明在汤里煮面，最后一分钟放入小白菜。', vi: 'Nấu mì trong nước dùng theo hướng dẫn trên gói, cho cải thìa vào phút cuối.', ko: '봉지에 적힌 대로 국물에 면을 끓이고, 마지막 1분에 청경채를 넣으세요.' },
+  'Poach the egg in the broth, or add a jammy egg (6½ min boil).': { zh: '把蛋卧进汤里，或者加一个溏心蛋（煮6分半）。', vi: 'Đập trứng vào nồi nước dùng, hoặc thêm một quả trứng lòng đào (luộc 6 phút rưỡi).', ko: '국물에 달걀을 넣어 익히거나, 반숙 달걀(6분 30초 삶기)을 올리세요.' },
+  'Finish with spring onion and a pinch of white pepper.': { zh: '最后撒上葱花和一小撮白胡椒。', vi: 'Rắc hành lá và một chút tiêu trắng lên trên.', ko: '마지막으로 파와 흰 후추를 조금 뿌리세요.' },
 };

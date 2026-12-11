@@ -52,8 +52,8 @@ export default function BestOfView({ data, onPick }: { data: ScoredNoodle[]; onP
                 <li key={n.id} onClick={() => onPick(n)}>
                   <span className={`medal m${i + 1}`}>{i + 1}</span>
                   <span className="who">
-                    <small>{n.brand}</small>
-                    <b>{n.name}</b>
+                    <small>{n.brand.replace(/\s*\(.*\)/, '')}</small>
+                    <b>{n.name.replace(/\s*\([^)]*[一-鿿][^)]*\)/, '')}</b>
                   </span>
                   <span className="what">{l.show(n)}</span>
                 </li>

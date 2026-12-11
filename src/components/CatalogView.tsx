@@ -54,7 +54,7 @@ function Carousel({ items, onPick }: { items: Product[]; onPick: (p: Product) =>
           <button key={p.id} className="pcard" onClick={() => onPick(p)}>
             <div className="pimg">
               {p.image ? <img src={p.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { const el = e.currentTarget; el.style.display = 'none'; el.parentElement?.classList.add('noimg'); }} /> : <span>🍜</span>}
-              {p.offers.some((o) => o.on_special) && <i className="tag">{t('special')}</i>}
+              {p.offers.some((o) => o.on_special) && <i className="tag">{t('Deal')}</i>}
               {!p.offers.some(inStock) && <i className="tag out">{t('sold out')}</i>}
             </div>
             <small className="pbrand">{p.brand}</small>

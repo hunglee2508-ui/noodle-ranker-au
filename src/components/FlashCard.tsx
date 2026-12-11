@@ -24,7 +24,7 @@ function WhereToBuy({ p }: { p: Pick }) {
       <ul className="wtb">
         {offers.map((o, i) => (
           <li key={o.store + o.count}>
-            <span><b>{o.store}</b>{o.count > 1 && <small>{t('{n} for {x}', { n: o.count, x: `$${o.price_aud.toFixed(2)}` })}</small>}{o.on_special && <i className="tag">{t('special')}</i>}{o.in_stock === false && <small className="oos">{t('Out of stock')}</small>}</span>
+            <span><b>{o.store}</b>{o.count > 1 && <small>{t('{n} for {x}', { n: o.count, x: `$${o.price_aud.toFixed(2)}` })}</small>}{o.on_special && <i className="tag">{t('Deal')}</i>}{o.in_stock === false && <small className="oos">{t('Out of stock')}</small>}</span>
             {o.multi_unknown
               ? <b>${o.price_aud.toFixed(2)}<small> {t('multipack, size not listed')}</small></b>
               : <b className={i === 0 ? 'cheap' : ''}>${(o.price_aud / o.count).toFixed(2)}<small> /{t('pack')}</small></b>}
@@ -56,7 +56,7 @@ export default function FlashCard({ p, onOpen }: { p: Pick; onOpen: (p: Pick) =>
     <div className="fc" data-peek={p.key} role="button" tabIndex={0} onClick={() => onOpen(p)} onKeyDown={(e) => { if (e.key === 'Enter') onOpen(p); }}>
       <div className="fc-img">
         <Thumb src={p.image} brand={p.brand} name={p.name} className="fc-thumb" vt={p.rankedId ?? undefined} />
-        {p.special && <i className="tag">{t('special')}</i>}
+        {p.special && <i className="tag">{t('Deal')}</i>}
         {p.score != null && <span className="fc-score-wrap"><ScoreBadge score={p.score} size="sm" /></span>}
         <button className={`fc-heart ${me.isFav(p.key) ? 'on' : ''}`} aria-label={me.isFav(p.key) ? t('Remove from saved') : t('Save')}
           onPointerDown={(e) => e.stopPropagation()} onClick={(e) => { e.stopPropagation(); me.toggleFav(p.key); }}>

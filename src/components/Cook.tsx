@@ -77,9 +77,9 @@ const METHOD: Record<string, [string, string]> = {
 /** Tips from people who eat a lot of noodles, on top of the pack's instructions. */
 function proTip(n: ScoredNoodle): string | null {
   const id = n.id;
-  if (/buldak/.test(id)) return 'Pro tip: drain but keep about 6-8 tbsp of water before adding the sauce, so it coats instead of clumping. A slice of cheese or a fried egg tames the heat.';
+  if (/buldak/.test(id) && n.cook?.method === 'boil_drain') return 'Pro tip: drain but keep about 6-8 tbsp of water before adding the sauce, so it coats instead of clumping. A slice of cheese or a fried egg tames the heat.';
   if (/mi-goreng/.test(id)) return 'Pro tip: drain fully, mix the oils and sauces in the bowl first, then toss. A fried egg on top is the classic move.';
-  if (/chapagetti|jjajang/.test(id)) return 'Pro tip: leave about 8 tbsp of water before stirring in the powder. Mix with Neoguri for Ram-don (jjapaguri).';
+  if (/chapagetti|chapaguri/.test(id)) return 'Pro tip: leave about 8 tbsp of water before stirring in the powder. Mix with Neoguri for Ram-don (jjapaguri).';
   if (/shin|jin-ramen|neoguri|yeul/.test(id)) return 'Pro tip: crack an egg in for the last minute and add spring onion. Use a little less water for a richer soup.';
   if (n.cook?.method === 'boil_drain') return 'Pro tip: keep a few spoonfuls of the cooking water to loosen the sauce.';
   if (n.cook?.method === 'pour') return 'Pro tip: cover the cup with its lid or a plate while it soaks so it cooks evenly.';

@@ -10,6 +10,13 @@ type Detector = { detect: (src: HTMLVideoElement) => Promise<{ rawValue: string 
 declare global { interface Window { BarcodeDetector?: new (o: { formats: string[] }) => Detector } }
 
 /** Point the camera at a noodle packet's barcode; look it up on Open Food Facts and match it to our noodles. */
+/** Open Food Facts names are typed by volunteers ("samyang samyang cheese"): drop a repeated word and capitalise. */
+function tidyName(s: string) {
+  const out: string[] = [];
+  for (const w of s.trim().split(/\s+/)) if (!out.length || out[out.length - 1].toLowerCase() !== w.toLowerCase()) out.push(w);
+  return out.map((w) => (w === w.toLowerCase() ? w.charAt(0).toUpperCase() + w.slice(1) : w)).join(' ');
+}
+
 export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { scored: ScoredNoodle[]; onClose: () => void; onOpen: (p: Pick) => void; onRescan: () => void }) {
   const video = useRef<HTMLVideoElement>(null);
   const [status, setStatus] = useState(() => t('Starting camera…'));
@@ -59,7 +66,8 @@ export default function ScanSheet({ scored, onClose, onOpen, onRescan }: { score
     setStatus(t('Barcode {x}. Looking it up…', { x: code }));
     // Remembered on this phone first, then our community list, then Open Food Facts.
     lookupBarcode(code)
-      .then((name) => {
+      .then((raw) => {
+        const name = raw && tidyName(raw);
         if (!name) { setStatus(t("Barcode {x} isn't in any noodle list yet. Add it below, or type the name.", { x: code })); setResults([]); return; }
         setFound(name);
         const r = searchPicks(name, scored);

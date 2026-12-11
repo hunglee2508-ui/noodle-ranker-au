@@ -31,13 +31,13 @@ const cn = (n: { brand: string; origin?: string | null }) => n.origin === 'China
 
 const RULES: Rule[] = [
   {
-    match: (n) => has(n.name, 'carbonara', 'cheese') && has(`${n.brand} ${n.name}`, 'buldak', 'samyang'),
+    match: (n) => has(n.name, 'carbonara', 'cheese') && has(`${n.brand} ${n.name}`, 'buldak', 'fire noodle'),
     recipe: {
       title: 'Extra creamy Buldak',
       adds: ['1 cheese slice', '50 ml milk', '1 egg', 'Nori strips'],
       minutes: 8,
       steps: [
-        'Boil noodles 5 min, drain but keep about 3 tbsp of the water.',
+        'Boil noodles as the pack says and drain, keeping the water it tells you to.',
         'Back on low heat: add sauce, milk and cheese slice, stir till glossy.',
         'Top with a jammy egg (6½ min boil) and nori.',
       ],
@@ -50,7 +50,7 @@ const RULES: Rule[] = [
       adds: ['1 egg', 'Kewpie mayo', 'Cheese slice', 'Sesame seeds'],
       minutes: 8,
       steps: [
-        'Boil noodles 5 min, drain leaving 2 tbsp water.',
+        'Boil noodles as the pack says and drain, keeping the water it tells you to.',
         'Stir-fry with the sauce 30 sec, melt the cheese slice through.',
         'Fried egg on top, zig-zag of mayo, sesame seeds.',
       ],
@@ -64,8 +64,8 @@ const RULES: Rule[] = [
       minutes: 10,
       steps: [
         'Pan-fry diced steak or Spam till browned, set aside.',
-        'Boil noodles 4 min, drain leaving 6 tbsp water, stir in the sauce on low heat.',
-        'Toss the meat back in, top with cucumber matchsticks and a fried egg.',
+        'Boil noodles as the pack says and drain, keeping the water it tells you to.',
+        'Stir in the sauce on low heat, toss the meat back in, top with cucumber matchsticks and a fried egg.',
       ],
     },
   },
@@ -102,7 +102,7 @@ const RULES: Rule[] = [
       adds: ['1 egg', 'Cheese slice', 'Spring onion', 'Sesame seeds'],
       minutes: 8,
       steps: [
-        'Boil noodles 4 min, drain leaving 3 tbsp water.',
+        'Boil noodles as the pack says and drain, keeping the water it tells you to.',
         'Stir in the sauce on low heat till glossy, melt the cheese slice through.',
         'Fried egg on top, spring onion and sesame seeds.',
       ],
@@ -315,6 +315,19 @@ const RULES: Rule[] = [
         'Boil the rice noodles 10 min (they are thick), drain.',
         'Make the broth with the soup pack, add bok choy for 1 min.',
         'Add noodles, all toppings, plus a fried egg. Ventilate the room.',
+      ],
+    },
+  },
+  {
+    match: (n) => has(n.name, 'pork bone', 'bone soup', 'bone broth', 'tonkotsu', 'gomtang', 'seolleongtang'),
+    recipe: {
+      title: 'Milky bone broth noodles',
+      adds: ['1 egg', 'Bok choy', 'Spring onion', 'White pepper'],
+      minutes: 8,
+      steps: [
+        'Cook the noodles in the broth as the pack says, adding bok choy for the last minute.',
+        'Poach the egg in the broth, or add a jammy egg (6½ min boil).',
+        'Finish with spring onion and a pinch of white pepper.',
       ],
     },
   },
