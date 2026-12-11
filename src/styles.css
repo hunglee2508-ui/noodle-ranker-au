@@ -1428,7 +1428,7 @@ body:has(.cart-bar) .float-timer { bottom: calc(150px + env(safe-area-inset-bott
 html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
 /* ===== Daily open streak popup ===== */
-.streak-back { position: fixed; inset: 0; z-index: 90; background: rgba(15, 12, 50, .55); display: grid; place-items: center; padding: 20px; animation: fade-in .2s ease; }
+.streak-back { position: fixed; inset: 0; z-index: 90; background: rgba(30, 18, 10, .55); display: grid; place-items: center; padding: 20px; animation: fade-in .2s ease; }
 .streak-back.out { opacity: 0; transition: opacity .18s; }
 .streak-pop { width: min(360px, 100%); background: #F2B33D; color: #4A2C1A; border: 3px solid #4A2C1A; border-radius: 28px; box-shadow: 6px 6px 0 #4A2C1A; padding: 22px 20px 16px; display: grid; justify-items: center; gap: 6px; text-align: center; animation: streak-in .45s cubic-bezier(.2, 1.4, .4, 1); }
 .streak-flame { font-size: 64px; line-height: 1; animation: flame 1.2s ease-in-out infinite alternate; transform-origin: 50% 90%; }
@@ -1640,7 +1640,7 @@ html[data-dark] .sbadge.lg.ring { background: radial-gradient(closest-side, #2A2
 /* Long-press quick look */
 [data-peek] { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 [data-peek].peeking { transform: scale(.95) !important; transition: transform .15s ease; }
-.peek-back { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 24px; background: rgba(15,12,50,.45); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); animation: fade-in .18s ease; }
+.peek-back { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 24px; background: rgba(30,18,10,.45); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); animation: fade-in .18s ease; }
 .peek { width: min(340px, 100%); background: var(--card); color: var(--ink); border-radius: 26px; padding: 14px; display: grid; gap: 10px; box-shadow: 0 24px 60px rgba(0,0,0,.35); animation: peek-in .32s cubic-bezier(.2,1.4,.4,1); }
 .peek-img { width: 100%; aspect-ratio: 4/3; border-radius: 18px; background: #fff; }
 .peek-img img { object-fit: contain; }
@@ -1995,3 +1995,7 @@ html[data-dark] .filters-btn.on { border-color: #F2B33D; }
 html[data-dark] .score, html[data-dark] .pprice, html[data-dark] .fc-price b, html[data-dark] .row-meta b, html[data-dark] .dcard-price, html[data-dark] .special { color: #FFD9A0; }
 html[data-dark] .tag, html[data-dark] .row-deal, html[data-dark] .dcard-tag, html[data-dark] .chip.deal, html[data-dark] .pc-deal { background: #F2B33D; color: #1A1411; border-color: #F2B33D; }
 .kpis .sbadge.ok small, .kpis .sbadge.meh small { color: #4A2C1A; }
+.kpis .sbadge.lg.ring { width: 82px; height: 82px; }
+.sbadge.ring small::before { content: none; }
+.kpis .sbadge.ring small { color: var(--ink); }
+html[data-dark]:not([data-theme]) { --hero: #2A160B; --hero-ink: #F2B33D; }
