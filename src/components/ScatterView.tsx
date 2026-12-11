@@ -16,20 +16,29 @@ export default function ScatterView({
       n,
     }));
 
+  // The bubbles overlap in the cheap-and-tasty corner, so the best few are also listed as buttons under the chart.
+  const sweet = points
+    .filter((p) => p.y >= 3.75 && p.x > 0)
+    .sort((a, b) => b.y / Math.max(b.x, 0.5) - a.y / Math.max(a.x, 0.5))
+    .slice(0, 5);
+
   return (
     <div className="chart-wrap">
       <p className="chart-hint">
         {t('Top-left is the sweet spot: tasty and cheap. Bubble size = sodium. Tap a bubble to open it.')}
       </p>
       <ResponsiveContainer width="100%" height={340}>
-        <ScatterChart margin={{ top: 10, right: 16, bottom: 30, left: 0 }}>
+        <ScatterChart margin={{ top: 10, right: 16, bottom: 30, left: 4 }} accessibilityLayer>
           <CartesianGrid stroke="#eadfcd" />
           <XAxis
-            type="number" dataKey="x" name={t('Price')} unit="$" tickFormatter={(v) => `$${v}`}
+            type="number" dataKey="x" name={t('Price')} tickFormatter={(v) => `$${v}`}
             label={{ value: t('Price per pack (AUD)'), position: 'bottom', offset: 10, fontSize: 12 }}
             fontSize={12}
           />
-          <YAxis type="number" dataKey="y" name={t('Taste')} domain={[0, 5]} fontSize={12} width={32} />
+          <YAxis
+            type="number" dataKey="y" name={t('Taste')} domain={[0, 5]} ticks={[0, 1, 2, 3, 4, 5]} allowDecimals={false} fontSize={12} width={44}
+            label={{ value: t('Taste out of 5'), angle: -90, position: 'insideLeft', offset: 10, fontSize: 12, style: { textAnchor: 'middle' } }}
+          />
           <ZAxis type="number" dataKey="z" range={[40, 400]} />
           <Tooltip
             cursor={{ strokeDasharray: '3 3' }}
@@ -52,6 +61,21 @@ export default function ScatterView({
           />
         </ScatterChart>
       </ResponsiveContainer>
+      {sweet.length > 0 && (
+        <div className="chart-sweet">
+          <h4>{t('Sweet spot: tasty for the price')}</h4>
+          <ol>
+            {sweet.map((p) => (
+              <li key={p.n.id}>
+                <button type="button" onClick={() => onPick(p.n)}>
+                  <small>{p.n.brand.replace(/\s*\(.*\)\s*/, '')}</small><b>{p.n.name}</b>
+                  <span>${p.x.toFixed(2)} · {p.y}/5</span>
+                </button>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
     </div>
   );
 }
