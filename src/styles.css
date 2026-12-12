@@ -1496,7 +1496,7 @@ html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', s
 @keyframes nav-hop { 40% { transform: translateY(-4px) scale(1.12); } }
 /* No-photo packet: bowl on top, brand big, name small (hidden on tiny thumbs) */
 .thumb.packet .pk-bowl { font-size: 1.6em; line-height: 1; filter: saturate(1.1); }
-.thumb.packet.alt-thumb .pk-name, .thumb.packet.vote-img .pk-name, .thumb.packet.ct-thumb .pk-name, .thumb.packet.alt-thumb .pk-bowl, .thumb.packet.ct-thumb .pk-bowl { display: none; }
+.thumb.packet.alt-thumb .pk-name, .thumb.packet.vote-img .pk-name, .thumb.packet.ct-thumb .pk-name, .thumb.packet.alt-thumb .pk-nood, .thumb.packet.ct-thumb .pk-nood { display: none; }
 .fc-thumb.packet .pk-name, .row-thumb.packet .pk-name { display: none; }
 /* Dark mode: rows inside sheets need their own surface */
 html[data-dark] .sheet .wtb li, html[data-dark] .sheet .cart-items .cart-row, html[data-dark] .sheet .dle-guesses li:not(.right), html[data-dark] .sheet .tonight button,
@@ -1694,7 +1694,7 @@ html[data-dark] .peek-actions button { background: rgba(255,255,255,.08); }
 .detail-bar.on .db-inner { transform: none; opacity: 1; pointer-events: auto; }
 .db-row { display: grid; grid-template-columns: 36px 1fr auto auto; gap: 8px; align-items: center; }
 .db-thumb { width: 36px; height: 36px; border-radius: 10px; background: #fff; }
-.db-thumb.packet > *:not(.pk-bowl) { display: none; }
+.db-thumb.packet > *:not(.pk-nood) { display: none; }
 .db-row b { font-size: 14px; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .db-fav { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--ink); background: transparent; color: #C8401E; font-size: 18px; cursor: pointer; }
 .db-fav.on { background: #FFE1E1; }
@@ -2362,3 +2362,19 @@ html[data-dark] .ti-phone { fill: #6B4A35; }
 .today-card .today-icon { height: 36px; }
 .today-card b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .today-card small { min-height: 2.5em; }
+
+/* ===== No-photo packet (Dec 2026): broth-cream packet, Nood on the front, brand printed in soy ink.
+   Also shown when a photo is still not here a few seconds after it came on screen, instead of a grey box. ===== */
+.thumb.packet, html[data-dark] .thumb.packet { background-color: #F6E7C8 !important; color: #4A2C1A; gap: 0; padding: 10% 8%;
+  background-image: linear-gradient(var(--pk) 0 0), linear-gradient(var(--pk) 0 0), radial-gradient(rgba(74,44,26,.10) 1.2px, transparent 1.3px);
+  background-size: 100% 7%, 100% 7%, 9px 9px; background-position: top, bottom, 0 0; background-repeat: no-repeat, no-repeat, repeat;
+  box-shadow: inset 0 0 0 2px rgba(74,44,26,.14); }
+.thumb.packet > b, .thumb.packet > small { color: #4A2C1A !important; }
+.thumb.packet > b { margin-top: 2px; }
+.thumb.packet > small { opacity: .75; }
+.thumb.packet .pk-nood { width: 46%; height: auto; max-width: 72px; margin: 0 auto; }
+.thumb.packet .pk-nood * { animation: none !important; }
+.thumb.packet .pk-late { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+/* Small list thumbs: just Nood and the brand. */
+:is(.row-thumb, .alt-thumb, .sub-thumb, .ct-thumb, .me-thumb).packet > small { display: none; }
+:is(.row-thumb, .alt-thumb, .sub-thumb).packet > b { font-size: 11px; }

@@ -67,7 +67,7 @@ export default function HomeView({ scored, specials, deals, onSeeDeals, onMood, 
         <div className="rail" role="list" ref={railRef}>
           {rail.map((p) => (
             <button key={p.key} role="listitem" className="dcard" data-peek={p.key} onClick={() => (p.rankedId ? onOpenRanked(p.rankedId) : setOpen(p))}>
-              <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" vt={p.rankedId ?? undefined} />
+              <Thumb src={p.image} brand={p.brand} name={p.name} className="dcard-img" vt={p.rankedId ?? undefined} eager />
               {p.special && <i className="dcard-tag">{t('Deal')}</i>}
               <small>{p.brand.replace(/\s*\(.*\)\s*/, '')}</small>
               <b className="dcard-name">{p.name.replace(/\s*\([^)]*[\u4e00-\u9fff][^)]*\)/, '')}</b>

@@ -1,6 +1,6 @@
 import { t, useLang } from '../i18n';
 import { Mascot, type Mood } from './Mascot';
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 
 /** Brand colour for packet placeholders, stable per brand. */
 const HUES = ['#C8401E', '#4A2C1A', '#E86A10', '#3F7A2A', '#7B2CBF', '#0B6E99', '#B5179E', '#8C5A00'];
@@ -13,36 +13,82 @@ function hueFor(s: string) {
 /** Photos already loaded once this visit: they show at once, with no grey shimmer or fade. */
 const seenPhotos = new Set<string>();
 
+/** Shopify-hosted shops can send a small copy of a photo: a 2000 px pack shot is slow on a phone for a 150 px card,
+ *  and the card sat grey while it came. 480 px is sharp enough for the biggest thumb on a 3x screen. */
+export function sized(src: string, w = 480) {
+  try {
+    const u = new URL(src);
+    if (u.hostname !== 'cdn.shopify.com' && !u.pathname.includes('/cdn/shop/')) return src;
+    if (/\.gif$/i.test(u.pathname)) return src;
+    u.searchParams.set('width', String(w));
+    return u.toString();
+  } catch { return src; }
+}
+
+/** No photo (or one that never arrives): a little soy-and-broth packet with Nood on it and the brand printed below. */
+function Packet({ brand, name, className, vt, children }: { brand: string; name?: string; className: string; vt?: string; children?: ReactNode }) {
+  const short = brand.replace(/\s*\(.*\)\s*/, '').trim();
+  return (
+    <div className={`thumb packet ${className}`} style={{ ['--pk' as string]: hueFor(short) }} aria-hidden="true" data-vt={vt}>
+      {children}
+      <Mascot mood="happy" size={56} className="pk-nood" />
+      <b>{short}</b>
+      {name && <small className="pk-name">{name.replace(/\s*\(.*\)\s*/, '')}</small>}
+    </div>
+  );
+}
+
 /** Product photo, or a mini packet with the brand on it when there is no photo. */
-export function Thumb({ src, brand, name, className = '', vt }: { src: string | null | undefined; brand: string; name?: string; className?: string; vt?: string }) {
+export function Thumb({ src: raw, brand, name, className = '', vt, eager = false }: { src: string | null | undefined; brand: string; name?: string; className?: string; vt?: string; eager?: boolean }) {
+  const src = raw ? sized(raw) : raw;
   // Kept per photo, so a reused card that gets a new photo starts fresh.
   const [loadedSrc, setLoadedSrc] = useState<string | null>(() => (src && seenPhotos.has(src) ? src : null));
   const [brokenSrc, setBrokenSrc] = useState<string | null>(null);
+  // A photo still not here 7 s after it came on screen: show the packet instead of a grey box, and swap the photo in if it turns up.
+  const [slowSrc, setSlowSrc] = useState<string | null>(null);
   const [instant] = useState(() => !!src && seenPhotos.has(src));
   const img = useRef<HTMLImageElement>(null);
+  const box = useRef<HTMLDivElement>(null);
   // From the browser's cache the photo can be ready before React hears about it.
   useLayoutEffect(() => {
     const el = img.current;
     if (src && el?.complete && el.naturalWidth > 0) { seenPhotos.add(src); setLoadedSrc(src); }
   }, [src]);
+  const waiting = !!src && brokenSrc !== src && loadedSrc !== src;
+  useEffect(() => {
+    if (!waiting || slowSrc === src || typeof IntersectionObserver === 'undefined') return;
+    const el = box.current;
+    if (!el) return;
+    let timer = 0;
+    const io = new IntersectionObserver((es) => {
+      if (!es.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      timer = window.setTimeout(() => setSlowSrc(src!), 7000);
+    });
+    io.observe(el);
+    return () => { io.disconnect(); window.clearTimeout(timer); };
+  }, [waiting, src, slowSrc]);
+  const onLoad = () => { if (!src) return; seenPhotos.add(src); setLoadedSrc(src); };
+  // Tiny or empty images (a 1 px tracker, a blank) count as no photo.
+  const check = (el: HTMLImageElement) => (el.naturalWidth > 0 && el.naturalWidth < 40 ? setBrokenSrc(src!) : onLoad());
+  if (src && brokenSrc !== src && slowSrc === src && loadedSrc !== src) {
+    return (
+      <Packet brand={brand} name={name} className={className} vt={vt}>
+        <img ref={img} src={src} alt="" className="pk-late" decoding="async" referrerPolicy="no-referrer" draggable={false}
+          onLoad={(e) => check(e.currentTarget)} onError={() => setBrokenSrc(src)} />
+      </Packet>
+    );
+  }
   if (src && brokenSrc !== src) {
     const loaded = loadedSrc === src;
     return (
-      <div className={`thumb ${className} ${loaded ? (instant ? 'loaded instant' : 'loaded') : 'skeleton'}`} data-vt={vt}>
-        <img ref={img} src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" draggable={false}
-          onLoad={() => { seenPhotos.add(src); setLoadedSrc(src); }} onError={() => setBrokenSrc(src)} />
+      <div ref={box} className={`thumb ${className} ${loaded ? (instant ? 'loaded instant' : 'loaded') : 'skeleton'}`} data-vt={vt}>
+        <img ref={img} src={src} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" referrerPolicy="no-referrer" draggable={false}
+          onLoad={(e) => check(e.currentTarget)} onError={() => setBrokenSrc(src)} />
       </div>
     );
   }
-  const short = brand.replace(/\s*\(.*\)\s*/, '').trim();
-  return (
-    <div className={`thumb packet ${className}`} style={{ ['--pk' as string]: hueFor(short) }} aria-hidden="true" data-vt={vt}>
-      {/* No photo: a little packet with the brand on it. The name is already printed next to it. */}
-      <span className="pk-bowl">🍜</span>
-      <b>{short}</b>
-      {name && <small className="pk-name">{name.replace(/\s*\(.*\)\s*/, '')}</small>}
-    </div>
-  );
+  return <Packet brand={brand} name={name} className={className} vt={vt} />;
 }
 
 /** Score out of 100 as a coloured badge with a word, so the number means something at a glance. */
