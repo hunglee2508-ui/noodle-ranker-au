@@ -161,5 +161,683 @@
   "haohuanluo-luosifen-crayfish": {
    "Umall": 4.99
   }
+ },
+ "2026-12-13": {
+  "nongshim-shin-ramyun": {
+   "ARC Asian Grocer": 1.59,
+   "KMall09": 1.12,
+   "Asian Pantry": 1.5,
+   "Coles": 1.6,
+   "Aldi": 1.25,
+   "Umall": 1,
+   "Asian Grocer Online": 1
+  },
+  "nongshim-shin-ramyun-black": {
+   "ARC Asian Grocer": 2.99,
+   "Asian Pantry": 3.68,
+   "Coles": 3,
+   "Umall": 2.65
+  },
+  "nongshim-neoguri": {
+   "ARC Asian Grocer": 2.19,
+   "Asian Pantry": 2.12
+  },
+  "nongshim-chapagetti": {
+   "Umall": 1.92
+  },
+  "nongshim-ansungtangmyun": {
+   "Umall": 1.5
+  },
+  "nongshim-kimchi-ramyun": {
+   "ARC Asian Grocer": 2.19,
+   "Coles": 1.6
+  },
+  "nongshim-soon-veggie-ramyun": {
+   "ARC Asian Grocer": 1.99,
+   "Asian Pantry": 1.9,
+   "Umall": 1.38
+  },
+  "samyang-buldak-hot-chicken": {
+   "Umall": 1.8
+  },
+  "samyang-buldak-2x-spicy": {
+   "Umall": 2,
+   "Asian Pantry": 2.5
+  },
+  "samyang-buldak-carbonara": {
+   "Umall": 2.39
+  },
+  "samyang-buldak-cheese": {
+   "Asian Pantry": 2.5,
+   "ARC Asian Grocer": 2.59,
+   "Umall": 2
+  },
+  "ottogi-jin-ramen-mild": {
+   "Umall": 1.3
+  },
+  "ottogi-jin-ramen-hot": {
+   "Umall": 1.3
+  },
+  "ottogi-yeul-ramen": {
+   "Coles": 1.7,
+   "Umall": 1.3
+  },
+  "ottogi-cheese-ramen": {
+   "ARC Asian Grocer": 2.24,
+   "Coles": 1.63,
+   "Umall": 1.55
+  },
+  "paldo-jjajangmen": {
+   "Umall": 2.15,
+   "KMall09": 1.75
+  },
+  "indomie-mi-goreng-original": {
+   "ARC Asian Grocer": 0.79,
+   "Asian Pantry": 1.2,
+   "Umall": 0.68
+  },
+  "indomie-mi-goreng-hot-spicy": {
+   "Asian Pantry": 0.88,
+   "Umall": 0.64,
+   "Coles": 0.84
+  },
+  "indomie-mi-goreng-bbq-chicken": {
+   "Asian Pantry": 0.92
+  },
+  "mama-tom-yum-shrimp-creamy": {
+   "ARC Asian Grocer": 1.5,
+   "Umall": 1.49
+  },
+  "mama-pork-flavour": {
+   "Coles": 1.15,
+   "Umall": 1,
+   "Woolworths": 0.7
+  },
+  "prima-taste-singapore-laksa-la-mian": {
+   "Umall": 4.99
+  },
+  "nissin-demae-ramen-sesame-oil": {
+   "ARC Asian Grocer": 1.59,
+   "Umall": 1.5
+  },
+  "nissin-cup-noodles-chicken": {
+   "ARC Asian Grocer": 3.95,
+   "Coles": 2.8,
+   "Umall": 2.99
+  },
+  "nissin-raoh-tonkotsu": {
+   "ARC Asian Grocer": 1.99
+  },
+  "maggi-2-minute-chicken": {
+   "Coles": 0.67
+  },
+  "maggi-2-minute-beef": {
+   "Coles": 0.7
+  },
+  "maggi-2-minute-curry": {
+   "Coles": 1
+  },
+  "maggi-2-minute-oriental": {
+   "Coles": 0.7
+  },
+  "fantastic-beef-noodle-cup": {
+   "Woolworths": 1.75
+  },
+  "suimin-chicken-noodle-cup": {
+   "Coles": 2.4
+  },
+  "trident-thai-chicken-noodle-soup": {
+   "Woolworths": 1.25
+  },
+  "woolworths-chicken-instant-noodles": {
+   "Woolworths": 0.55
+  },
+  "nongshim-shin-cup": {
+   "Umall": 1.59
+  },
+  "indomie-mi-goreng-cup": {
+   "Coles": 1.9
+  },
+  "mamee-monster-noodle-snack-chicken": {
+   "Coles": 0.55
+  },
+  "nissin-cup-noodles-seafood": {
+   "Umall": 2.99,
+   "Coles": 2.8
+  },
+  "indomie-mi-goreng-satay": {
+   "ARC Asian Grocer": 0.9,
+   "Asian Pantry": 0.88,
+   "Coles": 0.84
+  },
+  "nongshim-champong": {
+   "Umall": 2.3
+  },
+  "nongshim-potato-noodle": {
+   "KMall09": 1.41
+  },
+  "nongshim-sari-gomtang": {
+   "KMall09": 1.69
+  },
+  "nongshim-yukgaejang-bowl": {
+   "KMall09": 1.8
+  },
+  "ottogi-odongtong-myeon": {
+   "KMall09": 1.78
+  },
+  "samyang-buldak-jjajang": {
+   "Asian Pantry": 2.5
+  },
+  "samyang-buldak-stew": {
+   "Asian Pantry": 2.5,
+   "KMall09": 1.89
+  },
+  "samyang-buldak-taco": {
+   "Coles": 2.5,
+   "Asian Pantry": 2.5
+  },
+  "samyang-potato-ramen": {
+   "Asian Pantry": 2.5
+  },
+  "master-kong-mushroom-chicken": {
+   "Umall": 0.92
+  },
+  "master-kong-scallion-pork-rib": {
+   "Umall": 0.88
+  },
+  "baixiang-spicy-beef-soup": {
+   "Umall": 1.18
+  },
+  "baixiang-old-hen-soup": {
+   "Umall": 1.18
+  },
+  "uni-president-tomato-king-beef": {
+   "Umall": 1.72
+  },
+  "uni-president-lao-gan-ma-mixed": {
+   "Umall": 1.64
+  },
+  "jinmailang-chongqing-xiao-mian": {
+   "Umall": 1.28
+  },
+  "wei-lih-onion": {
+   "Umall": 1.28
+  },
+  "wei-lih-spicy-beef": {
+   "Umall": 1.24
+  },
+  "ve-wong-mushroom-pork": {
+   "Umall": 1.7
+  },
+  "nissin-cup-noodle-chili-tomato": {
+   "Umall": 5.39
+  },
+  "nissin-cup-noodles-black-pepper-crab": {
+   "Umall": 2.99
+  },
+  "nissin-ramen-hokkaido-miso": {
+   "Coles": 1.36
+  },
+  "nissin-ramen-tokyo-shoyu": {
+   "Coles": 1.36
+  },
+  "nissin-ramen-kyushu-black": {
+   "Coles": 1.36
+  },
+  "nissin-donbei-kitsune-udon": {
+   "Umall": 3.69
+  },
+  "sapporo-ichiban-spicy-miso": {
+   "Umall": 2.82
+  },
+  "marutai-kumamoto-black-garlic-tonkotsu": {
+   "Umall": 5.69
+  },
+  "nissin-cup-noodles-laksa": {
+   "ARC Asian Grocer": 3.95,
+   "Coles": 2.8
+  },
+  "indomie-chicken-curry": {
+   "Coles": 1,
+   "Asian Pantry": 1.5
+  },
+  "indomie-special-chicken": {
+   "Coles": 1,
+   "Asian Pantry": 1.29
+  },
+  "mama-chicken": {
+   "Coles": 1.15
+  },
+  "mama-vegetable": {
+   "Asian Pantry": 1.1
+  },
+  "mama-salted-egg-stir-fry": {
+   "Umall": 1.99
+  },
+  "acecook-hao-hao-sour-hot-shrimp": {
+   "Asian Pantry": 1.3
+  },
+  "omachi-beef": {
+   "Asian Pantry": 1.49
+  },
+  "ibumie-penang-har-mee": {
+   "Umall": 0.88
+  },
+  "maggi-2-minute-honey-soy-chicken": {
+   "Coles": 0.7
+  },
+  "maggi-mi-goreng-hot-spicy": {
+   "Coles": 0.7
+  },
+  "maggi-mi-goreng-sweet-soy": {
+   "Coles": 0.7
+  },
+  "maggi-cup-chicken": {
+   "Coles": 2.5
+  },
+  "fantastic-crispy-bacon-cup": {
+   "Coles": 2.5
+  },
+  "fantastic-oriental-cup": {
+   "Coles": 2.5
+  },
+  "suimin-mi-goreng-cup": {
+   "Coles": 2.4
+  },
+  "suimin-curried-prawn-cup": {
+   "Coles": 2.4
+  },
+  "suimin-hot-spicy-cup": {
+   "Coles": 2.4
+  },
+  "suimin-origins-beef-massaman": {
+   "Coles": 4
+  },
+  "coles-simply-mi-goreng": {
+   "Coles": 0.54
+  },
+  "simplee-mi-goreng": {
+   "Aldi": 0.48
+  },
+  "urban-eats-teriyaki-bowl": {
+   "Aldi": 0.99
+  },
+  "urban-eats-red-curry-coconut-bowl": {
+   "Aldi": 1.99
+  },
+  "ottogi-sesame-ramen": {
+   "Asian Grocer Online": 2.16
+  },
+  "nongshim-shin-red-super-spicy": {
+   "KMall09": 1.36
+  },
+  "nongshim-shin-toomba-stir-fry": {
+   "Coles": 2
+  },
+  "samyang-buldak-3x-spicy": {
+   "Umall": 1.98,
+   "Asian Grocer Online": 1.98
+  },
+  "samyang-buldak-cream-carbonara": {
+   "KMall09": 1.89,
+   "Asian Pantry": 2.6,
+   "ARC Asian Grocer": 2.39
+  },
+  "nongshim-zha-wang": {
+   "Umall": 2.7
+  },
+  "paldo-lobster-ramen": {
+   "Umall": 2
+  },
+  "paldo-teumsae-ramen": {
+   "KMall09": 1.52,
+   "Umall": 1.84
+  },
+  "paldo-gomtang": {
+   "Umall": 1.6
+  },
+  "nongshim-shin-tom-yum": {
+   "Umall": 2
+  },
+  "nongshim-shin-light": {
+   "Umall": 2
+  },
+  "ottogi-kimchi-ramen": {
+   "ARC Asian Grocer": 1.39,
+   "Coles": 1.4
+  },
+  "ottogi-jin-jjambbong": {
+   "ARC Asian Grocer": 2.74,
+   "Coles": 3
+  },
+  "mama-shrimp-tom-yum": {
+   "Coles": 1.15,
+   "ARC Asian Grocer": 1.5,
+   "Lek's Asian Market": 0.99,
+   "Umall": 1.16
+  },
+  "mama-minced-pork": {
+   "Asian Pantry": 0.99
+  },
+  "wai-wai-tom-yum-shrimp": {
+   "ARC Asian Grocer": 0.95,
+   "Umall": 0.79,
+   "Lek's Asian Market": 0.75
+  },
+  "wai-wai-oriental": {
+   "ARC Asian Grocer": 0.95
+  },
+  "nissin-demae-kyushu-tonkotsu": {
+   "Umall": 1.5
+  },
+  "nissin-demae-black-garlic-tonkotsu": {
+   "ARC Asian Grocer": 1.79,
+   "Umall": 1.5
+  },
+  "nissin-demae-five-spice-beef": {
+   "ARC Asian Grocer": 1.59
+  },
+  "sapporo-ichiban-shio": {
+   "Umall": 2.44
+  },
+  "maggi-kari-hot-spicy": {
+   "Asian Pantry": 1
+  },
+  "yumyum-grilled-chicken-stir-fry": {
+   "Umall": 0.52
+  },
+  "yumyum-thai-spicy-seafood": {
+   "Umall": 0.62
+  },
+  "master-kong-braised-beef": {
+   "Umall": 1.14
+  },
+  "master-kong-spicy-beef": {
+   "Umall": 1.12
+  },
+  "master-kong-seafood": {
+   "Umall": 0.88
+  },
+  "master-kong-pickled-cabbage-beef": {
+   "Umall": 0.97
+  },
+  "tang-daren-seafood-tonkotsu": {
+   "Umall": 1.72
+  },
+  "jinmailang-lanzhou-beef": {
+   "Umall": 1.24
+  },
+  "baixiang-pork-bone-soup": {
+   "Umall": 2.09
+  },
+  "uni-president-braised-beef": {
+   "Umall": 1.1
+  },
+  "wei-lih-zha-jiang-mian": {
+   "Umall": 1.22
+  },
+  "doll-fried-noodle-chilli-sauce": {
+   "Umall": 2.69
+  },
+  "haidilao-sesame-paste-noodle-sheets": {
+   "Umall": 2.3
+  },
+  "haohuanluo-luosifen-crayfish": {
+   "Umall": 4.99
+  },
+  "nissin-donbei-tempura-udon": {
+   "Umall": 3.69
+  },
+  "nongshim-kimchi-bowl-noodle-soup-big": {
+   "KMall09": 1.8
+  },
+  "nongshim-neoguri-cup": {
+   "KMall09": 1.78
+  },
+  "nongshim-neoguri-stir-fry-spicy-seafood": {
+   "KMall09": 2.28
+  },
+  "nongshim-shin-kimchi-big-bowl": {
+   "KMall09": 2.25
+  },
+  "nongshim-shin-ramyun-cheese-stir-fried-4-pack": {
+   "KMall09": 2.15,
+   "Umall": 2.1
+  },
+  "nongshim-shin-ramyun-chicken-4-pack": {
+   "ARC Asian Grocer": 2.74
+  },
+  "nongshim-soon-veggie-cup-noodle-soup": {
+   "ARC Asian Grocer": 2.3
+  },
+  "nongshim-shin-noodle-soup-big-bowl": {
+   "Coles": 3.75,
+   "KMall09": 2.3
+  },
+  "nongshim-shin-ramyun-black-big-bowl": {
+   "KMall09": 2.3
+  },
+  "nongshim-tempura-udon-big-bowl": {
+   "KMall09": 2.3
+  },
+  "nissin-assari-oishii-cup-noodle": {
+   "Ichiba Junction": 4.5,
+   "ARC Asian Grocer": 4.95
+  },
+  "nissin-easy-seafood-cup-noodles": {
+   "Umall": 3.29,
+   "ARC Asian Grocer": 4.95
+  },
+  "nissin-cup-noodle-tantan": {
+   "Ichiba Junction": 5.5
+  },
+  "nissin-cup-noodle-miso": {
+   "Ichiba Junction": 5.5
+  },
+  "nissin-cup-noodle-oufu-cheese-curry": {
+   "Ichiba Junction": 5.5
+  },
+  "nissin-demae-roast-beef": {
+   "ARC Asian Grocer": 1.79
+  },
+  "nissin-hakodate-shio-ramen": {
+   "Asian Pantry": 2.4,
+   "ARC Asian Grocer": 2.99
+  },
+  "nissin-irvins-mala-salted-egg-565g": {
+   "Asian Pantry": 2.8,
+   "ARC Asian Grocer": 2.79
+  },
+  "nissin-salted-egg-instant-dry-noodles": {
+   "ARC Asian Grocer": 2.79
+  },
+  "nissin-raoh-miso-3-serve-pack": {
+   "Ichiba Junction": 2.67
+  },
+  "ottogi-jin-ramen-mild-120g": {
+   "ARC Asian Grocer": 1.39,
+   "Umall": 1.3,
+   "Asian Pantry": 1.4,
+   "KMall09": 1.2,
+   "Coles": 1.4
+  },
+  "nissin-thai-style-crab-curry-cup-noodles": {
+   "ARC Asian Grocer": 3.95
+  },
+  "nissin-x-moko-tanmen-nakamoto-spicy-miso-cup-ramen": {
+   "Umall": 6.59
+  },
+  "samyang-2x-spicy-buldak-hot-chicken-big-bowl": {
+   "ARC Asian Grocer": 3.95
+  },
+  "samyang-buldak-carbonara-cup": {
+   "KMall09": 2.45
+  },
+  "samyang-buldak-cheese-hot-chicken-ramen-cup": {
+   "ARC Asian Grocer": 3.95,
+   "KMall09": 2.4
+  },
+  "samyang-buldak-hot-chicken-stew-type-soup-big-bowl": {
+   "ARC Asian Grocer": 3.95
+  },
+  "samyang-buldak-swicy-sweet-spicy-cup": {
+   "ARC Asian Grocer": 3.95
+  },
+  "samyang-cheese-ramen": {
+   "ARC Asian Grocer": 2.59
+  },
+  "mama-cup-noodles-creamy-tom-yum-shrimp": {
+   "ARC Asian Grocer": 1.95,
+   "Coles": 1.75
+  },
+  "mama-cup-noodles-pork": {
+   "ARC Asian Grocer": 1.95,
+   "KMall09": 1.7
+  },
+  "mama-cup-noodles-seafood": {
+   "ARC Asian Grocer": 1.95
+  },
+  "mama-instant-bowl-rice-noodles-tom-yum-goong": {
+   "ARC Asian Grocer": 3.95
+  },
+  "mama-instant-rice-vermicelli-clear-soup": {
+   "Umall": 1.39
+  },
+  "mama-noodles-bowl-pho-bo-beef": {
+   "Coles": 3.5,
+   "Umall": 3.19,
+   "ARC Asian Grocer": 3.95
+  },
+  "mama-rice-vermicelli-clear-soup": {
+   "ARC Asian Grocer": 1.2
+  },
+  "mama-thai-hot-spicy": {
+   "ARC Asian Grocer": 1.95
+  },
+  "paldo-bulk-jjamppong-seafood": {
+   "ARC Asian Grocer": 2.74
+  },
+  "paldo-cheese-ramyun": {
+   "ARC Asian Grocer": 2.49
+  },
+  "paldo-dosirac-chicken": {
+   "ARC Asian Grocer": 2.2
+  },
+  "paldo-gompaghetti-korean-beef": {
+   "ARC Asian Grocer": 2.74
+  },
+  "paldo-hwa-ramyun-hot-spicy": {
+   "Umall": 1.64
+  },
+  "paldo-lobster-king-cup": {
+   "Asian Pantry": 4.29
+  },
+  "paldo-mr-kimchi-handmade-kimchi-ramen": {
+   "Umall": 2,
+   "ARC Asian Grocer": 2.74
+  },
+  "paldo-mr-kimchi-handmade-stir-fried-kimchi-ramen": {
+   "Umall": 2.12
+  },
+  "paldo-premium-gomtang": {
+   "ARC Asian Grocer": 2.49,
+   "Umall": 1.6
+  },
+  "paldo-rabokki-stir-fried-noodle-hot-spicy-soup": {
+   "ARC Asian Grocer": 2.49
+  },
+  "paldo-stir-fried-chicken-noodle": {
+   "Asian Pantry": 2.63
+  },
+  "paldo-volcano-carbonara-chicken-noodles": {
+   "Umall": 1.4,
+   "ARC Asian Grocer": 2.49,
+   "Asian Pantry": 2.5
+  },
+  "samyang-chacharoni-black-bean-noodles": {
+   "Asian Pantry": 2.6
+  },
+  "samyang-ramen-mild": {
+   "Asian Pantry": 2.4
+  },
+  "mama-noodle-duck-palo": {
+   "Lek's Asian Market": 0.75,
+   "ARC Asian Grocer": 1.2
+  },
+  "mama-ok-dried-instant-noodles-carbonara-bacon": {
+   "Lek's Asian Market": 1.49
+  },
+  "mama-ok-instant-noodles-mala-beef": {
+   "Lek's Asian Market": 1.49
+  },
+  "mama-pork-tom-yum-noodle-box": {
+   "Lek's Asian Market": 0.67
+  },
+  "ottogi-bowl-jin-ramen-mild": {
+   "Coles": 2.8
+  },
+  "nongshim-ramyun-4-pack": {
+   "KMall09": 1.93
+  },
+  "nongshim-sichuan-chapagetti-5-pack": {
+   "Asian Pantry": 3
+  },
+  "nissin-cup-noodle-karamen": {
+   "Ichiba Junction": 5.5
+  },
+  "nissin-big-cup-classic-cup-noodles": {
+   "Umall": 5.39
+  },
+  "nissin-big-cup-noodles-classic-curry": {
+   "Umall": 5.39
+  },
+  "nongshim-sweet-spicy-kimchi-stir-fry": {
+   "Asian Pantry": 3
+  },
+  "nissin-chicken-ramen": {
+   "ARC Asian Grocer": 2.99
+  },
+  "nissin-demae-chicken": {
+   "ARC Asian Grocer": 1.79
+  },
+  "nissin-mug-noodles": {
+   "ARC Asian Grocer": 5.95
+  },
+  "nissin-original-flavor-cup-noodles": {
+   "Umall": 5.29
+  },
+  "nissin-seabura-shoyu-ramen-by-kairikiya": {
+   "Ichiba Junction": 2.67
+  },
+  "nissin-yakisoba-fried-flavour-ramen": {
+   "ARC Asian Grocer": 2.99
+  },
+  "nissin-instant-noodles-garlic-chicken": {
+   "Asian Pantry": 1.98
+  },
+  "nissin-instant-noodles-spicy-sesame": {
+   "Asian Pantry": 1.98
+  },
+  "nissin-instant-noodles-tom-yam": {
+   "Asian Pantry": 1.98
+  },
+  "mama-coriander-instant-rice-noodles-cup": {
+   "Umall": 3.09
+  },
+  "mama-ramen-duck": {
+   "Asian Pantry": 1.2
+  },
+  "paldo-ilpum-jjajang-cup": {
+   "KMall09": 2.85
+  },
+  "ottogi-bowl-jin-ramen-spicy": {
+   "Coles": 2.8
+  },
+  "ottogi-cream-jin-jjamppong-4-pack": {
+   "KMall09": 2.21
+  },
+  "ottogi-cup-noodle-udon-small": {
+   "KMall09": 2.6
+  }
  }
 }
