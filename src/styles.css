@@ -799,7 +799,7 @@ html[data-dark] .actions button.on { background: #F2B33D; color: #1A1411; }
 html[data-dark] .pc-you { background: #F2B33D; color: #1A1411; }
 html[data-dark]:not([data-theme]) { --hero: #2A160B; --hero-ink: #F2B33D; }
 html[data-dark][data-theme] .hero { filter: brightness(.85); }
-/* Body type: Plus Jakarta Sans; Chinese falls back to the phone's own CJK font. */
+/* Body type: Nunito (rounded, to match Fredoka headings); Chinese falls back to the phone's own CJK font. */
 body, button, input, select, textarea { font-family: var(--body); }
 input::placeholder { letter-spacing: 0; }
 /* Dark mode: craving chips were white-on-white */
@@ -1228,9 +1228,9 @@ html[data-theme] body { background: transparent; }
    Dela Gothic One only has Latin and Japanese letters, so Chinese, Korean and Vietnamese
    headings used to fall back to mismatched system fonts. Each language now gets a chunky
    heading font of its own plus a matching body font. The Noodle Ranker logo stays in Dela. */
-:root { --display: 'Dela Gothic One', system-ui, sans-serif; --body: 'Bricolage Grotesque', system-ui, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
-html:lang(zh) { --display: 'ZCOOL QingKe HuangYou', 'Noto Sans SC', 'PingFang SC', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
-html:lang(ko) { --display: 'Black Han Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+:root { --display: 'Dela Gothic One', system-ui, sans-serif; --body: 'Nunito', system-ui, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
+html:lang(zh) { --display: 'ZCOOL QingKe HuangYou', 'Noto Sans SC', 'PingFang SC', sans-serif; --body: 'Nunito', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+html:lang(ko) { --display: 'Black Han Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif; --body: 'Nunito', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
 html:lang(vi) { --display: 'Be Vietnam Pro', system-ui, sans-serif; --body: 'Be Vietnam Pro', system-ui, sans-serif; }
 html:lang(vi) .home-title, html:lang(vi) h2, html:lang(vi) h3 { font-weight: 900; letter-spacing: -0.01em; }
 html:lang(zh) .home-title, html:lang(ko) .home-title { letter-spacing: 0.02em; }
@@ -1449,7 +1449,7 @@ body:has(.cart-bar) .float-timer { bottom: calc(150px + env(safe-area-inset-bott
 @keyframes coach-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .home > .coach, .explore > .coach { width: auto; margin: 0 16px; }
 /* Japanese: Dela Gothic One already has kana and kanji, so headings keep the logo face. */
-html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', sans-serif; --body: 'Bricolage Grotesque', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+html:lang(ja) { --display: 'Dela Gothic One', 'Noto Sans JP', 'Hiragino Sans', sans-serif; --body: 'Nunito', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
 /* ===== Daily open streak popup ===== */
 .streak-back { position: fixed; inset: 0; z-index: 90; background: rgba(30, 18, 10, .55); display: grid; place-items: center; padding: 20px; animation: fade-in .2s ease; }
