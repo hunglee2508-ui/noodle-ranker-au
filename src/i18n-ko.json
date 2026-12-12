@@ -891,5 +891,8 @@
  "Welcome back": "다시 오신 걸 환영해요",
  "Back": "뒤로",
  "Offline · prices from {d}": "오프라인 · {d} 기준 가격",
- "Offline · showing saved prices": "오프라인 · 저장된 가격 표시 중"
+ "Offline · showing saved prices": "오프라인 · 저장된 가격 표시 중",
+ "High or low": "비쌀까 쌀까",
+ "Daily noodle": "오늘의 라면",
+ "Best price": "최저가"
 }

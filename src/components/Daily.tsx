@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { GameIcon, type Game } from './GameIcons';
+import { GameIcon, TodayIcon, type TodayIconName } from './GameIcons';
 import { createPortal } from 'react-dom';
 import { haptic } from '../haptics';
 import { t, rt } from '../i18n';
@@ -382,7 +382,7 @@ function NoodleOfDay({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenR
   const r = recipeFor(n);
   return (
     <>
-      <h2>🍜 {t('Noodle of the day')}</h2>
+      <h2 className="game-head"><TodayIcon name="notd" /> {t('Noodle of the day')}</h2>
       <button className="notd-card" onClick={() => onOpenRanked(n.id)}>
         <Thumb src={photoOf[n.id]} brand={n.brand} name={n.name} className="face-img" />
         <span><small>{cleanBrand(n.brand)}</small><b>{clean(n.name)}</b><em>{n.taste_rating}/5 · {n.scores.unitPrice != null ? `${money(n.scores.unitPrice)} ${t('a pack')}` : ''}</em></span>
@@ -456,7 +456,7 @@ function Tonight({ scored, onOpenRanked }: { scored: ScoredNoodle[]; onOpenRanke
   }, [scored, words.join('|'), me.favs, me.pantry, me.diary]);
   return (
     <>
-      <h2>🍳 {t('What can I make tonight?')}</h2>
+      <h2 className="game-head"><TodayIcon name="tonight" /> {t('What can I make tonight?')}</h2>
       <p className="small">{t('Tick what\'s in your fridge. Ideas use your saved, pantry and recent noodles first.')}</p>
       <div className="chip-wrap">{TOPPINGS.map(([k]) => <button key={k} className={`chip sm ${have.includes(k) ? 'on' : ''}`} onClick={() => toggle(k)}>{t(k)}</button>)}</div>
       <ul className="tonight">
@@ -497,15 +497,16 @@ export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: Scor
   const notd = useNoodleOfDay(scored);
   const go = (id: string) => { setOpen(null); onOpenRanked(id); };
   const reel = useMemo(() => [...(feed as { url: string; published?: string; tags?: string[] }[])].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''))[0], []);
-  const cards: { k: Which | 'flash' | 'shops' | 'reel'; icon: string; game?: Game; title: string; sub: string; hot?: boolean }[] = [
-    { k: 'dle', icon: '', game: 'dle', title: 'Noodle-dle', sub: dleDone ? `✓ ${t('Done · streak {n}', { n: dleStats.streak })}` : t('Guess today\'s noodle'), hot: !dleDone },
-    { k: 'face', icon: '', game: 'face', title: t('Face-off'), sub: t('Vote today\'s battle') },
-    { k: 'hl', icon: '', game: 'hl', title: t('Higher or lower'), sub: t('Guess the price') },
-    { k: 'notd', icon: '🍜', title: t('Noodle of the day'), sub: notd ? clean(notd.name) : '' },
-    ...(flash ? [{ k: 'flash' as const, icon: '⚡', title: flash.deal ? t('Flash deal') : t('Cheapest today'), sub: `${money(flash.per)} · ${clean(flash.n.name)}` }] : []),
-    { k: 'tonight', icon: '🍳', title: t('Tonight?'), sub: t('Use what\'s in the fridge') },
-    { k: 'shops', icon: '🌙', title: t('Open now'), sub: t('Grocers near you') },
-    ...(reel ? [{ k: 'reel' as const, icon: '📺', title: t('Newest reel'), sub: reel.tags?.slice(0, 2).map((x) => `#${x}`).join(' ') ?? '' }] : []),
+  const cards: { k: Which | 'flash' | 'shops' | 'reel'; icon: TodayIconName; title: string; label?: string; sub: string; hot?: boolean }[] = [
+    { k: 'dle', icon: 'dle', title: 'Noodle-dle', sub: dleDone ? `✓ ${t('Done · streak {n}', { n: dleStats.streak })}` : t('Guess today\'s noodle'), hot: !dleDone },
+    { k: 'face', icon: 'face', title: t('Face-off'), sub: t('Vote today\'s battle') },
+    // Short labels on the cards so none wraps to two lines; the sheets keep the full names.
+    { k: 'hl', icon: 'hl', title: t('High or low'), label: t('Higher or lower'), sub: t('Guess the price') },
+    { k: 'notd', icon: 'notd', title: t('Daily noodle'), label: t('Noodle of the day'), sub: notd ? clean(notd.name) : '' },
+    ...(flash ? [{ k: 'flash' as const, icon: 'flash' as const, title: flash.deal ? t('Flash deal') : t('Best price'), sub: `${money(flash.per)} · ${clean(flash.n.name)}` }] : []),
+    { k: 'tonight', icon: 'tonight', title: t('Tonight?'), sub: t('Use what\'s in the fridge') },
+    { k: 'shops', icon: 'shops', title: t('Open now'), sub: t('Grocers near you') },
+    ...(reel ? [{ k: 'reel' as const, icon: 'reel' as const, title: t('Newest reel'), sub: reel.tags?.slice(0, 2).map((x) => `#${x}`).join(' ') ?? '' }] : []),
   ];
   const fit = useFitRail<HTMLDivElement>(124, 10, cards.length);
   return (
@@ -513,12 +514,10 @@ export function TodayStrip({ scored, onOpenRanked, onOpenShops }: { scored: Scor
       <h2 className="home-title">{t('Today')} <small>{todayLabel()}</small></h2>
       <div className="today-rail fit" ref={fit.ref}>
         {cards.map((c) => (
-          <button key={c.k} className={`today-card ${c.hot ? 'hot' : ''}`}
+          <button key={c.k} className={`today-card ${c.hot ? 'hot' : ''}`} aria-label={`${c.label ?? c.title}. ${c.sub}`}
             onClick={() => (c.k === 'flash' ? onOpenRanked(flash!.n.id) : c.k === 'shops' ? onOpenShops() : c.k === 'reel' ? window.open(reel!.url, '_blank', 'noopener') : setOpen(c.k))}>
-            {c.game
-              ? <span className="today-icon drawn" aria-hidden="true"><GameIcon game={c.game} /></span>
-              : <span className="today-icon" aria-hidden="true">{c.icon}</span>}
-            <b>{c.title}</b>
+            <span className="today-icon drawn" aria-hidden="true"><TodayIcon name={c.icon} /></span>
+            <b title={c.label}>{c.title}</b>
             <small>{c.sub}</small>
           </button>
         ))}

@@ -891,5 +891,8 @@
  "Welcome back": "欢迎回来",
  "Back": "返回",
  "Offline · prices from {d}": "离线 · 价格截至{d}",
- "Offline · showing saved prices": "离线 · 显示已保存的价格"
+ "Offline · showing saved prices": "离线 · 显示已保存的价格",
+ "High or low": "贵还是便宜",
+ "Daily noodle": "今日泡面",
+ "Best price": "最低价"
 }

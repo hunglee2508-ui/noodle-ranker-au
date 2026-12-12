@@ -2320,3 +2320,45 @@ html[data-dark] .undo-toast { background: #F2B33D; color: #4A2C1A; }
 html[data-dark] .undo-toast button { background: #4A2C1A; color: #F2B33D; }
 @keyframes undo-in { from { transform: translate(-50%, 20px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .undo-toast { animation: none; } }
+
+/* ===== Today row: drawn icons for every card, even card layout (Dec 2026) ===== */
+.ti-sun { fill: #F2B33D; stroke-width: 2.2; }
+.ti-rays { fill: none; stroke: #E07B1F !important; stroke-width: 2.2; }
+.ti-stick-edge { fill: none; stroke-width: 5; }
+.ti-stick { fill: none; stroke: #E0AC70 !important; stroke-width: 2.4; }
+.ti-speed { fill: none; stroke-width: 2.4; opacity: .55; }
+.ti-bolt { fill: #F2B33D; stroke-width: 2.6; }
+.ti-shine { fill: none; stroke: #FFF3C9 !important; stroke-width: 2.2; }
+.ti-tag { fill: #C8401E; stroke-width: 2; }
+.ti-tag-hole { fill: #FFF8EC; stroke-width: 1.2; }
+.ti-handle { fill: none; stroke-width: 6.5; }
+.ti-pan { fill: #5C4433; stroke-width: 2.6; }
+.ti-pan-in { fill: #7A5A44; stroke: none !important; }
+.ti-white { fill: #FFF8EC; stroke-width: 2; }
+.ti-yolk { fill: #F2B33D; stroke-width: 2; }
+.ti-yolk-shine { fill: #fff; stroke: none !important; }
+.ti-steam { fill: none; stroke-width: 2.2; opacity: .5; }
+.ti-moon { fill: #F2B33D; stroke-width: 2; }
+.ti-shop { fill: #FFF8EC; stroke-width: 2.4; }
+.ti-door { fill: #E0AC70; stroke-width: 2; }
+.ti-window { fill: #BFE0F0; stroke-width: 2; }
+.ti-awning { fill: #FFF8EC; stroke-width: 2.4; }
+.ti-stripes { fill: none; stroke: #C8401E !important; stroke-width: 5; stroke-linecap: butt !important; }
+.ti-stripes.b { stroke: #F2B33D !important; }
+.ti-phone { fill: #4A2C1A; stroke-width: 2.4; }
+.ti-screen { fill: #FFF1D6; stroke: none !important; }
+.ti-play-bg { fill: #C8401E; stroke-width: 2; }
+.ti-play { fill: #FFF8EC; stroke: none !important; }
+.ti-bar { fill: none; stroke: #E8D4B4 !important; stroke-width: 2.4; }
+.ti-bar-on { fill: none; stroke: #C8401E !important; stroke-width: 2.4; }
+.ti-home { fill: #FFF8EC; stroke: none !important; }
+html[data-dark] .ti-tag, html[data-dark] .ti-play-bg, html[data-dark] .ti-bar-on { fill: #E8684A; }
+html[data-dark] .ti-bar-on { fill: none; stroke: #E8684A !important; }
+html[data-dark] .ti-stripes { stroke: #E8684A !important; }
+html[data-dark] .ti-stripes.b { stroke: #F2B33D !important; }
+html[data-dark] .ti-phone { fill: #6B4A35; }
+/* Every card the same shape: icon, one-line title, two-line note, all lined up from the top. */
+.today-card { align-content: start; grid-template-rows: auto auto auto; }
+.today-card .today-icon { height: 36px; }
+.today-card b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.today-card small { min-height: 2.5em; }

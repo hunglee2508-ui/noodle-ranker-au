@@ -891,5 +891,8 @@
  "Welcome back": "おかえりなさい",
  "Back": "戻る",
  "Offline · prices from {d}": "オフライン・{d}時点の価格",
- "Offline · showing saved prices": "オフライン・保存済みの価格を表示中"
+ "Offline · showing saved prices": "オフライン・保存済みの価格を表示中",
+ "High or low": "ハイ＆ロー",
+ "Daily noodle": "今日の麺",
+ "Best price": "最安値"
 }
