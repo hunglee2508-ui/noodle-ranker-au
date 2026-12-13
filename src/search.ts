@@ -65,10 +65,15 @@ export function fuzzyMatch(hay: string, query: string): boolean {
   if (/[぀-鿿가-힯]/.test(query) && hay.includes(query.toLowerCase().trim())) return true;
   const words = hay.split(/\s+/).filter(Boolean);
   const raw = norm(query).split(/\s+/).filter(Boolean);
+  // Keyword translations found in the typed query. Matched before accents are stripped, so
+  // Vietnamese "gà" still means chicken even though the word left to check is plain "ga".
+  const typed = query.toLowerCase();
+  const hits = Object.entries(KEYWORDS).filter(([k]) => typed.includes(k));
   return raw.every((w) => {
     if (hay.includes(w)) return true;
     const ext = expand(w).split(/\s+/).filter(Boolean);
     if (ext.some((x) => hay.includes(x))) return true;
+    for (const [k, v] of hits) if (norm(k).split(/\s+/).includes(w) && v.split(' ').some((x) => hay.includes(x))) return true;
     if (w.length < 4) return false;
     const max = w.length >= 7 ? 2 : 1;
     return words.some((h) => lev(w, h.slice(0, w.length + max), max) <= max);

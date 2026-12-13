@@ -1,5 +1,7 @@
 # Noodle Ranker AU 🍜
 
+[![CI](https://github.com/hunglee2508-ui/noodle-ranker-au/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hunglee2508-ui/noodle-ranker-au/actions/workflows/ci.yml)
+
 **Live:** https://noodle-ranker-au.pages.dev
 
 A mobile-first web app that ranks the instant noodles sold in Australia by **taste**, **value** and **health**, and shows where to buy each one and what it costs.
@@ -50,6 +52,7 @@ The info was scattered: reviews on one site, prices on another, nutrition on the
 | Push | Web Push with VAPID, signed with Web Crypto | No third-party push service needed |
 | Scheduled jobs | GitHub Actions | Weekly price snapshot and timed push alerts |
 | Data pipeline | Node.js scripts | Merge hand-researched JSON into the files the app ships |
+| Tests and CI | Vitest, GitHub Actions | Unit tests for the logic that's easiest to get wrong; type-check, tests and build run on every push |
 
 ## Architecture
 
@@ -190,6 +193,19 @@ What's in the code today:
 - **Privacy:** signing out clears the account's data from the phone and unlinks its push subscription; deleting the account removes the user's rows from every user table. Research notes are stripped at build time so they never ship to phones.
 - **Input limits:** request bodies capped at 300 KB, field lengths and ID formats validated.
 
+## Tests
+
+Unit tests (Vitest) cover the logic where a quiet mistake would mislead people or lose their data:
+
+| File | What it checks |
+|---|---|
+| `tests/scoring.test.ts` | Cheapest price and multipacks, price per 100 g, health score penalties and limits, value scaling, missing scores counted as neutral, user weights |
+| `tests/search.test.ts` | Typos, brand nicknames, Chinese, Korean and Vietnamese words, "Did you mean" suggestions |
+| `tests/streak.test.ts` | Daily streak counting, missed days, month and year ends, and joining two phones' streaks (the bug that cut streaks to 1) |
+| `tests/meSync.test.ts` | Sync merging: deleted items stay deleted on other phones (tombstones), re-adds win, pantry counts take the latest change |
+
+GitHub Actions (`ci.yml`) runs the type-check, the tests and a production build on every push and pull request to `main`. Writing the tests turned up a real bug: Vietnamese flavour words with accents ("gà", "thịt bò") weren't being translated, because accents were stripped before the lookup. Fixed in `src/search.ts`.
+
 ## Challenges and how I solved them
 
 - **Slow first load and slow taps.** Tapping one row re-rendered all 240 cards. Fix: memoised cards, noodle data split into its own cached chunk (main JS from 658 kB to 261 kB), and fonts that no longer block the first paint.
@@ -200,7 +216,7 @@ What's in the code today:
 
 ## What I'd improve next
 
-- Automated tests for scoring, search, streak merging and sync merging (none yet).
+- Tests for the API routes and the React screens (only the core logic is tested so far).
 - A Content Security Policy header, and session tokens stored hashed in the database.
 - A stronger password hash than PBKDF2 at 100k rounds once the platform allows it.
 - Move search to the server if the catalogue grows past what's sensible to ship to a phone.
@@ -224,6 +240,7 @@ I built Noodle Ranker with AI as a coding partner, using what I learned at uni t
 ```bash
 npm install
 npm run dev        # http://localhost:5173 (frontend only)
+npm test           # unit tests
 npm run build      # type-check + production build into dist/
 npm run refresh    # rebuild noodle data from research/ and snapshot prices
 ```
@@ -239,9 +256,10 @@ functions/api/        Backend API routes (Cloudflare Pages Functions)
 functions/api/push/   Push alerts: subscribe, scheduled runs, delivery
 public/sw.js          Service worker (offline + push)
 scripts/              Data pipeline (merge research, build catalogue, snapshot prices)
+tests/                Unit tests (Vitest)
 research/             Hand-researched source data
 db/schema.sql         Original database tables
-.github/workflows/    Scheduled jobs (prices, push alerts)
+.github/workflows/    CI (type-check, tests, build) and scheduled jobs (prices, push alerts)
 ```
 
 ## License
