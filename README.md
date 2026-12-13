@@ -7,8 +7,10 @@
 A mobile-first web app that ranks the instant noodles sold in Australia by **taste**, **value** and **health**, and shows where to buy each one and what it costs.
 
 <p>
-  <img src="docs/screenshots/home.png" alt="Home screen" width="280">
-  <img src="docs/screenshots/noodle-page.png" alt="Noodle details page" width="280">
+  <img src="docs/screenshots/home.png" alt="Home screen" width="200">
+  <img src="docs/screenshots/noodle-page.png" alt="Noodle details page" width="200">
+  <img src="docs/screenshots/shops-map.png" alt="Map of Asian grocers" width="200">
+  <img src="docs/screenshots/scanner.png" alt="Scan a packet sheet" width="200">
 </p>
 
 ## Why I built it
