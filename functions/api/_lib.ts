@@ -48,10 +48,9 @@ export async function newSession(env: Env, userId: string) {
 
 export interface User { id: string; email: string; name: string; admin?: boolean }
 
-// The app owner. More admins can be added with the ADMIN_EMAILS setting (comma-separated).
-const OWNERS = ['noodleranker2026@gmail.com'];
+// Admins come from the ADMIN_EMAILS setting in Cloudflare (comma-separated), so no address lives in the code.
 export const isAdmin = (env: Env, email: string) =>
-  [...OWNERS, ...(env.ADMIN_EMAILS ?? '').split(',')].map((x) => x.trim().toLowerCase()).filter(Boolean).includes(email.toLowerCase());
+  (env.ADMIN_EMAILS ?? '').split(',').map((x) => x.trim().toLowerCase()).filter(Boolean).includes(email.toLowerCase());
 
 /** The signed-in user, or null. */
 export async function currentUser(request: Request, env: Env): Promise<User | null> {
