@@ -243,3 +243,7 @@ research/             Hand-researched source data
 db/schema.sql         Original database tables
 .github/workflows/    Scheduled jobs (prices, push alerts)
 ```
+
+## License
+
+All rights reserved, see [LICENSE](LICENSE).
