@@ -1,4 +1,4 @@
-"""Turn researched catalog noodles (research-queue/q-batch-*.json) into ranked noodle records in
+"""Turn researched catalog noodles (research/queue/q-batch-*.json) into ranked noodle records in
 research/r-promoted.json, which `npm run data` merges into noodles.json.
 
 Each q-batch row names a catalog noodle (catalog_id) and adds what a score needs: a taste rating
@@ -135,7 +135,7 @@ def already_ranked(p):
 
 
 rows = []
-for f in sorted(glob.glob(os.path.join(root, 'research-queue/q-batch-*.json')), key=lambda f: int(re.search(r'(\d+)\.json$', f).group(1))):
+for f in sorted(glob.glob(os.path.join(root, 'research/queue/q-batch-*.json')), key=lambda f: int(re.search(r'(\d+)\.json$', f).group(1))):
     try:
         rows += json.load(open(f))
     except Exception as e:

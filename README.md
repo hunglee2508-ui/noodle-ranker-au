@@ -106,6 +106,8 @@ flowchart LR
 research/*.json      ── npm run data ──▶    src/data/noodles.json  (240 ranked noodles)
 research/cat-*.json  ── npm run catalog ──▶ src/data/catalog.json  (shop listings, ~900 products)
 research/checks/price-checks.json  ── applied last: price rechecks, dead listings dropped
+research/extra/      heat, diet flags, cooking steps and photo fixes, read by both scripts
+research/queue/      catalogue noodles waiting to be ranked (scripts/promote-catalog.py)
 ```
 
 - Research files merge in alphabetical order; later files override earlier ones field by field.
@@ -259,7 +261,7 @@ functions/api/push/   Push alerts: subscribe, scheduled runs, delivery
 public/sw.js          Service worker (offline + push)
 scripts/              Data pipeline (merge research, build catalogue, snapshot prices)
 tests/                Unit tests (Vitest)
-research/             Hand-researched source data
+research/             Hand-researched source data (extra/ and queue/ inside)
 db/schema.sql         Original database tables
 .github/workflows/    CI (type-check, tests, build) and scheduled jobs (prices, push alerts)
 ```

@@ -181,7 +181,7 @@ const multi = Object.values(compare).filter((r) => new Set(r.map((x) => x.store)
 console.log(`price compare: ${Object.keys(compare).length} ranked noodles with catalog prices, ${multi} at 2+ stores`);
 
 // Direct pack-shot links found by hand for noodles no catalog listing covers.
-const extraDir = join(root, 'research-extra');
+const extraDir = join(root, 'research', 'extra');
 if (existsSync(extraDir)) for (const f of readdirSync(extraDir).filter((x) => /^photos.*\.json$/.test(x))) {
   for (const [id, url] of Object.entries(JSON.parse(readFileSync(join(extraDir, f), 'utf8')))) if (!photos[id] && typeof url === 'string' && url.startsWith('https://')) photos[id] = url;
 }

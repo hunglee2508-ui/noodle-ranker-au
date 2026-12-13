@@ -124,7 +124,7 @@ for (const n of byId.values()) {
 }
 
 // Heat (0-5), diet flags and pack cooking instructions, researched per noodle.
-const extraDir = join(root, 'research-extra');
+const extraDir = join(root, 'research', 'extra');
 const dietFiles = existsSync(extraDir) ? readdirSync(extraDir).filter((f) => /^diet-cook.*\.json$/.test(f)).sort() : [];
 if (dietFiles.length) {
   const diet = Object.assign({}, ...dietFiles.map((f) => JSON.parse(readFileSync(join(extraDir, f), 'utf8'))));
