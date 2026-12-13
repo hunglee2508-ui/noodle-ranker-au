@@ -47,6 +47,7 @@ import { products, type Pick } from './picks';
 import { storeName } from './stores';
 import { MOODS } from './moods';
 import { weekDeals } from './deals';
+import { Wordmark } from './components/Wordmark';
 
 const baseNoodles = raw as Noodle[];
 
@@ -368,7 +369,7 @@ export default function App() {
         <header className="hero home-hero">
           <div className="hero-corner"><StreakChip /><Bell /><HeaderNood say={t} /></div>
           <div className="hero-inner">
-            <h1>Noodle Ranker</h1>
+            <h1 className="wm-h1"><Wordmark /></h1>
             <p className="sub">{t('{n} ranked · {x} on Aussie shelves', { n: baseNoodles.length, x: products.length })}</p>
           </div>
           <button className="hero-search" onClick={() => go('explore')}>
@@ -383,7 +384,7 @@ export default function App() {
       )}
       {view !== 'home' && (
         <header className="hero slim">
-          <span className="slim-brand"><HeaderNood say={t} size={38} className="small" /><button className="slim-logo" onClick={() => go('home')}>Noodle Ranker</button><StreakChip className="sm" /><Bell className="sm" /></span>
+          <span className="slim-brand"><HeaderNood say={t} size={38} className="small" /><button className="slim-logo" onClick={() => go('home')}><Wordmark /></button><StreakChip className="sm" /><Bell className="sm" /></span>
           {/* Explore shows the picked mood in its own chip row, so the pill only shows on Noodles (with its clear button). */}
           {view === 'noodles' && theme && (
             <span className="theme-pill">
@@ -600,7 +601,7 @@ function MiniBar({ view, go }: { view: string; go: (v: View) => void }) {
   }, [view]);
   return (
   <div className={`mini-bar ${scrolled ? 'on' : ''}`} aria-hidden={!scrolled}>
-    <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Noodle Ranker</button><StreakChip className="sm" /><Bell className="sm" /></span>
+    <span className="slim-brand"><HeaderNood say={t} size={34} className="small" /><button className="slim-logo" tabIndex={scrolled ? 0 : -1} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><Wordmark /></button><StreakChip className="sm" /><Bell className="sm" /></span>
     {view !== 'home' && <span className="mini-tab">{t({ explore: 'Explore', noodles: 'Noodles', me: 'Me' }[view as 'explore' | 'noodles' | 'me'] ?? '')}</span>}
     <button className="mini-search" tabIndex={scrolled ? 0 : -1} aria-label={t('Search')} onClick={() => {
       // On tabs with their own search box, jump up to it; elsewhere open Explore's search.

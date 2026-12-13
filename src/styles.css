@@ -2378,3 +2378,13 @@ html[data-dark] .ti-phone { fill: #6B4A35; }
 /* Small list thumbs: just Nood and the brand. */
 :is(.row-thumb, .alt-thumb, .sub-thumb, .ct-thumb, .me-thumb).packet > small { display: none; }
 :is(.row-thumb, .alt-thumb, .sub-thumb).packet > b { font-size: 11px; }
+
+/* ---- Hand-lettered wordmark (option B, Chopsticks) in the header, slim header and scroll bar ---- */
+.wordmark { display: block; line-height: 0; --wm-ink: #FBF3E2; }
+.wordmark svg { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(2px 3px 0 rgba(20, 8, 2, .55)); }
+.wordmark .wm-letters { stroke: var(--wm-ink); }
+html[data-theme='cheesy'] .wordmark { --wm-ink: #4A2C1A; }
+.hero h1.wm-h1, html[data-tilt] .hero h1.wm-h1 { font-size: 0; line-height: 0; margin: 0; text-shadow: none; }
+.home-hero h1.wm-h1 .wordmark { width: clamp(220px, 64vw, 290px); }
+.slim-logo .wordmark { width: 96px; }
+.hero.slim .slim-logo, .mini-bar .slim-logo, html[data-tilt] .slim-logo { flex: 0 0 auto; overflow: visible; text-shadow: none; line-height: 0; }
