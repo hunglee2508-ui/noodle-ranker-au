@@ -9,17 +9,13 @@ A mobile-first web app that ranks the instant noodles sold in Australia by **tas
   <img src="docs/screenshots/noodle-page.png" alt="Noodle details page" width="280">
 </p>
 
-## The problem
+## Why I built it
 
-Instant noodles are a cheap staple for students and a big part of Asian-Australian grocery shopping, but the information is scattered:
+I was eating instant noodles late one night, wondering which one to try next. Normally you just walk into a shop and guess, with no idea whether a packet is any good or worth the price. I wanted an app that shows what the shops near me actually sell, ranked best to worst, so I can decide before I even leave the house.
 
-- Reviews live on one site (The Ramen Rater), prices on another, nutrition on the back of the packet.
-- Supermarket websites don't show what Asian grocers stock, and Asian grocers rarely list nutrition.
-- A Google search tells you a noodle is popular, not whether it's good value at the shop near you.
+The info was scattered: reviews on one site, prices on another, nutrition on the back of the packet, and supermarket sites don't show what Asian grocers stock. Noodle Ranker puts taste, price, nutrition and nearby shops on one screen.
 
-Noodle Ranker puts taste, price per pack, nutrition and nearby stockists on one screen, so you can pick a noodle in the aisle in a few seconds.
-
-**Who it's for:** students on a budget, people who shop at Asian grocers, and anyone standing in the noodle aisle wondering which packet to buy.
+**Who it's for:** uni students, gamers and streamers, and anyone who wants a quick, cheap feed without guessing in the aisle.
 
 ## Core features
 
@@ -196,10 +192,10 @@ What's in the code today:
 
 ## Challenges and how I solved them
 
+- **Slow first load and slow taps.** Tapping one row re-rendered all 240 cards. Fix: memoised cards, noodle data split into its own cached chunk (main JS from 658 kB to 261 kB), and fonts that no longer block the first paint.
 - **Streak lost when syncing two phones.** Merging two copies kept whichever was newer, so a phone that had been offline could cut a long streak back to 1. Fix: treat each copy as a run of days in a row; if the runs touch or overlap, join them into one streak (`mergeStreaks` in `src/streak.ts`). All "today" logic uses Sydney time so every phone agrees on the date.
 - **Deleted items coming back.** Delete a noodle on your phone, and another device's older copy would add it back on the next sync. Fix: record a time for every add (+t) and remove (-t), and on merge keep whichever happened last. These are tombstones (`src/meSync.ts`).
 - **iPhone page stuck while scrolling.** Side-scrolling card rows were also catching up/down swipes on iOS Safari, because an animation left cards slightly offset. Fix: rows only scroll sideways (`overflow-y: hidden`, `overscroll-behavior: contain`), and the animation skips cards inside them.
-- **Slow first load and slow taps.** Tapping one row re-rendered all 240 cards. Fix: memoised cards, noodle data split into its own cached chunk (main JS from 658 kB to 261 kB), and fonts that no longer block the first paint.
 - **Messy real-world data.** Supermarket sites block scrapers, brands are spelled five ways, and some photos showed the wrong product. Fix: a brand alias table, URL-by-URL price rechecks that drop dead listings, a photo override file, and a confidence flag so the app is honest about weak data.
 
 ## What I'd improve next
@@ -210,6 +206,18 @@ What's in the code today:
 - Move search to the server if the catalogue grows past what's sensible to ship to a phone.
 - Proper versioned database migrations instead of creating tables at request time.
 - Official retailer data feeds instead of hand-researched prices.
+- A native mobile app, once the web app has enough users to justify the cost of publishing.
+
+## What I learned
+
+I built Noodle Ranker with AI as a coding partner, using what I learned at uni to steer it, check its work and decide what to build. The project taught me:
+
+- **Database design:** splitting data that changes often into a JSON blob per user, and giving data other people query its own indexed tables.
+- **Frontend and backend together:** a React app talking to serverless API routes, and keeping the phone and the server in sync.
+- **Security in practice:** password hashing, signed Google tokens, secure session cookies and rate limiting.
+- **Monitoring:** logging errors to the database and watching what breaks on real phones.
+- **Working with AI:** where it speeds things up, and where it gets things wrong and needs checking.
+- **Growing a community:** ratings, barcode submissions and moderation, so users can add what's missing.
 
 ## Run it locally
 
